@@ -791,6 +791,7 @@ sem ele o navegador serve o baralho velho.
 | Distrator não pode ser outro sentido da palavra | `p031` tirar/atirar, `p060` zozobra/naufrágio, `p201` asistir/ajudar, `p247` ola do estádio, `p268` enlace matrimonial, `p073` soalho, `p239` inscrição |
 | Nem o sentido raro do dicionário | dez cards de inglês: `en-p053` realize/realizar, `en-p001` pretend/pretender, `en-p007` support/suportar, `en-p012` attend/atender, `en-p014` sensible/perceptível, `en-p035` injury/injúria, `en-p056` assist/comparecer, `en-p075` stranger/estrangeiro, `en-p078` terrific/terrível, `en-p079` apology/apologia |
 | Card novo não pode repetir card velho — nem pelo funil | `en-f323` «It is not for me to say.» contra o `en-f157` «It's not for me to say.»: o funil derruba o sujeito e os dois viram «is not for me to say» |
+| A pergunta do conceito não pressupõe a resposta (§21) | `g008` «buenos» com «Por que a palavra destacada tem esta forma?» |
 | Nem dividir a resposta com outro card | `en-f297`/`en-f031` «Quanto custa?», `en-f308`/`en-f160` «Isso não vem ao caso», `en-f305`/`en-f201` «Vale a tentativa», `en-p185`/`en-p153` «la cocina» |
 | Nem metade de distrator pode estar certa | `f004` «Me dê a mão. / Vamos atravessar.»; `p035` «the note», «the bill» |
 | `aceitas` não afrouxa o sentido | `v022` «ele levou o livro» para «trajo»; `v030` «durmo mal»; `v014` «acho que sim» |
@@ -1298,6 +1299,10 @@ conceito, como o do latim, mas com os exemplos tirados das frases do curso.
   exatamente um card de gramática em jogo (`conceitoDaVez`).
 - As famílias são `tempo`, `ser-estar`, `por-para`, `pronome` e `apocope`. Cada uma tem a sua
   pergunta, e as cinco alternativas são respostas da mesma família.
+- A pergunta não pode pressupor o que a resposta diz (g008, 29/11/2026: «Achei esse card bem
+  estranho»; «Por que a palavra destacada tem esta forma?» não fazia sentido em «buenos», que é a
+  forma comum). Na apócope ela é neutra e lembra as duas saídas: «Por que a palavra destacada
+  encurta (buen) ou fica inteira (buena) aqui?».
 - Todo card precisa de pelo menos 4 exemplos inequívocos; o build confere. A regra sem frases
   no curso fica só como alternativa errada, até ganhar frases.
 - Exemplo de frase de gênero variável aparece no masculino.
