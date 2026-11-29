@@ -2166,7 +2166,31 @@ window.Motor = (function () {
         atual = seg;
       }
     }
+    /* Sempre palavra de texto em jogo (pedido do Gere, 29/11/2026: «garanta que sempre tenha
+       palavras dos textos em jogo»): quando nenhum dos de cima tem mais palavra por estrear, um
+       texto não escolhido empresta as dele — o que pode ser escolhido agora e tem menos palavras
+       por estrear; no empate, a ordem da fila automática e a do baralho. Um de cada vez: ele
+       empresta até acabar, e então vem o seguinte. Só as palavras: o verso dele espera a pessoa
+       escolhê-lo (textosAtivos). Vale com algum texto escolhido ou com o automático; com
+       «nenhum texto», nada. */
+    const comTexto = escolha && (!escolha.propria || (Array.isArray(escolha.textos) && escolha.textos.length));
+    if (comTexto && !saida.some(t => situacaoDaFrase(t, estados || {}, arquivados).naoVistas.length)) {
+      const emp = textoQueEmpresta(textos, estados, arquivados, lidos, new Set([...ja, ...(escolha.textos || [])]));
+      if (emp) saida.push(emp);
+    }
     return saida;
+  }
+
+  function textoQueEmpresta(textos, estados, arquivados, lidos, fora) {
+    let melhor = null, menos = Infinity, filaDoMelhor = Infinity;
+    for (const t of textos || []) {
+      if (!t || fora.has(t.id) || !textoEscolhivel(t, textos, lidos)) continue;
+      const n = situacaoDaFrase(t, estados || {}, arquivados).naoVistas.length;
+      if (!n) continue;
+      const f = typeof t.fila === 'number' ? t.fila : Infinity;
+      if (n < menos || (n === menos && f < filaDoMelhor)) { melhor = t; menos = n; filaDoMelhor = f; }
+    }
+    return melhor;
   }
 
   /* As palavras que os textos ativos ainda não mostraram, cada texto na ordem

@@ -1190,6 +1190,12 @@ usuário vá escolhendo aprender uma parte por vez.» Vale para todas as língua
   dos textos; no automático, as do próximo texto da fila (`Motor.textosQueSoltamPalavras`). O verso
   da parte seguinte só aparece quando ela fica ativa. Dentro de um texto isso já era assim: as
   palavras vêm na ordem de leitura, sem esperar o verso de antes.
+- ✔ **Sempre palavra de texto em jogo** (Gere, 29/11: «garanta que sempre tenha palavras dos textos
+  em jogo»): quando nem os escolhidos nem os de adiante têm palavra por estrear, um texto não
+  escolhido empresta as dele: o que pode ser escolhido agora (de obra, só a parte da vez) e tem menos
+  palavras por estrear; no empate, a ordem da `fila`. Um de cada vez, até acabar. Só as palavras
+  (também as de leitura): o verso dele espera a escolha. Vale com texto escolhido ou com o
+  automático; com «nenhum texto», nada (`textoQueEmpresta` em `Motor.textosQueSoltamPalavras`).
 - O pedido da Biblioteca (`/cards/?texto=<id de uma parte>`) vale pela parte da vez da obra.
 - Nada muda no banco: a escolha guarda ids de texto, e cada parte tem o seu.
 - Na prosa (9.1, «Quero aprender o resto»), o resto vira as partes seguintes.
