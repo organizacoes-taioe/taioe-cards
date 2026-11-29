@@ -166,8 +166,24 @@ ok(ids(soltam(obraA, [PA, PB, PC], { u1: visto('u1') })) === 'oa-1,oa-2', 'adian
 const autoP1 = { textos: ['p1'], em: 'z', propria: false };
 const p1Visto = { a: visto('a'), b: visto('b'), c: visto('c'), d: visto('d') };
 ok(ids(soltam(autoP1, TEXTOS, p1Visto)) === 'p1,p2', 'no automático, o próximo da fila');
-ok(ids(soltam({ textos: ['p1'], em: 'z', propria: true }, TEXTOS, p1Visto)) === 'p1',
-  'texto escolhido pela pessoa, sem ser parte: nada adiante');
+/* pedido de 29/11/2026: sempre palavra de texto em jogo */
+const meuP1 = { textos: ['p1'], em: 'z', propria: true };
+ok(ids(soltam(meuP1, TEXTOS, p1Visto)) === 'p1,livre',
+  'texto escolhido sem seguinte, todas em jogo: empresta o não escolhido com menos palavras por estrear');
+ok(ids(soltam(meuP1, TEXTOS, Object.assign({ i: visto('i') }, p1Visto))) === 'p1,p2',
+  'acabou o que emprestava: vem o seguinte, e no empate a ordem da fila (p2 antes de p3)');
+ok(ids(soltam(meuP1, TEXTOS, Object.assign({ i: visto('i'), e: visto('e') }, p1Visto))) === 'p1,p2',
+  'o que já emprestou uma continua: é o que tem menos por estrear');
+ok(ids(soltam(meuP1, TEXTOS, {})) === 'p1', 'com palavra por estrear no escolhido, nada emprestado');
+ok(ids(soltam(meuP1, TEXTOS, p1Visto, { livre: 'x', p2: 'x', p3: 'x' })) === 'p1', 'lidos não emprestam');
+ok(ids(soltam({ textos: [], em: 'z', propria: true }, TEXTOS, p1Visto)) === '', 'com «nenhum texto», nada');
+ok(ids(soltam(meuP1, [P1, PA, PB, PC], p1Visto)) === 'p1,oa-1', 'de obra em partes, só a parte da vez empresta');
+ok(ids(soltam(meuP1, [P1, PA, PB, PC], p1Visto, { 'oa-1': 'x' })) === 'p1,oa-2', 'terminada a 1, empresta a 2');
+const tudoVisto = Object.assign({ e: visto('e'), f: visto('f'), g: visto('g'), h: visto('h'), i: visto('i') }, p1Visto);
+ok(ids(soltam(autoP1, TEXTOS, Object.assign({}, tudoVisto, { i: undefined }))) === 'p1,p2,p3,livre',
+  'no automático, depois dos 2 adiante, empresta o que não está na fila');
+ok(ids(soltam(meuP1, TEXTOS, tudoVisto)) === 'p1', 'nada mais por estrear em lugar nenhum: nada emprestado');
+ok(ids(M.textosAtivos(meuP1, TEXTOS, {})) === 'p1', 'o emprestado não vira ativo: o verso espera a escolha');
 ok(M.palavrasDosTextos(soltam(autoP1, TEXTOS, p1Visto), p1Visto, {}).join() === 'e,f', 'as palavras de adiante entram na fila');
 ok(ids(M.textosAtivos(autoP1, TEXTOS, {})) === 'p1', 'mas o texto ativo, que mostra os versos, continua o mesmo');
 
