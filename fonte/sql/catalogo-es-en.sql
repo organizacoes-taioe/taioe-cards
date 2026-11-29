@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-en, leva 85659ffd, 2643 cards.
+-- Catálogo do curso es-en, leva bb26f9cc, 2643 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-en', '85659ffd', '2643 cards')
+values ('es-en', 'bb26f9cc', '2643 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -1856,7 +1856,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'v100', 'frase', 'A2', array['conjugação', 'imperativo', 'ir', 'irregular']::text[], null, 'db7debca', array['You go first.', 'You had gone first.', 'You used to go first.', 'You went first.', 'You''ll go first.']::text[]),
   ('es-en', 'v101', 'frase', 'A2', array['conjugação', 'imperativo', 'ser', 'irregular']::text[], null, '4aa080a8', array['Be nice to your sister.', 'You used to be nice to your sister.', 'You were nice to your sister.', 'You''ll be nice to your sister.', 'You''re nice to your sister.']::text[]),
   ('es-en', 'v102', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'ver', 'irregular']::text[], null, '62203e21', array['Did you use to see my keys?', 'Had you seen my keys?', 'Have you seen my keys?', 'Will you see my keys?', 'Would you see my keys?']::text[]),
-  ('es-en', 'v103', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'poner', 'irregular']::text[], null, '16b3f45f', array['Where did you use to put the remote?', 'Where had you put the remote?', 'Where have you put the remote?', 'Where will you put the remote?', 'Where would you put the remote?']::text[]),
+  ('es-en', 'v103', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'poner', 'irregular']::text[], null, '8b5261cc', array['Where did you use to put the remote?', 'Where had you put the remote?', 'Where have you put the remote?', 'Where will you put the remote?', 'Where would you put the remote?']::text[]),
   ('es-en', 'v104', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'volver', 'irregular']::text[], null, '2466346a', array['I had come back.', 'I was coming back.', 'I''d come back.', 'I''ll be back.', 'I''ve come back.']::text[]),
   ('es-en', 'v105', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'escribir', 'irregular']::text[], null, '84904af0', array['I had written a letter to my grandmother.', 'I used to write a letter to my grandmother.', 'I would write a letter to my grandmother.', 'I''ll write a letter to my grandmother.', 'I''ve written a letter to my grandmother.']::text[]),
   ('es-en', 'v106', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'abrir', 'irregular']::text[], null, '807c4624', array['Who had opened the window?', 'Who used to open the window?', 'Who will open the window?', 'Who would open the window?', 'Who''s opened the window?']::text[]),

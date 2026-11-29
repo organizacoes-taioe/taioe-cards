@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-pt, leva 577ab49a, 2715 cards.
+-- Catálogo do curso es-pt, leva 01db50a1, 2715 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-pt', '577ab49a', '2715 cards')
+values ('es-pt', '01db50a1', '2715 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -1856,7 +1856,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'v100', 'frase', 'A2', array['conjugação', 'imperativo', 'ir', 'irregular']::text[], null, 'db7debca', array['Vai você primeiro.', 'Você foi primeiro.', 'Você ia primeiro.', 'Você irá primeiro.', 'Você tinha ido primeiro.']::text[]),
   ('es-pt', 'v101', 'frase', 'A2', array['conjugação', 'imperativo', 'ser', 'irregular']::text[], null, '4aa080a8', array['Seja bonzinho com a sua irmã.', 'Você era bonzinho com a sua irmã.', 'Você foi bonzinho com a sua irmã.', 'Você vai ser bonzinho com a sua irmã.', 'Você é bonzinho com a sua irmã.']::text[]),
   ('es-pt', 'v102', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'ver', 'irregular']::text[], null, '62203e21', array['Você tinha visto as minhas chaves?', 'Você vai ver as minhas chaves?', 'Você veria as minhas chaves?', 'Você via as minhas chaves?', 'Você viu as minhas chaves?']::text[]),
-  ('es-pt', 'v103', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'poner', 'irregular']::text[], null, '16b3f45f', array['Onde você colocou o controle?', 'Onde você poria o controle?', 'Onde você punha o controle?', 'Onde você tinha posto o controle?', 'Onde você vai pôr o controle?']::text[]),
+  ('es-pt', 'v103', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'poner', 'irregular']::text[], null, '8b5261cc', array['Onde você colocou o controle?', 'Onde você poria o controle?', 'Onde você punha o controle?', 'Onde você tinha posto o controle?', 'Onde você vai pôr o controle?']::text[]),
   ('es-pt', 'v104', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'volver', 'irregular']::text[], null, '2466346a', array['Eu já tinha voltado.', 'Eu já voltaria.', 'Eu já voltava.', 'Já voltei.', 'Já vou voltar.']::text[]),
   ('es-pt', 'v105', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'escribir', 'irregular']::text[], null, '84904af0', array['Escrevi uma carta para a minha avó.', 'Eu escreveria uma carta para a minha avó.', 'Eu escrevia uma carta para a minha avó.', 'Eu tinha escrito uma carta para a minha avó.', 'Vou escrever uma carta para a minha avó.']::text[]),
   ('es-pt', 'v106', 'frase', 'A2', array['conjugação', 'pretérito perfeito', 'abrir', 'irregular']::text[], null, '807c4624', array['Quem abria a janela?', 'Quem abriria a janela?', 'Quem abriu a janela?', 'Quem tinha aberto a janela?', 'Quem vai abrir a janela?']::text[]),
