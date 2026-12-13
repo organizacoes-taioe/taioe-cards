@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#12141c">
 <title>Taioé Cards</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇪🇸</text></svg>">
-<link rel="stylesheet" href="style.css?v=fc37be52">
+<link rel="stylesheet" href="style.css?v=344e4f62">
 </head>
 <body>
 
@@ -129,6 +129,15 @@
 
   <!-- ══════════ CARD ══════════ -->
   <section id="tela-card" class="tela oculto">
+    <!-- o modo «Diminuir a fila» (06/12/2026): o contador, ou a sugestão de ligá-lo -->
+    <div class="faixa-fila oculto" id="faixa-fila" role="status">
+      <span id="faixa-fila-texto"></span>
+      <span class="faixa-fila-botoes">
+        <button class="secundario" id="btn-fila-sim" data-i18n="fila.sim"></button>
+        <button class="secundario" id="btn-fila-nao" data-i18n="fila.agoraNao"></button>
+        <button class="secundario" id="btn-fila-sair" data-i18n="fila.sair"></button>
+      </span>
+    </div>
     <div class="fichario">
     <div class="card">
       <span class="aba" id="aba-nivel"></span>
@@ -328,6 +337,15 @@
     </div>
 
     <div class="grupo">
+      <h3 data-i18n="fila.titulo"></h3>
+      <p class="ajuda" data-i18n="fila.ajuda"></p>
+      <label class="linha-marcar"><input type="checkbox" id="cfg-fila-ligado"> <span data-i18n="fila.ligar"></span></label>
+      <p class="ajuda" id="cfg-fila-agora"></p>
+      <label class="linha-marcar"><span data-i18n="fila.limite"></span>
+        <input type="number" class="numero-curto" id="cfg-fila-limite" min="1" max="999" inputmode="numeric"></label>
+    </div>
+
+    <div class="grupo">
       <h3 data-i18n="config.comeco"></h3>
       <p class="ajuda" data-i18n="config.comecoAjuda"></p>
       <div class="linha-botoes">
@@ -425,7 +443,7 @@
   <span id="rodape-sync">•</span>
 </footer>
 
-<script src="js/textos-i18n.js?v=e4d77126"></script>
+<script src="js/textos-i18n.js?v=07da82a3"></script>
 <script src="js/i18n.js?v=80cd383b"></script>
 <script src="vendor/supabase-js-2.117.2.js?v=16aeff36"></script>
 <script src="js/taioe-sessao.js?v=4c9cdaf3"></script>
@@ -435,7 +453,7 @@
 <script src="js/armazem.js?v=131120d0"></script>
 <script src="js/sincronia.js?v=e9949e1c"></script>
 <script src="js/ciclo.js?v=26a13133"></script>
-<script src="js/app.js?v=56a3e018"></script>
+<script src="js/app.js?v=7799bf0a"></script>
 <script src="js/inicio.js?v=b0d845ec"></script>
 </body>
 </html>

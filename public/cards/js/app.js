@@ -195,7 +195,10 @@ window.TaioeCardsApp = function (ctx) {
     'recomecar-frase', 'btn-recomecar-sim', 'btn-recomecar-nao',
     'arquivar-fundo', 'arquivar-titulo', 'arquivar-texto', 'btn-arquivar-sim', 'btn-arquivar-nao',
     /* o fluxo único das línguas (23/11/2026) */
-    'btn-proporcao', 'tela-proporcao', 'proporcao-conteudo', 'aviso-ciclo'
+    'btn-proporcao', 'tela-proporcao', 'proporcao-conteudo', 'aviso-ciclo',
+    /* o modo «Diminuir a fila» (06/12/2026) */
+    'faixa-fila', 'faixa-fila-texto', 'btn-fila-sim', 'btn-fila-nao', 'btn-fila-sair',
+    'cfg-fila-ligado', 'cfg-fila-agora', 'cfg-fila-limite'
   ].forEach(id => { el[id] = document.getElementById(id); });
 
   /* ═══════════════ estado ═══════════════ */
@@ -1031,6 +1034,7 @@ window.TaioeCardsApp = function (ctx) {
       fluxo.proporcao = Object.assign(TaioeCiclo.inicial(ORDEM_FLUXO.filter(k => ja.has(k))), { em: '2000-01-01T00:00:00.000Z' });
     }
     gravarFluxo();
+    carregarFilasDasOutras();
     if (!el['tela-proporcao'].classList.contains('oculto')) desenharProporcao();
   }
   function gravarFluxo() {
@@ -1047,7 +1051,7 @@ window.TaioeCardsApp = function (ctx) {
   }
   function fluxoContar() {
     const p = proporcaoAtual();
-    if (!p) return;
+    if (!p || modoDiminuir()) return;
     fluxo.posicao = Object.assign(TaioeCiclo.contar(p, ORDEM_FLUXO, fluxo.posicao, ctx.curso), { em: new Date().toISOString() });
     gravarFluxo();
   }
@@ -1088,12 +1092,133 @@ window.TaioeCardsApp = function (ctx) {
     return true;
   }
   function mostrarAvisoDoCiclo() {
-    const p = proporcaoAtual();
+    mostrarFaixaDaFila();
+    const p = !modoDiminuir() && proporcaoAtual();
     const r = p && TaioeCiclo.resolver(p, ORDEM_FLUXO, fluxo.posicao);
     const ver = !!r && r.curso === ctx.curso && TaioeCiclo.ativos(p, ORDEM_FLUXO).length > 1;
     el['aviso-ciclo'].classList.toggle('oculto', !ver);
     if (ver) el['aviso-ciclo'].textContent = t('ciclo.aviso', { L: ctx.nomeDoCurso(ctx.curso), n: r.feitos + 1, total: p.cotas[ctx.curso] });
   }
+
+  /* ── o modo «Diminuir a fila» (pedido do Gere, 06/12/2026) ──
+     Ligado, só vêm os dominados que já chegaram à data (a coluna «Na fila» das Estatísticas), sem
+     card novo, ida ou volta; o ciclo para (fluxoContar) e continua de onde estava quando o modo
+     acaba. Uma língua por vez, da fila maior para a menor; acaba sozinho quando a fila zera. O modo
+     vai na posição do ciclo (fluxo.posicao.diminuir), que sobe para cards.fluxo: o outro aparelho
+     segue junto. O limite da sugestão e o «Agora não» ficam neste aparelho.
+     As filas das outras línguas vêm do progresso delas guardado aqui (IndexedDB); a da língua
+     aberta é a de agora. Língua que chega vazia é pulada (a lista atravessa a troca de página). */
+  const CHAVE_DIMINUIR = 'cards:diminuir:' + ctx.uid;
+  const CHAVE_DIMINUIR_VAZIAS = 'cards:diminuir-vazias:' + ctx.uid;
+  const LIMITE_DA_SUGESTAO = 50;
+  let cfgDiminuir = lerLocal(CHAVE_DIMINUIR) || {};
+  let filasDasOutras = {};
+  let escolherLinguaDaFila = false;   // acabou de ligar: começa pela língua de fila maior
+  let veioDaFila = false;             // o card na tela saiu da fila do modo
+  const vaziasNaPassada = new Set(lerSessao(CHAVE_DIMINUIR_VAZIAS) || []);
+  const modoDiminuir = () => !!(fluxo.posicao && fluxo.posicao.diminuir);
+  const limiteDaFila = () => {
+    const n = Number(cfgDiminuir.limite);
+    return Number.isInteger(n) && n > 0 ? n : LIMITE_DA_SUGESTAO;
+  };
+  const diaDeHoje = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+  /* as línguas do modo: as ligadas no ciclo (sem ciclo, só esta) */
+  function linguasDaFila() {
+    const p = proporcaoAtual();
+    const lig = p ? TaioeCiclo.ativos(p, ORDEM_FLUXO) : [];
+    return lig.includes(ctx.curso) ? lig : lig.concat([ctx.curso]);
+  }
+  function filaAqui() {
+    const agora = new Date().toISOString();
+    return progresso.dominados.filter(id => estadoParaFila(id) && !Motor.esperando(estadoParaFila(id), agora)).length;
+  }
+  function filaDeOutra(k) {
+    return vaziasNaPassada.has(k) ? 0 : (filasDasOutras[k] || 0);
+  }
+  function filaTotal() {
+    return filaAqui() + (veioDaFila ? 1 : 0) +
+      linguasDaFila().filter(k => k !== ctx.curso).reduce((s, k) => s + filaDeOutra(k), 0);
+  }
+  async function carregarFilasDasOutras() {
+    const agora = new Date().toISOString();
+    const outras = (ORDEM_FLUXO.length ? ORDEM_FLUXO : []).filter(k => k !== ctx.curso);
+    for (const k of outras) {
+      const pr = await TaioeArmazem.ler('progresso', ctx.uid + ':' + k).catch(() => null);
+      filasDasOutras[k] = pr && Array.isArray(pr.dominados) && pr.cards
+        ? pr.dominados.filter(id => pr.cards[id] && !Motor.esperando(pr.cards[id], agora)).length : 0;
+    }
+    mostrarFaixaDaFila();
+  }
+  function ligarDiminuir(ligado) {
+    if (ligado === modoDiminuir()) return;
+    const pos = Object.assign({}, fluxo.posicao || {}, { em: new Date().toISOString() });
+    if (ligado) pos.diminuir = true; else delete pos.diminuir;
+    fluxo.posicao = pos;
+    vaziasNaPassada.clear();
+    escolherLinguaDaFila = ligado;
+    if (FLUXO_LIGADO) gravarFluxo(); else guardarLocal(CHAVE_FLUXO, fluxo);
+    mostrarFaixaDaFila();
+    mostrarAvisoDoCiclo();
+    desenharConfigDaFila();
+  }
+  /* A vez é de outra língua no modo? A da fila maior; sem nenhuma, o modo acaba. */
+  function diminuirTrocar() {
+    if (trocandoDeLingua) return true;
+    const aqui = filaAqui();
+    const outras = linguasDaFila().filter(k => k !== ctx.curso && filaDeOutra(k) > 0)
+      .sort((a, b) => filaDeOutra(b) - filaDeOutra(a));
+    const primeira = escolherLinguaDaFila;
+    escolherLinguaDaFila = false;
+    if (aqui > 0 && !(primeira && outras.length && filaDeOutra(outras[0]) > aqui)) return false;
+    if (!aqui) vaziasNaPassada.add(ctx.curso);
+    if (outras.length && navigator.onLine !== false) {
+      lerSessao.gravar(CHAVE_DIMINUIR_VAZIAS, Array.from(vaziasNaPassada));
+      irAoBloco(outras[0]);
+      return true;
+    }
+    if (aqui > 0) return false;   // sem rede: segue nesta enquanto houver
+    ligarDiminuir(false);
+    statusSync(t('fila.zerada'), 'ok');
+    return fluxoTrocar();
+  }
+  /* no alto do card: o contador do modo, ou a sugestão de ligá-lo (no máximo 1 vez por dia) */
+  function mostrarFaixaDaFila() {
+    const faixa = el['faixa-fila'];
+    if (!faixa) return;
+    const ligado = modoDiminuir();
+    const n = filaTotal();
+    const sugerir = !ligado && n > limiteDaFila() && cfgDiminuir.adiadoEm !== diaDeHoje();
+    faixa.classList.toggle('oculto', !ligado && !sugerir);
+    el['btn-fila-sim'].classList.toggle('oculto', ligado);
+    el['btn-fila-nao'].classList.toggle('oculto', ligado);
+    el['btn-fila-sair'].classList.toggle('oculto', !ligado);
+    el['faixa-fila-texto'].textContent = ligado ? t('fila.contador', { n: n }) : sugerir ? t('fila.sugestao', { n: n }) : '';
+  }
+  function desenharConfigDaFila() {
+    el['cfg-fila-ligado'].checked = modoDiminuir();
+    el['cfg-fila-limite'].value = String(limiteDaFila());
+    el['cfg-fila-agora'].textContent = t('fila.agora', { n: filaTotal() });
+  }
+  el['btn-fila-sim'].addEventListener('click', () => ligarDiminuir(true));
+  /* «Agora não» e «Sair»: a sugestão só volta no dia seguinte */
+  function adiarSugestao() {
+    cfgDiminuir = Object.assign({}, cfgDiminuir, { adiadoEm: diaDeHoje() });
+    guardarLocal(CHAVE_DIMINUIR, cfgDiminuir);
+    mostrarFaixaDaFila();
+  }
+  el['btn-fila-sair'].addEventListener('click', () => { adiarSugestao(); ligarDiminuir(false); });
+  el['btn-fila-nao'].addEventListener('click', adiarSugestao);
+  el['cfg-fila-ligado'].addEventListener('change', e => ligarDiminuir(e.target.checked));
+  el['cfg-fila-limite'].addEventListener('change', e => {
+    const n = Math.round(Number(e.target.value));
+    if (n > 0) {
+      cfgDiminuir = Object.assign({}, cfgDiminuir, { limite: Math.min(n, 999) });
+      guardarLocal(CHAVE_DIMINUIR, cfgDiminuir);
+    }
+    desenharConfigDaFila();
+    mostrarFaixaDaFila();
+  });
+  carregarFilasDasOutras();
 
   /* ── a página do ciclo (desde 24/11: a quantidade de cada língua; o ciclo é a soma) ── */
   function mudarProporcao(nova, atual) {
@@ -1363,6 +1488,13 @@ window.TaioeCardsApp = function (ctx) {
   }
 
   function escolherProximoId() {
+    /* no modo «Diminuir a fila», só o dominado vencido, na ordem de sempre */
+    veioDaFila = modoDiminuir();
+    if (veioDaFila) {
+      const v = dominadoMaisProximo(new Date().toISOString());
+      veioDaFila = v !== null;
+      return v !== null ? progresso.dominados.splice(v, 1)[0] : null;
+    }
     const c = contextoDaEscolha();
     const doVerso = palavraDoVerso(c);
     if (doVerso) return doVerso;
@@ -1738,7 +1870,7 @@ window.TaioeCardsApp = function (ctx) {
       const lido = textoParaLer();
       if (lido) { mostrarRecompensa(lido); return; }
     }
-    if (fluxoTrocar()) return;
+    if (modoDiminuir() ? diminuirTrocar() : fluxoTrocar()) return;
     /* no modo trilhas, sem texto escolhido não há o que estudar: a escolha vem antes */
     if (COM_TEXTOS && !textosAtivosAgora().length) { abrirTexto(); return; }
     if (window.scrollY >= 2) el['tela-card'].style.minHeight = el['tela-card'].offsetHeight + 'px';
@@ -1746,7 +1878,7 @@ window.TaioeCardsApp = function (ctx) {
     desafioAtual = null;
     testeAtual = null;
     const id = tirarProximoId();
-    if (!id) { if (!fluxoPularBloco()) irParaInicio(); return; }
+    if (!id) { if (modoDiminuir() || !fluxoPularBloco()) irParaInicio(); return; }
     pulosDoFluxo = 0;
     const bruto = PORID_FONTE[id];
     if (!bruto) return proximoCard();
@@ -4781,6 +4913,7 @@ window.TaioeCardsApp = function (ctx) {
     });
     el['cfg-lingua'].value = A;
     el['cfg-lingua'].disabled = false;
+    desenharConfigDaFila();
     mostrar('tela-config');
     mostrarMeusComentarios();
   }
