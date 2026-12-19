@@ -24,10 +24,10 @@
 const arg = (n, p) => { const a = process.argv.find(x => x.startsWith('--' + n + '=')); return a ? Number(a.split('=')[1]) : p; };
 const tem = n => process.argv.includes('--' + n);
 const DIAS = arg('dias', 60), PAUSA = arg('pausa', 0), LATIM = tem('latim'), ZERO = tem('zero'), TODOS = tem('todos');
-const PARTE_DA_IDA = arg('ida', 50) / 100;      // das revisões, quanto vai para a ida (quando há card pronto)
-const K_ERRO = arg('kerro', 6), MEMORIA = 0.7, K_NOVO = arg('knovo', 3), EXP_T = arg('exp', 2), TETO_X = 4, PISO_S = 1, PISO_T = 0.0004;
+const PARTE_DA_IDA = arg('ida', 40) / 100;      // das revisões, quanto vai para a ida (quando há card pronto)
+const K_ERRO = arg('kerro', 6), MEMORIA = 0.7, K_NOVO = arg('knovo', 3), EXP_T = arg('exp', 2), TETO_X = arg('teto', 4), PISO_S = arg('piso', 0.02), PISO_T = 0.0004, EXP_ALEM = arg('alem', 1);
 const META = LATIM ? 60 : 40, MINIMO_ENTRE = 6;
-const REGULA = arg('regula', 0);   // meta de ida + frescos (0: só a ida, como hoje)
+const REGULA = arg('regula', LATIM ? 60 : 100);   // meta de ida + frescos (0: só a ida, sem regulador)
 
 let semente = arg('semente', 11);
 const rnd = () => { semente = (semente + 0x6D2B79F5) | 0; let t = Math.imul(semente ^ (semente >>> 15), 1 | semente); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
@@ -63,8 +63,8 @@ function chanceDeNovo() {
   return Math.min(0.5, Math.max(0.05, 0.15 + 0.02 * (META - em)));
 }
 function peso(c) {
-  const x = Math.max(0, AGORA - c.ultima) / Math.max(c.S, PISO_S);
-  return (1 + K_ERRO * c.e) * (1 + K_NOVO / (1 + c.n)) * Math.max(PISO_T, Math.pow(Math.min(x, TETO_X), EXP_T));
+  const x = Math.max(0, AGORA - c.ultima) / (c.errou ? PISO_S : Math.max(c.S, PISO_S));   // quem errou da última vez volta logo
+  return (1 + K_ERRO * c.e) * (1 + K_NOVO / (1 + c.n)) * Math.max(PISO_T, Math.pow(Math.min(x, TETO_X), EXP_T) * (x > TETO_X ? Math.pow(x / TETO_X, EXP_ALEM) : 1));
 }
 function sortearDaVolta() {
   let total = 0; const ps = [];
@@ -89,6 +89,7 @@ function responderNaVolta(c, medir) {
     g.n++; g.w += w; if (ok) g.ok++;
   }
   c.e = MEMORIA * c.e + (1 - MEMORIA) * (ok ? 0 : 1);
+  c.errou = !ok;
   if (ok) { if (w > c.S) c.S = w; c.m = Math.max(c.m * 1.1, Math.min(w, 4 * c.m) * 1.3); } else c.m = Math.max(1, c.m * 0.5);
   c.n++; c.ultima = AGORA; c.ultimaResp = respostas;
   return ok;

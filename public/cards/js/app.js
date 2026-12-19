@@ -245,6 +245,7 @@ window.TaioeCardsApp = function (ctx) {
       filaPtEs: [],                            // você produz a língua (volta)
       dominados: [],                           // vencido nas duas, esperando data
       serie: [],                               // [respostas, ida, volta, os degraus da escada do curso]
+      esperas: {},                             // id → [[respostas, dias], …]: os recordes de espera com acerto
       cards: {},
       contestacoes: [],
       comentarios: [],
@@ -417,6 +418,7 @@ window.TaioeCardsApp = function (ctx) {
     /* O ponto tem 3 números e os degraus do curso (9 nas vivas, 10 nas mortas). Ponto de uma
        degrau a menos (latim, até a escada nova de 11/11/2026) ganha 0 no fim: o índice é o do
        estado do card, que não mudou. */
+    p.esperas = p.esperas || {};
     p.serie = p.serie.map(pt => TaioeSincronia.ajustarPonto(pt));
     if (p.serie.some(pt => !pt)) p.serie = [];
     p.serie = TaioeSincronia.limparSerie(p.serie);   // em ordem e sem foto velha (sincronia.js)
@@ -912,6 +914,16 @@ window.TaioeCardsApp = function (ctx) {
     return progresso.cards[id] || Motor.estadoDoPresumido(id, progresso.cards) || null;
   }
 
+  /* A maior espera que o card já passou e que terminou em acerto, em dias (o fim dos degraus,
+     pedido do Gere, 19/12/2026; ver Motor.sortearDaVolta). Só os recordes ficam guardados, em
+     ordem, e o último é o de agora. */
+  function esperaDe(id) {
+    const r = progresso.esperas && progresso.esperas[id];
+    return r && r.length ? r[r.length - 1][1] : 0;
+  }
+  /* os últimos respondidos: o card da volta não repete antes do intervalo mínimo */
+  let ultimosRespondidos = [];
+
   /* ═══════════════ telas ═══════════════ */
 
   /* ── o menu do topo ──
@@ -1116,7 +1128,8 @@ window.TaioeCardsApp = function (ctx) {
   let escolherLinguaDaFila = false;   // acabou de ligar: começa pela língua de fila maior
   let veioDaFila = false;             // o card na tela saiu da fila do modo
   const vaziasNaPassada = new Set(lerSessao(CHAVE_DIMINUIR_VAZIAS) || []);
-  const modoDiminuir = () => !!(fluxo.posicao && fluxo.posicao.diminuir);
+  /* sem degraus não há fila (19/12/2026): o modo e a sugestão ficam desligados */
+  const modoDiminuir = () => !Motor.semDegraus() && !!(fluxo.posicao && fluxo.posicao.diminuir);
   const limiteDaFila = () => {
     const n = Number(cfgDiminuir.limite);
     return Number.isInteger(n) && n > 0 ? n : LIMITE_DA_SUGESTAO;
@@ -1187,7 +1200,7 @@ window.TaioeCardsApp = function (ctx) {
     if (!faixa) return;
     const ligado = modoDiminuir();
     const n = filaTotal();
-    const sugerir = !ligado && n > limiteDaFila() && cfgDiminuir.adiadoEm !== diaDeHoje();
+    const sugerir = !Motor.semDegraus() && !ligado && n > limiteDaFila() && cfgDiminuir.adiadoEm !== diaDeHoje();
     faixa.classList.toggle('oculto', !ligado && !sugerir);
     el['btn-fila-sim'].classList.toggle('oculto', ligado);
     el['btn-fila-nao'].classList.toggle('oculto', ligado);
@@ -1195,6 +1208,8 @@ window.TaioeCardsApp = function (ctx) {
     el['faixa-fila-texto'].textContent = ligado ? t('fila.contador', { n: n }) : sugerir ? t('fila.sugestao', { n: n }) : '';
   }
   function desenharConfigDaFila() {
+    const grupo = el['cfg-fila-ligado'] && el['cfg-fila-ligado'].closest('.grupo');
+    if (grupo) grupo.classList.toggle('oculto', Motor.semDegraus());
     el['cfg-fila-ligado'].checked = modoDiminuir();
     el['cfg-fila-limite'].value = String(limiteDaFila());
     el['cfg-fila-agora'].textContent = t('fila.agora', { n: filaTotal() });
@@ -1451,7 +1466,7 @@ window.TaioeCardsApp = function (ctx) {
     const respostas = progresso.totais.respostas;
     const livre = id => Motor.podeVoltar(progresso.cards[id], respostas) &&
       !(conjuntoAnterior && conjuntoDe(id) === conjuntoAnterior);
-    return {
+    const c = {
       agora: agora,
       estados: progresso.cards,
       arquivados: progresso.arquivados,
@@ -1465,6 +1480,15 @@ window.TaioeCardsApp = function (ctx) {
       pesoDosVencidos: Motor.pesoDosVencidos(progresso.dominados, estadoParaFila, agora),
       desdeDominado: desdeDominado
     };
+    /* sem degraus: a volta é um sorteio só. Entram os cards de verdade que já fecharam a ida
+       (no latim, todos); o presumido que ainda não foi respondido fica de fora, só no «Teste». */
+    if (Motor.semDegraus()) {
+      const listas = (TRILHAS ? progresso.filaEsPt : []).concat(progresso.filaPtEs, progresso.dominados);
+      c.todosDaVolta = listas.filter(id => Motor.naVolta(progresso.cards[id]));
+      c.volta = c.todosDaVolta.filter(id => livre(id) && ultimosRespondidos.indexOf(id) < 0);
+      c.esperaDe = esperaDe;
+    }
+    return c;
   }
 
   /* A palavra que é a única que falta no próximo verso de um texto ativo passa à frente de tudo,
@@ -1513,14 +1537,25 @@ window.TaioeCardsApp = function (ctx) {
       return rev;
     }
     if (outroTipo && e) {
-      const escolhido = e.fila === 'dominados' ? progresso.dominados[dominadoMaisProximo(c.agora)] : e.id;
+      const escolhido = e.fila === 'dominados' ? progresso.dominados[dominadoMaisProximo(c.agora)] : e.id;   // na volta, o id já vem
       if (escolhido && ehDeGramatica(escolhido)) {
         const outro = revisaoDeOutroTipo(c, outroTipo) || novoDeOutroTipo();
         if (outro) return outro;
       }
     }
+    if (e && e.fila === 'volta') { retirarDasFilas(e.id); return e.id; }
     if (e && e.fila === 'dominados') return progresso.dominados.splice(dominadoMaisProximo(c.agora), 1)[0];
     if (e) return tirar(e.fila, e.id);
+
+    /* sem degraus e nada pronto: o sorteio da volta sem o intervalo mínimo (menos o card que
+       acabou de sair, se houver outro) */
+    if (c.todosDaVolta && c.todosDaVolta.length) {
+      const ultimo = ultimosRespondidos[ultimosRespondidos.length - 1];
+      const outros = c.todosDaVolta.filter(id => id !== ultimo);
+      const id = Motor.sortearDaVolta(outros.length ? outros : c.todosDaVolta, estadoDe, esperaDe, Date.now());
+      retirarDasFilas(id);
+      return id;
+    }
 
     /* Nada pronto: o vencido que ainda esperava espaço, ou o dominado de data
        mais próxima. */
@@ -1541,6 +1576,16 @@ window.TaioeCardsApp = function (ctx) {
   /* A revisão de outro tipo que está pronta (D30): a mais urgente das filas, depois o dominado
      vencido. Tira da fila e devolve o id, ou null. */
   function revisaoDeOutroTipo(c, serve) {
+    if (c.volta) {
+      const ida = TRILHAS ? [] : c.livres.esPt.filter(serve);
+      const j = Motor.escolherNaFila(ida, progresso.cards, c.respostas);
+      if (j >= 0) return progresso.filaEsPt.splice(progresso.filaEsPt.indexOf(ida[j]), 1)[0];
+      const outros = c.volta.filter(serve);
+      if (!outros.length) return null;
+      const id = Motor.sortearDaVolta(outros, estadoDe, esperaDe, Date.now());
+      retirarDasFilas(id);
+      return id;
+    }
     for (const k of ['esPt', 'ptEs']) {
       const outros = c.livres[k].filter(serve);
       const j = Motor.escolherNaFila(outros, progresso.cards, c.respostas);
@@ -2832,6 +2877,7 @@ window.TaioeCardsApp = function (ctx) {
       : (progresso.cards[id] = Motor.estadoInicialDo(PORID[id] || { id: id })));
     const etapaAntes = est.etapa;
     const degrauAntes = Math.min(est.revisoes || 0, Motor.degraus() - 1);
+    const naVoltaAntes = !presumido && Motor.naVolta(est), ultimaAntes = est.ultima;
     /* a resposta em que o card estreou: é dela que sai a ordem das estreias
        (a vez do texto, das frases livres; ver ordenarIneditos). O presumido
        não é card novo, e não conta. */
@@ -2855,6 +2901,16 @@ window.TaioeCardsApp = function (ctx) {
       if (testeAtual && testeAtual.id === id) { est.testado = true; est.testadoNa = relogioAntes; }
     }
     else Motor.registrar(est, r);
+    /* O recorde de espera (o fim dos degraus, 19/12/2026): o acerto na volta depois de mais tempo
+       do que o card já tinha aguentado. Só o recorde é anotado, e nunca cai. */
+    if (naVoltaAntes && r.acertou && ultimaAntes) {
+      const dias = Math.round((Date.parse(est.ultima) - Date.parse(ultimaAntes)) / 864e5 * 1000) / 1000;
+      if (dias > 0 && dias > esperaDe(id)) {
+        (progresso.esperas[id] = progresso.esperas[id] || []).push([relogioAntes + 1, dias]);
+        if (Sinc && Sinc.espera) Sinc.espera(id, relogioAntes + 1, dias);
+      }
+    }
+    ultimosRespondidos = ultimosRespondidos.concat([id]).slice(-Motor.INTERVALO_MINIMO);
     /* Para o painel: o dia, a hora e o tempo desta resposta, e — se era a
        revisão de um dominado — se a memória aguentou a espera daquele degrau.
        A confirmação do presumido fica fora da retenção: ela não mede espera
@@ -2867,7 +2923,7 @@ window.TaioeCardsApp = function (ctx) {
     const virouDominado = est.etapa === 'dominado' && etapaAntes !== 'dominado';
     /* o teste do presumido acertado não volta: fica como conhecido (concluirTeste), sem o «volta em» */
     mostrarConquista(virouDominado, etapaAntes === 'dominado' && r.acertou &&
-      !(testeAtual && testeAtual.id === id) ? DIAS_DO_ROTULO[est.revisoes] : null);
+      !(testeAtual && testeAtual.id === id) && !Motor.semDegraus() ? DIAS_DO_ROTULO[est.revisoes] : null);
 
     const guardado = guardarNaFila(id, est, r);
 
@@ -3145,6 +3201,7 @@ window.TaioeCardsApp = function (ctx) {
   function aplicarEstilos(raiz) {
     raiz.querySelectorAll('[data-cor]').forEach(e => { e.style.background = e.dataset.cor; });
     raiz.querySelectorAll('[data-largura]').forEach(e => { e.style.width = e.dataset.largura + '%'; });
+    raiz.querySelectorAll('[data-esquerda]').forEach(e => { e.style.left = e.dataset.esquerda + '%'; });
     raiz.querySelectorAll('[data-max]').forEach(e => { e.style.maxWidth = e.dataset.max + 'px'; });
   }
 
@@ -3194,7 +3251,155 @@ window.TaioeCardsApp = function (ctx) {
     }))
   ];
 
+  /* ── o caminho sem degraus (pedido do Gere, 19/12/2026) ──
+     Duas etapas: a ida, numa cor só (laranja-avermelhado), e a volta, em degradê pela maior
+     espera que cada card já passou e que terminou em acerto: zero é a cor da ida, três meses é
+     verde-escuro, seis meses ou mais é branco. Até os três meses a cor anda pela raiz do tempo
+     (em linha reta, 3, 5 e 14 dias ficariam quase iguais à ida).
+
+     O passado sai da série de sempre (quantos cards havia na ida e fora dela a cada resposta) e
+     dos recordes de espera (progresso.esperas), que dizem a maior espera de cada card em cada
+     momento. O gráfico antigo, com os degraus, continua aqui embaixo (graficoEtapas) e volta
+     com Motor.usarDegraus(true); a versão de 19/12 está na marca grafico-degraus-2026-12-19. */
+  const COR_IDA = '#e2502a', COR_3_MESES = '#17633a', COR_6_MESES = '#ffffff';
+  const paraOklch = hex => {
+    const c = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255)
+      .map(v => (v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)));
+    const l = Math.cbrt(0.4122214708 * c[0] + 0.5363325363 * c[1] + 0.0514459929 * c[2]);
+    const m = Math.cbrt(0.2119034982 * c[0] + 0.6806995451 * c[1] + 0.1073969566 * c[2]);
+    const z = Math.cbrt(0.0883024619 * c[0] + 0.2817188376 * c[1] + 0.6299787005 * c[2]);
+    const a = 1.9779984951 * l - 2.4285922050 * m + 0.4505937099 * z, b = 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * z;
+    return [0.2104542553 * l + 0.7936177850 * m - 0.0040720468 * z, Math.hypot(a, b), Math.atan2(b, a)];
+  };
+  const deOklch = ([L, C, h]) => {
+    const a = C * Math.cos(h), b = C * Math.sin(h);
+    const l = Math.pow(L + 0.3963377774 * a + 0.2158037573 * b, 3), m = Math.pow(L - 0.1055613458 * a - 0.0638541728 * b, 3);
+    const z = Math.pow(L - 0.0894841775 * a - 1.2914855480 * b, 3);
+    return '#' + [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * z, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * z,
+      -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * z].map(v => {
+      v = Math.min(1, Math.max(0, v));
+      v = v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055;
+      return Math.round(v * 255).toString(16).padStart(2, '0');
+    }).join('');
+  };
+  const OK_IDA = paraOklch(COR_IDA), OK_VERDE = paraOklch(COR_3_MESES), OK_BRANCO = paraOklch(COR_6_MESES);
+  /* q de 0 a 1: da ida ao verde-escuro; de 1 a 2: do verde ao branco (que não tem matiz: fica o do verde) */
+  function corDaEspera(q) {
+    const [de, para, f] = q <= 1 ? [OK_IDA, OK_VERDE, Math.max(0, q)] : [OK_VERDE, [OK_BRANCO[0], OK_BRANCO[1], OK_VERDE[2]], Math.min(1, q - 1)];
+    return deOklch([de[0] + (para[0] - de[0]) * f, de[1] + (para[1] - de[1]) * f, de[2] + (para[2] - de[2]) * f]);
+  }
+  /* dias → q: a raiz até os 90 dias, depois em linha reta até os 180 */
+  const qDaEspera = dias => (dias <= 0 ? 0 : dias < 90 ? Math.sqrt(dias / 90) : Math.min(2, 1 + (dias - 90) / 90));
+  /* dezesseis faixas: 0 = espera zero; 1 a 10, décimos da raiz até 90 dias; 11 a 14, de 90 a 180; 15, 180 ou mais */
+  const FAIXAS_DA_ESPERA = 16;
+  const faixaDaEspera = dias => {
+    const q = qDaEspera(dias);
+    return q <= 0 ? 0 : q >= 2 ? 15 : q >= 1 ? 11 + Math.min(3, Math.floor((q - 1) * 4)) : 1 + Math.min(9, Math.floor(q * 10));
+  };
+  const qDaFaixa = k => (k === 0 ? 0 : k <= 10 ? (k - 0.5) / 10 : k < 15 ? 1 + (k - 10.5) / 4 : 2);
+
+  function graficoDoCaminho() {
+    const bruta = TaioeSincronia.limparSerie(progresso.serie);
+    if (bruta.length < 20) return '';
+    const n = bruta.length;
+    const passoAmostra = Math.max(1, Math.ceil(n / 300));
+    const idx = [];
+    for (let i = 0; i < n; i += passoAmostra) idx.push(i);
+    if (idx[idx.length - 1] !== n - 1) idx.push(n - 1);
+
+    /* os recordes em ordem de resposta; a varredura leva a maior espera de cada card até cada ponto */
+    const recordes = [];
+    for (const id in progresso.esperas) (progresso.esperas[id] || []).forEach(r => recordes.push([r[0], id, r[1]]));
+    recordes.sort((a, b) => a[0] - b[0]);
+    const maior = Object.create(null), h = new Array(FAIXAS_DA_ESPERA).fill(0);
+    let k = 0, comEspera = 0;
+    const pontos = idx.map(i => {
+      const p = bruta[i];
+      while (k < recordes.length && recordes[k][0] <= p[0]) {
+        const [, id, dias] = recordes[k++];
+        if (maior[id] === undefined) comEspera++; else h[faixaDaEspera(maior[id])]--;
+        maior[id] = dias;
+        h[faixaDaEspera(dias)]++;
+      }
+      const ida = TRILHAS ? 0 : p[1];
+      const volta = p.slice(1).reduce((a, b) => a + b, 0) - ida;
+      /* recorde de card que saiu do jogo (arquivado, recomeçado) sobra: as faixas encolhem por igual */
+      const f = comEspera > volta ? volta / comEspera : 1;
+      const linha = h.map(x => Math.round(x * f));
+      linha[0] = Math.max(0, volta - linha.reduce((a, b) => a + b, 0) + linha[0]);
+      return { r: p[0], ida: ida, volta: volta, faixas: linha };
+    });
+
+    const L = 34, R = 634, T = 10, B = 330, ALT = 352;
+    const topo = Math.max(...pontos.map(p => p.ida + p.volta));
+    const passo = topo > 400 ? 100 : topo > 200 ? 50 : 25;
+    const ymax = Math.ceil(topo / passo) * passo || passo;
+    const xIni = pontos[0].r, vao = Math.max(1, pontos[pontos.length - 1].r - xIni);
+    const x = p => (L + ((p.r - xIni) / vao) * (R - L)).toFixed(1);
+    const y = v => (B - (v / ymax) * (B - T)).toFixed(1);
+    let svg = '';
+    for (let v = 0; v <= ymax; v += passo) {
+      svg += '<line x1="' + L + '" y1="' + y(v) + '" x2="' + R + '" y2="' + y(v) + '" class="malha"/>' +
+        '<text x="' + (L - 6) + '" y="' + (Number(y(v)) + 3.5).toFixed(1) + '" class="eixo" text-anchor="end">' + v + '</text>';
+    }
+    /* de baixo para cima: a ida, e a volta da espera zero à maior; faixas coladas, para o degradê
+       se ler inteiro (a borda na cor da faixa fecha a fresta do antisserrilhado) */
+    let base = pontos.map(() => 0);
+    const banda = (valores, cor) => {
+      if (!valores.some(v => v > 0)) return;
+      const cima = base.map((b, i) => b + valores[i]);
+      svg += '<path d="M' + pontos.map((p, i) => x(p) + ' ' + y(cima[i])).concat(pontos.map((p, i) => x(p) + ' ' + y(base[i])).reverse()).join('L') +
+        'Z" fill="' + cor + '" stroke="' + cor + '" stroke-width=".6"/>';
+      base = cima;
+    };
+    banda(pontos.map(p => p.ida), COR_IDA);
+    if (!TRILHAS) svg += '<path d="M' + pontos.map((p, i) => x(p) + ' ' + y(base[i])).join('L') + '" fill="none" class="fresta"/>';
+    for (let f = 0; f < FAIXAS_DA_ESPERA; f++) banda(pontos.map(p => p.faixas[f]), corDaEspera(qDaFaixa(f)));
+
+    const passoX = vao > 2000 ? 500 : vao > 800 ? 250 : vao > 300 ? 100 : 50;
+    for (let v = Math.ceil(xIni / passoX) * passoX; v <= xIni + vao; v += passoX) {
+      svg += '<text x="' + (L + ((v - xIni) / vao) * (R - L)).toFixed(1) + '" y="' + (B + 15) + '" class="eixo" text-anchor="middle">' + v + '</text>';
+    }
+    svg += '<line id="g-cursor" y1="' + T + '" y2="' + B + '" class="cursor" display="none"/>';
+    svg += '<rect x="' + L + '" y="' + T + '" width="' + (R - L) + '" height="' + (B - T) + '" fill="transparent" id="g-toque"/>';
+
+    const ult = pontos[pontos.length - 1];
+    const chaves = (TRILHAS ? '' : '<span class="chave"><i data-cor="' + COR_IDA + '"></i>' + t('caminho.ida') + ' <b data-serie="0">' + ult.ida + '</b></span>') +
+      '<span class="chave">' + t('painel.volta') + ' <b data-serie="1">' + ult.volta + '</b></span>';
+    const paradas = [];
+    for (let i = 0; i <= 20; i++) paradas.push(corDaEspera(i / 10) + ' ' + (i * 5) + '%');
+    const marcas = [[3, t('regua.dias3')], [14, t('regua.semanas2')], [30, t('regua.mes1')], [90, t('regua.meses3')], [180, t('regua.meses6')]]
+      .map(m => '<span data-esquerda="' + (qDaEspera(m[0]) * 50).toFixed(1) + '">' + m[1] + '</span>').join('');
+
+    return '<h3>' + t('painel.caminho') + '</h3>' +
+      '<p class="legenda">' + t('painel.caminhoLegendaVolta', { n: milhar(ult.r) }) + '</p>' +
+      '<div class="chaves" id="g-chaves">' + chaves + '</div>' +
+      '<div class="regua-espera"><i data-cor="linear-gradient(to right, ' + paradas.join(', ') + ')"></i><div class="marcas">' + marcas + '</div></div>' +
+      '<svg class="grafico-etapas" viewBox="0 0 640 ' + ALT + '" role="img" aria-label="' + escapar(t('painel.caminhoAria')) + '">' + svg + '</svg>' +
+      '<script type="application/json" id="g-dados">' + JSON.stringify(pontos.map((p, i) => [i, p.ida, p.volta, p.r])) + '</' + 'script>';
+  }
+
+  /* A volta em números: quantos cards em cada faixa de maior espera. Fica no lugar da escada. */
+  function tabelaDaVolta() {
+    const cortes = [[1, t('volta.menos1')], [7, t('volta.ate7')], [30, t('volta.ate30')], [90, t('volta.ate90')], [180, t('volta.ate180')], [Infinity, t('volta.mais180')]];
+    const n = cortes.map(() => 0);
+    let total = 0;
+    for (const id in progresso.cards) {
+      if (!Motor.naVolta(progresso.cards[id]) || Motor.arquivado(id, progresso.arquivados || {})) continue;
+      n[cortes.findIndex(c => esperaDe(id) < c[0])]++;
+      total++;
+    }
+    if (!total) return '';
+    const meio = [0.5, 3.5, 16, 55, 130, 200];
+    const linhas = cortes.map((c, i) => '<tr' + (n[i] ? '' : ' class="vago"') + '><td><i class="amostra" data-cor="' + corDaEspera(qDaEspera(meio[i])) + '"></i>' + c[1] +
+      '</td><td class="num">' + (n[i] ? milhar(n[i]) : '—') + '</td></tr>').join('');
+    return '<h3>' + t('painel.volta') + '</h3><p class="legenda">' + t('painel.voltaLegenda') + '</p>' +
+      '<table><tr><th>' + t('painel.maiorEspera') + '</th><th class="num">' + t('painel.cards') + '</th></tr>' + linhas +
+      '<tr class="soma"><td>' + t('painel.todos') + '</td><td class="num">' + milhar(total) + '</td></tr></table>';
+  }
+
   function graficoEtapas() {
+    if (Motor.semDegraus()) return graficoDoCaminho();
     const bruta = TaioeSincronia.limparSerie(progresso.serie);
     if (bruta.length < 20) return '';           // curva de nada não se desenha
     /* [respostas, esPt, ptEs, d0..d5] → o desenho precisa das oito contagens,
@@ -3358,6 +3563,7 @@ window.TaioeCardsApp = function (ctx) {
   }
 
   function tabelaDominados() {
+    if (Motor.semDegraus()) return tabelaDaVolta();
     const agora = new Date().toISOString();
     const degraus = DIAS_DO_ROTULO.map(dias => (
       { dias: dias, n: 0, vencidos: 0, proxima: null }));

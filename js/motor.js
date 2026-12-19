@@ -1860,9 +1860,17 @@ window.Motor = (function () {
   const entre = (v, min, max) => Math.min(max, Math.max(min, v));
 
   /* A chance de card novo pela meta da ida, com os dois grupos disponíveis. */
-  function chanceDoNovo(estados, alvo, arquivados) {
-    const ida = contarDirecoes(estados, arquivados).esPt;
-    const meta = (alvo && alvo.esPt) || Math.round((soIda() ? ALVO_IDA_TRILHAS : 1) * ALVO_IDA_MIN);
+  function chanceDoNovo(estados, alvo, arquivados, esperaDe) {
+    let ida = contarDirecoes(estados, arquivados).esPt;
+    let meta = (alvo && alvo.esPt) || Math.round((soIda() ? ALVO_IDA_TRILHAS : 1) * ALVO_IDA_MIN);
+    /* sem degraus: contam a ida e os frescos da volta, contra a meta da ida mais frescosNaMeta;
+       no modo trilhas tudo é volta, e os frescos (que incluem os recém-estreados) perseguem a
+       própria meta da ida */
+    if (semDegraus() && esperaDe) {
+      const frescos = contarFrescos(estados, arquivados, esperaDe);
+      if (soIda()) ida = frescos;
+      else { ida += frescos; meta += SORTEIO.frescosNaMeta; }
+    }
     return entre(CHANCE_NA_META + CHANCE_POR_CARD * (meta - ida), CHANCE_MINIMA, CHANCE_MAXIMA);
   }
 
@@ -1881,6 +1889,10 @@ window.Motor = (function () {
      escolherProximo): a revisão pronta é o card de ida ou de volta que já
      esperou o intervalo mínimo, ou o dominado vencido que já tem o espaço. */
   function gruposProntos(c) {
+    if (semDegraus() && c.volta) {
+      const ida = soIda() ? 0 : ((c.livres && c.livres.esPt) || []).length;
+      return { novo: !!c.temIneditos, outros: ida, dominado: false, revisao: ida > 0 || c.volta.length > 0 };
+    }
     const outros = ((c.livres && c.livres.esPt) || []).length + ((c.livres && c.livres.ptEs) || []).length;
     const dominado = (c.vencidos || 0) > 0 && (c.desdeDominado === undefined || c.desdeDominado >= ESPACO_DOMINADO ||
       parteDosDominados(acumuloDe(c)) !== null);
@@ -1892,7 +1904,7 @@ window.Motor = (function () {
     const g = gruposProntos(c);
     if (!g.novo) return 0;
     if (!g.revisao) return 1;
-    return chanceDoNovo(c.estados, c.alvo, c.arquivados);
+    return chanceDoNovo(c.estados, c.alvo, c.arquivados, c.esperaDe);
   }
 
   /* As chances de cada fila, sem olhar o que está pronto: o app as usa para
@@ -2465,7 +2477,108 @@ window.Motor = (function () {
      Devolve { grupo: 'novo' }, { grupo: 'revisao', fila: 'dominados' } (o app
      tira o vencido mais urgente, dominadoDaVez), { grupo: 'revisao', fila: 'esPt' | 'ptEs', id },
      ou null quando nenhum grupo tem card pronto. */
+  /* ── o fim dos degraus (pedido do Gere, 19/12/2026) ──
+     A fila de vencidos crescia a cada dia parado e desanimava a volta ao app; o modo «Diminuir a
+     fila» não resolveu. Agora há só ida e volta. A ida segue como era. A volta é um sorteio só,
+     sem data marcada: todo card que fechou a ida entra (nas línguas mortas, que só têm a ida, o
+     card já estreia nela), e a chance de cada um sai de quatro coisas:
+       • o erro, com o recente pesando mais (taxaDeErro);
+       • quantas vezes já apareceu: menos vezes, mais chance;
+       • há quanto tempo não aparece ÷ a MAIOR ESPERA que ele já passou e que terminou em acerto.
+         Quem aguentou 90 dias e apareceu há 3 quase não entra; quem aguentou 3 e está há 10
+         parado entra forte. É essa maior espera que dá a cor do card no «caminho até aqui».
+     A maior espera nunca cai; o erro pesa só pela taxa. Ela mora fora do estado, em
+     progresso.esperas (id → [[respostas, dias], …], só os recordes), e o motor a recebe pela
+     função esperaDe(id), em dias.
+
+     Nada do que havia foi apagado: a etapa, o degrau (revisoes) e a data (voltaEm) continuam
+     sendo anotados pelo registrar, em silêncio, e usarDegraus(true) devolve a regra antiga. Os
+     números saíram de fonte/simular-volta.js, com o progresso real do Gere. */
+  let COM_DEGRAUS = false;
+  function usarDegraus(sim) { COM_DEGRAUS = !!sim; }
+  function semDegraus() { return !COM_DEGRAUS; }
+  const SORTEIO = {
+    parteDaIda: 0.4,      // das revisões, quanto vai para a ida quando há card dela pronto
+    kErro: 6,             // erro: o card que erra sempre vale 7 vezes o que nunca erra
+    kVistas: 12,          // aparições: 1 + 12 ÷ (3 + vistas): com 3, vale 3; com 21, vale 1,5
+    expoente: 2,          // (parado ÷ maior espera) ao quadrado…
+    teto: 4,              // …até o quádruplo da espera; daí em diante, em linha reta
+    pisoDias: 0.02,       // a maior espera conta pelo menos meia hora
+    frescoDias: 1,        // «fresco»: ainda sem acerto depois de um dia de espera
+    frescosNaMeta: 60     // a meta de card novo, nas vivas: a da ida mais estes frescos
+  };
+  const DIA_MS = 864e5;
+
+  /* O erro do card, de 0 a 1, com o recente pesando mais. Sai do que o estado já guarda: a taxa
+     da vida inteira, que cada acerto seguido desconta, e que os erros seguidos empurram para cima
+     (um erro agora vale pelo menos 0,5; dois, 0,75). */
+  function taxaDeErro(est) {
+    if (!est || !est.vistas) return 0;
+    const vida = (est.erros || 0) / est.vistas;
+    if (est.errosSeguidos) return Math.max(vida, 1 - Math.pow(0.5, est.errosSeguidos));
+    return vida * Math.pow(0.85, est.seguidas || 0);
+  }
+
+  /* O card está no sorteio da volta? Só card de verdade (já visto), que continua em jogo. Nas
+     vivas, o que já fechou a ida; no modo trilhas, todos. */
+  function naVolta(est) {
+    if (!est || !est.vistas) return false;
+    const f = filaDe(est);
+    if (f === 'fora') return false;
+    return soIda() || f !== 'esPt';
+  }
+
+  function pesoNaVolta(est, espera, agoraMs) {
+    const parado = Math.max(0, (agoraMs - (Date.parse(est.ultima) || 0)) / DIA_MS);
+    /* quem errou da última vez volta logo: a espera dele, para o sorteio, é o piso (a maior espera
+       guardada não cai, e a cor no gráfico fica) */
+    const x = parado / (est.errosSeguidos ? SORTEIO.pisoDias : Math.max(espera || 0, SORTEIO.pisoDias));
+    const tempo = Math.pow(Math.min(x, SORTEIO.teto), SORTEIO.expoente) * (x > SORTEIO.teto ? x / SORTEIO.teto : 1);
+    return (1 + SORTEIO.kErro * taxaDeErro(est)) * (1 + SORTEIO.kVistas / (3 + (est.vistas || 0))) * Math.max(tempo, 0.0004);
+  }
+
+  /* O sorteio: devolve o id, ou null se a lista está vazia. */
+  function sortearDaVolta(ids, estadoDe, esperaDe, agoraMs) {
+    let total = 0;
+    const pesos = ids.map(id => {
+      const e = estadoDe(id);
+      const p = e ? pesoNaVolta(e, esperaDe ? esperaDe(id) : 0, agoraMs) : 0;
+      total += p;
+      return p;
+    });
+    if (!ids.length) return null;
+    if (!(total > 0)) return ids[Math.floor(Math.random() * ids.length)];
+    let r = Math.random() * total;
+    for (let i = 0; i < ids.length; i++) { r -= pesos[i]; if (r <= 0) return ids[i]; }
+    return ids[ids.length - 1];
+  }
+
+  /* Os frescos: cards da volta ainda sem acerto depois de um dia de espera. São eles, com a ida,
+     que seguram o card novo (o regulador: sem ele, na simulação, a volta ficava com poucas
+     respostas e cada card esperava de 2 a 5 vezes o que aguenta). */
+  function contarFrescos(estados, arquivados, esperaDe) {
+    let n = 0;
+    for (const id in estados) {
+      const e = estados[id];
+      if (!naVolta(e)) continue;
+      if (arquivados && arquivado(id, arquivados)) continue;
+      if (TERMINACAO[id] && adormecido(id, estados)) continue;
+      if ((esperaDe ? esperaDe(id) : 0) < SORTEIO.frescoDias) n++;
+    }
+    return n;
+  }
+
   function escolherProximo(c) {
+    if (semDegraus() && c.volta) {
+      if (Math.random() < chanceDoProximoNovo(c)) return { grupo: 'novo' };
+      const ida = soIda() ? [] : ((c.livres && c.livres.esPt) || []);
+      if (ida.length && (!c.volta.length || Math.random() < SORTEIO.parteDaIda)) {
+        return { grupo: 'revisao', fila: 'esPt', id: ida[escolherNaFila(ida, c.estados, c.respostas)] };
+      }
+      if (!c.volta.length) return null;
+      const estadoDe = c.estadoDe || (id => c.estados[id]);
+      return { grupo: 'revisao', fila: 'volta', id: sortearDaVolta(c.volta, estadoDe, c.esperaDe, Date.parse(c.agora) || Date.now()) };
+    }
     const g = gruposProntos(c);
     if (Math.random() < chanceDoProximoNovo(c)) return { grupo: 'novo' };
     if (!g.revisao) return null;
@@ -5066,6 +5179,7 @@ window.Motor = (function () {
     tempoConfiavel, MS_ABANDONO,
     contarDirecoes,
     filaDe, chancesDasFilas, chanceDoNovo, chanceDaIda, chanceDoProximoNovo, escolherProximo,
+    usarDegraus, semDegraus, SORTEIO, taxaDeErro, naVolta, pesoNaVolta, sortearDaVolta, contarFrescos,
     CHANCE_NA_META, CHANCE_POR_CARD, CHANCE_MINIMA, CHANCE_MAXIMA,
     urgencia, cumpriu, escolherNaFila, podeVoltar, INTERVALO_MINIMO, vezDoDominado, ESPACO_DOMINADO,
     ALVO_IDA_MIN, ALVO_IDA_MAX, alvoDaFila, acertoRecente, atrasadoQueFura,

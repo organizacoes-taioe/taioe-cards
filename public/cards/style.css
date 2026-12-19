@@ -496,6 +496,12 @@ svg.grafico-etapas .eixo{fill:var(--texto-2);font-size:10px}
 /* a fresta é o fundo da ficha passando entre duas bandas */
 svg.grafico-etapas .fresta{stroke:var(--fundo-2);stroke-width:1;stroke-linejoin:round}
 svg.grafico-etapas .cursor{stroke:var(--texto-2);stroke-width:1}
+.regua-espera{margin:8px 0 2px}
+.regua-espera>i{display:block;height:10px;border-radius:3px}
+.regua-espera .marcas{position:relative;height:16px;margin-top:3px;font-size:11px;color:var(--texto-2)}
+.regua-espera .marcas span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.regua-espera .marcas span:last-child{transform:translateX(-100%)}
+td .amostra{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .chaves{display:flex;flex-wrap:wrap;gap:6px 18px;margin:2px 0 4px}
 .chaves .chave{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--texto-2)}
 .chaves .chave i{width:11px;height:11px;border-radius:3px;flex:none}
