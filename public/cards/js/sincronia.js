@@ -453,6 +453,7 @@
         }
         await enviarExtras();
         await enviarRetorno();
+        await enviarEsperas();
         contarEstado();
       } catch (e) {
         await tratarErro(e, 0, null);
@@ -526,6 +527,133 @@
         .then(function (recibo) { aplicarRecibo(recibo, lote); })   // se a página sobreviveu
         .catch(function () {})                                       // a fila fica; vai na próxima
         .finally(function () { emVoo = false; });
+    }
+
+    /* ── as esperas (o fim dos degraus, 19/12/2026; migração 20261219120000 do taioe-infra) ──
+       A maior espera que cada card já passou e que terminou em acerto: é dela que saem o peso
+       do card no sorteio da volta e a cor dele no gráfico. O servidor guarda os recordes, uma
+       linha por recorde (cards.esperas, só de acrescentar), e cada aparelho os junta aos seus.
+
+       Na primeira vez da conta, a semente: os recordes de antes saem de cards.retornos (cada
+       revisão de dominado, com a espera de fato) e, para o que é anterior a eles, do degrau em
+       que o card estava, com variação por card (da metade ao dobro), para não ficarem todos
+       iguais. A linha do card «*» diz que a semente já foi feita. */
+    var SEMENTE = '*';
+    function espera(id, respostas, dias) {
+      fila.esperas = fila.esperas || [];
+      fila.esperas.push([id, respostas, dias]);
+      salvarFila();
+    }
+    function linhaDaEspera(x) { return { usuario_id: uid, curso: curso, card_id: x[0], respostas: x[1], dias: x[2] }; }
+    async function gravarEsperas(linhas) {
+      for (var i = 0; i < linhas.length; i += 500) {
+        var r = await sb.schema('cards').from('esperas').upsert(linhas.slice(i, i + 500).map(linhaDaEspera),
+          { onConflict: 'usuario_id,curso,card_id,respostas', ignoreDuplicates: true });
+        if (r.error) return r;
+      }
+      return { error: null };
+    }
+    async function enviarEsperas() {
+      var lote = (fila.esperas || []).slice();
+      if (!lote.length) return;
+      var r = await gravarEsperas(lote);
+      if (r.error) {
+        // servidor fora, ou ainda sem a tabela: fica para depois; linha recusada sai, para não travar a fila
+        if (!r.status || r.status >= 500 || r.status === 404 || r.status === 429) return;
+        console.warn('espera recusada', r.error);
+      }
+      fila.esperas = fila.esperas.slice(lote.length);
+      salvarFila();
+    }
+    function juntarEspera(p, id, respostas, dias) {
+      if (id === SEMENTE) return;
+      var a = (p.esperas[id] = p.esperas[id] || []);
+      if (a.some(function (x) { return x[0] === respostas; })) return;
+      a.push([respostas, dias]);
+      a.sort(function (x, y) { return x[0] - y[0]; });
+      var maior = 0;
+      p.esperas[id] = a.filter(function (x) { if (x[1] > maior) { maior = x[1]; return true; } return false; });
+    }
+    async function lerTudo(tabela, colunas, ordem, depois) {
+      var linhas = [];
+      for (var de = 0; ; de += 1000) {
+        var q = sb.schema('cards').from(tabela).select(colunas).eq('usuario_id', uid).eq('curso', curso);
+        if (depois) q = q.gt('criado_em', depois);
+        ordem.forEach(function (c) { q = q.order(c); });
+        var r = await q.range(de, de + 999);
+        if (r.error) return null;
+        linhas = linhas.concat(r.data || []);
+        if (!r.data || r.data.length < 1000) return linhas;
+      }
+    }
+    function sorteDoCard(id) {   // de 0 a 1, sempre o mesmo para o mesmo card, em todo aparelho
+      var h = 2166136261;
+      for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); }
+      return ((h >>> 0) % 100000) / 100000;
+    }
+    async function semearEsperas(p) {
+      var rets = await lerTudo('retornos', 'card_id,respondido_em,anterior_em,nominal_dias,acertou', ['respondido_em'], null);
+      if (!rets) return false;
+      var porCard = {};
+      rets.forEach(function (r) { (porCard[r.card_id] = porCard[r.card_id] || []).push(r); });
+      // o relógio do curso no fim de cada dia, para pôr cada recorde no lugar dele no gráfico
+      var dias = Object.keys(p.diario || {}).sort(), total = (p.totais && p.totais.respostas) || 0;
+      var conta = total - dias.reduce(function (s, d) { return s + ((p.diario[d] || {}).n || 0); }, 0);
+      var fins = dias.map(function (d) { conta += (p.diario[d] || {}).n || 0; return [new Date(d + 'T23:59:59').getTime(), Math.max(0, conta)]; });
+      var relogioEm = function (ms) { for (var i = 0; i < fins.length; i++) if (fins[i][0] >= ms) return fins[i][1]; return total; };
+      var nominais = Motor.DIAS_NOMINAIS, reais = Motor.DIAS_DOMINADO;
+      var antesDoDegrau = function (nominal, id) {
+        var i = 0;
+        while (i < nominais.length && nominais[i] < nominal) i++;
+        return i > 0 ? reais[i - 1] * 0.5 * Math.pow(4, sorteDoCard(id)) : 0;
+      };
+      var linhas = [];
+      Object.keys(p.cards || {}).forEach(function (id) {
+        var e = p.cards[id], rs = porCard[id] || [];
+        if (!e || !Motor.naVolta(e) || id.length > 64) return;
+        var maior = rs.length ? antesDoDegrau(rs[0].nominal_dias, id)
+          : (e.etapa === 'dominado' && (e.revisoes || 0) > 0 && e.vistas > 1 && !e.testado
+            ? antesDoDegrau(nominais[Math.min(e.revisoes, nominais.length - 1)], id) : 0);
+        var relogio = Math.max(0, Math.min(e.estreouNa || 0, total));
+        if (maior > 0) linhas.push([id, relogio, Math.round(maior * 1000) / 1000]);
+        rs.forEach(function (r) {
+          if (!r.acertou) return;
+          var w = (Date.parse(r.respondido_em) - Date.parse(r.anterior_em)) / 864e5;
+          if (!(w > maior)) return;
+          maior = w;
+          relogio = Math.max(relogio + 1, relogioEm(Date.parse(r.respondido_em)));
+          linhas.push([id, relogio, Math.round(w * 1000) / 1000]);
+        });
+      });
+      linhas.push([SEMENTE, 0, 1]);
+      var g = await gravarEsperas(linhas);
+      return !g.error;
+    }
+    async function juntarEsperas() {
+      var p = o.progresso();
+      p.esperas = p.esperas || {};
+      var novas = await lerTudo('esperas', 'card_id,respostas,dias,criado_em', ['criado_em', 'card_id', 'respostas'], fila.esperasAte || null);
+      if (!novas) return false;
+      if (!fila.esperasSemeadas) {
+        var semeada = novas.some(function (l) { return l.card_id === SEMENTE; });
+        if (!semeada && fila.esperasAte) {   // aparelho que já tinha lido antes de a semente existir: confere
+          var s = await sb.schema('cards').from('esperas').select('card_id').eq('usuario_id', uid).eq('curso', curso).eq('card_id', SEMENTE).limit(1);
+          if (s.error) return false;
+          semeada = (s.data || []).length > 0;
+        }
+        if (!semeada) {
+          if (!(await semearEsperas(p))) return false;
+          novas = await lerTudo('esperas', 'card_id,respostas,dias,criado_em', ['criado_em', 'card_id', 'respostas'], fila.esperasAte || null);
+          if (!novas) return false;
+        }
+        fila.esperasSemeadas = true;
+      }
+      p = o.progresso();
+      p.esperas = p.esperas || {};
+      novas.forEach(function (l) { juntarEspera(p, l.card_id, l.respostas, l.dias); });
+      if (novas.length) fila.esperasAte = novas[novas.length - 1].criado_em;
+      salvarFila();
+      return true;
     }
 
     /* ── a série no servidor (migração 20261109120000 do taioe-infra) ──
@@ -608,6 +736,9 @@
           if (dias[Motor.diaLocal(e.em)]) Motor.anotarDiario(p.diario, e, e.em);
         });
       }
+
+      // as esperas (o fim dos degraus): falha aqui não derruba a carga
+      try { await juntarEsperas(); } catch (e) { console.warn('não consegui juntar as esperas', e); }
 
       // a série: a do servidor; se ele ainda não a tiver, o retrato de cada dia, como antes
       if (!(await juntarSerie()) && semFila) {
@@ -709,7 +840,7 @@
     function continuar() { parado = false; agendar(1000); }
 
     return {
-      iniciar: iniciar, anotar: anotar, marcarSujo: marcarSujo, retorno: retorno,
+      iniciar: iniciar, anotar: anotar, marcarSujo: marcarSujo, retorno: retorno, espera: espera,
       agendar: agendar, enviar: enviar, puxar: puxar, antesDeSair: antesDeSair,
       apagarLocal: apagarLocal, pendentes: pendentes, parar: parar, continuar: continuar,
       quarentena: function () { return (fila.quarentena || []).length; }
