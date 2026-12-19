@@ -2832,12 +2832,15 @@ window.TaioeCardsApp = function (ctx) {
   /* Vencer as duas direções é a única conquista do app que não se vê na
      hora: o card apenas some da fila por semanas. Uma etiqueta basta para
      o terceiro acerto seguido em espanhol ter o tamanho que tem. */
-  function mostrarConquista(virou, diasDeVolta) {
+  function mostrarConquista(virou, diasDeVolta, esperou) {
     /* O dominado acertado de novo não muda de etapa, e o que ele ganhou só
        se via no painel: uma espera mais longa. Dizer quanto é o que dá peso
        à revisão certa. */
-    const texto = virou ? t('feedback.dominado')
-      : diasDeVolta ? t('feedback.voltaEm', { x: rotuloEspera(diasDeVolta) }) : '';
+    /* Sem degraus (19/12/2026, pedido dele): no acerto de um card da volta, quanto tempo ele tinha
+       esperado; e, se foi mais do que já tinha aguentado, que é a maior espera dele. */
+    const espera = esperou ? t(esperou.recorde ? 'feedback.esperouRecorde' : 'feedback.esperou', { x: quantoTempo(esperou.dias) }) : '';
+    const texto = [virou ? t('feedback.dominado') : diasDeVolta ? t('feedback.voltaEm', { x: rotuloEspera(diasDeVolta) }) : '', espera]
+      .filter(x => x).join(' · ');
     el.conquista.textContent = texto;
     el.conquista.classList.toggle('oculto', !texto);
   }
@@ -2903,8 +2906,10 @@ window.TaioeCardsApp = function (ctx) {
     else Motor.registrar(est, r);
     /* O recorde de espera (o fim dos degraus, 19/12/2026): o acerto na volta depois de mais tempo
        do que o card já tinha aguentado. Só o recorde é anotado, e nunca cai. */
+    let esperou = null;
     if (naVoltaAntes && r.acertou && ultimaAntes) {
       const dias = Math.round((Date.parse(est.ultima) - Date.parse(ultimaAntes)) / 864e5 * 1000) / 1000;
+      if (dias > 0 && Motor.semDegraus()) esperou = { dias, recorde: dias > esperaDe(id) && esperaDe(id) > 0 };
       if (dias > 0 && dias > esperaDe(id)) {
         (progresso.esperas[id] = progresso.esperas[id] || []).push([relogioAntes + 1, dias]);
         if (Sinc && Sinc.espera) Sinc.espera(id, relogioAntes + 1, dias);
@@ -2923,7 +2928,7 @@ window.TaioeCardsApp = function (ctx) {
     const virouDominado = est.etapa === 'dominado' && etapaAntes !== 'dominado';
     /* o teste do presumido acertado não volta: fica como conhecido (concluirTeste), sem o «volta em» */
     mostrarConquista(virouDominado, etapaAntes === 'dominado' && r.acertou &&
-      !(testeAtual && testeAtual.id === id) && !Motor.semDegraus() ? DIAS_DO_ROTULO[est.revisoes] : null);
+      !(testeAtual && testeAtual.id === id) && !Motor.semDegraus() ? DIAS_DO_ROTULO[est.revisoes] : null, esperou);
 
     const guardado = guardarNaFila(id, est, r);
 
@@ -3545,6 +3550,18 @@ window.TaioeCardsApp = function (ctx) {
     if (dias < 30 && dias % 7 === 0) return t('espera.semanas', { n: dias / 7 });
     if (dias % 30 === 0) return t('espera.meses', { n: dias / 30 });
     return t('espera.dias', { n: dias });
+  }
+
+  /* Um tempo que passou, em dias com fração: cada unidade vale até 99, como no quandoVolta. */
+  function quantoTempo(dias) {
+    const min = Math.round(dias * 1440);
+    if (min < 1) return t('volta.min', { n: 1 });
+    if (min < 100) return t('volta.min', { n: min });
+    const h = Math.round(min / 60);
+    if (h < 100) return t('volta.h', { n: h });
+    const d = Math.round(h / 24);
+    if (d < 100) return t('volta.dias', { n: d });
+    return t('volta.meses', { n: Math.round(d / 30) });
   }
 
   /* Perto da hora, dias não dizem nada: «amanhã» pode ser daqui a uma hora ou
