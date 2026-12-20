@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-en, leva a6890b9f, 2787 cards.
+-- Catálogo do curso es-en, leva f0f88194, 2787 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-en', 'a6890b9f', '2787 cards')
+values ('es-en', 'f0f88194', '2787 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -1224,7 +1224,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p591', 'palavra', 'A1', array['verbo']::text[], null, '478af02f', array['to charge', 'to count', 'to cut', 'to sew', 'to stick']::text[]),
   ('es-en', 'p592', 'palavra', 'A1', array['adjetivo']::text[], null, '2e209c61', array['crooked', 'curved', 'cut', 'long', 'short']::text[]),
   ('es-en', 'p593', 'palavra', 'B2', array['adjetivo']::text[], null, 'c2644c73', array['brave', 'careful', 'costly', 'lazy', 'tasty']::text[]),
-  ('es-en', 'p594', 'palavra', 'B1', array['verbo', 'falso-amigo']::text[], null, '4fc1d45f', array['to believe', 'to criticize', 'to grow', 'to raise', 'to squeak']::text[]),
+  ('es-en', 'p594', 'palavra', 'B1', array['verbo', 'falso-amigo']::text[], null, '2aeacbbd', array['to believe', 'to criticize', 'to grow', 'to raise', 'to squeak']::text[]),
   ('es-en', 'p595', 'palavra', 'A2', array['verbo']::text[], null, '84fb1de5', array['to care', 'to cross', 'to grow', 'to heal', 'to jump']::text[]),
   ('es-en', 'p596', 'palavra', 'A1', array['cotidiano']::text[], null, 'b9bb5c29', array['five', 'forty', 'four', 'fourteen', 'three']::text[]),
   ('es-en', 'p597', 'palavra', 'B1', array['verbo']::text[], null, 'b342d1e9', array['to charge', 'to climb', 'to cover', 'to discover', 'to fulfill']::text[]),

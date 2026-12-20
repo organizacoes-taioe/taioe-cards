@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-pt, leva b2f28c4a, 2859 cards.
+-- Catálogo do curso es-pt, leva c78fa3cf, 2859 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-pt', 'b2f28c4a', '2859 cards')
+values ('es-pt', 'c78fa3cf', '2859 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -1224,7 +1224,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'p591', 'palavra', 'A1', array['verbo']::text[], null, '478af02f', array['cobrar', 'colar', 'contar', 'cortar', 'costurar']::text[]),
   ('es-pt', 'p592', 'palavra', 'A1', array['adjetivo']::text[], null, '2e209c61', array['corte', 'curto', 'curvo', 'longo', 'torto']::text[]),
   ('es-pt', 'p593', 'palavra', 'B2', array['adjetivo']::text[], null, 'c2644c73', array['corajoso', 'cuidadoso', 'custoso', 'gostoso', 'preguiçoso']::text[]),
-  ('es-pt', 'p594', 'palavra', 'B1', array['verbo', 'falso-amigo']::text[], null, '4fc1d45f', array['chiar', 'crer', 'crescer', 'criar', 'criticar']::text[]),
+  ('es-pt', 'p594', 'palavra', 'B1', array['verbo', 'falso-amigo']::text[], null, '2aeacbbd', array['chiar (fazer chiado)', 'crer (acreditar)', 'crescer (ficar maior)', 'criar (filhos, animais)', 'criticar (falar mal)']::text[]),
   ('es-pt', 'p595', 'palavra', 'A2', array['verbo']::text[], null, '84fb1de5', array['crescer', 'cruzar', 'cuidar', 'curar', 'pular']::text[]),
   ('es-pt', 'p596', 'palavra', 'A1', array['cotidiano']::text[], null, 'b9bb5c29', array['cinco', 'quarenta', 'quatorze', 'quatro', 'três']::text[]),
   ('es-pt', 'p597', 'palavra', 'B1', array['verbo']::text[], null, 'b342d1e9', array['cobrar', 'cobrir', 'cumprir', 'descobrir', 'subir']::text[]),
