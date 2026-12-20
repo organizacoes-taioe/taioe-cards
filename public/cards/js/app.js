@@ -3259,8 +3259,9 @@ window.TaioeCardsApp = function (ctx) {
   /* ── o caminho sem degraus (pedido do Gere, 19/12/2026) ──
      Duas etapas: a ida, numa cor só (laranja-avermelhado), e a volta, em degradê pela maior
      espera que cada card já passou e que terminou em acerto: zero é a cor da ida, três meses é
-     verde-escuro, seis meses ou mais é branco. Até os três meses a cor anda pela raiz do tempo
-     (em linha reta, 3, 5 e 14 dias ficariam quase iguais à ida).
+     verde-escuro, seis meses ou mais é branco. Até os três meses a cor anda pelo logaritmo do
+     tempo (log(1 + dias)): pela raiz, que valeu até 20/12/2026, as esperas de 3 a 7 dias ficavam
+     quase da cor da ida, e o latim, que quase só tem essas, saía todo de uma cor.
 
      O passado sai da série de sempre (quantos cards havia na ida e fora dela a cada resposta) e
      dos recordes de espera (progresso.esperas), que dizem a maior espera de cada card em cada
@@ -3293,9 +3294,10 @@ window.TaioeCardsApp = function (ctx) {
     const [de, para, f] = q <= 1 ? [OK_IDA, OK_VERDE, Math.max(0, q)] : [OK_VERDE, [OK_BRANCO[0], OK_BRANCO[1], OK_VERDE[2]], Math.min(1, q - 1)];
     return deOklch([de[0] + (para[0] - de[0]) * f, de[1] + (para[1] - de[1]) * f, de[2] + (para[2] - de[2]) * f]);
   }
-  /* dias → q: a raiz até os 90 dias, depois em linha reta até os 180 */
-  const qDaEspera = dias => (dias <= 0 ? 0 : dias < 90 ? Math.sqrt(dias / 90) : Math.min(2, 1 + (dias - 90) / 90));
-  /* dezesseis faixas: 0 = espera zero; 1 a 10, décimos da raiz até 90 dias; 11 a 14, de 90 a 180; 15, 180 ou mais */
+  /* dias → q: o logaritmo até os 90 dias (1 dia ≈ 0,15; 3 dias ≈ 0,31; 1 semana ≈ 0,46; 1 mês ≈ 0,76),
+     depois em linha reta até os 180 */
+  const qDaEspera = dias => (dias <= 0 ? 0 : dias < 90 ? Math.log1p(dias) / Math.log1p(90) : Math.min(2, 1 + (dias - 90) / 90));
+  /* dezesseis faixas: 0 = espera zero; 1 a 10, décimos do logaritmo até 90 dias; 11 a 14, de 90 a 180; 15, 180 ou mais */
   const FAIXAS_DA_ESPERA = 16;
   const faixaDaEspera = dias => {
     const q = qDaEspera(dias);
