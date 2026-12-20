@@ -173,7 +173,7 @@ window.TAIOE_TEXTOS = {
     'feedback.errado': 'Não foi dessa vez',
     'feedback.dominado': 'Card dominado!',
     'feedback.voltaEm': 'volta em {x}',
-    'feedback.esperou': 'esperou {x}', 'feedback.esperouRecorde': 'esperou {x}: a maior espera deste card',
+    'feedback.esperou': 'acertou depois de {x}', 'feedback.esperouRecorde': 'acertou depois de {x}: a maior espera deste card',
 
     'espera.semana1': '1 semana', 'espera.mes1': '1 mês',
     'espera.dias': '{n} dias', 'espera.semanas': '{n} semanas', 'espera.meses': '{n} meses',
@@ -618,7 +618,7 @@ window.TAIOE_TEXTOS = {
     'feedback.errado': 'Esta vez no',
     'feedback.dominado': '¡Tarjeta dominada!',
     'feedback.voltaEm': 'vuelve en {x}',
-    'feedback.esperou': 'esperó {x}', 'feedback.esperouRecorde': 'esperó {x}: la mayor espera de esta tarjeta',
+    'feedback.esperou': 'acertó después de {x}', 'feedback.esperouRecorde': 'acertó después de {x}: la mayor espera de esta tarjeta',
 
     'espera.semana1': '1 semana', 'espera.mes1': '1 mes',
     'espera.dias': '{n} días', 'espera.semanas': '{n} semanas', 'espera.meses': '{n} meses',
@@ -1060,7 +1060,7 @@ window.TAIOE_TEXTOS = {
     'feedback.errado': 'Not this time',
     'feedback.dominado': 'Card mastered!',
     'feedback.voltaEm': 'back in {x}',
-    'feedback.esperou': 'waited {x}', 'feedback.esperouRecorde': 'waited {x}: this card’s longest wait',
+    'feedback.esperou': 'got it right after {x}', 'feedback.esperouRecorde': 'got it right after {x}: this card’s longest wait',
 
     'espera.semana1': '1 week', 'espera.mes1': '1 month',
     'espera.dias': '{n} days', 'espera.semanas': '{n} weeks', 'espera.meses': '{n} months',
