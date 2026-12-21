@@ -130,5 +130,24 @@ ok(ida(cume, 'chegamos ao cume ao meio dia') === 'certo', 'com o «ao»: certo')
 const noite = frase('x', 'Ele chegou à meia-noite.');
 ok(ida(noite, 'ele chegou meia noite') === 'certo', 'sem o «à» antes de «meia-noite»: certo');
 
+/* ── revisão de 21/12/2026: o funil do português ── */
+ok(ida(palavra('x', 'atrever-se'), 'se atrever') === 'certo', 'próclise: «se atrever» vale por «atrever-se»');
+ok(ida(palavra('x', 'o coração'), 'os corações') === 'certo', 'plural em -ões');
+ok(ida(palavra('x', 'o pão'), 'os pães') === 'certo', 'plural em -ães');
+ok(ida(palavra('x', 'a mãe'), 'as mães') === 'certo', '«mães» continua «mãe»');
+ok(ida(palavra('x', 'a viagem'), 'as viagens') === 'certo', 'plural em -ns');
+ok(ida(palavra('x', 'melhor'), 'melhores') === 'certo', 'plural em -res');
+ok(ida(palavra('x', 'uma vez'), 'às vezes') !== 'certo', '«às vezes» não é «uma vez»');
+ok(ida(palavra('x', 'mal'), 'mais') !== 'certo', '«mais» não é «mal»');
+
+/* ── no latim, o pronome-sujeito na frente não muda nada ── */
+M.usarBaralho('la', 'pt'); M.usarModo('trilhas');
+const odi = { id: 'z', tipo: 'palavra', idioma: 'la', la: 'odi', pt: 'odiar', aceitas: ['odeio'] };
+ok(M.conferir(odi, 'eu odeio', 'la-pt') === 'certo', 'latim: «eu odeio» vale onde vale «odeio»');
+ok(M.conferir(odi, 'eu amo', 'la-pt') !== 'certo', 'latim: o resto continua sendo conferido');
+const non = { id: 'w', tipo: 'frase', idioma: 'la', la: 'non sum alienus', pt: 'não sou um estranho', aceitas: [] };
+ok(M.conferir(non, 'eu não sou um estranho', 'la-pt') === 'certo', 'latim: «eu» na frente da frase');
+M.usarModo('livre'); M.usarBaralho('es', 'pt');
+
 console.log(falhas ? falhas + ' de ' + feitos + ' falharam' : 'testar-quase: ' + feitos + ' conferências, tudo certo');
 process.exit(falhas ? 1 : 0);

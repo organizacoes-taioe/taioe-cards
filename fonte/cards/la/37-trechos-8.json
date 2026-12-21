@@ -122,7 +122,9 @@
   "la": "aliter non fit, Avite, liber.",
   "pt": "de outro modo não se faz um livro, Avito.",
   "gabarito": "[[de outro modo ~ de outra forma ~ de outra maneira ~ doutro modo ~ senão] [Avito ~ ó Avito] não [se faz ~ é feito ~ se fabrica] um livro ~ [de outro modo ~ de outra forma ~ de outra maneira ~ doutro modo ~ senão] não [se faz ~ é feito ~ se fabrica] um livro [Avito ~ ó Avito] ~ [Avito ~ ó Avito] [de outro modo ~ de outra forma ~ de outra maneira ~ doutro modo ~ senão] não [se faz ~ é feito ~ se fabrica] um livro]",
-  "aceitas": [],
+  "aceitas": [
+   "nao se faz um livro de outro modo avito"
+  ],
   "distratores": [
    "de outro modo não se fez um livro, Avito.",
    "de outro modo não se fazem livros, Avito.",
@@ -186,7 +188,9 @@
   "la": "Quem recitas meus est, o Fidentine, libellus:",
   "pt": "É meu, ó Fidentino, o livrinho que recitas",
   "gabarito": "[[é meu ~ meu é], [ó Fidentino ~ Fidentino], o livrinho que [recitas ~ tu recitas ~ você recita] ~ o livrinho que [recitas ~ tu recitas ~ você recita] é meu, [ó Fidentino ~ Fidentino] ~ [ó Fidentino ~ Fidentino], o livrinho que [recitas ~ tu recitas ~ você recita] é meu ~ o livrinho que [recitas ~ tu recitas ~ você recita], [ó Fidentino ~ Fidentino], é meu]",
-  "aceitas": [],
+  "aceitas": [
+   "e meu o livrinho que recitas fidentino"
+  ],
   "distratores": [
    "É teu, ó Fidentino, o livrinho que recito",
    "É meu, ó Fidentino, o livrinho que recitaste",
@@ -350,7 +354,9 @@
   "la": "Nuper erat medicus, nunc est vispillo Diaulus:",
   "pt": "Há pouco Diaulo era médico, agora é coveiro:",
   "gabarito": "[[há pouco ~ recentemente ~ faz pouco tempo ~ pouco tempo atrás] Diaulo era médico, agora é coveiro ~ Diaulo [há pouco ~ recentemente ~ faz pouco tempo] era médico, agora é coveiro ~ [há pouco ~ recentemente ~ faz pouco tempo] era médico, agora Diaulo é coveiro ~ [há pouco ~ recentemente ~ faz pouco tempo] era médico, agora é coveiro Diaulo]",
-  "aceitas": [],
+  "aceitas": [
+   "diaulo era medico ha pouco agora e coveiro"
+  ],
   "distratores": [
    "Há pouco Diaulo foi médico, agora será coveiro:",
    "Há pouco Diaulo era coveiro, agora é médico:",
@@ -429,7 +435,10 @@
   "la": "quod vispillo facit, fecerat et medicus.",
   "pt": "o que faz como coveiro, já tinha feito também como médico.",
   "gabarito": "[o que [faz ~ ele faz] como coveiro, [já ~] [tinha feito ~ fizera ~ havia feito] também como médico ~ o que o coveiro faz, [já ~] o médico também [tinha feito ~ fizera ~ havia feito] ~ o que o coveiro faz, [já ~] [tinha feito ~ fizera ~ havia feito] também o médico]",
-  "aceitas": [],
+  "aceitas": [
+   "o que faz como coveiro tambem ja tinha feito como medico",
+   "aquilo que faz como coveiro tambem tinha feito como medico"
+  ],
   "distratores": [
    "o que faz como coveiro, fará também como médico.",
    "o que faz como médico, já tinha feito também como coveiro.",
@@ -1303,7 +1312,9 @@
   "la": "Miraris veteres, Vacerra, solos, nec laudas nisi mortuos poetas.",
   "pt": "Admiras, Vacerra, só os antigos, e não elogias senão os poetas mortos.",
   "gabarito": "[admiras ~ tu admiras ~ você admira], [Vacerra ~ ó Vacerra], só os antigos, e não [elogias ~ louvas ~ tu elogias] [senão ~ a não ser ~ exceto ~ mais que] os poetas mortos",
-  "aceitas": [],
+  "aceitas": [
+   "admiras so os antigos vacerra e nao elogias senao os poetas mortos"
+  ],
   "distratores": [
    "Admiras, Vacerra, só os antigos, e não elogias senão os poetas vivos.",
    "Admiro, Vacerra, só os antigos, e não elogio senão os poetas mortos.",
@@ -1623,7 +1634,9 @@
   "la": "nec tecum possum vivere, nec sine te.",
   "pt": "não posso viver contigo, nem sem ti.",
   "gabarito": "[[nem ~] não posso viver contigo, nem sem ti ~ nem contigo [eu ~] posso viver, nem sem ti ~ não [consigo ~ posso] viver contigo nem sem ti]",
-  "aceitas": [],
+  "aceitas": [
+   "nao posso viver com voce nem sem voce"
+  ],
   "distratores": [
    "não podes viver comigo, nem sem mim.",
    "não pude viver contigo, nem sem ti.",
@@ -1975,7 +1988,9 @@
   "la": "quod dicit amanti, in vento et rapida scribere oportet aqua.",
   "pt": "o que diz ao amante, é preciso escrevê-lo no vento e na água corrente.",
   "gabarito": "[o que [ela ~] diz ao amante, [é preciso ~ convém ~ deve-se ~ há que] [escrevê-lo ~ escrever ~ escrever isso] no vento e na água [corrente ~ que corre ~ rápida ~ veloz] ~ [é preciso ~ convém ~ deve-se] escrever no vento e na água [corrente ~ que corre ~ rápida ~ veloz] o que [ela ~] diz ao amante]",
-  "aceitas": [],
+  "aceitas": [
+   "o que diz ao amante deve ser escrito no vento e na agua corrente"
+  ],
   "distratores": [
    "o que diz ao amante, é preciso escrevê-lo na pedra e no bronze.",
    "o que diz ao amante, foi preciso escrevê-lo no vento e na água corrente.",
@@ -2086,7 +2101,9 @@
   "la": "Bis vincit qui se vincit in victoria.",
   "pt": "Vence duas vezes quem se vence na vitória.",
   "gabarito": "[[vence ~ ganha] duas vezes quem [se vence ~ vence a si mesmo ~ se domina ~ domina a si mesmo] na vitória ~ quem [se vence ~ vence a si mesmo ~ se domina] na vitória [vence ~ ganha] duas vezes]",
-  "aceitas": [],
+  "aceitas": [
+   "vence duas vezes aquele que se vence na vitoria"
+  ],
   "distratores": [
    "Vence duas vezes quem o vence na vitória.",
    "Vencerá duas vezes quem se vence na vitória.",
@@ -2170,7 +2187,11 @@
   "la": "Avarus ipse miseriae causa est suae.",
   "pt": "O avarento é ele mesmo a causa da sua miséria.",
   "gabarito": "[o avarento ~ o avaro ~ o sovina] [é ele mesmo ~ ele mesmo é ~ é ele próprio ~ próprio é ~ mesmo é] a causa da sua [miséria ~ desgraça ~ infelicidade ~ própria miséria]",
-  "aceitas": [],
+  "aceitas": [
+   "o avarento e a causa da sua propria miseria",
+   "o avarento e a propria causa da sua miseria",
+   "o avaro e ele proprio a causa de sua miseria"
+  ],
   "distratores": [
    "O avarento é ele mesmo a causa da miséria dos outros.",
    "O avarento foi ele mesmo a causa da sua miséria.",
@@ -2407,7 +2428,9 @@
   "la": "Stultum est timere quod vitari non potest.",
   "pt": "É tolice temer o que não se pode evitar.",
   "gabarito": "[é [tolice ~ coisa tola ~ tolo ~ estúpido ~ estupidez ~ burrice] temer [o que ~ aquilo que] não [se pode evitar ~ pode ser evitado] ~ temer [o que ~ aquilo que] não [se pode evitar ~ pode ser evitado] é [tolice ~ coisa tola ~ tolo ~ estúpido ~ estupidez]]",
-  "aceitas": [],
+  "aceitas": [
+   "e tolice ter medo do que nao se pode evitar"
+  ],
   "distratores": [
    "É tolice temer o que se pode evitar.",
    "É tolice evitar o que não se pode temer.",
@@ -2495,7 +2518,9 @@
   "la": "Inopi beneficium bis dat qui dat celeriter.",
   "pt": "Ao pobre dá duas vezes quem dá depressa.",
   "gabarito": "[ao [pobre ~ necessitado ~ carente] dá duas vezes quem dá [depressa ~ rápido ~ logo ~ prontamente ~ rapidamente] ~ quem dá [depressa ~ rápido ~ logo ~ prontamente ~ rapidamente] dá duas vezes ao [pobre ~ necessitado ~ carente] ~ quem dá [depressa ~ rápido ~ logo ~ prontamente ~ rapidamente] ao [pobre ~ necessitado ~ carente] dá duas vezes] [o benefício ~ o favor ~]",
-  "aceitas": [],
+  "aceitas": [
+   "da duas vezes ao pobre quem da depressa"
+  ],
   "distratores": [
    "O pobre dá duas vezes a quem dá depressa.",
    "Ao pobre deu duas vezes quem deu depressa.",
@@ -2578,7 +2603,10 @@
   "la": "Malum est consilium quod mutari non potest.",
   "pt": "É mau o plano que não se pode mudar.",
   "gabarito": "[é [mau ~ ruim] o [plano ~ conselho ~ projeto ~ propósito ~ parecer] que não [se pode mudar ~ pode ser mudado ~ se pode alterar] ~ o [plano ~ conselho ~ projeto] que não [se pode mudar ~ pode ser mudado] é [mau ~ ruim]]",
-  "aceitas": [],
+  "aceitas": [
+   "mau e o plano que nao se pode mudar",
+   "mau e o conselho que nao se pode mudar"
+  ],
   "distratores": [
    "É mau o plano que se pode mudar.",
    "É mau o plano que não pode mudar nada.",
@@ -2665,7 +2693,10 @@
   "la": "Iratus nil non criminis loquitur loco.",
   "pt": "O irado não diz nada que não seja acusação.",
   "gabarito": "[o [irado ~ homem irado ~ zangado ~ furioso] não diz nada que não seja [acusação ~ uma acusação ~ crime ~ culpa ~ insulto] ~ o [irado ~ homem irado ~ zangado] só diz [acusações ~ crimes] ~ o [irado ~ homem irado ~ zangado] tudo o que diz é [acusação ~ uma acusação]]",
-  "aceitas": [],
+  "aceitas": [
+   "o irado nada diz que nao seja acusacao",
+   "o irado nao fala nada que nao seja acusacao"
+  ],
   "distratores": [
    "O irado não diz nada que seja acusação.",
    "Ao irado não se diz nada que não seja acusação.",
@@ -2745,7 +2776,9 @@
   "la": "Etiam capillus unus habet umbram suam.",
   "pt": "Até um só fio de cabelo tem a sua sombra.",
   "gabarito": "[até ~ mesmo ~ também] um [só ~ único ~] [fio de cabelo ~ cabelo] tem a sua sombra",
-  "aceitas": [],
+  "aceitas": [
+   "um so fio de cabelo tambem tem sua sombra"
+  ],
   "distratores": [
    "Até um só fio de cabelo tinha a sua sombra.",
    "Até um só fio de cabelo tem a sombra dele.",
@@ -2904,7 +2937,9 @@
   "la": "Heu quam difficilis gloriae custodia est!",
   "pt": "Ai, como é difícil a guarda da glória!",
   "gabarito": "[ai ~ oh ~ ah], [como ~ quão ~ quanto] é difícil [a guarda ~ guardar ~ conservar ~ a conservação ~ a custódia] [da glória ~ a glória]",
-  "aceitas": [],
+  "aceitas": [
+   "ai que dificil e a guarda da gloria"
+  ],
   "distratores": [
    "Ai, como é difícil a guarda da vitória!",
    "Ai, como era difícil a guarda da glória!",
@@ -3064,7 +3099,10 @@
   "la": "Quod vult habet qui velle quod satis est potest.",
   "pt": "Tem o que quer quem pode querer o que basta.",
   "gabarito": "[[tem ~ consegue] o que quer quem [pode ~ consegue] querer o que [basta ~ é bastante ~ é suficiente] ~ quem [pode ~ consegue] querer o que [basta ~ é bastante ~ é suficiente] tem o que quer]",
-  "aceitas": [],
+  "aceitas": [
+   "tem o que quer aquele que pode querer o que basta",
+   "aquele que pode querer o que basta tem o que quer"
+  ],
   "distratores": [
    "Quer o que tem quem pode querer o que basta.",
    "Tem o que quer quem pode ter o que basta.",
@@ -3165,7 +3203,12 @@
   "la": "Cui plus licet quam par est plus vult quam licet.",
   "pt": "A quem é permitido mais do que é justo, quer mais do que é permitido.",
   "gabarito": "[[a quem ~ quem] [é permitido ~ se permite ~ pode] mais do que é [justo ~ conveniente ~ certo ~ razoável], quer mais do que é permitido ~ quem pode mais do que é [justo ~ conveniente], quer mais do que [é permitido ~ pode ~ lhe é permitido]]",
-  "aceitas": [],
+  "aceitas": [
+   "a quem e permitido mais do que e justo quer mais do que lhe e permitido",
+   "a quem e licito mais do que e justo quer mais do que e licito",
+   "aquele a quem e permitido mais do que e justo quer mais do que e permitido",
+   "a quem se permite mais do que e justo quer mais do que se permite"
+  ],
   "distratores": [
    "A quem é permitido menos do que é justo, quer mais do que é permitido.",
    "A quem é permitido mais do que é justo, quis mais do que era permitido.",
@@ -3268,7 +3311,10 @@
   "la": "Nemo timendo ad summum pervenit locum.",
   "pt": "Ninguém chega ao lugar mais alto tendo medo.",
   "gabarito": "[[ninguém ~ ninguém nunca] [chega ~ alcança ~ sobe] [ao lugar mais alto ~ ao topo ~ ao cume ~ ao ponto mais alto ~ ao alto] [tendo medo ~ com medo ~ por ter medo ~ temendo] ~ [tendo medo ~ com medo ~ temendo], ninguém [chega ~ alcança ~ sobe] [ao lugar mais alto ~ ao topo ~ ao cume ~ ao ponto mais alto]]",
-  "aceitas": [],
+  "aceitas": [
+   "ninguem alcanca o lugar mais alto tendo medo",
+   "ninguem atinge o lugar mais alto tendo medo"
+  ],
   "distratores": [
    "Ninguém chegou ao lugar mais alto tendo medo.",
    "Ninguém chega ao lugar mais baixo tendo medo.",
@@ -3716,7 +3762,9 @@
   "la": "Sit tibi terra levis.",
   "pt": "Que a terra te seja leve.",
   "gabarito": "[[que ~] a terra te seja leve ~ [que ~] te seja leve a terra ~ seja-te leve a terra ~ [que ~] seja leve para ti a terra ~ [que ~] a terra seja leve para ti ~ [que ~] a terra te seja suave]",
-  "aceitas": [],
+  "aceitas": [
+   "seja te a terra leve"
+  ],
   "distratores": [
    "A terra te é leve.",
    "Que a terra me seja leve.",
@@ -3781,7 +3829,9 @@
   "la": "In nomine Patris, et Filii, et Spiritus Sancti.",
   "pt": "Em nome do Pai e do Filho e do Espírito Santo.",
   "gabarito": "[em nome do Pai[,~] e do Filho[,~] e do Espírito Santo]",
-  "aceitas": [],
+  "aceitas": [
+   "em nome do pai do filho e do espirito santo"
+  ],
   "distratores": [
    "Em nome do Pai e do Filho e o Espírito Santo.",
    "Em nome do Pai e o Filho e o Espírito Santo.",
@@ -3869,7 +3919,9 @@
   "la": "Gratia Domini nostri Iesu Christi, et caritas Dei sit cum omnibus vobis.",
   "pt": "A graça de nosso Senhor Jesus Cristo e o amor de Deus estejam com todos vós",
   "gabarito": "[a graça de nosso Senhor Jesus Cristo e [o amor ~ a caridade] de Deus [estejam ~ esteja] [com todos vós ~ convosco]]",
-  "aceitas": [],
+  "aceitas": [
+   "a graca do nosso senhor jesus cristo e o amor de deus estejam convosco"
+  ],
   "distratores": [
    "A graça de nosso Senhor Jesus Cristo e o amor de Deus estão com todos vós",
    "A graça de nosso Senhor Jesus Cristo e o amor de Deus estejam com todos nós",
@@ -4081,7 +4133,9 @@
   "la": "Fratres, agnoscamus peccata nostra, ut apti simus ad sacra mysteria celebranda.",
   "pt": "Irmãos, reconheçamos os nossos pecados, para sermos aptos a celebrar os santos mistérios.",
   "gabarito": "[irmãos ~ irmãos e irmãs], [reconheçamos ~ reconhecemos ~ confessemos] os nossos pecados, [para sermos aptos ~ para que sejamos aptos ~ para sermos dignos ~ para que sejamos dignos ~ para estarmos aptos] [a celebrar ~ para celebrar ~ de celebrar] os [santos ~ sagrados] mistérios",
-  "aceitas": [],
+  "aceitas": [
+   "irmaos reconhecamos os nossos pecados a fim de sermos aptos a celebrar os santos misterios"
+  ],
   "distratores": [
    "Irmãos, reconheçamos os vossos pecados, para sermos aptos a celebrar os santos mistérios.",
    "Irmãos, reconhecemos os nossos pecados, porque somos aptos a celebrar os santos mistérios.",
@@ -4561,7 +4615,9 @@
   "la": "Sursum corda.",
   "pt": "Corações ao alto.",
   "gabarito": "[corações ao alto ~ os corações ao alto ~ para o alto os corações ~ ao alto os corações ~ elevai os corações ~ corações para o alto ~ corações para cima]",
-  "aceitas": [],
+  "aceitas": [
+   "levantemos os coracoes"
+  ],
   "distratores": [
    "Coração ao alto.",
    "Corações ao chão.",
@@ -4607,7 +4663,9 @@
   "la": "Habemus ad Dominum.",
   "pt": "Temo-los no Senhor.",
   "gabarito": "[[nós ~] [os temos ~ temo-los ~ temos] [no Senhor ~ para o Senhor ~ voltados para o Senhor ~ junto ao Senhor ~ elevados ao Senhor] ~ o nosso coração está em Deus ~ [o nosso coração ~ os nossos corações] [está ~ estão] [no Senhor ~ em Deus]]",
-  "aceitas": [],
+  "aceitas": [
+   "nos os temos junto do senhor"
+  ],
   "distratores": [
    "Tínhamo-los no Senhor.",
    "Tende-os no Senhor.",
@@ -4663,7 +4721,9 @@
   "la": "Gratias agamus Domino Deo nostro.",
   "pt": "Demos graças ao Senhor, nosso Deus.",
   "gabarito": "[demos graças ao Senhor[,~] nosso Deus ~ demos graças ao Senhor[,~] o nosso Deus ~ agradeçamos ao Senhor[,~] nosso Deus ~ rendamos graças ao Senhor[,~] nosso Deus]",
-  "aceitas": [],
+  "aceitas": [
+   "demos gracas ao senhor deus nosso"
+  ],
   "distratores": [
    "Damos graças ao Senhor, nosso Deus.",
    "Dai graças ao Senhor, nosso Deus.",
@@ -4800,7 +4860,9 @@
   "la": "Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth.",
   "pt": "Santo, santo, santo é o Senhor Deus dos exércitos.",
   "gabarito": "[santo, santo, santo [é ~] o Senhor Deus [dos exércitos ~ do universo ~ Sabaoth]]",
-  "aceitas": [],
+  "aceitas": [
+   "santo santo santo e o senhor deus sabaot"
+  ],
   "distratores": [
    "Santos, santos, santos são os senhores dos exércitos.",
    "Santo, santo, santo é o Senhor dos deuses dos exércitos.",
@@ -4870,7 +4932,9 @@
   "la": "Pleni sunt caeli et terra gloria tua.",
   "pt": "O céu e a terra estão cheios da tua glória.",
   "gabarito": "[[os céus ~ o céu] e a terra estão cheios [da tua glória ~ de tua glória] ~ cheios estão [os céus ~ o céu] e a terra [da tua glória ~ de tua glória] ~ [os céus ~ o céu] e a terra proclamam a vossa glória]",
-  "aceitas": [],
+  "aceitas": [
+   "estao cheios os ceus e a terra da tua gloria"
+  ],
   "distratores": [
    "O céu e a terra estavam cheios da tua glória.",
    "O céu e a terra estão cheios da minha glória.",
@@ -5006,7 +5070,9 @@
   "la": "Benedictus qui venit in nomine Domini.",
   "pt": "Bendito o que vem em nome do Senhor.",
   "gabarito": "[bendito [o que ~ aquele que ~ quem] vem em nome do Senhor ~ bendito seja [o que ~ aquele que ~ quem] vem em nome do Senhor ~ bendito é [o que ~ aquele que ~ quem] vem em nome do Senhor]",
-  "aceitas": [],
+  "aceitas": [
+   "abencoado quem vem em nome do senhor"
+  ],
   "distratores": [
    "Bendito o que veio em nome do Senhor.",
    "Bendito o que vem ao nome do Senhor.",
@@ -5300,7 +5366,13 @@
   "la": "Benedicat vos omnipotens Deus, Pater, et Filius, et Spiritus Sanctus.",
   "pt": "Abençoe-vos Deus todo-poderoso, Pai e Filho e Espírito Santo.",
   "gabarito": "[[abençoe-vos ~ vos abençoe ~ que vos abençoe] Deus todo-poderoso[,~] Pai[,~] e Filho[,~] e Espírito Santo ~ Deus todo-poderoso[,~] Pai[,~] e Filho[,~] e Espírito Santo[,~] vos abençoe ~ [que ~] Deus todo-poderoso vos abençoe[,~] Pai[,~] e Filho[,~] e Espírito Santo]",
-  "aceitas": [],
+  "aceitas": [
+   "abencoe vos deus onipotente pai e filho e espirito santo",
+   "que deus onipotente vos abencoe pai e filho e espirito santo",
+   "abencoe vos deus todo poderoso pai filho e espirito santo",
+   "que deus todo poderoso vos abencoe pai filho e espirito santo",
+   "abencoe vos deus todo poderoso o pai o filho e o espirito santo"
+  ],
   "distratores": [
    "Abençoai Deus todo-poderoso, Pai e Filho e Espírito Santo.",
    "Abençoa-nos Deus todo-poderoso, Pai e Filho e Espírito Santo.",
@@ -5401,7 +5473,9 @@
   "la": "Ite, missa est.",
   "pt": "Ide, está despedida.",
   "gabarito": "[ide, [está despedida ~ a assembleia está despedida ~ é a despedida ~ estais despedidos ~ ela está enviada ~ é o envio] ~ ide em paz ~ ide, a missa acabou]",
-  "aceitas": [],
+  "aceitas": [
+   "ide a missa terminou"
+  ],
   "distratores": [
    "Vai, está despedida.",
    "Ide, está enviado.",

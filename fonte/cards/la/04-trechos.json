@@ -309,7 +309,9 @@
   "la": "sanctificetur nomen tuum.",
   "pt": "santificado seja o teu nome.",
   "gabarito": "[santificado seja o [teu ~ vosso] nome ~ seja santificado o [teu ~ vosso] nome ~ que o [teu ~ vosso] nome seja santificado ~ o [teu ~ vosso] nome seja santificado]",
-  "aceitas": [],
+  "aceitas": [
+   "que seja santificado o teu nome"
+  ],
   "distratores": [
    "santifica o teu nome.",
    "santificaste o teu nome.",
@@ -367,7 +369,10 @@
   "la": "Adveniat regnum tuum.",
   "pt": "Venha o teu reino.",
   "gabarito": "[Venha ~ Que venha ~ Chegue ~ Que chegue ~ Venha a nós] o [teu ~ vosso] reino",
-  "aceitas": [],
+  "aceitas": [
+   "que o teu reino venha",
+   "que venha a nos o teu reino"
+  ],
   "distratores": [
    "Veio o teu reino.",
    "O teu reino virá.",
@@ -424,7 +429,11 @@
   "la": "Fiat voluntas tua, sicut in caelo et in terra.",
   "pt": "Seja feita a tua vontade, assim na terra como no céu.",
   "gabarito": "[Seja feita ~ Faça-se ~ Que seja feita ~ Que se faça] a [tua ~ vossa] vontade[, ~] [assim na terra como no céu ~ como no céu, assim na terra ~ como no céu, assim também na terra ~ assim no céu como na terra ~ como no céu e na terra ~ tanto no céu como na terra]",
-  "aceitas": [],
+  "aceitas": [
+   "seja feita a tua vontade na terra como no ceu",
+   "faca se a tua vontade na terra como no ceu",
+   "seja feita a tua vontade no ceu como na terra"
+  ],
   "distratores": [
    "Foi feita a tua vontade, assim na terra como no céu.",
    "Faze a tua vontade, assim na terra como no céu.",
@@ -519,7 +528,10 @@
   "aceitas": [
    "da nos hoje o pao nosso de cada dia",
    "dai nos hoje o pao nosso de cada dia",
-   "nos da hoje o pao de cada dia"
+   "nos da hoje o pao de cada dia",
+   "da nos hoje o nosso pao de cada dia",
+   "dai nos hoje o nosso pao de cada dia",
+   "de nos hoje o nosso pao de cada dia"
   ],
   "distratores": [
    "O pão nosso de cada dia nos deste hoje",
@@ -672,7 +684,9 @@
   "pt": "assim como nós perdoamos aos nossos devedores.",
   "gabarito": "[assim como ~ como] [também ~] nós [também ~] perdoamos [aos ~ os] nossos devedores",
   "aceitas": [
-   "assim como nos perdoamos a quem nos tem ofendido"
+   "assim como nos perdoamos a quem nos tem ofendido",
+   "assim como perdoamos aos nossos devedores",
+   "assim como tambem perdoamos aos nossos devedores"
   ],
   "distratores": [
    "assim como os nossos devedores nos perdoam.",
@@ -1011,7 +1025,10 @@
   "la": "Benedicta tu in mulieribus",
   "pt": "bendita és tu entre as mulheres",
   "gabarito": "[bendita [és tu ~ sois vós ~ és] ~ tu és bendita ~ vós sois bendita] [entre as ~ entre ~ nas] mulheres",
-  "aceitas": [],
+  "aceitas": [
+   "abencoada es tu entre as mulheres",
+   "tu es abencoada entre as mulheres"
+  ],
   "distratores": [
    "benditas são as mulheres em ti",
    "abençoas tu as mulheres",
@@ -1074,7 +1091,10 @@
   "la": "et benedictus fructus ventris tui, Iesus.",
   "pt": "e bendito é o fruto do teu ventre, Jesus.",
   "gabarito": "[e ~] bendito [é ~] o fruto do [teu ~ vosso] ventre[, ~] Jesus",
-  "aceitas": [],
+  "aceitas": [
+   "e bendito e o fruto de teu ventre jesus",
+   "e abencoado e o fruto do teu ventre jesus"
+  ],
   "distratores": [
    "e bendito é o teu ventre, fruto de Jesus.",
    "e bendito é o ventre do teu fruto, Jesus.",
@@ -1275,7 +1295,9 @@
   "la": "nunc et in hora mortis nostrae. Amen.",
   "pt": "agora e na hora da nossa morte. Amém.",
   "gabarito": "agora e na hora da [nossa morte ~ morte nossa][ Amém ~ Assim seja ~]",
-  "aceitas": [],
+  "aceitas": [
+   "agora e na hora de nossa morte"
+  ],
   "distratores": [
    "agora e na hora da vossa morte. Amém.",
    "agora e na hora para a nossa morte. Amém.",
@@ -1437,7 +1459,11 @@
   "la": "hoc tantum possum dicere, non amo te.",
   "pt": "só isto posso dizer: não te amo.",
   "gabarito": "[[só ~ apenas ~ somente] isto [eu ~] [posso ~ consigo ~ sei] dizer ~ [eu ~] [posso ~ consigo ~ sei] dizer [só ~ apenas ~ somente] isto][: ~ , ~] [eu ~] não te amo",
-  "aceitas": [],
+  "aceitas": [
+   "so isto posso dizer nao amo voce",
+   "so posso dizer isto nao te amo",
+   "isto so posso dizer nao te amo"
+  ],
   "distratores": [
    "só isto podes dizer: não te amo.",
    "isto não posso dizer: não te amo.",

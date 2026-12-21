@@ -5,7 +5,10 @@
   "la": "verbo peccavimus uno!",
   "pt": "pecamos por uma só palavra!",
   "gabarito": "[[pecamos ~ erramos ~ cometemos uma falta] [por uma só palavra ~ por uma palavra só ~ com uma só palavra ~ numa só palavra ~ por uma palavra] ~ [por uma só palavra ~ por uma palavra só ~ com uma só palavra ~ numa só palavra ~ por uma palavra] [pecamos ~ erramos]]",
-  "aceitas": [],
+  "aceitas": [
+   "pecamos por uma unica palavra",
+   "nos pecamos por uma so palavra"
+  ],
   "distratores": [
    "pecaram por uma só palavra!",
    "pecaremos por uma só palavra!",
@@ -128,7 +131,10 @@
   "la": "vincam meis officiis cogitationes tuas.",
   "pt": "vencerei os teus pensamentos com os meus serviços.",
   "gabarito": "[[vencerei ~ superarei ~ ultrapassarei] [os teus pensamentos ~ teus pensamentos ~ as tuas reflexões ~ as tuas ideias] [com os meus ~ com meus ~ pelos meus ~ por meus] [serviços ~ deveres ~ favores ~ obséquios] ~ [com os meus ~ com meus ~ pelos meus ~ por meus] [serviços ~ deveres ~ favores ~ obséquios] [vencerei ~ superarei ~ ultrapassarei] [os teus pensamentos ~ teus pensamentos ~ as tuas reflexões ~ as tuas ideias]]",
-  "aceitas": [],
+  "aceitas": [
+   "vou vencer os teus pensamentos com os meus servicos",
+   "vencerei com os meus servicos os teus pensamentos"
+  ],
   "distratores": [
    "venci os teus pensamentos com os meus serviços.",
    "vencerás os teus pensamentos com os meus serviços.",
@@ -247,7 +253,10 @@
   "la": "omnes ergo in culpa.",
   "pt": "todos, portanto, estão em culpa.",
   "gabarito": "[todos [portanto ~ então ~ logo ~ pois] [estão ~ ficam] [em culpa ~ na culpa ~ em falta ~ na falta ~ culpados] ~ [portanto ~ então ~ logo] todos [estão ~ ficam] [em culpa ~ na culpa ~ em falta ~ na falta ~ culpados] ~ todos [portanto ~ então ~ logo] são culpados ~ [portanto ~ então ~ logo] todos são culpados]",
-  "aceitas": [],
+  "aceitas": [
+   "todos estao portanto em culpa",
+   "todos estao portanto culpados"
+  ],
   "distratores": [
    "todos, portanto, estão contra a culpa.",
    "todos, portanto, estão sem culpa.",
@@ -303,7 +312,9 @@
   "la": "Non ideo vicerunt, quia occupaverunt.",
   "pt": "não venceram por isso, porque tomaram a dianteira.",
   "gabarito": "[[eles ~] [não venceram ~ não ganharam] [por isso ~ por esse motivo ~ por essa razão ~ por tal razão] [, ~] porque [tomaram a dianteira ~ chegaram primeiro ~ se adiantaram ~ foram os primeiros ~ ocuparam]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao venceram por isso pois tomaram a dianteira"
+  ],
   "distratores": [
    "não venceu por isso, porque tomou a dianteira.",
    "não vencem por isso, porque tomam a dianteira.",
@@ -361,7 +372,10 @@
   "la": "Quaeque precor, fiant",
   "pt": "e que se realizem as coisas que suplico.",
   "gabarito": "[e que [se realizem ~ aconteçam ~ se cumpram ~ se façam ~ sejam feitas] [as coisas ~ aquelas coisas ~ as que ~ tudo o que] que [suplico ~ imploro ~ rogo ~ peço ~ rezo] ~ e que [as coisas ~ aquelas coisas ~ as que ~ tudo o que] que [suplico ~ imploro ~ rogo ~ peço ~ rezo] [se realizem ~ aconteçam ~ se cumpram ~ se façam ~ sejam feitas]]",
-  "aceitas": [],
+  "aceitas": [
+   "e que se cumpra o que suplico",
+   "e que se realize o que suplico"
+  ],
   "distratores": [
    "e que se realize a coisa que suplico.",
    "e que se realizem as coisas que suplicas.",
@@ -594,7 +608,11 @@
   "la": "Quoniam in te, Domine, speravi",
   "pt": "pois em ti, Senhor, esperei.",
   "gabarito": "[[pois ~ uma vez que ~ visto que ~ já que ~ porque ~ dado que] [em ti ~ por ti ~ em você] [ó ~] Senhor [esperei ~ confiei ~ tive esperança ~ pus a minha esperança] ~ [pois ~ uma vez que ~ visto que ~ já que ~ porque ~ dado que] [ó ~] Senhor [esperei ~ confiei ~ tive esperança] [em ti ~ por ti ~ em você]]",
-  "aceitas": [],
+  "aceitas": [
+   "porque confiei em ti senhor",
+   "pois esperei em ti senhor",
+   "porque esperei em ti senhor"
+  ],
   "distratores": [
    "pois em ti, Senhor, esperarei.",
    "pois em ti, Senhor, esperaram.",
@@ -732,7 +750,9 @@
   "la": "Nolite ergo effici participes eorum.",
   "pt": "não vos torneis, pois, partícipes deles.",
   "gabarito": "[[pois ~ portanto ~ então ~ logo] não vos torneis [partícipes ~ participantes] [deles ~ daqueles] ~ não vos torneis, [pois ~ portanto ~ então ~ logo], [partícipes ~ participantes] [deles ~ daqueles] ~ não vos torneis [partícipes ~ participantes] [deles ~ daqueles], [pois ~ portanto ~ então ~ logo]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao sejais pois participantes deles"
+  ],
   "distratores": [
    "não te tornes, pois, partícipe deles.",
    "não vos torneis, pois, partícipes dela.",
@@ -863,7 +883,9 @@
   "la": "frustra tempus contero.",
   "pt": "gasto o tempo em vão.",
   "gabarito": "[[eu ~] [gasto ~ desperdiço ~ perco ~ consumo ~ esmago] o tempo [em vão ~ inutilmente] ~ [em vão ~ inutilmente] [eu ~] [gasto ~ desperdiço ~ perco ~ consumo ~ esmago] o tempo]",
-  "aceitas": [],
+  "aceitas": [
+   "gasto o meu tempo em vao"
+  ],
   "distratores": [
    "gastei o tempo em vão.",
    "gastas o tempo em vão.",
@@ -910,7 +932,9 @@
   "la": "Non in sacrificiis tuis arguam te",
   "pt": "não te repreenderei pelos teus sacrifícios.",
   "gabarito": "[[eu ~] não [te repreenderei ~ te censurarei ~ te acusarei ~ te repreendo] [pelos teus sacrifícios ~ por teus sacrifícios ~ nos teus sacrifícios ~ em teus sacrifícios ~ por causa dos teus sacrifícios ~ pelas tuas ofertas ~ nas tuas ofertas] ~ [pelos teus sacrifícios ~ por teus sacrifícios ~ nos teus sacrifícios ~ em teus sacrifícios ~ por causa dos teus sacrifícios ~ pelas tuas ofertas ~ nas tuas ofertas] não [te repreenderei ~ te censurarei ~ te acusarei ~ te repreendo]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao te repreenderei por causa de teus sacrificios"
+  ],
   "distratores": [
    "não te repreendi pelos teus sacrifícios.",
    "não te repreenderei pelo teu sacrifício.",
@@ -1100,7 +1124,9 @@
   "la": "Ego sum Dominus Deus vester.",
   "pt": "eu sou o Senhor, vosso Deus.",
   "gabarito": "[[eu ~] sou o Senhor [, ~] [vosso Deus ~ Deus vosso ~ o vosso Deus] ~ [eu ~] sou o vosso Deus, o Senhor ~ [eu ~] sou o Senhor e vosso Deus]",
-  "aceitas": [],
+  "aceitas": [
+   "eu sou o senhor deus de voces"
+  ],
   "distratores": [
    "eu era o Senhor, vosso Deus.",
    "tu és o Senhor, vosso Deus.",
@@ -1164,7 +1190,9 @@
   "la": "Apud nos est.",
   "pt": "está junto de nós.",
   "gabarito": "[[ele ~ ela ~] está [junto de ~ junto a ~ perto de ~ em casa de ~ ao lado de ~ com] nós ~ [ele ~ ela ~] está conosco ~ [ele ~ ela ~] está em nossa casa ~ [ele ~ ela ~] está na nossa casa ~ [ele ~ ela ~] está perto de nós]",
-  "aceitas": [],
+  "aceitas": [
+   "esta com a gente"
+  ],
   "distratores": [
    "ele estará junto de nós.",
    "ele estava junto de nós.",
@@ -1213,7 +1241,12 @@
   "la": "Vicit ergo utilitas honestatem?",
   "pt": "venceu, portanto, a utilidade a honestidade?",
   "gabarito": "[[venceu ~ superou ~ derrotou] [então ~ logo ~ portanto ~ pois] [a utilidade ~ a vantagem ~ o proveito] [a honestidade ~ a retidão ~ a honra ~ o que é honesto] ~ [então ~ logo ~ portanto ~ pois] [a utilidade ~ a vantagem ~ o proveito] [venceu ~ superou ~ derrotou] [a honestidade ~ a retidão ~ a honra ~ o que é honesto]]",
-  "aceitas": [],
+  "aceitas": [
+   "a utilidade venceu entao a honestidade",
+   "a utilidade portanto venceu a honestidade",
+   "entao venceu a utilidade a honestidade",
+   "a utilidade entao venceu a honestidade"
+  ],
   "distratores": [
    "a honestidade, portanto, venceu a utilidade?",
    "vencerá, portanto, a utilidade a honestidade?",
@@ -1269,7 +1302,9 @@
   "la": "Et manducaverunt omnes, et saturati sunt.",
   "pt": "E todos comeram e ficaram saciados.",
   "gabarito": "[e todos comeram[,~] e [ficaram saciados ~ foram saciados ~ se saciaram ~ ficaram satisfeitos ~ foram saciados todos] ~ e comeram todos[,~] e [ficaram saciados ~ foram saciados ~ se saciaram ~ ficaram satisfeitos]]",
-  "aceitas": [],
+  "aceitas": [
+   "todos comeram e ficaram saciados"
+  ],
   "distratores": [
    "E todos comem e ficam saciados.",
    "E todos comerão e ficarão saciados.",
@@ -1487,7 +1522,11 @@
   "la": "hoc facite quotiescumque bibetis, in meam commemorationem.",
   "pt": "fazei isto, todas as vezes que beberdes, em minha lembrança.",
   "gabarito": "[[fazei [isto ~ isso] [sempre que ~ toda vez que ~ todas as vezes que ~ cada vez que ~ quantas vezes] [beberdes ~ bebereis], em [minha lembrança ~ minha memória ~ minha comemoração ~ minha recordação ~ lembrança de mim ~ memória de mim]] ~ [em [minha lembrança ~ minha memória ~ minha recordação] fazei [isto ~ isso] [sempre que ~ toda vez que] [beberdes ~ bebereis]]]",
-  "aceitas": [],
+  "aceitas": [
+   "sempre que beberdes fazei isto em minha memoria",
+   "fazei isto em minha memoria sempre que beberdes",
+   "fazei isto em minha memoria todas as vezes que beberdes"
+  ],
   "distratores": [
    "fazei isto, todas as vezes que bebestes, em minha lembrança.",
    "faze isto, todas as vezes que beberdes, em minha lembrança.",
@@ -1568,7 +1607,9 @@
   "la": "Deus, vitam meam annuntiavi tibi",
   "pt": "Deus, eu te anunciei a minha vida",
   "gabarito": "[[ó ~] Deus, [eu ~] [anunciei ~ proclamei ~ comuniquei ~ noticiei] [a minha ~ minha] vida a ti ~ [ó ~] Deus, [eu ~] te [anunciei ~ proclamei ~ comuniquei ~ noticiei] [a minha ~ minha] vida ~ [ó ~] Deus, [anunciei ~ proclamei ~ comuniquei ~ noticiei]-te [a minha ~ minha] vida]",
-  "aceitas": [],
+  "aceitas": [
+   "deus anunciei a ti a minha vida"
+  ],
   "distratores": [
    "Deus, tu me anunciaste a minha vida",
    "Deus, eu te anunciarei a minha vida",
@@ -2051,7 +2092,9 @@
   "la": "Formavi te",
   "pt": "eu te formei",
   "gabarito": "[[eu ~] te [formei ~ moldei ~ modelei ~ plasmei] ~ [formei ~ moldei ~ modelei ~ plasmei]-te]",
-  "aceitas": [],
+  "aceitas": [
+   "formei voce"
+  ],
   "distratores": [
    "tu me formaste",
    "eu te formarei",
@@ -2152,7 +2195,10 @@
   "la": "Magna sane perturbatio.",
   "pt": "É grande, sem dúvida, a perturbação.",
   "gabarito": "[[é ~] [uma ~] [grande ~ enorme ~ grave] [perturbação ~ agitação ~ confusão ~ desordem] [de fato ~ realmente ~ certamente ~ sem dúvida] ~ [é ~] [de fato ~ realmente ~ certamente ~ sem dúvida] [uma ~] [grande ~ enorme ~ grave] [perturbação ~ agitação ~ confusão ~ desordem] ~ [é ~] [grande ~ enorme ~ grave] [de fato ~ realmente ~ certamente ~ sem dúvida] [a ~ uma ~] [perturbação ~ agitação ~ confusão ~ desordem]]",
-  "aceitas": [],
+  "aceitas": [
+   "a perturbacao e grande sem duvida",
+   "sem duvida a perturbacao e grande"
+  ],
   "distratores": [
    "Grandes, sem dúvida, são as perturbações.",
    "Era grande, sem dúvida, a perturbação.",
@@ -2199,7 +2245,10 @@
   "la": "credite in Domino Deo vestro, et securi eritis",
   "pt": "crede no Senhor vosso Deus, e estareis seguros",
   "gabarito": "[crede [no ~ em] Senhor, [o ~] vosso Deus, e [estareis ~ sereis ~ ficareis] [seguros ~ tranquilos ~ sossegados ~ despreocupados]]",
-  "aceitas": [],
+  "aceitas": [
+   "acreditai no senhor vosso deus e estareis seguros",
+   "confiai no senhor vosso deus e estareis seguros"
+  ],
   "distratores": [
    "crê no Senhor vosso Deus, e estarás seguro",
    "crede no Senhor nosso Deus, e estareis seguros",
@@ -2553,7 +2602,9 @@
   "la": "Non vocavi te, fili mi",
   "pt": "Não te chamei, meu filho",
   "gabarito": "[[eu ~] não te chamei, [meu filho ~ filho meu ~ filho]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao chamei voce meu filho"
+  ],
   "distratores": [
    "Não me chamaste, meu filho",
    "Não te chamarei, meu filho",

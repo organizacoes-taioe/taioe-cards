@@ -918,7 +918,9 @@
   "la": "Quo tu vadis?",
   "pt": "Para onde vais tu?",
   "gabarito": "[para onde ~ aonde] [vais tu ~ tu vais ~ vais ~ você vai ~ vai você]",
-  "aceitas": [],
+  "aceitas": [
+   "onde vais"
+  ],
   "distratores": [
    "Para onde vou eu?",
    "Para onde ides vós?",
@@ -1211,7 +1213,9 @@
   "la": "Longa est vita, si plena est",
   "pt": "A vida é longa, se é cheia.",
   "gabarito": "[[A vida é longa ~ Longa é a vida ~ É longa a vida] [se ~ quando ~ desde que] [ela ~] [é ~ for ~ estiver] [cheia ~ plena ~ completa ~ bem vivida] ~ Longa é a vida se está cheia]",
-  "aceitas": [],
+  "aceitas": [
+   "a vida e longa se esta cheia"
+  ],
   "distratores": [
    "A vida era longa, se era cheia.",
    "As vidas são longas, se são cheias.",
@@ -1805,7 +1809,9 @@
   "la": "In te, Domine, speravi",
   "pt": "Em ti, Senhor, esperei.",
   "gabarito": "[[Em ti Senhor [[eu ~] esperei ~ [eu ~] tenho esperado ~ [eu ~] pus [a ~ minha ~ a minha] esperança ~ [eu ~] confiei ~ [eu ~] tenho confiado] ~ Senhor em ti [[eu ~] esperei ~ [eu ~] tenho esperado ~ [eu ~] pus [a ~ minha ~ a minha] esperança ~ [eu ~] confiei ~ [eu ~] tenho confiado] ~ Senhor [[eu ~] esperei ~ [eu ~] tenho esperado ~ [eu ~] pus [a ~ minha ~ a minha] esperança ~ [eu ~] confiei ~ [eu ~] tenho confiado] em ti] ~ Em você Senhor eu esperei]",
-  "aceitas": [],
+  "aceitas": [
+   "em ti esperei senhor"
+  ],
   "distratores": [
    "Em ti, Senhor, esperarei.",
    "Em ti, Senhor, espero.",
@@ -1999,7 +2005,9 @@
   "la": "credo, metues doctusque cavebis",
   "pt": "Creio que terás medo e, ensinado, tomarás cuidado.",
   "gabarito": "[[Eu ~] creio [que ~] [tu ~] [temerás ~ terás medo ~ vais temer ~ vais ter medo] e [ensinado ~ instruído ~ escaldado ~ tendo aprendido ~ já ensinado] [tu ~] [terás cuidado ~ tomarás cuidado ~ vais ter cuidado ~ vais tomar cuidado ~ te guardarás ~ te precaverás] ~ creio que terás medo e instruído te acautelarás ~ acho que você vai temer e instruído vai tomar cuidado]",
-  "aceitas": [],
+  "aceitas": [
+   "acredito que teras medo e instruido teras cuidado"
+  ],
   "distratores": [
    "Creio que tiveste medo e, ensinado, tomaste cuidado.",
    "Creio que terei medo e, ensinado, tomarei cuidado.",
@@ -2119,7 +2127,9 @@
   "la": "Qui sapit, sapiens est",
   "pt": "Quem sabe é sábio.",
   "gabarito": "[[Quem ~ Aquele que ~ O que] [sabe ~ tem sabedoria ~ tem juízo ~ é sensato ~ pensa com sabedoria] é [sábio ~ um sábio] ~ É [sábio ~ um sábio] [Quem ~ Aquele que ~ O que] [sabe ~ tem sabedoria ~ tem juízo ~ é sensato ~ pensa com sabedoria]]",
-  "aceitas": [],
+  "aceitas": [
+   "sabio e quem sabe"
+  ],
   "distratores": [
    "Quem sabia é sábio.",
    "Quem sabe será sábio.",
@@ -2177,7 +2187,10 @@
   "la": "mihi crede, non audebis",
   "pt": "Acredita em mim, não ousarás.",
   "gabarito": "[Acredita em mim ~ Acredite em mim ~ Crê em mim ~ Confia em mim ~ Confie em mim] [tu ~ você ~] não [ousarás ~ vais ousar ~ vai ousar ~ terás coragem ~ te atreverás ~ vais te atrever]",
-  "aceitas": [],
+  "aceitas": [
+   "acredita me nao ousaras",
+   "acredite em mim voce nao ousara"
+  ],
   "distratores": [
    "Acredita em mim, não ousaste.",
    "Acredita em mim, não ousarei.",
@@ -2235,7 +2248,9 @@
   "la": "qui crediderit, non festinet.",
   "pt": "Quem crer não se apresse.",
   "gabarito": "[[Quem ~ Aquele que ~ O que] [crer ~ tiver crido ~ acreditar ~ tiver acreditado] [não se apresse ~ não tenha pressa ~ não se precipite ~ não se afobe] ~ quem acreditar que não se apresse]",
-  "aceitas": [],
+  "aceitas": [
+   "quem crer que nao se apresse"
+  ],
   "distratores": [
    "Quem creu não se apressa.",
    "Os que crerem não se apressem.",
@@ -2397,7 +2412,9 @@
   "la": "sequetur vos necessitas militandi, quam fugitis.",
   "pt": "A necessidade de combater, da qual fugis, vos seguirá.",
   "gabarito": "[[[a necessidade ~ a obrigação] [de servir no exército ~ do serviço militar ~ de ser soldado ~ de combater ~ de lutar ~ de guerrear] [da qual ~ de que ~ que] [fugis ~ evitais] [vos seguirá ~ seguirá a vós ~ há de seguir-vos ~ vos há de seguir] ~ [vos seguirá ~ seguirá a vós ~ há de seguir-vos ~ vos há de seguir] [a necessidade ~ a obrigação] [de servir no exército ~ do serviço militar ~ de ser soldado ~ de combater ~ de lutar ~ de guerrear] [da qual ~ de que ~ que] [fugis ~ evitais]] ~ vos perseguirá a necessidade de guerrear da qual fugis ~ a obrigação de servir no exército de que vocês fogem vai seguir vocês]",
-  "aceitas": [],
+  "aceitas": [
+   "a necessidade de militar da qual fugis vos seguira"
+  ],
   "distratores": [
    "A necessidade de combater, da qual fugis, vos seguia.",
    "A necessidade de combater, da qual fugis, nos seguirá.",
@@ -2471,7 +2488,9 @@
   "la": "Sunt animi bona, sunt corporis, sunt fortunae.",
   "pt": "Há bens da alma, há do corpo, há da fortuna.",
   "gabarito": "[[Há ~ Existem ~ São] bens [da alma ~ do espírito ~ do ânimo] [há ~ existem ~ são] [bens ~ os ~] do corpo [há ~ existem ~ são] [bens ~ os ~] da [fortuna ~ sorte] ~ Há bens da alma bens do corpo e bens da fortuna]",
-  "aceitas": [],
+  "aceitas": [
+   "ha bens da alma do corpo e da fortuna"
+  ],
   "distratores": [
    "Há bens para a alma, para o corpo, para a fortuna.",
    "Havia bens da alma, havia do corpo, havia da fortuna.",
@@ -2763,7 +2782,9 @@
   "la": "Deus fieri vult",
   "pt": "Quer tornar-se deus.",
   "gabarito": "[[Ele ~] quer [tornar-se ~ se tornar ~ virar ~ ser feito ~ fazer-se ~ se fazer ~ vir a ser] [um ~] deus ~ Deseja ser feito deus]",
-  "aceitas": [],
+  "aceitas": [
+   "deseja tornar se deus"
+  ],
   "distratores": [
    "Deus quer ser feito.",
    "Queria tornar-se deus.",
@@ -2868,7 +2889,9 @@
   "la": "fuit enim bellum Domini.",
   "pt": "Pois a guerra foi do Senhor.",
   "gabarito": "[[[pois ~ porque ~ porquanto ~ com efeito] a guerra foi do Senhor ~ a guerra [pois ~ com efeito] foi do Senhor ~ a guerra foi do Senhor [pois ~ com efeito]] ~ pois a guerra era do Senhor ~ pois foi uma guerra do Senhor]",
-  "aceitas": [],
+  "aceitas": [
+   "pois foi do senhor a guerra"
+  ],
   "distratores": [
    "Pois a guerra será do Senhor.",
    "Pois as guerras foram do Senhor.",
@@ -2924,7 +2947,9 @@
   "la": "Si erravi, tu doce me",
   "pt": "Se errei, ensina-me tu.",
   "gabarito": "Se [eu ~] errei [ensina-me tu ~ tu ensina-me ~ tu me ensina ~ ensina-me ~ me ensina ~ me ensina tu ~ tu me ensinas ~ ensine-me ~ me ensine ~ você me ensine ~ ensine-me você]",
-  "aceitas": [],
+  "aceitas": [
+   "se me enganei ensina me"
+  ],
   "distratores": [
    "Se errei, eu te ensino.",
    "Se erraste, ensina-me tu.",
@@ -3255,7 +3280,9 @@
   "la": "omnia in gloriam Dei facite.",
   "pt": "fazei tudo para a glória de Deus.",
   "gabarito": "[[fazei ~ façam] [tudo ~ todas as coisas] [para a ~ para ~ à ~ em] glória de Deus ~ [tudo ~ todas as coisas] [fazei ~ façam] [para a ~ para ~ à ~ em] glória de Deus ~ [para a ~ para ~ à ~ em] glória de Deus [fazei ~ façam] [tudo ~ todas as coisas]]",
-  "aceitas": [],
+  "aceitas": [
+   "fazei tudo pela gloria de deus"
+  ],
   "distratores": [
    "fareis tudo para a glória de Deus.",
    "faze tudo para a glória de Deus.",
@@ -3722,7 +3749,9 @@
   "la": "Quia venient dies in te",
   "pt": "Porque virão dias sobre ti.",
   "gabarito": "[[Porque ~ Pois] [[virão ~ hão de vir ~ vão vir ~ chegarão] dias [sobre ti ~ contra ti ~ em ti] ~ [virão ~ hão de vir ~ vão vir ~ chegarão] [sobre ti ~ contra ti] dias ~ dias [virão ~ hão de vir ~ vão vir ~ chegarão] [sobre ti ~ contra ti]] ~ Porque virão dias sobre você]",
-  "aceitas": [],
+  "aceitas": [
+   "pois virao dias sobre voce"
+  ],
   "distratores": [
    "Porque vieram dias sobre ti.",
    "Porque vêm dias sobre ti.",
@@ -3933,7 +3962,9 @@
   "la": "bene est, resurgit Troia",
   "pt": "Está bem: Troia ressurge.",
   "gabarito": "[[Está bem ~ Tudo bem ~ É bom ~ Muito bem ~ Que bom] [Troia [ressurge ~ se reergue ~ renasce ~ se levanta ~ está ressurgindo] ~ [ressurge ~ renasce ~ se reergue] Troia] ~ é bom Troia se levanta de novo]",
-  "aceitas": [],
+  "aceitas": [
+   "esta bem troia se levanta de novo"
+  ],
   "distratores": [
    "Está bem: Troia ressurgiu.",
    "Está bem: Troia ressurgirá.",
@@ -4295,7 +4326,9 @@
   "la": "Et venit Dominus, et stetit",
   "pt": "E o Senhor veio e ficou de pé.",
   "gabarito": "[E [o Senhor veio ~ veio o Senhor] e [ficou de pé ~ ficou ali ~ ficou ali de pé ~ ficou parado ~ parou ~ se pôs de pé ~ pôs-se de pé ~ se deteve ~ deteve-se ~ se apresentou ~ apresentou-se ~ esteve ali ~ se pôs ali] ~ O Senhor veio e se pôs ali]",
-  "aceitas": [],
+  "aceitas": [
+   "e o senhor veio e ficou em pe"
+  ],
   "distratores": [
    "E o Senhor vem e fica de pé.",
    "E o Senhor virá e ficará de pé.",
@@ -4634,7 +4667,9 @@
   "la": "Dolopiae bellum intulit",
   "pt": "Levou a guerra à Dolópia.",
   "gabarito": "[Ele ~] [[levou ~ trouxe ~ moveu ~ fez ~ declarou ~ levantou] [a ~] guerra [à ~ contra a] Dolópia ~ [atacou ~ guerreou] a Dolópia]",
-  "aceitas": [],
+  "aceitas": [
+   "levou a guerra para a dolopia"
+  ],
   "distratores": [
    "A Dolópia levou a guerra.",
    "Leva a guerra à Dolópia.",
@@ -4808,7 +4843,7 @@
   "id": "la-u217",
   "tipo": "frase",
   "la": "mihi quidem turbulenta videntur fore.",
-  "pt": "A mim, ao menos, parecem que vão ser turbulentos.",
+  "pt": "A mim, ao menos, parece que vão ser turbulentos.",
   "gabarito": "[[[A mim ~ Para mim] [ao menos ~ pelo menos ~ certamente ~ de fato ~ em todo caso] ~ [Ao menos ~ Pelo menos] [a mim ~ para mim]] [[eles ~ os tempos ~] [me ~] parecem [que vão ser ~ que serão ~ ir ser ~ destinados a ser] ~ parece que [vão ser ~ serão]] [turbulentos ~ agitados ~ tumultuados ~ conturbados] ~ a mim de fato as coisas parecem que vão ser turbulentas ~ a mim pelo menos parece que as coisas serão agitadas ~ para mim as coisas parecem que hão de ser tempestuosas]",
   "aceitas": [],
   "distratores": [
@@ -5108,7 +5143,9 @@
   "la": "tu, quaeso, festina ad nos venire.",
   "pt": "Tu, por favor, apressa-te a vir até nós.",
   "gabarito": "[[Tu ~] [por favor ~ peço-te ~ te peço ~ eu te peço ~ rogo-te ~ te rogo ~ eu te rogo] [apressa-te ~ te apressa] [a ~ em ~ para] vir [até nós ~ a nós ~ ter conosco ~ para junto de nós ~ ao nosso encontro] ~ [Você ~] [por favor ~ peço-lhe ~ te peço ~ eu te peço] [apresse-se ~ se apresse] [a ~ em ~ para] vir [até nós ~ a nós ~ ter conosco ~ para junto de nós ~ ao nosso encontro]]",
-  "aceitas": [],
+  "aceitas": [
+   "apressa te por favor a vir ate nos"
+  ],
   "distratores": [
    "Nós, por favor, apressamo-nos a vir até ti.",
    "Tu, por favor, apressaste-te a vir até nós.",
