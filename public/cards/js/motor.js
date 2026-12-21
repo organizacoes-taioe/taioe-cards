@@ -200,7 +200,13 @@ window.Motor = (function () {
      palavra de dicionário, e não precisa ser: precisa só ser o mesmo dos
      dois lados da comparação. O "ss" fica de fora ("glass" não é plural),
      mas "glasses" chega a "glass" pelo mesmo caminho. */
+  /* Além do «-s», os plurais que mudam a palavra (revisão de 21/12/2026: «corações», «viagens»,
+     «melhores» davam erro): -ões/-ães → -ão (menos «mães»), -ns → -m, -res/-zes → -r/-z. O «-is»
+     (azuis, iguais) fica de fora: «mais» viraria «mal» e «depois», «depol». */
   function pluralPt(p) {
+    if (p !== 'maes' && /^\w+[oa]es$/.test(p)) return p.slice(0, -3) + 'ao';
+    if (/^\w{2,}ns$/.test(p)) return p.slice(0, -2) + 'm';
+    if (p !== 'vezes' && /^\w{2,}[rz]es$/.test(p)) return p.slice(0, -2);   // «às vezes» não é «uma vez»
     return p.replace(/^(\w{3,})s$/, '$1');
   }
   function pluralEn(p) {
@@ -246,7 +252,10 @@ window.Motor = (function () {
       /* «Chegamos ao meio-dia» e «chegamos meio-dia» são a mesma frase no português falado (o
          Gere, 16/11/2026, no u580: «no português coloquial, não precisa de "ao" antes de
          "meio-dia»»); vale também para «à meia-noite». O acento já saiu: «à» chega «a». */
-      .replace(/\b(?:ao|a)\s+(meio[-\s]*dia|meia[-\s]*noite)\b/g, '$1');
+      .replace(/\b(?:ao|a)\s+(meio[-\s]*dia|meia[-\s]*noite)\b/g, '$1')
+      /* A próclise do Brasil vale pela ênclise do card: «se atrever» é «atrever-se» (revisão de
+         21/12/2026, la-p139, la-p163). Só no começo da resposta e antes de infinitivo. */
+      .replace(/^\s*se\s+([a-z]+(?:ar|er|ir|or))\b(?!-)/, '$1-se');
   }
 
   /* Ajustes que precisam do texto ainda inteiro, antes de a pontuação virar
@@ -1167,6 +1176,18 @@ window.Motor = (function () {
      numerais, mas quero que o card na língua sendo estudada coloque o número por extenso»):
      «2010» é «dos mil diez», «2 horas» é «duas horas». Ver porExtenso. */
   function conferir(card, texto, direcao) {
+    /* No latim o sujeito não cai do funil (a pessoa conta), mas o pronome-sujeito na frente, que
+       o português põe ou tira à vontade, não muda nada: «eu odeio» vale onde vale «odeio», «eu não
+       sou um estranho» onde vale «não sou um estranho» (revisão de 21/12/2026). Só na frente, só
+       se o resto, sozinho, já está certo, e só os pronomes cuja forma do verbo não se confunde com
+       outra pessoa: eu, tu, nós, vós. «Ele» e «você» ficam de fora: «Ele vai em paz» não é
+       «Vai em paz», o imperativo. */
+    const SUJEITO = /^\s*(eu|tu|n[oó]s|v[oó]s)\s+(?=\S)/i;
+    if (soIda() && card.tipo !== 'flexao' && card.tipo !== 'forma' && SUJEITO.test(String(texto || '')) &&
+        !(card.distratores || []).some(d => normalizar(d, 'pt') === normalizar(texto, 'pt'))) {
+      const sem = conferir(card, String(texto).replace(SUJEITO, ''), direcao);
+      if (sem === 'certo') return sem;
+    }
     const r = conferirTexto(card, texto, direcao);
     if (r === 'certo' || !/\d/.test(String(texto || ''))) return r;
     let melhor = r;

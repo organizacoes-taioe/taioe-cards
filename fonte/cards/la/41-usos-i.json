@@ -56,7 +56,9 @@
   "la": "quis te mala sumere cogit?",
   "pt": "quem te força a tomar coisas más?",
   "gabarito": "[quem [te ~ a ti] [força ~ obriga ~ compele ~ constrange] a [tomar ~ pegar ~ assumir] [coisas más ~ coisas ruins ~ as más ~ as ruins ~ más ~ ruins ~ males ~ maus]?]",
-  "aceitas": [],
+  "aceitas": [
+   "quem obriga voce a tomar coisas mas"
+  ],
   "distratores": [
    "quem te forçou a tomar coisas más?",
    "a quem forças a tomar coisas más?",
@@ -297,7 +299,9 @@
   "la": "nondum legere poteramus",
   "pt": "ainda não podíamos ler.",
   "gabarito": "[ainda não [podíamos ~ conseguíamos] ler ~ não [podíamos ~ conseguíamos] ler ainda ~ até então não [podíamos ~ conseguíamos] ler]",
-  "aceitas": [],
+  "aceitas": [
+   "a gente ainda nao podia ler"
+  ],
   "distratores": [
    "ainda não poderemos ler.",
    "ainda não posso ler.",
@@ -397,7 +401,10 @@
   "la": "non enim debetis hoc cogitare",
   "pt": "pois não deveis pensar isto.",
   "gabarito": "[[pois ~ com efeito] não [deveis ~ devem ~ tendes de ~ têm de] [pensar ~ cogitar ~ imaginar ~ considerar] [isto ~ isso] ~ não [deveis ~ devem ~ tendes de ~ têm de] [pensar ~ cogitar ~ imaginar ~ considerar] [isto ~ isso], [pois ~ com efeito]]",
-  "aceitas": [],
+  "aceitas": [
+   "pois vos nao deveis pensar isto",
+   "voces nao devem pensar isto"
+  ],
   "distratores": [
    "pois não deves pensar isto.",
    "pois não deveis ter pensado isto.",
@@ -522,7 +529,9 @@
   "la": "Quadrimus patrem amisit",
   "pt": "com quatro anos perdeu o pai.",
   "gabarito": "[[com quatro anos ~ aos quatro anos ~ menino de quatro anos ~ aos 4 anos] perdeu o pai ~ perdeu o pai [com quatro anos ~ aos quatro anos ~ aos 4 anos]]",
-  "aceitas": [],
+  "aceitas": [
+   "aos quatro anos de idade perdeu o pai"
+  ],
   "distratores": [
    "com quatro anos perderá o pai.",
    "com quatro anos o pai o perdeu.",
@@ -806,7 +815,10 @@
   "la": "non licet natare",
   "pt": "não é permitido nadar.",
   "gabarito": "[não [é permitido ~ é lícito ~ se pode ~ é possível ~ dá para] nadar]",
-  "aceitas": [],
+  "aceitas": [
+   "e proibido nadar",
+   "nadar nao e permitido"
+  ],
   "distratores": [
    "não era permitido nadar.",
    "não será permitido nadar.",
@@ -917,7 +929,9 @@
   "la": "praeda omnis recepta est",
   "pt": "todo o saque foi recuperado.",
   "gabarito": "[todo o [saque ~ butim ~ despojo ~ espólio] foi [recuperado ~ recobrado ~ resgatado ~ retomado] ~ toda a [presa ~ pilhagem] foi [recuperada ~ recobrada ~ resgatada ~ retomada]]",
-  "aceitas": [],
+  "aceitas": [
+   "o saque todo foi recuperado"
+  ],
   "distratores": [
    "todo o saque será recuperado.",
    "todo o saque é recuperado.",
@@ -1094,7 +1108,9 @@
   "la": "Nolo te decipi",
   "pt": "não quero que sejas enganado.",
   "gabarito": "[não quero que [sejas ~ fiques] [enganado ~ iludido ~ ludibriado] ~ não quero [te ver enganado ~ te ver iludido ~ que te enganem ~ que te iludam ~ que sejas ludibriado]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao quero que voce seja enganado"
+  ],
   "distratores": [
    "não quero que enganes.",
    "não quis que fosses enganado.",
@@ -1148,7 +1164,9 @@
   "la": "Veri boni aviditas tuta est",
   "pt": "a avidez do verdadeiro bem é segura.",
   "gabarito": "[a [avidez ~ cobiça ~ ânsia ~ ardor] [do verdadeiro bem ~ pelo verdadeiro bem ~ do bem verdadeiro ~ pelo bem verdadeiro] é [segura ~ sem perigo ~ livre de risco] ~ [segura ~ sem perigo] é a [avidez ~ cobiça ~ ânsia] [do verdadeiro bem ~ pelo verdadeiro bem]]",
-  "aceitas": [],
+  "aceitas": [
+   "e segura a avidez do verdadeiro bem"
+  ],
   "distratores": [
    "a avidez dos verdadeiros bens é segura.",
    "a avidez do verdadeiro bem foi segura.",
@@ -1213,7 +1231,10 @@
   "la": "quae si videres, lacrimas non teneres",
   "pt": "se visses estas coisas, não conterias as lágrimas.",
   "gabarito": "[se [visses ~ vires] [estas coisas ~ isto ~ isso ~ essas coisas ~ tais coisas], não [conterias ~ reterias ~ seguraria ~ segurarias] as lágrimas ~ não [conterias ~ reterias ~ segurarias] as lágrimas se [visses ~ vires] [estas coisas ~ isto ~ isso ~ essas coisas ~ tais coisas]]",
-  "aceitas": [],
+  "aceitas": [
+   "se tu visses estas coisas nao conterias as lagrimas",
+   "se voce visse estas coisas nao conteria as lagrimas"
+  ],
   "distratores": [
    "se vires estas coisas, não conterás as lágrimas.",
    "se vísseis estas coisas, não conteríeis as lágrimas.",
@@ -1281,7 +1302,9 @@
   "la": "quis hunc attingere audeat?",
   "pt": "quem ousaria tocar neste homem?",
   "gabarito": "[quem [ousaria ~ ousa ~ ousará ~ se atreveria a ~ se atreve a] [tocar ~ atingir ~ atacar ~ alcançar] [nele ~ neste ~ neste homem ~ nesse ~ nesse homem]?]",
-  "aceitas": [],
+  "aceitas": [
+   "quem ousaria tocar este homem"
+  ],
   "distratores": [
    "quem ousou tocar neste homem?",
    "quem ousaria tocar nestes homens?",
@@ -1530,7 +1553,9 @@
   "la": "quo te rapis?",
   "pt": "para onde te arrebatas?",
   "gabarito": "[para onde [te arrebatas ~ te precipitas ~ te levas ~ te apressas ~ és arrebatado]?]",
-  "aceitas": [],
+  "aceitas": [
+   "aonde te arrebatas"
+  ],
   "distratores": [
    "para onde me arrebato?",
    "para onde te arrebatei?",
@@ -1580,7 +1605,9 @@
   "la": "Quid comedent?",
   "pt": "o que comerão?",
   "gabarito": "[o que [comerão ~ vão comer ~ devorarão]?]",
-  "aceitas": [],
+  "aceitas": [
+   "o que irao comer"
+  ],
   "distratores": [
    "o que comeram?",
    "o que comem?",
@@ -1625,7 +1652,9 @@
   "la": "omnis tibi serviet arbor",
   "pt": "toda árvore te servirá.",
   "gabarito": "[toda [árvore ~ planta] [te servirá ~ servirá a ti ~ estará a teu serviço] ~ [te servirá ~ servirá a ti ~ estará a teu serviço] toda [árvore ~ planta]]",
-  "aceitas": [],
+  "aceitas": [
+   "toda arvore vai te servir"
+  ],
   "distratores": [
    "toda árvore te serviu.",
    "toda árvore te serve.",
@@ -1685,7 +1714,9 @@
   "la": "Non, non sic futurum est",
   "pt": "não, não será assim.",
   "gabarito": "[não, não [será ~ vai ser ~ ficará] assim ~ não, assim não [será ~ vai ser ~ ficará]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao nao sera desse modo"
+  ],
   "distratores": [
    "não, não foi assim.",
    "não, não é assim.",
@@ -1806,7 +1837,10 @@
   "la": "remanet nitor unus in illa",
   "pt": "nela resta um só brilho.",
   "gabarito": "[nela [resta ~ permanece ~ fica] [um só brilho ~ só um brilho ~ um único brilho ~ somente um brilho ~ um só lustro] ~ [resta ~ permanece ~ fica] nela [um só brilho ~ só um brilho ~ um único brilho ~ um só lustro] ~ [um só brilho ~ um único brilho ~ um só lustro] [resta ~ permanece ~ fica] nela]",
-  "aceitas": [],
+  "aceitas": [
+   "resta um so brilho nela",
+   "nela resta apenas um brilho"
+  ],
   "distratores": [
    "nela restava um só brilho.",
    "nela restará um só brilho.",
@@ -1870,7 +1904,9 @@
   "la": "videte quanta caritas sit patriae",
   "pt": "vede quão grande é o amor da pátria.",
   "gabarito": "[[vede ~ vejam ~ olhai ~ vós vede] [quão grande ~ quanto ~ como é grande] é o amor [da pátria ~ pela pátria ~ à pátria ~ para com a pátria] ~ [vede ~ vejam ~ olhai] quanto amor [há ~ existe] [da pátria ~ pela pátria ~ à pátria]]",
-  "aceitas": [],
+  "aceitas": [
+   "vede como e grande o amor da patria"
+  ],
   "distratores": [
    "vê quão grande é o amor da pátria.",
    "vede quão grande era o amor da pátria.",
@@ -2119,7 +2155,9 @@
   "la": "Ales habet, quod amet",
   "pt": "a ave tem a quem amar.",
   "gabarito": "[a [ave ~ avezinha] tem [a quem amar ~ o que amar ~ alguém para amar ~ alguém a quem amar ~ o que possa amar ~ quem amar] ~ tem a ave [a quem amar ~ o que amar ~ alguém para amar]]",
-  "aceitas": [],
+  "aceitas": [
+   "o passaro tem a quem amar"
+  ],
   "distratores": [
    "a ave teve a quem amar.",
    "as aves têm a quem amar.",
@@ -2304,7 +2342,9 @@
   "la": "Nunc demum venis?",
   "pt": "só agora vens?",
   "gabarito": "[só agora [vens ~ chegas]? ~ só agora é que [vens ~ chegas]? ~ [por fim ~ enfim] agora [vens ~ chegas]? ~ agora, [enfim ~ por fim], [vens ~ chegas]?]",
-  "aceitas": [],
+  "aceitas": [
+   "so agora voce vem"
+  ],
   "distratores": [
    "só agora vieste?",
    "só agora virás?",
@@ -2350,7 +2390,9 @@
   "la": "video, te ingemuisse",
   "pt": "vejo que te lamentaste.",
   "gabarito": "[vejo que [te lamentaste ~ gemeste ~ te queixaste ~ suspiraste ~ tu te lamentaste ~ tu gemeste ~ tu te queixaste ~ tu suspiraste] ~ vejo [te ter lamentado ~ ter-te lamentado ~ ter gemido]]",
-  "aceitas": [],
+  "aceitas": [
+   "vejo que voce se lamentou"
+  ],
   "distratores": [
    "vejo que te lamentarás.",
    "vejo que te lamentas.",
@@ -2403,7 +2445,9 @@
   "la": "Quis stupor hic, Menelae, fuit?",
   "pt": "que espanto foi este, Menelau?",
   "gabarito": "[[que ~ qual] [espanto ~ torpor ~ estupor ~ pasmo] [foi ~ era] [este ~ esse ~ aquele ~ isto], Menelau? ~ Menelau, [que ~ qual] [espanto ~ torpor ~ estupor ~ pasmo] [foi ~ era] [este ~ esse ~ aquele]?]",
-  "aceitas": [],
+  "aceitas": [
+   "que assombro foi este menelau"
+  ],
   "distratores": [
    "que espanto será este, Menelau?",
    "que espantos foram estes, Menelau?",
@@ -2522,7 +2566,9 @@
   "la": "cui hoc probari potest?",
   "pt": "a quem isto pode ser provado?",
   "gabarito": "[a quem isto pode ser [provado ~ aprovado ~ demonstrado ~ comprovado] ~ a quem se pode [provar ~ aprovar ~ demonstrar ~ comprovar] isto]",
-  "aceitas": [],
+  "aceitas": [
+   "a quem isto se pode provar"
+  ],
   "distratores": [
    "a quem isto podia ser provado?",
    "a quem isto poderá ser provado?",
@@ -2704,7 +2750,9 @@
   "la": "Quem igitur imitaris?",
   "pt": "quem, então, imitas?",
   "gabarito": "[quem [então ~ portanto ~ pois] imitas? ~ quem imitas [então ~ portanto]? ~ [então ~ portanto], quem imitas?]",
-  "aceitas": [],
+  "aceitas": [
+   "quem voce imita entao"
+  ],
   "distratores": [
    "quem então imitei?",
    "quem então imitarás?",
@@ -2948,7 +2996,9 @@
   "la": "non metuit invidiam",
   "pt": "não teme a inveja.",
   "gabarito": "[não [teme ~ receia] a [inveja ~ má vontade ~ hostilidade ~ antipatia ~ ojeriza ~ ódio] ~ não [teme ~ receia] [inveja ~ má vontade ~ hostilidade ~ antipatia ~ ojeriza ~ ódio]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao tem medo da inveja"
+  ],
   "distratores": [
    "não temia a inveja.",
    "não temerá a inveja.",
@@ -3117,7 +3167,9 @@
   "la": "Quae sint, interrogas",
   "pt": "perguntas quais são.",
   "gabarito": "[perguntas quais são ~ quais são, perguntas ~ perguntas quais elas são ~ interrogas quais são]",
-  "aceitas": [],
+  "aceitas": [
+   "voce pergunta quais sao"
+  ],
   "distratores": [
    "perguntaste quais são.",
    "perguntarás quais são.",
@@ -3171,7 +3223,9 @@
   "la": "Sed latior est campus illorum",
   "pt": "mas é mais amplo o campo daqueles.",
   "gabarito": "[mas [é mais [amplo ~ largo ~ vasto] o campo [daqueles ~ deles] ~ o campo [daqueles ~ deles] é mais [amplo ~ largo ~ vasto]]]",
-  "aceitas": [],
+  "aceitas": [
+   "mas mais amplo e o campo daqueles"
+  ],
   "distratores": [
    "mas era mais amplo o campo daqueles.",
    "mas é muito amplo o campo daqueles.",
@@ -3234,7 +3288,9 @@
   "la": "quae te rursus fortuna rotat?",
   "pt": "que fortuna te faz girar de novo?",
   "gabarito": "[que [fortuna ~ sorte] te [faz girar ~ gira ~ revolve ~ faz rodar ~ roda] [de novo ~ novamente ~ outra vez ~ mais uma vez]? ~ [de novo ~ novamente ~ outra vez ~ mais uma vez] que [fortuna ~ sorte] te [faz girar ~ gira ~ revolve ~ faz rodar ~ roda]?]",
-  "aceitas": [],
+  "aceitas": [
+   "que fortuna de novo te faz girar"
+  ],
   "distratores": [
    "que fortuna me faz girar de novo?",
    "que fortunas te fazem girar de novo?",
@@ -3297,7 +3353,9 @@
   "la": "quo nunc primum intendam?",
   "pt": "para onde me dirigirei agora primeiro?",
   "gabarito": "[para onde [me dirigirei ~ me dirijo ~ devo me dirigir ~ devo ir] [agora ~] [primeiro ~ primeiramente]? ~ [agora ~] para onde [me dirigirei ~ me dirijo ~ devo me dirigir] [primeiro ~ primeiramente]? ~ para onde, [primeiro ~ primeiramente], [me dirigirei ~ me dirijo ~ devo me dirigir] agora?]",
-  "aceitas": [],
+  "aceitas": [
+   "aonde me dirigirei agora primeiro"
+  ],
   "distratores": [
    "para onde me dirigi primeiro agora?",
    "para onde te diriges primeiro agora?",
@@ -3348,7 +3406,10 @@
   "la": "tum quoque magno nisu matris expulsus es",
   "pt": "então também foste expulso com grande esforço da mãe.",
   "gabarito": "[[então ~ naquela hora ~ naquele momento] também foste [expulso ~ expelido ~ lançado fora] [com ~ por] [grande ~ muito] esforço da mãe ~ também [então ~ naquele momento] foste [expulso ~ expelido] [com ~ por] [grande ~ muito] esforço da mãe]",
-  "aceitas": [],
+  "aceitas": [
+   "entao tambem foste expulso da mae com grande esforco",
+   "entao tambem foste expulso com grande esforco da tua mae"
+  ],
   "distratores": [
    "então também foste expulso por grandes esforços da mãe.",
    "então também fostes expulsos por grande esforço da mãe.",
@@ -3426,7 +3487,9 @@
   "la": "similis non fuit ille tui.",
   "pt": "aquele não foi semelhante a ti.",
   "gabarito": "[[aquele ~ ele] não foi [semelhante ~ parecido ~ similar] [a ti ~ de ti ~ contigo] ~ [semelhante ~ parecido ~ similar] [a ti ~ de ti ~ contigo] não foi [aquele ~ ele]]",
-  "aceitas": [],
+  "aceitas": [
+   "aquele nao foi semelhante a voce"
+  ],
   "distratores": [
    "aquele não foi semelhante a mim.",
    "aquele não é semelhante a ti.",
@@ -3491,7 +3554,10 @@
   "la": "si, ut spero, te validum videro.",
   "pt": "se, como espero, eu te tiver visto robusto.",
   "gabarito": "[se, como espero, [eu ~] te [tiver visto ~ vir ~ ver ~ encontrar] [robusto ~ vigoroso ~ saudável ~ forte ~ sadio] ~ [como espero, se ~ como espero se] [eu ~] te [tiver visto ~ vir ~ ver ~ encontrar] [robusto ~ vigoroso ~ saudável ~ forte ~ sadio]]",
-  "aceitas": [],
+  "aceitas": [
+   "se como espero eu tiver te visto robusto",
+   "se como eu espero eu te tiver visto robusto"
+  ],
   "distratores": [
    "se, como espero, tu me vires robusto.",
    "se, como espero, eu te vi robusto.",
@@ -3561,7 +3627,9 @@
   "la": "Rumpatur, quisquis rumpitur invidia.",
   "pt": "que rebente quem quer que rebente de inveja.",
   "gabarito": "[que [rebente ~ estoure ~ arrebente] [quem quer que ~ todo aquele que ~ quem] [rebente ~ estoure ~ arrebente] [de ~ por ~ com ~ pela ~ de pura] [inveja ~ ciúme ~ ciúmes] ~ [rebente ~ estoure ~ arrebente] [quem quer que ~ todo aquele que ~ quem] [rebente ~ estoure ~ arrebente] [de ~ por ~ com ~ pela ~ de pura] [inveja ~ ciúme ~ ciúmes]]",
-  "aceitas": [],
+  "aceitas": [
+   "que rebente de inveja quem quer que rebente"
+  ],
   "distratores": [
    "que rebentem todos os que rebentam de inveja.",
    "rebentou quem quer que rebentasse de inveja.",
@@ -3622,7 +3690,9 @@
   "la": "In uno iacetis.",
   "pt": "vós jazeis num só.",
   "gabarito": "[[vós ~] [jazeis ~ estais deitados ~ ficais deitados ~ repousais ~ dormis ~ estais deitados] [em um só ~ num só ~ em um ~ em uma só ~ numa só ~ em um só leito ~ num só leito ~ em uma só cama ~ numa só cama ~ em um único ~ em um único leito ~ num único leito ~ em um único quarto ~ num só quarto] ~ [em um só ~ num só ~ em um ~ em uma só ~ numa só ~ em um só leito ~ num só leito ~ em uma só cama ~ numa só cama ~ em um único ~ em um único leito ~ num único leito ~ em um único quarto ~ num só quarto] [vós ~] [jazeis ~ estais deitados ~ ficais deitados ~ repousais ~ dormis]]",
-  "aceitas": [],
+  "aceitas": [
+   "voces jazem num so"
+  ],
   "distratores": [
    "tu jazes num só.",
    "vós jazestes num só.",
@@ -3842,7 +3912,9 @@
   "la": "tu tibi molestus es.",
   "pt": "tu és penoso para ti mesmo.",
   "gabarito": "[[tu ~] [és ~ estás] [penoso ~ incômodo ~ pesado ~ desagradável ~ importuno ~ aborrecido ~ molesto] [para ti ~ a ti ~ para ti mesmo ~ a ti mesmo ~ para ti próprio ~ a ti próprio] ~ [para ti ~ a ti ~ para ti mesmo ~ a ti mesmo ~ para ti próprio ~ a ti próprio] [tu ~] [és ~ estás] [penoso ~ incômodo ~ pesado ~ desagradável ~ importuno ~ aborrecido ~ molesto]]",
-  "aceitas": [],
+  "aceitas": [
+   "voce e penoso para si mesmo"
+  ],
   "distratores": [
    "tu és penoso para mim.",
    "eu sou penoso para ti.",
@@ -3961,7 +4033,10 @@
   "la": "Tollit humo saxum.",
   "pt": "ele levanta do chão uma pedra.",
   "gabarito": "[[ele ~] [levanta ~ ergue ~ apanha ~ pega ~ toma ~ recolhe ~ tira ~ suspende] [uma pedra ~ a pedra ~ pedra ~ um rochedo ~ um seixo ~ uma rocha ~ a rocha] [do chão ~ da terra ~ do solo] ~ [do chão ~ da terra ~ do solo] [ele ~] [levanta ~ ergue ~ apanha ~ pega ~ toma ~ recolhe ~ tira ~ suspende] [uma pedra ~ a pedra ~ pedra ~ um rochedo ~ um seixo ~ uma rocha ~ a rocha]]",
-  "aceitas": [],
+  "aceitas": [
+   "levanta do chao uma pedra",
+   "ele ergue do chao uma pedra"
+  ],
   "distratores": [
    "ele levanta o chão da pedra.",
    "eles levantam do chão uma pedra.",
@@ -4281,7 +4356,9 @@
   "la": "Nulla sors longa est.",
   "pt": "nenhuma sorte é longa.",
   "gabarito": "[nenhuma sorte é [longa ~ duradoura ~ comprida] ~ nenhum destino é [longo ~ duradouro ~ comprido] ~ nenhuma sorte dura muito ~ nenhuma fortuna é [longa ~ duradoura] ~ nenhum lote é [longo ~ duradouro]]",
-  "aceitas": [],
+  "aceitas": [
+   "sorte nenhuma e longa"
+  ],
   "distratores": [
    "nenhuma sorte era longa.",
    "nenhumas sortes são longas.",
@@ -4448,7 +4525,9 @@
   "la": "quam haec sunt contraria!",
   "pt": "como estas coisas são contrárias!",
   "gabarito": "[[como ~ quão ~ quanto ~ que] [estas coisas ~ estas ~ isto ~ essas coisas ~ essas ~ elas ~ estas duas coisas ~ tais coisas] [são ~ estão] [contrárias ~ opostas ~ contraditórias ~ incompatíveis ~ contrárias entre si ~ opostas entre si] ~ [como ~ quão ~ quanto ~ que] [são ~ estão] [contrárias ~ opostas ~ contraditórias ~ incompatíveis] [estas coisas ~ estas ~ isto ~ essas coisas ~ essas ~ elas ~ estas duas coisas ~ tais coisas]]",
-  "aceitas": [],
+  "aceitas": [
+   "quao contrarias sao estas coisas"
+  ],
   "distratores": [
    "como esta coisa é contrária!",
    "como estas coisas eram contrárias!",
@@ -4505,7 +4584,9 @@
   "la": "Ergo inmoderati sunt et adfectus.",
   "pt": "portanto, também os afetos são imoderados.",
   "gabarito": "[[portanto ~ logo ~ então ~ por conseguinte] [também os afetos ~ os afetos também ~ até os afetos ~ os próprios afetos] [são ~ estão] [imoderados ~ desmedidos ~ sem medida ~ excessivos ~ descomedidos ~ imoderados também] ~ [portanto ~ logo ~ então ~ por conseguinte] [são ~ estão] [imoderados ~ desmedidos ~ sem medida ~ excessivos ~ descomedidos] [também ~ até] [os afetos ~ as paixões]]",
-  "aceitas": [],
+  "aceitas": [
+   "portanto os afetos sao tambem imoderados"
+  ],
   "distratores": [
    "portanto, também o afeto é imoderado.",
    "portanto, também os afetos eram imoderados.",
@@ -4565,7 +4646,9 @@
   "la": "Non didicit chordas tangere?",
   "pt": "ela não aprendeu a tocar as cordas?",
   "gabarito": "[[ela ~ ele ~] não aprendeu a [tocar ~ dedilhar ~ pulsar ~ tanger ~ mexer nas] as cordas ~ [ela ~ ele ~] não aprendeu a [tocar ~ dedilhar ~ pulsar ~ tanger] [as cordas ~ cordas]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao aprendeu ela a tocar as cordas"
+  ],
   "distratores": [
    "ela não aprende a tocar as cordas?",
    "ela não aprendeu a tocar a corda?",
@@ -5145,7 +5228,10 @@
   "la": "Diutius te morari nolo.",
   "pt": "não quero que te demores por mais tempo.",
   "gabarito": "[não [quero ~ desejo] que [te demores ~ fiques ~ permaneças ~ te detenhas ~ te atrases ~ tu te demores ~ tu fiques] [por mais tempo ~ mais tempo ~ por muito mais tempo ~ por mais um tempo ~ por tempo mais longo ~ mais um pouco] ~ [por mais tempo ~ mais tempo ~ por muito mais tempo ~ por mais um tempo ~ por tempo mais longo ~ mais um pouco] não [quero ~ desejo] que [te demores ~ fiques ~ permaneças ~ te detenhas ~ te atrases ~ tu te demores ~ tu fiques]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao quero que te demores mais",
+   "nao quero que voce se demore por mais tempo"
+  ],
   "distratores": [
    "não quero que vos demoreis por mais tempo.",
    "não quis que te demorasses por mais tempo.",
@@ -5266,7 +5352,9 @@
   "la": "Eludet, ubi te victum senserit.",
   "pt": "ela zombará de ti quando te perceber vencido.",
   "gabarito": "[[ela ~] [zombará ~ burlará ~ escarnecerá ~ caçoará] [de ti ~ de você] [quando ~ assim que ~ logo que ~ depois que] [ela ~] [te perceber ~ te sentir ~ te notar ~ perceber que estás] [vencido ~ derrotado ~ dominado]]",
-  "aceitas": [],
+  "aceitas": [
+   "ela vai zombar de ti quando te perceber vencido"
+  ],
   "distratores": [
    "ela zombou de ti quando te percebeu vencido.",
    "tu zombarás dele quando o perceberes vencido.",
@@ -5438,7 +5526,9 @@
   "la": "necesse est ergo subripueris.",
   "pt": "é necessário, portanto, que tenhas furtado.",
   "gabarito": "[[portanto ~ logo ~ então ~ por conseguinte] [é necessário ~ é preciso ~ é forçoso ~ necessariamente] que [tenhas ~ tu tenhas] [furtado ~ roubado ~ surripiado ~ subtraído ~ afanado] ~ é [necessário ~ preciso ~ forçoso] [portanto ~ logo ~ então ~ por conseguinte] que [tenhas ~ tu tenhas] [furtado ~ roubado ~ surripiado ~ subtraído ~ afanado]]",
-  "aceitas": [],
+  "aceitas": [
+   "portanto e necessario que voce tenha furtado"
+  ],
   "distratores": [
    "é necessário, portanto, que tenhamos furtado.",
    "é necessário, portanto, que furtes.",
@@ -5491,7 +5581,9 @@
   "la": "cetera non colligam.",
   "pt": "não reunirei o resto.",
   "gabarito": "[[eu ~] não [recolherei ~ reunirei ~ juntarei ~ enumerarei ~ arrolarei ~ apanharei ~ citarei ~ resumirei] [o resto ~ o mais ~ as outras coisas ~ as demais coisas ~ as demais ~ o restante ~ os demais pontos ~ todo o resto] ~ [o resto ~ o mais ~ as outras coisas ~ as demais coisas ~ as demais ~ o restante ~ os demais pontos ~ todo o resto] [eu ~] não [recolherei ~ reunirei ~ juntarei ~ enumerarei ~ arrolarei ~ apanharei ~ citarei ~ resumirei]]",
-  "aceitas": [],
+  "aceitas": [
+   "nao vou reunir o resto"
+  ],
   "distratores": [
    "não reuni o resto.",
    "não reúno o resto.",
@@ -5538,7 +5630,9 @@
   "la": "sic me servavit Apollo.",
   "pt": "assim Apolo me salvou.",
   "gabarito": "[[assim ~ desse modo ~ desta maneira ~ dessa forma] [Apolo ~] me [salvou ~ guardou ~ protegeu ~ preservou ~ livrou ~ socorreu] [Apolo ~] ~ [Apolo ~] assim me [salvou ~ guardou ~ protegeu ~ preservou ~ livrou ~ socorreu]]",
-  "aceitas": [],
+  "aceitas": [
+   "apolo me salvou assim"
+  ],
   "distratores": [
    "assim eu salvei Apolo.",
    "assim Apolo me salvará.",
@@ -5643,7 +5737,9 @@
   "la": "In hoc supercilia subduximus?",
   "pt": "para isso erguemos as sobrancelhas?",
   "gabarito": "[[foi para isso que ~ para isso ~ por isso ~ nisso ~ por causa disso ~ com isso ~ foi por isso que ~ é para isso que] [nós ~] [erguemos ~ levantamos ~ franzimos ~ arqueamos ~ subimos ~ retiramos ~ puxamos para cima] [as sobrancelhas ~ os supercílios]]",
-  "aceitas": [],
+  "aceitas": [
+   "para isso a gente ergueu as sobrancelhas"
+  ],
   "distratores": [
    "para isso ergueremos as sobrancelhas?",
    "para isso ergueu a sobrancelha?",
@@ -6081,7 +6177,10 @@
   "la": "Non ita est.",
   "pt": "não é assim.",
   "gabarito": "[não é [assim ~ desse modo ~ desta maneira ~ dessa forma ~ desse jeito ~ desta forma ~ bem assim ~ tal ~ tão] ~ assim não é ~ desse modo não é]",
-  "aceitas": [],
+  "aceitas": [
+   "nao e dessa maneira",
+   "nao e deste jeito"
+  ],
   "distratores": [
    "não era assim.",
    "não será assim.",
@@ -6127,7 +6226,10 @@
   "la": "Vide, quam ingrata sit iuventus!",
   "pt": "vê como a juventude é ingrata!",
   "gabarito": "[[vê ~ olha ~ repara ~ observa ~ veja] [como ~ quão ~ quanto ~ o quanto] a juventude [é ~ pode ser ~ seja] [ingrata ~ desagradecida ~ ingrata para com os benefícios ~ sem gratidão] ~ [vê ~ olha ~ repara ~ observa ~ veja] [como ~ quão ~ quanto ~ o quanto] [ingrata ~ desagradecida ~ sem gratidão] [é ~ seja] a juventude]",
-  "aceitas": [],
+  "aceitas": [
+   "ve como e ingrata a juventude",
+   "olha como e ingrata a juventude"
+  ],
   "distratores": [
    "vê como a juventude era ingrata!",
    "vede como a juventude é ingrata!",

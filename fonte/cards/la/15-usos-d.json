@@ -368,7 +368,11 @@
   "la": "Et erit in die illa",
   "pt": "E acontecerá naquele dia.",
   "gabarito": "[e [acontecerá ~ será ~ sucederá ~ haverá ~ vai acontecer] [naquele dia ~ no dia aquele ~ em aquele dia] ~ E há de ser naquele dia]",
-  "aceitas": [],
+  "aceitas": [
+   "e naquele dia acontecera",
+   "e naquele dia sera",
+   "e ocorrera naquele dia"
+  ],
   "distratores": [
    "E aconteceu naquele dia.",
    "E acontecerá neste dia.",
@@ -432,7 +436,10 @@
   "la": "Tolle, et iacta te in mare, fiet.",
   "pt": "Ergue-te e lança-te ao mar, e assim será.",
   "gabarito": "[[ergue-te ~ levanta-te ~ sai daí ~ tira-te daí] e [lança-te ~ atira-te ~ joga-te] [ao mar ~ no mar ~ para o mar ~ para dentro do mar] [e assim será ~ e será feito ~ e acontecerá ~ assim será ~ será feito ~ acontecerá ~ e isso acontecerá] ~ Sai daí e joga-te no mar vai acontecer ~ Levante-se e jogue-se no mar assim será]",
-  "aceitas": [],
+  "aceitas": [
+   "levanta te e lanca te ao mar e assim se fara",
+   "levanta te e lanca te no mar e sera assim"
+  ],
   "distratores": [
    "Ergue-te e lança-te ao mar, e assim foi.",
    "Ergue-o e lança-o ao mar, e assim será.",
@@ -511,7 +518,11 @@
   "la": "mirabilis in altis Dominus.",
   "pt": "admirável nas alturas é o Senhor.",
   "gabarito": "[[[admirável ~ maravilhoso ~ magnífico] [nas alturas ~ no alto ~ nos altos ~ nos céus] [é o Senhor ~ o Senhor] ~ o Senhor é [admirável ~ maravilhoso ~ magnífico] [nas alturas ~ no alto ~ nos altos ~ nos céus]] ~ O Senhor nas alturas é maravilhoso ~ Admirável é o Senhor lá no alto]",
-  "aceitas": [],
+  "aceitas": [
+   "admiravel e o senhor nas alturas",
+   "maravilhoso e o senhor nas alturas",
+   "admiravel e o senhor nos ceus"
+  ],
   "distratores": [
    "admirável é o Senhor dos altos.",
    "admirável nas alturas foi o Senhor.",
@@ -620,7 +631,10 @@
   "la": "Vicit et superos Amor.",
   "pt": "O Amor venceu também os deuses.",
   "gabarito": "[[[o ~] Amor venceu [até ~ também ~ mesmo ~ ainda] os [deuses ~ de cima ~ deuses do alto ~ celestes] ~ [até ~ também ~ mesmo] os [deuses ~ de cima ~ deuses do alto ~ celestes] [o ~] Amor venceu ~ venceu [até ~ também ~ mesmo] os [deuses ~ de cima ~ celestes] [o ~] Amor] ~ Venceu também os deuses de cima o Amor ~ O Amor também venceu os deuses do alto ~ Até os deuses celestes o Amor venceu ~ O Amor triunfou até sobre os deuses do céu]",
-  "aceitas": [],
+  "aceitas": [
+   "o amor tambem venceu os deuses",
+   "tambem o amor venceu os deuses"
+  ],
   "distratores": [
    "Os deuses venceram também o Amor.",
    "O Amor vencerá também os deuses.",
@@ -742,7 +756,9 @@
   "la": "Terrae quoque memor ero",
   "pt": "também me lembrarei da terra.",
   "gabarito": "[[[eu ~] também [me lembrarei ~ lembrarei ~ me recordarei ~ recordarei ~ vou me lembrar] da terra ~ [eu ~] [me lembrarei ~ lembrarei ~ me recordarei ~ recordarei ~ vou me lembrar] também da terra ~ da terra também [eu ~] [me lembrarei ~ lembrarei ~ me recordarei]] ~ Também da terra me lembrarei ~ Igualmente terei lembrança da terra]",
-  "aceitas": [],
+  "aceitas": [
+   "tambem eu me lembrarei da terra"
+  ],
   "distratores": [
    "também a terra se lembrará de mim.",
    "também me lembrei da terra.",
@@ -847,7 +863,13 @@
   "la": "Tangit et ira deos.",
   "pt": "A ira atinge também os deuses.",
   "gabarito": "[[[a ~] [ira ~ cólera ~ raiva] [atinge ~ toca ~ alcança ~ move ~ afeta] [também ~ até ~ mesmo] os deuses ~ [também ~ até ~ mesmo] os deuses [a ~] [ira ~ cólera ~ raiva] [atinge ~ toca ~ alcança] ~ [também ~ até ~ mesmo] os deuses [sentem ~ conhecem ~ têm] [a ~] [ira ~ cólera]] ~ Toca também os deuses a ira ~ A ira também atinge os deuses ~ Até os deuses a ira afeta ~ A cólera também alcança os deuses]",
-  "aceitas": [],
+  "aceitas": [
+   "a ira tambem toca os deuses",
+   "a ira tambem alcanca os deuses",
+   "a ira tambem afeta os deuses",
+   "tambem a ira atinge os deuses",
+   "a raiva tambem atinge os deuses"
+  ],
   "distratores": [
    "Os deuses tocam também a ira.",
    "A ira tocou também os deuses.",
@@ -905,7 +927,10 @@
   "la": "Vir quoque non sapiens",
   "pt": "também o homem não é sensato.",
   "gabarito": "[[[também ~ tampouco] o [marido ~ homem ~ esposo] não é [sensato ~ sábio ~ prudente ~ esperto ~ ajuizado] ~ o [marido ~ homem ~ esposo] também não é [sensato ~ sábio ~ prudente ~ esperto ~ ajuizado] ~ nem o [marido ~ homem ~ esposo] é [sensato ~ sábio ~ prudente ~ esperto ~ ajuizado]] ~ Também o homem não sábio ~ O varão também não é ajuizado ~ E o homem igualmente não é sensato]",
-  "aceitas": [],
+  "aceitas": [
+   "o homem tampouco e sensato",
+   "o homem tampouco e sabio"
+  ],
   "distratores": [
    "também o homem não sabe nada.",
    "também os homens não são sensatos.",
@@ -958,7 +983,9 @@
   "la": "Caritas patiens est, benigna est.",
   "pt": "A caridade é paciente, é benigna.",
   "gabarito": "[[[a ~] [caridade ~ amor] é paciente [é ~ e é ~ e] [benigna ~ bondosa ~ benigno ~ bondoso ~ amável ~ boa ~ prestativa]] ~ A caridade paciente é benigna é ~ A caridade é tolerante é amável ~ A caridade tem paciência tem bondade]",
-  "aceitas": [],
+  "aceitas": [
+   "o amor e paciente e benigno"
+  ],
   "distratores": [
    "A caridade era paciente, era benigna.",
    "As caridades são pacientes, são benignas.",
@@ -1019,7 +1046,13 @@
   "la": "ibi et Lia condita iacet.",
   "pt": "ali também Lia jaz sepultada.",
   "gabarito": "[[[ali ~ aí ~ lá] [também ~ ainda] Lia [jaz ~ está ~ repousa ~ descansa] [sepultada ~ enterrada] ~ [ali ~ aí ~ lá] [também ~ ainda] [jaz ~ está ~ repousa] [sepultada ~ enterrada] Lia ~ [ali ~ aí ~ lá] [também ~ ainda] Lia [foi ~ está] [sepultada ~ enterrada]] ~ Ali também Lia sepultada jaz ~ Lá também jaz Lia que foi sepultada ~ Ali igualmente repousa Lia enterrada ~ Também Lia jaz sepultada ali]",
-  "aceitas": [],
+  "aceitas": [
+   "ali tambem jaz lia sepultada",
+   "ali tambem jaz lia enterrada",
+   "ali tambem repousa lia sepultada",
+   "ali tambem esta lia sepultada",
+   "tambem ali jaz lia sepultada"
+  ],
   "distratores": [
    "ali também Lia sepultou e jaz.",
    "ali também Lia jazia sepultada.",
@@ -1077,7 +1110,10 @@
   "la": "in qua urbe vivimus?",
   "pt": "em que cidade vivemos?",
   "gabarito": "[[em que ~ em qual] cidade [nós ~] [vivemos ~ moramos ~ estamos vivendo] ~ Em qual urbe estamos vivendo ~ Em que cidade é que vivemos]",
-  "aceitas": [],
+  "aceitas": [
+   "em que cidade a gente vive",
+   "em que cidade a gente mora"
+  ],
   "distratores": [
    "para que cidade vivemos?",
    "em que cidade vivíamos?",
@@ -1196,7 +1232,9 @@
   "la": "Unde es tu?",
   "pt": "De onde és tu?",
   "gabarito": "[[[de onde ~ donde] [és ~ é] [tu ~ você ~] ~ [tu ~ você] [és ~ é] de onde] ~ De onde você é ~ De que lugar és tu ~ De onde é que você é]",
-  "aceitas": [],
+  "aceitas": [
+   "de onde tu es"
+  ],
   "distratores": [
    "Onde estás tu?",
    "De onde sou eu?",
@@ -1452,7 +1490,10 @@
   "la": "Nihil me laesistis.",
   "pt": "Em nada me ofendestes.",
   "gabarito": "[[[em nada ~ nada ~ de modo nenhum] [me ofendestes ~ me feristeis ~ me magoastes ~ me prejudicastes ~ me ofenderam ~ me feriram ~ me magoaram] ~ [vós ~ vocês ~] não me [ofendestes ~ ofenderam ~ magoaram ~ feriram] em nada] ~ Não me fizestes mal algum ~ Vocês em nada me prejudicaram]",
-  "aceitas": [],
+  "aceitas": [
+   "vos em nada me ofendestes",
+   "voces em nada me ofenderam"
+  ],
   "distratores": [
    "Em nada vos ofendi.",
    "Em nada me ofenderão.",
@@ -1676,7 +1717,10 @@
   "la": "quot homines, tot causae",
   "pt": "quantos homens, tantas causas.",
   "gabarito": "[[quantos homens ~ quantas pessoas] [tantas causas ~ tantos casos ~ tantos processos] ~ há tantas causas quantos são os homens ~ tantos motivos quantas pessoas ~ quantos são os homens tantas são as causas]",
-  "aceitas": [],
+  "aceitas": [
+   "quantos homens tantos motivos",
+   "quantos homens tantas razoes"
+  ],
   "distratores": [
    "tantos homens e tantas causas.",
    "quantos homens, tanta causa.",
@@ -1836,7 +1880,9 @@
   "la": "Labor bonum non est.",
   "pt": "O trabalho não é um bem.",
   "gabarito": "[[[o ~] [trabalho ~ esforço ~ labor ~ cansaço ~ sofrimento] não é [um bem ~ bom ~ coisa boa] ~ não é [um bem ~ bom] [o ~] [trabalho ~ esforço ~ labor]] ~ A fadiga não é coisa boa ~ O labor não constitui um bem]",
-  "aceitas": [],
+  "aceitas": [
+   "o trabalho nao e algo bom"
+  ],
   "distratores": [
    "O bem não é trabalho.",
    "O trabalho não era um bem.",
@@ -1944,7 +1990,11 @@
   "la": "Tantae molis erat Romanam condere gentem!",
   "pt": "Tamanho esforço era fundar o povo romano!",
   "gabarito": "[[[tamanho ~ tão grande ~ tanto] [esforço ~ trabalho ~ peso ~ custo] [era ~ custava ~ foi ~ exigia] fundar [a raça romana ~ o povo romano ~ a nação romana ~ a gente romana ~ a estirpe romana] ~ [era ~ foi] de [tamanho ~ tão grande ~ tanto] [esforço ~ trabalho ~ peso] fundar [a raça romana ~ o povo romano ~ a nação romana ~ a gente romana] ~ fundar [a raça romana ~ o povo romano ~ a nação romana] [era ~ foi ~ custava] [tamanho ~ tão grande ~ tanto] [esforço ~ trabalho]] ~ De tão grande peso era fundar a gente romana ~ Era tamanho o esforço de fundar o povo romano ~ Tamanha era a dificuldade para fundar a nação romana ~ Fundar a gente romana era obra de tamanha monta]",
-  "aceitas": [],
+  "aceitas": [
+   "tao grande era o esforco de fundar o povo romano",
+   "tamanho era o esforco de fundar a nacao romana",
+   "era um esforco tao grande fundar o povo romano"
+  ],
   "distratores": [
    "Tamanho esforço será fundar o povo romano!",
    "Tamanho esforço era fundar os povos romanos!",
@@ -2016,7 +2066,11 @@
   "la": "Tune es ille, qui conturbas Israel?",
   "pt": "És tu aquele que perturba Israel?",
   "gabarito": "[[[és ~ é] [tu ~ você] [aquele ~ o homem] que [perturba ~ perturbas ~ agita ~ agitas ~ transtorna ~ transtornas] Israel ~ [tu ~ você] [és ~ é] aquele que [perturba ~ perturbas ~ transtorna ~ transtornas] Israel ~ [acaso ~ será que] [és ~ é] [tu ~ você] aquele que [perturba ~ perturbas] Israel] ~ És tu esse que põe Israel em desordem ~ Tu és aquele que inquieta Israel]",
-  "aceitas": [],
+  "aceitas": [
+   "es tu quem perturba israel",
+   "tu es quem perturba israel",
+   "e voce quem perturba israel"
+  ],
   "distratores": [
    "Eras tu aquele que perturbava Israel?",
    "És tu aquele que Israel perturba?",
@@ -2144,7 +2198,10 @@
   "la": "Et corpora caelestia, et corpora terrestria",
   "pt": "Há corpos celestes e corpos terrestres.",
   "gabarito": "[[há ~ existem ~ e há ~ e existem ~] [tanto ~] corpos celestes [e ~ como] corpos terrestres ~ E corpos celestes e corpos terrestres ~ Há corpos celestes e há corpos terrestres ~ E corpos celestiais e corpos terrenos ~ Tanto corpos celestes quanto corpos terrestres]",
-  "aceitas": [],
+  "aceitas": [
+   "ha corpos celestes e terrestres",
+   "existem corpos celestes e terrestres"
+  ],
   "distratores": [
    "E o corpo celeste e o corpo terrestre.",
    "Havia corpos celestes e corpos terrestres.",

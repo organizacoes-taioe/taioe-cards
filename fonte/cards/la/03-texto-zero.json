@@ -50,7 +50,9 @@
   "la": "Tempus fugit.",
   "pt": "O tempo foge.",
   "gabarito": "[O tempo [foge ~ passa ~ voa ~ escapa] ~ Foge o tempo]",
-  "aceitas": [],
+  "aceitas": [
+   "o tempo esta fugindo"
+  ],
   "distratores": [
    "O tempo fugiu.",
    "Os tempos fogem.",
@@ -88,7 +90,10 @@
   "la": "Ars longa, vita brevis.",
   "pt": "A arte é longa, a vida é breve.",
   "gabarito": "[[A arte é [longa ~ demorada] [e ~] a vida [é ~] [breve ~ curta] ~ A vida é [breve ~ curta] [e ~] a arte [é ~] longa] ~ Longa é a arte breve é a vida ~ A técnica é demorada a vida é curta]",
-  "aceitas": [],
+  "aceitas": [
+   "longa e a arte curta e a vida",
+   "longa a arte breve a vida"
+  ],
   "distratores": [
    "A arte é breve, a vida é longa.",
    "As artes são longas, as vidas breves.",
@@ -269,7 +274,9 @@
   "la": "Ego sum via, et veritas, et vita.",
   "pt": "Eu sou o caminho, a verdade e a vida.",
   "gabarito": "[Eu ~] sou o caminho [e ~] a verdade e a vida",
-  "aceitas": [],
+  "aceitas": [
+   "eu sou a via a verdade e a vida"
+  ],
   "distratores": [
    "Eu sou o caminho da verdade e da vida.",
    "Eu era o caminho, a verdade e a vida.",
@@ -333,7 +340,10 @@
   "la": "Errare humanum est.",
   "pt": "Errar é humano.",
   "gabarito": "[[Errar é [humano ~ próprio do homem ~ coisa humana] ~ É humano errar ~ O erro é humano] ~ Enganar-se é próprio do homem ~ Errar é próprio do ser humano]",
-  "aceitas": [],
+  "aceitas": [
+   "e proprio do homem errar",
+   "enganar se e humano"
+  ],
   "distratores": [
    "Os humanos erram.",
    "O humano errou.",
@@ -377,7 +387,9 @@
   "la": "Magnus es, Domine.",
   "pt": "Tu és grande, Senhor.",
   "gabarito": "[[Tu és ~ És ~ Você é] grande, Senhor ~ Senhor, [tu és ~ és ~ você é] grande]",
-  "aceitas": [],
+  "aceitas": [
+   "grande es senhor"
+  ],
   "distratores": [
    "O Senhor é grande.",
    "Teu Senhor é grande.",
@@ -474,7 +486,9 @@
   "la": "Carpe diem.",
   "pt": "Aproveita o dia.",
   "gabarito": "[Aproveita ~ Aproveite ~ Colhe ~ Colha ~ Goza ~ Desfruta ~ Desfrute] o dia",
-  "aceitas": [],
+  "aceitas": [
+   "desfruta do dia"
+  ],
   "distratores": [
    "Aproveitei o dia.",
    "O dia aproveita.",
@@ -624,7 +638,10 @@
   "la": "Credo in unum Deum.",
   "pt": "Creio em um só Deus.",
   "gabarito": "[Eu ~] [creio ~ acredito] em [um só ~ um ~ um único ~ único] Deus",
-  "aceitas": [],
+  "aceitas": [
+   "creio num so deus",
+   "acredito num so deus"
+  ],
   "distratores": [
    "Creio que Deus é um.",
    "Cremos em um só Deus.",
@@ -1024,7 +1041,10 @@
   "la": "Veni, vidi, vici.",
   "pt": "Vim, vi, venci.",
   "gabarito": "[Eu ~] vim[, ~] vi[, ~] [e ~] venci",
-  "aceitas": [],
+  "aceitas": [
+   "cheguei vi venci",
+   "cheguei vi e venci"
+  ],
   "distratores": [
    "Venho, vejo, venço.",
    "Virei, verei, vencerei.",
@@ -1261,7 +1281,9 @@
   "la": "Pax vobis.",
   "pt": "A paz esteja convosco.",
   "gabarito": "[A ~] paz [esteja convosco ~ a vós ~ para vós ~ esteja com vocês ~ para vocês ~ a vocês ~ convosco ~ esteja com vós ~ seja convosco ~ seja com vocês]",
-  "aceitas": [],
+  "aceitas": [
+   "a paz seja com vos"
+  ],
   "distratores": [
    "Vós sois a paz.",
    "A paz conosco.",
@@ -1300,7 +1322,9 @@
   "la": "Vae victis!",
   "pt": "Ai dos vencidos!",
   "gabarito": "[[Ai dos ~ Ai aos ~ Pobres dos ~ Coitados dos ~ Ai dos que foram] [vencidos ~ derrotados] ~ Dos vencidos ai ~ Desgraça aos vencidos ~ Ai de quem é vencido]",
-  "aceitas": [],
+  "aceitas": [
+   "desgraca para os vencidos"
+  ],
   "distratores": [
    "Ai do vencido!",
    "Ai dos vencedores!",
@@ -1387,7 +1411,9 @@
   "la": "Gloria in excelsis Deo.",
   "pt": "Glória a Deus nas alturas.",
   "gabarito": "[Glória a Deus nas alturas ~ Glória nas alturas a Deus ~ Glória a Deus no mais alto dos céus]",
-  "aceitas": [],
+  "aceitas": [
+   "gloria a deus no alto dos ceus"
+  ],
   "distratores": [
    "Glória ao Deus das alturas.",
    "A glória de Deus está nas alturas.",
@@ -1439,7 +1465,9 @@
   "la": "In vino veritas.",
   "pt": "No vinho está a verdade.",
   "gabarito": "[[No vinho [está ~ há ~ mora ~ se diz ~ se encontra ~] a verdade ~ A verdade está no vinho] ~ No vinho se acha a verdade]",
-  "aceitas": [],
+  "aceitas": [
+   "ha verdade no vinho"
+  ],
   "distratores": [
    "A verdade do vinho.",
    "No vinho, as verdades.",
@@ -1483,7 +1511,9 @@
   "la": "In principio erat Verbum.",
   "pt": "No princípio era o Verbo.",
   "gabarito": "[No princípio ~ No início ~ No começo] [era ~ existia ~ estava] [o Verbo ~ a Palavra]",
-  "aceitas": [],
+  "aceitas": [
+   "no principio havia o verbo"
+  ],
   "distratores": [
    "No princípio é o Verbo.",
    "O princípio era o Verbo.",
@@ -1634,7 +1664,10 @@
   "la": "Homines, dum docent, discunt.",
   "pt": "Os homens, enquanto ensinam, aprendem.",
   "gabarito": "[[[Os homens ~ As pessoas] enquanto ensinam aprendem ~ Enquanto ensinam [os homens ~ as pessoas] aprendem ~ [Os homens ~ As pessoas] aprendem enquanto ensinam ~ [Os homens ~ As pessoas] aprendem ensinando ~ Ensinando [os homens ~ as pessoas] aprendem] ~ Os homens ao ensinar aprendem ~ Os homens aprendem quando ensinam]",
-  "aceitas": [],
+  "aceitas": [
+   "os homens aprendem ao ensinar",
+   "os homens quando ensinam aprendem"
+  ],
   "distratores": [
    "O homem, enquanto ensina, aprende.",
    "Os homens, enquanto aprendem, ensinam.",
@@ -1681,7 +1714,9 @@
   "la": "Qui sequitur me, non ambulat in tenebris.",
   "pt": "Quem me segue não anda nas trevas.",
   "gabarito": "[Quem me segue ~ Aquele que me segue ~ O que me segue ~ Quem segue a mim][, ~] não [anda ~ caminha] [nas ~ em] trevas",
-  "aceitas": [],
+  "aceitas": [
+   "quem me segue nao anda na escuridao"
+  ],
   "distratores": [
    "Quem eu sigo não anda nas trevas.",
    "Quem me seguiu não anda nas trevas.",
@@ -1747,7 +1782,9 @@
   "la": "Fiat lux.",
   "pt": "Faça-se a luz.",
   "gabarito": "[Faça-se a luz ~ Haja luz ~ Que haja luz ~ Que se faça a luz ~ Seja feita a luz ~ Que a luz seja feita ~ Exista a luz ~ Que exista luz]",
-  "aceitas": [],
+  "aceitas": [
+   "que a luz se faca"
+  ],
   "distratores": [
    "A luz foi feita.",
    "A luz faz.",
@@ -1786,7 +1823,10 @@
   "la": "Si vis pacem, para bellum.",
   "pt": "Se queres a paz, prepara a guerra.",
   "gabarito": "[[[Se [tu ~] queres ~ Se [você ~] quer] [a ~] paz [prepara a ~ prepare a ~ prepara-te para a ~ prepare-se para a ~ te prepara para a ~ se prepare para a] guerra ~ Prepara a guerra se queres a paz ~ Se desejas a paz apronta a guerra] ~ Se desejas paz prepara a guerra]",
-  "aceitas": [],
+  "aceitas": [
+   "se desejas a paz prepara te para a guerra",
+   "se voce deseja a paz prepare a guerra"
+  ],
   "distratores": [
    "Se queres a guerra, prepara a paz.",
    "Se queremos a paz, preparamos a guerra.",
@@ -1841,7 +1881,10 @@
   "la": "Veritas liberabit vos.",
   "pt": "A verdade vos libertará.",
   "gabarito": "[A ~] verdade [vos [libertará ~ livrará] ~ [libertará ~ livrará] vocês ~ [libertará ~ livrará] a vós]",
-  "aceitas": [],
+  "aceitas": [
+   "a verdade vai libertar voces",
+   "a verdade os libertara"
+  ],
   "distratores": [
    "A verdade vos libertou.",
    "Vós libertareis a verdade.",
@@ -1886,7 +1929,10 @@
   "la": "Pater, in manus tuas commendo spiritum meum.",
   "pt": "Pai, em tuas mãos entrego o meu espírito.",
   "gabarito": "[Pai ~ Ó Pai][, ~] [em tuas mãos ~ nas tuas mãos ~ em vossas mãos ~ nas vossas mãos ~ em suas mãos ~ nas suas mãos] [entrego ~ confio ~ encomendo ~ deposito] [o ~] meu espírito",
-  "aceitas": [],
+  "aceitas": [
+   "pai entrego o meu espirito em tuas maos",
+   "pai entrego meu espirito nas tuas maos"
+  ],
   "distratores": [
    "Pai, em tuas mãos entregaste o meu espírito.",
    "O Pai entrega o espírito em minhas mãos.",
