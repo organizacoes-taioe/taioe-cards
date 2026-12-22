@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-pt, leva 791e198d, 2859 cards.
+-- Catálogo do curso es-pt, leva 7c44f27a, 2859 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-pt', '791e198d', '2859 cards')
+values ('es-pt', '7c44f27a', '2859 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -2433,7 +2433,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'p1308', 'palavra', 'A2', array['adjetivo']::text[], null, '80a0f085', array['belo', 'bravo', 'calvo', 'cheio', 'velho']::text[]),
   ('es-pt', 'p1309', 'palavra', 'A2', array['substantivo', 'corpo']::text[], null, 'bb41de77', array['a bochecha', 'a língua', 'o dente', 'o lábio', 'o queixo']::text[]),
   ('es-pt', 'p1310', 'palavra', 'B2', array['verbo', 'social']::text[], null, '5f9264e2', array['apostar / arriscar', 'descansar / relaxar', 'desistir / abandonar', 'fracassar / falhar', 'triunfar / ter sucesso']::text[]),
-  ('es-pt', 'p1311', 'palavra', 'B2', array['adjetivo', 'social']::text[], null, '2d115734', array['gentil / amável', 'grosseiro / rude', 'preguiçoso / lento', 'severo / duro', 'tímido / retraído']::text[]),
+  ('es-pt', 'p1311', 'palavra', 'B2', array['adjetivo', 'social']::text[], null, '024a990d', array['gentil / amável', 'grosseiro / rude', 'preguiçoso / lento', 'severo / duro', 'tímido / retraído']::text[]),
   ('es-pt', 'p1312', 'palavra', 'C1', array['verbo', 'cotidiano']::text[], null, '8fd762f8', array['desfrutar / gozar', 'pagar / devolver', 'perder / extraviar', 'sofrer / padecer', 'trabalhar / esforçar-se']::text[]),
   ('es-pt', 'p1313', 'palavra', 'B2', array['adjetivo']::text[], null, '2f6d41e1', array['azulado', 'cinzento', 'dourado', 'esverdeado', 'prateado']::text[]),
   ('es-pt', 'p1314', 'palavra', 'A2', array['substantivo', 'cotidiano']::text[], null, '20cf2732', array['a prata / o dinheiro', 'o chumbo / o estanho', 'o cobre / o bronze', 'o ferro / o aço', 'o vidro / o cristal']::text[]),
@@ -2780,7 +2780,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'p1570', 'palavra', 'C1', array['adjetivo', 'natureza']::text[], null, 'b5c2fb25', array['tortuoso', 'turvo', 'tímido', 'tórrido', 'túrgido']::text[]),
   ('es-pt', 'p1571', 'palavra', 'B2', array['verbo', 'casa']::text[], null, 'e60f3ac3', array['sacar', 'secar', 'segar', 'selar', 'sentar']::text[]),
   ('es-pt', 'p1572', 'palavra', 'B1', array['substantivo', 'corpo']::text[], null, 'da77b5a0', array['o cerebelo', 'o coração', 'o crânio', 'o cérebro', 'o nervo']::text[]),
-  ('es-pt', 'p1573', 'palavra', 'B2', array['substantivo', 'cultura', 'falso-amigo']::text[], null, '27e13a97', array['a fanfarra', 'a fantasia', 'a fábula', 'o disfarce', 'o fantasma']::text[]),
+  ('es-pt', 'p1573', 'palavra', 'B2', array['substantivo', 'cultura', 'falso-amigo']::text[], null, '97e0e8a6', array['a fanfarra (banda)', 'a fantasia (imaginação)', 'a fábula (conto)', 'o disfarce (roupa)', 'o fantasma (assombração)']::text[]),
   ('es-pt', 'p1574', 'palavra', 'A2', array['verbo', 'cotidiano']::text[], null, '268f84b7', array['encher', 'encolher', 'encostar', 'enganar', 'esvaziar']::text[]),
   ('es-pt', 'p1575', 'palavra', 'C1', array['substantivo', 'cultura']::text[], null, '3aa7c627', array['o encadeamento', 'o encanamento', 'o encantador', 'o encantamento', 'o encargo']::text[]),
   ('es-pt', 'p1576', 'palavra', 'C2', array['substantivo', 'falso-amigo']::text[], null, '2920c686', array['a contenda', 'a dependência', 'a inclinação', 'a pendência', 'a procuração']::text[]),
