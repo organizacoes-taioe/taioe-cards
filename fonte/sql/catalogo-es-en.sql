@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-en, leva f972319e, 2787 cards.
+-- Catálogo do curso es-en, leva a4621e19, 2787 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-en', 'f972319e', '2787 cards')
+values ('es-en', 'a4621e19', '2787 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -2361,7 +2361,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1308', 'palavra', 'A2', array['adjetivo']::text[], null, '80a0f085', array['angry', 'bald', 'beautiful / fair', 'full', 'old']::text[]),
   ('es-en', 'p1309', 'palavra', 'A2', array['substantivo', 'corpo']::text[], null, 'bb41de77', array['the cheek', 'the chin', 'the lip', 'the tongue', 'the tooth']::text[]),
   ('es-en', 'p1310', 'palavra', 'B2', array['verbo', 'social']::text[], null, '5f9264e2', array['to bet / to risk', 'to fail / to flop', 'to give up / to quit', 'to rest / to relax', 'to triumph / to succeed']::text[]),
-  ('es-en', 'p1311', 'palavra', 'B2', array['adjetivo', 'social']::text[], null, '2d115734', array['kind / gracious', 'lazy / slow', 'rude / coarse', 'shy / reserved', 'stern / harsh']::text[]),
+  ('es-en', 'p1311', 'palavra', 'B2', array['adjetivo', 'social']::text[], null, '024a990d', array['kind / gracious', 'lazy / slow', 'rude / coarse', 'shy / reserved', 'stern / harsh']::text[]),
   ('es-en', 'p1312', 'palavra', 'C1', array['verbo', 'cotidiano']::text[], null, '8fd762f8', array['to enjoy', 'to lose / to misplace', 'to pay / to give back', 'to suffer / to endure', 'to work / to strive']::text[]),
   ('es-en', 'p1313', 'palavra', 'B2', array['adjetivo']::text[], null, '2f6d41e1', array['bluish', 'golden', 'greenish', 'grey', 'silvery']::text[]),
   ('es-en', 'p1314', 'palavra', 'A2', array['substantivo', 'cotidiano']::text[], null, '20cf2732', array['the copper / the bronze', 'the glass / the crystal', 'the iron / the steel', 'the lead / the tin', 'the silver / money']::text[]),
@@ -2708,7 +2708,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1570', 'palavra', 'C1', array['adjetivo', 'natureza']::text[], null, 'b5c2fb25', array['cloudy', 'shy', 'swollen', 'torrid', 'winding']::text[]),
   ('es-en', 'p1571', 'palavra', 'B2', array['verbo', 'casa']::text[], null, 'e60f3ac3', array['to dry', 'to reap', 'to seal', 'to seat', 'to take out']::text[]),
   ('es-en', 'p1572', 'palavra', 'B1', array['substantivo', 'corpo']::text[], null, 'da77b5a0', array['the brain', 'the cerebellum', 'the heart', 'the nerve', 'the skull']::text[]),
-  ('es-en', 'p1573', 'palavra', 'B2', array['substantivo', 'cultura', 'falso-amigo']::text[], null, '27e13a97', array['the costume', 'the fable', 'the fanfare', 'the fantasy', 'the ghost']::text[]),
+  ('es-en', 'p1573', 'palavra', 'B2', array['substantivo', 'cultura', 'falso-amigo']::text[], null, '97e0e8a6', array['the costume', 'the fable', 'the fanfare', 'the fantasy', 'the ghost']::text[]),
   ('es-en', 'p1574', 'palavra', 'A2', array['verbo', 'cotidiano']::text[], null, '268f84b7', array['to deceive', 'to empty', 'to fill up', 'to lean', 'to shrink']::text[]),
   ('es-en', 'p1575', 'palavra', 'C1', array['substantivo', 'cultura']::text[], null, '3aa7c627', array['the chain', 'the enchanter', 'the enchantment', 'the errand', 'the plumbing']::text[]),
   ('es-en', 'p1576', 'palavra', 'C2', array['substantivo', 'falso-amigo']::text[], null, '2920c686', array['the dependence', 'the pending issue', 'the proxy', 'the quarrel', 'the slope']::text[]),
