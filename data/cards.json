@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "idioma": "es",
- "gerado_em": "2026-12-21",
+ "gerado_em": "2026-12-22",
  "total": 2859,
  "cards": [
   {
@@ -1317,7 +1317,7 @@
    "id": "p032",
    "tipo": "palavra",
    "es": "la pantalla",
-   "pt": "a tela",
+   "pt": "a tela (de TV ou computador)",
    "en": "the screen",
    "aceitas": [
     "tela",
@@ -1333,10 +1333,10 @@
     "the monitor"
    ],
    "distratores": [
-    "a calça",
-    "a pantalona",
-    "a cortina",
-    "o painel de controle"
+    "a calça (de vestir)",
+    "a pantalona (de boca larga)",
+    "a cortina (da janela)",
+    "o painel (do carro)"
    ],
    "distratoresEn": [
     "the trousers",
@@ -14749,7 +14749,7 @@
    "id": "p176",
    "tipo": "palavra",
    "es": "el repunte",
-   "pt": "a alta",
+   "pt": "a alta (da economia)",
    "en": "the upturn",
    "aceitas": [
     "alta",
@@ -14770,10 +14770,10 @@
     "the rise"
    ],
    "distratores": [
-    "o repique",
-    "o reparo",
-    "o repouso",
-    "o repasse"
+    "o repique (dos sinos)",
+    "o reparo (na obra)",
+    "o repouso (do doente)",
+    "o repasse (de verba)"
    ],
    "distratoresEn": [
     "the peal",
@@ -42923,14 +42923,17 @@
    "tipo": "frase",
    "requer": "p309",
    "es": "No te creas ese bulo.",
-   "pt": "Não acredita nesse boato.",
+   "pt": "Não acredita nessa notícia falsa.",
    "en": "Dont believe that hoax.",
    "aceitas": [
     "nao acredita nesse boato",
     "nao acredite nesse boato",
     "nao vai acreditar nesse boato",
     "nao caia nesse boato",
-    "nao creia nesse boato"
+    "nao creia nesse boato",
+    "nao acredita nessa noticia falsa",
+    "nao acredite nessa noticia falsa",
+    "nao caia nessa noticia falsa"
    ],
    "aceitasEn": [
     "dont believe that hoax",
@@ -42959,6 +42962,9 @@
    "requerTodas": [
     "p440",
     "p309"
+   ],
+   "aceitasEs": [
+    "No te creas esa noticia falsa."
    ]
   },
   {
@@ -46582,7 +46588,7 @@
    "id": "p350",
    "tipo": "palavra",
    "es": "la estela",
-   "pt": "a esteira",
+   "pt": "a esteira (do navio)",
    "en": "the wake",
    "aceitas": [
     "a esteira",
@@ -46600,10 +46606,10 @@
     "the wash"
    ],
    "distratores": [
-    "a estrela",
-    "a estaca",
-    "a estampa",
-    "a escada"
+    "a estrela (do céu)",
+    "a estaca (da cerca)",
+    "a estampa (da camisa)",
+    "a escada (do prédio)"
    ],
    "distratoresEn": [
     "the star",
@@ -62834,7 +62840,7 @@
    "id": "p781",
    "tipo": "palavra",
    "es": "la maña",
-   "pt": "o jeito",
+   "pt": "o jeito (para a coisa)",
    "en": "the knack",
    "aceitas": [
     "jeito",
@@ -62849,10 +62855,10 @@
     "dexterity"
    ],
    "distratores": [
-    "a manhã",
-    "a mania",
-    "a pressa",
-    "a força"
+    "a manhã (do dia)",
+    "a mania (de limpeza)",
+    "a pressa (de sair)",
+    "a força (dos braços)"
    ],
    "distratoresEn": [
     "the morning",
@@ -63382,7 +63388,7 @@
    "id": "p796",
    "tipo": "palavra",
    "es": "la pasta",
-   "pt": "a massa",
+   "pt": "a massa (o macarrão)",
    "en": "the pasta",
    "aceitas": [
     "massa",
@@ -63397,10 +63403,10 @@
     "dough"
    ],
    "distratores": [
-    "o molho",
-    "o pastel",
-    "a pista",
-    "o pastor"
+    "o molho (de tomate)",
+    "o pastel (de feira)",
+    "a pista (de corrida)",
+    "o pastor (de ovelhas)"
    ],
    "distratoresEn": [
     "the folder",
@@ -76301,7 +76307,7 @@
    "id": "p1018",
    "tipo": "palavra",
    "es": "el caballero",
-   "pt": "o cavaleiro",
+   "pt": "o cavaleiro (medieval)",
    "en": "the knight / the gentleman",
    "aceitas": [
     "cavaleiro",
@@ -76317,10 +76323,10 @@
     "sir"
    ],
    "distratores": [
-    "o cabeleireiro",
-    "o cavalariço",
-    "o cavalo",
-    "o carcereiro"
+    "o cabeleireiro (do salão)",
+    "o cavalariço (do estábulo)",
+    "o cavalo (de corrida)",
+    "o carcereiro (da prisão)"
    ],
    "distratoresEn": [
     "the hairdresser / the barber",
@@ -76829,7 +76835,7 @@
    "id": "p1032",
    "tipo": "palavra",
    "es": "la serpiente",
-   "pt": "a cobra",
+   "pt": "a cobra (qualquer uma)",
    "en": "the snake",
    "aceitas": [
     "cobra",
@@ -76842,10 +76848,10 @@
     "serpent"
    ],
    "distratores": [
-    "o lagarto",
-    "o escorpião",
-    "a sereia",
-    "a lagarta"
+    "o lagarto (do muro)",
+    "o escorpião (do deserto)",
+    "a sereia (do mar)",
+    "a lagarta (da folha)"
    ],
    "distratoresEn": [
     "the lizard",
@@ -77541,7 +77547,7 @@
    "id": "p1051",
    "tipo": "palavra",
    "es": "despejado",
-   "pt": "limpo",
+   "pt": "limpo (sem nuvens)",
    "en": "clear",
    "aceitas": [
     "limpo",
@@ -77563,10 +77569,10 @@
     "alert"
    ],
    "distratores": [
-    "nublado",
-    "despejado",
-    "encoberto",
-    "chuvoso"
+    "nublado (com nuvens)",
+    "despejado (posto na rua)",
+    "encoberto (fechado)",
+    "chuvoso (com chuva)"
    ],
    "distratoresEn": [
     "cloudy",
@@ -80144,7 +80150,7 @@
    "id": "p1057",
    "tipo": "palavra",
    "es": "el partido",
-   "pt": "o jogo",
+   "pt": "o jogo (de futebol)",
    "en": "the match / the party",
    "aceitas": [
     "jogo",
@@ -80160,10 +80166,10 @@
     "political party"
    ],
    "distratores": [
-    "o parto",
-    "o pacto",
-    "o partidário",
-    "o pedido"
+    "o parto (do bebê)",
+    "o pacto (entre países)",
+    "o partidário (do candidato)",
+    "o pedido (do cliente)"
    ],
    "distratoresEn": [
     "the birth / the delivery",
@@ -93180,7 +93186,7 @@
    "tipo": "palavra",
    "leitura": true,
    "es": "la mudanza",
-   "pt": "a mudança",
+   "pt": "a mudança (de casa)",
    "en": "the alteration",
    "aceitas": [
     "mudanca",
@@ -93199,10 +93205,10 @@
     "the move"
    ],
    "distratores": [
-    "a mudez",
-    "a demora",
-    "a medida",
-    "a manutenção"
+    "a mudez (da voz)",
+    "a demora (no caminho)",
+    "a medida (da roupa)",
+    "a manutenção (da casa)"
    ],
    "distratoresEn": [
     "the muteness",
@@ -94277,7 +94283,7 @@
    "tipo": "palavra",
    "leitura": true,
    "es": "la afición",
-   "pt": "a paixão",
+   "pt": "a paixão (por algo)",
    "en": "fondness",
    "aceitas": [
     "paixao",
@@ -94300,10 +94306,10 @@
     "hobby"
    ],
    "distratores": [
-    "a aflição",
-    "a ficção",
-    "a preguiça",
-    "a afinação"
+    "a aflição (da alma)",
+    "a ficção (do romance)",
+    "a preguiça (de manhã)",
+    "a afinação (do piano)"
    ],
    "distratoresEn": [
     "distress",
