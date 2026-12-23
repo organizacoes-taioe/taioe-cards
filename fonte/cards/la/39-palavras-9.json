@@ -34,7 +34,8 @@
    "forcar",
    "obrigar",
    "constranger",
-   "compelir"
+   "compelir",
+   "coagir"
   ],
   "distratores": [
    "cozer (cozinhar)",
@@ -137,7 +138,8 @@
    "ambicionar",
    "desejar",
    "apetecer",
-   "procurar alcancar"
+   "procurar alcancar",
+   "cobico"
   ],
   "distratores": [
    "apetrechar (equipar)",
@@ -164,7 +166,8 @@
   "aceitas": [
    "saltar",
    "pular",
-   "dar um salto"
+   "dar um salto",
+   "dar um pulo"
   ],
   "distratores": [
    "salvar (livrar)",
@@ -219,7 +222,8 @@
    "declarar",
    "assegurar",
    "sustentar",
-   "dizer"
+   "dizer",
+   "afirmo"
   ],
   "distratores": [
    "negar (recusar)",
@@ -242,7 +246,8 @@
   "pt": "ainda não (até agora não)",
   "aceitas": [
    "ainda nao",
-   "ate agora nao"
+   "ate agora nao",
+   "ate o momento nao"
   ],
   "distratores": [
    "nunca mais (jamais)",
@@ -294,7 +299,8 @@
    "elevar",
    "alcar",
    "diminuir",
-   "depreciar"
+   "depreciar",
+   "levanto"
   ],
   "distratores": [
    "elogiar (louvar)",
@@ -320,7 +326,8 @@
    "inscrever",
    "acrescentar",
    "aplicar",
-   "imputar"
+   "imputar",
+   "atribuo"
   ],
   "distratores": [
    "assinar (firmar)",
@@ -348,7 +355,9 @@
    "dever",
    "ter de",
    "ter obrigacao de",
-   "dever a"
+   "dever a",
+   "ter que",
+   "devo"
   ],
   "distratores": [
    "debater (discutir)",
@@ -399,7 +408,8 @@
   "aceitas": [
    "perder",
    "deixar escapar",
-   "deixar ir"
+   "deixar ir",
+   "perco"
   ],
   "distratores": [
    "admitir (aceitar)",
@@ -454,7 +464,8 @@
    "de outro",
    "do outro",
    "de outrem",
-   "estranho"
+   "estranho",
+   "estranha"
   ],
   "distratores": [
    "aliado (unido)",
@@ -508,7 +519,8 @@
    "carregar",
    "trazer",
    "suportar",
-   "aguentar"
+   "aguentar",
+   "levo"
   ],
   "distratores": [
    "ferir (machucar)",
@@ -532,7 +544,8 @@
   "aceitas": [
    "nadar",
    "flutuar",
-   "boiar"
+   "boiar",
+   "nado"
   ],
   "distratores": [
    "nascer (vir ao mundo)",
@@ -669,7 +682,8 @@
    "saque",
    "o saque",
    "butim",
-   "o butim"
+   "o butim",
+   "espolio"
   ],
   "distratores": [
    "a prece (a oração)",
@@ -695,7 +709,10 @@
    "supor",
    "considerar",
    "calcular",
-   "imaginar"
+   "imaginar",
+   "pensar",
+   "julgar",
+   "acho"
   ],
   "distratores": [
    "punir (castigar)",
@@ -720,7 +737,8 @@
    "arrancar",
    "tomar a forca",
    "arrebatar",
-   "tirar"
+   "tirar",
+   "arranco"
   ],
   "distratores": [
    "erigir (construir)",
@@ -745,7 +763,9 @@
    "iludir",
    "ludibriar",
    "embair",
-   "lograr"
+   "lograr",
+   "enganar",
+   "iludo"
   ],
   "distratores": [
    "decepar (cortar)",
@@ -825,7 +845,8 @@
    "alcancar",
    "atingir",
    "chegar a",
-   "chegar a tocar"
+   "chegar a tocar",
+   "alcanco"
   ],
   "distratores": [
    "atiçar (avivar)",
@@ -854,7 +875,8 @@
    "todavia",
    "contudo",
    "no entanto",
-   "mas"
+   "mas",
+   "entretanto"
   ],
   "distratores": [
    "portanto (logo)",
@@ -883,7 +905,9 @@
    "manhoso",
    "manhosa",
    "traicoeiro",
-   "dissimulado"
+   "dissimulado",
+   "traicoeira",
+   "dissimulada"
   ],
   "distratores": [
    "sublime (elevado)",
@@ -910,7 +934,8 @@
    "geralmente",
    "em geral",
    "quase sempre",
-   "mais ou menos"
+   "mais ou menos",
+   "normalmente"
   ],
   "distratores": [
    "sempre (continuamente)",
@@ -965,7 +990,9 @@
    "vergonhoso",
    "torpe",
    "indigno",
-   "infame"
+   "infame",
+   "vergonhosa",
+   "indigna"
   ],
   "distratores": [
    "turvo (escuro)",
@@ -1066,7 +1093,8 @@
    "roubar",
    "agarrar",
    "raptar",
-   "tomar a forca"
+   "tomar a forca",
+   "arrebato"
   ],
   "distratores": [
    "rapar (raspar)",
@@ -1113,7 +1141,8 @@
   "aceitas": [
    "comer",
    "devorar",
-   "consumir"
+   "consumir",
+   "devoro"
   ],
   "distratores": [
    "comprar (adquirir)",
@@ -1140,7 +1169,11 @@
    "elevada",
    "erguido",
    "erguida",
-   "sublime"
+   "sublime",
+   "alto",
+   "alta",
+   "excelso",
+   "excelsa"
   ],
   "distratores": [
    "célebre (famoso)",
@@ -1215,7 +1248,9 @@
    "desta maneira",
    "deste modo",
    "dessa maneira",
-   "desse modo"
+   "desse modo",
+   "desta forma",
+   "dessa forma"
   ],
   "distratores": [
    "então (naquele tempo)",
@@ -1238,7 +1273,8 @@
   "aceitas": [
    "comecar",
    "principiar",
-   "iniciar"
+   "iniciar",
+   "comecei"
   ],
   "distratores": [
    "copiar (reproduzir)",
@@ -1352,7 +1388,8 @@
    "expressao",
    "a expressao",
    "face",
-   "a face"
+   "a face",
+   "cara"
   ],
   "distratores": [
    "o voto (a promessa)",
@@ -1379,7 +1416,8 @@
    "realizar",
    "exercer",
    "administrar",
-   "trazer em si"
+   "trazer em si",
+   "conduzo"
   ],
   "distratores": [
    "gerar (dar origem)",
@@ -1453,7 +1491,8 @@
    "exibir",
    "expor",
    "ostentar",
-   "revelar"
+   "revelar",
+   "mostro"
   ],
   "distratores": [
    "obstar (impedir)",
@@ -1481,7 +1520,8 @@
    "enganadora",
    "fraudulento",
    "astuto",
-   "astuta"
+   "astuta",
+   "fraudulenta"
   ],
   "distratores": [
    "doloroso (que causa dor)",
@@ -1509,7 +1549,9 @@
    "guloso",
    "gulosa",
    "cobicoso",
-   "sofrego"
+   "sofrego",
+   "cobicosa",
+   "sofrega"
   ],
   "distratores": [
    "árido (seco)",
@@ -1534,7 +1576,11 @@
   "aceitas": [
    "so entao",
    "so agora",
-   "por fim"
+   "por fim",
+   "finalmente",
+   "enfim",
+   "somente entao",
+   "apenas entao"
   ],
   "distratores": [
    "já então (nesse tempo)",
@@ -1560,7 +1606,9 @@
    "lamentar",
    "queixar-se",
    "queixar se",
-   "soltar um gemido"
+   "soltar um gemido",
+   "gemer",
+   "lamento"
   ],
   "distratores": [
    "indignar-se (irritar-se)",
@@ -1647,7 +1695,8 @@
    "provar",
    "aprovar",
    "demonstrar",
-   "comprovar"
+   "comprovar",
+   "provo"
   ],
   "distratores": [
    "provocar (incitar)",
@@ -1701,7 +1750,8 @@
    "prevalecer",
    "valer mais",
    "predominar",
-   "sobrepujar"
+   "sobrepujar",
+   "prevaleco"
   ],
   "distratores": [
    "prever (antever)",
@@ -1750,7 +1800,8 @@
   "aceitas": [
    "imitar",
    "copiar",
-   "reproduzir"
+   "reproduzir",
+   "imito"
   ],
   "distratores": [
    "emitir (lançar)",
@@ -1778,7 +1829,8 @@
    "campo",
    "o campo",
    "pastagem",
-   "a pastagem"
+   "a pastagem",
+   "pasto"
   ],
   "distratores": [
    "o prato (a louça)",
@@ -1803,7 +1855,11 @@
    "outrora",
    "certa vez",
    "um dia",
-   "antigamente"
+   "antigamente",
+   "em outro tempo",
+   "noutro tempo",
+   "certo dia",
+   "uma vez"
   ],
   "distratores": [
    "agora mesmo (neste instante)",
@@ -1851,7 +1907,9 @@
    "notar",
    "perceber",
    "divisar",
-   "enxergar"
+   "enxergar",
+   "ver",
+   "avisto"
   ],
   "distratores": [
    "conspirar (tramar)",
@@ -1960,7 +2018,8 @@
    "enrugada",
    "rugoso",
    "rugosa",
-   "franzido"
+   "franzido",
+   "franzida"
   ],
   "distratores": [
    "rude (grosseiro)",
@@ -1985,7 +2044,8 @@
   "aceitas": [
    "inflar",
    "inchar",
-   "encher"
+   "encher",
+   "inflo"
   ],
   "distratores": [
    "infligir (impor)",
@@ -2035,7 +2095,8 @@
    "perguntar",
    "interrogar",
    "indagar",
-   "questionar"
+   "questionar",
+   "pergunto"
   ],
   "distratores": [
    "interromper (cortar)",
@@ -2061,7 +2122,8 @@
    "larga",
    "amplo",
    "ampla",
-   "extenso"
+   "extenso",
+   "extensa"
   ],
   "distratores": [
    "lento (vagaroso)",
@@ -2216,7 +2278,8 @@
    "por ultimo",
    "em ultimo lugar",
    "por derradeiro",
-   "no fim"
+   "no fim",
+   "por fim"
   ],
   "distratores": [
    "de repente (súbito)",
@@ -2270,7 +2333,9 @@
    "vigoroso",
    "vigorosa",
    "saudavel",
-   "sadio"
+   "sadio",
+   "forte",
+   "sadia"
   ],
   "distratores": [
    "válido (legítimo)",
@@ -2324,7 +2389,8 @@
    "estar deitado",
    "estar estendido",
    "ficar estendido",
-   "jazo"
+   "jazo",
+   "ficar deitado"
   ],
   "distratores": [
    "jogar (lançar)",
@@ -2350,7 +2416,8 @@
    "entao",
    "logo",
    "por isso",
-   "por conseguinte"
+   "por conseguinte",
+   "assim"
   ],
   "distratores": [
    "porém (contudo)",
@@ -2377,7 +2444,8 @@
    "moco",
    "o moco",
    "rapaz",
-   "o rapaz"
+   "o rapaz",
+   "moca"
   ],
   "distratores": [
    "o juiz (o magistrado)",
@@ -2454,7 +2522,10 @@
    "incomodo",
    "molesto",
    "aborrecido",
-   "desagradavel"
+   "desagradavel",
+   "incomoda",
+   "molesta",
+   "aborrecida"
   ],
   "distratores": [
    "molhado (úmido)",
@@ -2506,7 +2577,9 @@
    "chao",
    "o chao",
    "solo",
-   "o solo"
+   "o solo",
+   "terra",
+   "a terra"
   ],
   "distratores": [
    "o humor (o ânimo)",
@@ -2532,7 +2605,9 @@
    "atravessar",
    "ir alem",
    "passo",
-   "atravesso"
+   "atravesso",
+   "cruzar",
+   "transpor"
   ],
   "distratores": [
    "transportar (levar)",
@@ -2586,7 +2661,8 @@
    "rapidamente",
    "com velocidade",
    "com rapidez",
-   "ligeiramente"
+   "ligeiramente",
+   "depressa"
   ],
   "distratores": [
    "vorazmente (com avidez)",
@@ -2611,7 +2687,9 @@
    "atrozmente",
    "brutalmente",
    "sem piedade",
-   "ferozmente"
+   "ferozmente",
+   "impiedosamente",
+   "com crueldade"
   ],
   "distratores": [
    "atentamente (com atenção)",
@@ -2661,7 +2739,11 @@
   "aceitas": [
    "tal como",
    "assim como",
-   "a maneira de"
+   "a maneira de",
+   "como",
+   "tal qual",
+   "do mesmo modo que",
+   "da mesma forma que"
   ],
   "distratores": [
    "talvez (quiçá)",
@@ -2762,7 +2844,8 @@
    "minguar",
    "decrescer",
    "encolher",
-   "diminuo"
+   "diminuo",
+   "decresco"
   ],
   "distratores": [
    "descrer (duvidar)",
@@ -2787,7 +2870,8 @@
    "abominavel",
    "detestavel",
    "execravel",
-   "odioso"
+   "odioso",
+   "odiosa"
   ],
   "distratores": [
    "detalhado (minucioso)",
@@ -2840,7 +2924,8 @@
    "o jogo",
    "brincadeira",
    "a brincadeira",
-   "diversao"
+   "diversao",
+   "divertimento"
   ],
   "distratores": [
    "o lodo (a lama)",
@@ -2976,7 +3061,8 @@
    "gelo",
    "o gelo",
    "o gelo duro",
-   "o gelo solido"
+   "o gelo solido",
+   "agua congelada"
   ],
   "distratores": [
    "o glacê (a cobertura)",
@@ -3004,7 +3090,8 @@
    "o lote",
    "sorteio",
    "o sorteio",
-   "quinhao"
+   "quinhao",
+   "sorte"
   ],
   "distratores": [
    "o soro (o líquido)",
@@ -3032,7 +3119,9 @@
    "desmedida",
    "enorme",
    "cruel",
-   "feroz"
+   "feroz",
+   "imenso",
+   "gigantesco"
   ],
   "distratores": [
    "imanente (inerente)",
@@ -3081,7 +3170,9 @@
    "giratorio",
    "que gira",
    "voluvel",
-   "rotativo"
+   "rotativo",
+   "giratoria",
+   "rotativa"
   ],
   "distratores": [
    "volumoso (grande)",
@@ -3110,7 +3201,10 @@
    "sem valor",
    "sem fundamento",
    "vao",
-   "va"
+   "va",
+   "ilusoria",
+   "vazio",
+   "enganosa"
   ],
   "distratores": [
    "valente (corajoso)",
@@ -3163,7 +3257,9 @@
    "escurecer",
    "obscurecer",
    "ocultar",
-   "esconder"
+   "esconder",
+   "fazer sombra",
+   "sombreio"
   ],
   "distratores": [
    "obliterar (apagar)",
@@ -3449,7 +3545,9 @@
    "valente",
    "valoroso",
    "bravo",
-   "firme"
+   "firme",
+   "valorosa",
+   "brava"
   ],
   "distratores": [
    "fértil (fecundo)",
@@ -3475,7 +3573,8 @@
    "chorar",
    "prantear",
    "bater no peito",
-   "lamento"
+   "lamento",
+   "pranteio"
   ],
   "distratores": [
    "plantar (semear)",
@@ -3500,7 +3599,8 @@
    "visto que",
    "ja que",
    "uma vez que",
-   "dado que"
+   "dado que",
+   "porque"
   ],
   "distratores": [
    "embora (ainda que)",
@@ -3576,7 +3676,8 @@
    "morar",
    "residir",
    "viver em",
-   "habito"
+   "habito",
+   "moro"
   ],
   "distratores": [
    "incluir (abranger)",
@@ -3679,7 +3780,9 @@
   "pt": "afinal (finalmente)",
   "aceitas": [
    "afinal",
-   "finalmente"
+   "finalmente",
+   "enfim",
+   "por fim"
   ],
   "distratores": [
    "apenas (somente)",
@@ -3704,7 +3807,8 @@
    "usar mal",
    "esgotar",
    "desperdicar",
-   "abuso"
+   "abuso",
+   "abusar de"
   ],
   "distratores": [
    "abortar (interromper)",
@@ -3755,7 +3859,8 @@
    "por muito tempo",
    "muito tempo",
    "ha muito",
-   "durante muito tempo"
+   "durante muito tempo",
+   "ha muito tempo"
   ],
   "distratores": [
    "ontem (no dia anterior)",
@@ -3914,7 +4019,8 @@
    "de tal maneira",
    "tal",
    "desse jeito",
-   "assim"
+   "assim",
+   "de tal forma"
   ],
   "distratores": [
    "ainda (por enquanto)",
@@ -3991,7 +4097,8 @@
    "surripiar",
    "tirar as escondidas",
    "subtrair",
-   "furto"
+   "furto",
+   "roubo"
   ],
   "distratores": [
    "subir (ascender)",
@@ -4047,7 +4154,8 @@
    "reunir",
    "colher",
    "coligir",
-   "recolho"
+   "recolho",
+   "junto"
   ],
   "distratores": [
    "colidir (chocar)",
@@ -4129,7 +4237,8 @@
    "tirar",
    "levar embora",
    "desviar",
-   "subtraio"
+   "subtraio",
+   "retiro"
   ],
   "distratores": [
    "subjugar (dominar)",
@@ -4288,7 +4397,8 @@
    "inspirar",
    "soprar",
    "aspirar",
-   "aspiro"
+   "aspiro",
+   "favoreco"
   ],
   "distratores": [
    "esperar (aguardar)",
@@ -4318,7 +4428,8 @@
    "comeco",
    "o comeco",
    "principio",
-   "o principio"
+   "o principio",
+   "o inicio"
   ],
   "distratores": [
    "a orgia (a festa)",

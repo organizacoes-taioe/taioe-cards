@@ -254,7 +254,9 @@ A resposta escrita passa por um funil antes de ser comparada. **O que o funil
 já dá de graça não precisa ser listado**:
 
 - acento, maiúscula, pontuação, espaço;
-- plural e singular (`sentir saudade` = `sentir saudades`);
+- plural e singular (`sentir saudade` = `sentir saudades`), também os que mudam a palavra:
+  `corações`, `pães`, `viagens`, `melhores` (não o `-is`: `mais` viraria `mal`; nem `vezes`);
+- a próclise do Brasil pela ênclise do card, no começo da resposta (`se atrever` = `atrever-se`);
 - artigo e pronome-sujeito (`eu concordo` = `concordo`; `ele é gente boa` = `é gente boa`).
   No espanhol, só o sujeito cai (`yo`, `él`, `ella`, `usted`…) e o artigo da
   frente: a preposição «a», o «nos», o «os» e o possessivo «tu» contam, e
@@ -862,6 +864,7 @@ sem ele o navegador serve o baralho velho.
 | Cognato verdadeiro fica no `pt` em vez do sentido vizinho | `p205` pretender → «pretender» (antes «tentar», que é «intentar») — 07/11/2026 |
 | Número na língua estudada vai por extenso no card; a resposta pode vir em algarismos (o motor lê os dois: `Motor.porExtenso`), e o `pt` pode ficar em algarismos, com o extenso nas `aceitas` | `v059` «Nos conocimos en dos mil diez», `en-f064`, `en-v173`, `en-k032`, `fr-k022`, `it-u457`, `it-v113` — 15/11/2026 |
 | «Ese/esa» é «esse/essa»; «aquel», «aquele» (a tradução que troca um pelo outro confunde) | `u122` «Siéntate en esa silla» → «Senta nessa cadeira»; `u361` — 15/11/2026 |
+| Revisão de 21/12/2026 (pedido do Gere: «resposta certa tomada como errada, muitas vezes sinônimos»): agentes escreveram as respostas que um aluno daria, o motor separou as recusadas, e as certas entraram. Na volta, palavra espanhola que o `pt` sugere vai a `sinonimosEs`; em card de conjugação ou de expressão, a resposta que foge da forma ensinada também. Feminino do adjetivo em todo card de adjetivo (espanhol e latim). No latim, a 1ª pessoa do verbo do card («laudo» → «louvo») e o pronome-sujeito na frente (motor) | es-pt e la-pt inteiros; ferramentas em `~/.cache/revisao-2112/` (só no desktop) |
 | No máximo três frases com a mesma construção («me duele», «j'ai mal», «mi piace», «ci vediamo»); as outras viram frases da mesma palavra em outra situação | pedido de 15/11/2026 («vários cards com "me duele"») |
 
 ---

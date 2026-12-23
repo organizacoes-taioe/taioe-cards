@@ -54,7 +54,9 @@
   "la": "et quae sunt Dei, Deo.",
   "pt": "e o que é de Deus, a Deus.",
   "gabarito": "[e ~] [[o que é ~ as coisas que são ~ aquilo que é ~ tudo o que é] de Deus [dai ~ devolvei ~ deem ~ devolvam ~ restituí ~] a Deus ~ [dai ~ devolvei ~ deem ~ devolvam ~ restituí ~] a Deus [o que é ~ as coisas que são ~ aquilo que é ~ tudo o que é] de Deus]",
-  "aceitas": [],
+  "aceitas": [
+   "e as coisas de deus a deus"
+  ],
   "distratores": [
    "e o que era de Deus, a Deus.",
    "e quem é de Deus, a Deus.",
@@ -403,7 +405,11 @@
   "la": "Dominus liberabit nos.",
   "pt": "O Senhor nos libertará.",
   "gabarito": "O Senhor [nos libertará ~ nos livrará ~ nos salvará ~ libertará a nós ~ livrará a nós ~ vai nos libertar ~ vai nos livrar ~ vai nos salvar ~ há de nos libertar ~ há de nos livrar ~ nos há de libertar ~ nos há de livrar]",
-  "aceitas": [],
+  "aceitas": [
+   "o senhor vai libertar nos",
+   "o senhor ira nos libertar",
+   "o senhor vai livrar nos"
+  ],
   "distratores": [
    "O Senhor nos libertou.",
    "O Senhor vos libertará.",
@@ -510,7 +516,9 @@
   "la": "Vade in pace.",
   "pt": "Vai em paz.",
   "gabarito": "[Vai ~ Vá ~ Segue ~ Siga ~ Parte ~ Parta ~ Anda ~ Ande] em paz",
-  "aceitas": [],
+  "aceitas": [
+   "vai te em paz"
+  ],
   "distratores": [
    "Vou em paz.",
    "Foste em paz.",
@@ -612,7 +620,9 @@
   "la": "Ora pro nobis Dominum Deum nostrum.",
   "pt": "Roga por nós ao Senhor, nosso Deus.",
   "gabarito": "[Roga ~ Rogai ~ Rogue ~ Ora ~ Orai ~ Ore ~ Reza ~ Rezai ~ Reze ~ Pede ~ Pedi ~ Peça ~ Suplica ~ Suplique ~ Intercede ~ Intercedei ~ Interceda] [por nós [ao ~ junto ao] Senhor nosso Deus ~ [ao ~ junto ao] Senhor nosso Deus por nós]",
-  "aceitas": [],
+  "aceitas": [
+   "roga por nos ao senhor deus nosso"
+  ],
   "distratores": [
    "Roga por nós, Senhor nosso Deus.",
    "O Senhor nosso Deus roga por nós.",
@@ -688,7 +698,10 @@
   "la": "Venimus et nos tecum.",
   "pt": "Nós também vamos contigo.",
   "gabarito": "[Nós ~] [também [nós ~] [vamos ~ vimos] [contigo ~ com você] ~ [vamos ~ vimos] [também ~ também nós ~ nós também] [contigo ~ com você] ~ [vamos ~ vimos] [contigo ~ com você] também]",
-  "aceitas": [],
+  "aceitas": [
+   "nos tambem viemos contigo",
+   "tambem nos viemos contigo"
+  ],
   "distratores": [
    "Vós também ides conosco.",
    "Tu também vais conosco.",
@@ -808,7 +821,10 @@
   "la": "ibi me videbunt.",
   "pt": "Lá me verão.",
   "gabarito": "[[Lá ~ Ali ~ Aí] [eles ~] [me verão ~ verão a mim ~ vão me ver ~ hão de me ver] ~ [Eles ~] [me verão ~ vão me ver ~ hão de me ver] [lá ~ ali ~ aí]]",
-  "aceitas": [],
+  "aceitas": [
+   "la me hao de ver",
+   "la vao ver me"
+  ],
   "distratores": [
    "Lá eu os verei.",
    "Lá me viram.",
@@ -986,7 +1002,10 @@
   "la": "nunc amabit me vir meus.",
   "pt": "Agora o meu marido me amará.",
   "gabarito": "[Agora ~ Desta vez] [o meu marido ~ o marido meu ~ o meu esposo ~ o meu homem] [me amará ~ vai me amar ~ há de me amar ~ amará a mim]",
-  "aceitas": [],
+  "aceitas": [
+   "agora o meu marido vai amar me",
+   "agora o meu marido ira me amar"
+  ],
   "distratores": [
    "Agora o meu marido me ama.",
    "Agora o meu marido me amou.",
@@ -1594,7 +1613,10 @@
   "la": "Date, et dabitur vobis.",
   "pt": "Dai, e vos será dado.",
   "gabarito": "[Dai ~ Deem] e [vos será dado ~ será dado a vós ~ será dado a vocês ~ a vós será dado ~ a vocês será dado ~ vos darão ~ darão a vocês ~ lhes será dado]",
-  "aceitas": [],
+  "aceitas": [
+   "dai e sera dado para vos",
+   "dai e darao a vos"
+  ],
   "distratores": [
    "Dai, e vos foi dado.",
    "Dai, e vós dareis.",
@@ -1720,7 +1742,10 @@
   "la": "Surge, et dimittam te.",
   "pt": "Levanta-te, e eu te despedirei.",
   "gabarito": "[Levanta-te ~ Te levanta ~ Levante-se ~ Se levante ~ Ergue-te ~ Levanta] e [eu ~] [te despedirei ~ o despedirei ~ despedirei você ~ te deixarei ir ~ deixarei você ir ~ te deixarei partir ~ te mandarei embora ~ vou te despedir ~ vou te deixar ir ~ vou te mandar embora]",
-  "aceitas": [],
+  "aceitas": [
+   "levanta te e eu vou te deixar partir",
+   "levanta te e eu deixarei voce partir"
+  ],
   "distratores": [
    "Levanta-te, e tu me despedirás.",
    "Levanta-te, e eu te despedi.",
@@ -1830,7 +1855,12 @@
   "la": "oro te ne celaveris me.",
   "pt": "Peço-te que não me escondas nada.",
   "gabarito": "[Eu ~] [peço-te ~ te peço ~ rogo-te ~ te rogo ~ suplico-te ~ te suplico ~ peço a ti ~ rogo a ti ~ peço a você] [que ~] [não me [escondas ~ ocultes ~ esconda ~ oculte] [nada ~] ~ nada me [escondas ~ ocultes ~ esconda ~ oculte]]",
-  "aceitas": [],
+  "aceitas": [
+   "peco te que nao escondas nada de mim",
+   "peco te que nao me escondas coisa alguma",
+   "peco te que nada escondas de mim",
+   "peco te que nao ocultes nada de mim"
+  ],
   "distratores": [
    "Peço-te que me escondas tudo.",
    "Pedes-me que não te esconda nada.",
@@ -1893,7 +1923,9 @@
   "la": "Induxisti nos in laqueum.",
   "pt": "Tu nos levaste para a armadilha.",
   "gabarito": "[[Tu ~] [nos levaste ~ levaste-nos ~ nos fizeste cair ~ fizeste-nos cair ~ nos conduziste ~ conduziste-nos ~ nos induziste ~ induziste-nos] ~ [Você ~] [nos levou ~ nos fez cair ~ nos conduziu ~ nos induziu]] [[para a ~ à ~ na ~ em] [armadilha ~ cilada] ~ [para o ~ ao ~ no] laço]",
-  "aceitas": [],
+  "aceitas": [
+   "tu nos fizeste cair numa armadilha"
+  ],
   "distratores": [
    "Nós te levamos para a armadilha.",
    "Tu nos levarás para a armadilha.",
@@ -1949,7 +1981,10 @@
   "la": "Orate ne intretis in tentationem.",
   "pt": "Orai para não entrardes em tentação.",
   "gabarito": "[Orai ~ Orem ~ Rezai ~ Rezem] [para que não [entreis ~ entrem ~ caiais ~ caiam] ~ para não [entrardes ~ entrarem ~ entrar ~ cairdes ~ caírem ~ cair]] [em ~ na] tentação",
-  "aceitas": [],
+  "aceitas": [
+   "orai a fim de que nao entreis em tentacao",
+   "orai a fim de nao entrardes em tentacao"
+  ],
   "distratores": [
    "Orai, e não entrareis em tentação.",
    "Orai para entrardes em tentação.",
@@ -2011,7 +2046,9 @@
   "la": "sed manus, manus sunt Esau.",
   "pt": "mas as mãos são as mãos de Esaú.",
   "gabarito": "[mas ~ porém ~ contudo] [as mãos, as mãos são de Esaú ~ as mãos são as mãos de Esaú ~ as mãos são de Esaú ~ as mãos são as de Esaú]",
-  "aceitas": [],
+  "aceitas": [
+   "as maos porem sao as maos de esau"
+  ],
   "distratores": [
    "mas as mãos eram as mãos de Esaú.",
    "mas as mãos serão as mãos de Esaú.",
@@ -2071,7 +2108,10 @@
   "la": "Noli vinci a malo, sed vince in bono malum.",
   "pt": "Não te deixes vencer pelo mal, mas vence o mal com o bem.",
   "gabarito": "[Não te deixes vencer pelo mal ~ Não deixes que o mal te vença ~ Não queiras ser vencido pelo mal ~ Não sejas vencido pelo mal ~ Não se deixe vencer pelo mal ~ Não seja vencido pelo mal ~ Não te deixes vencer do mal] [mas ~ e sim ~ porém] [vence ~ vença] o mal [com o bem ~ pelo bem ~ no bem ~ por meio do bem]",
-  "aceitas": [],
+  "aceitas": [
+   "nao deixes o mal te vencer mas vence o mal com o bem",
+   "nao deixes o mal vencer te mas vence o mal com o bem"
+  ],
   "distratores": [
    "Não te deixaste vencer pelo mal, mas venceste o mal com o bem.",
    "Não te deixes vencer pelo bem, mas vence o bem com o mal.",
@@ -2319,7 +2359,10 @@
   "la": "Deus propitius esto mihi peccatori.",
   "pt": "Ó Deus, sê propício a mim, pecador.",
   "gabarito": "[Deus ~ Meu Deus] [[sê ~ seja] [propício ~ favorável ~ benigno] [a mim ~ para mim ~ comigo ~ para comigo] ~ [tem ~ tenha] [piedade ~ compaixão ~ misericórdia] de mim] [pecador ~ que sou pecador ~ um pecador]",
-  "aceitas": [],
+  "aceitas": [
+   "deus se misericordioso comigo pecador",
+   "deus apieda te de mim pecador"
+  ],
   "distratores": [
    "Deus foi propício a mim, pecador.",
    "Deus é propício a mim, pecador.",
@@ -2499,7 +2542,9 @@
   "la": "nec erit Dominus vobiscum.",
   "pt": "E o Senhor não estará convosco.",
   "gabarito": "[E o Senhor não [estará ~ vai estar ~ será] [convosco ~ com vocês ~ com vós] ~ Nem o Senhor [estará ~ vai estar ~ será] [convosco ~ com vocês ~ com vós] ~ E não [estará ~ vai estar] o Senhor [convosco ~ com vocês ~ com vós]]",
-  "aceitas": [],
+  "aceitas": [
+   "e nem o senhor estara convosco"
+  ],
   "distratores": [
    "E o Senhor não está convosco.",
    "E o Senhor não estava convosco.",
@@ -2711,7 +2756,10 @@
   "la": "Quare venerunt mihi haec?",
   "pt": "Por que me aconteceram estas coisas?",
   "gabarito": "[Por que ~ Por qual motivo ~ Por que razão ~ Por quê] [[me aconteceram ~ aconteceram comigo ~ me vieram ~ vieram sobre mim ~ me sobrevieram ~ me sucederam] [estas coisas ~ tais coisas] ~ [estas coisas ~ tais coisas] [me aconteceram ~ aconteceram comigo ~ me vieram ~ vieram sobre mim ~ me sobrevieram ~ me sucederam] ~ [me aconteceu ~ aconteceu comigo] isto]",
-  "aceitas": [],
+  "aceitas": [
+   "por que isto me aconteceu",
+   "por que isto aconteceu comigo"
+  ],
   "distratores": [
    "Por que me acontecerão estas coisas?",
    "Por que me acontecem estas coisas?",
@@ -2771,7 +2819,9 @@
   "la": "et dico huic, Vade, et vadit.",
   "pt": "e digo a este: Vai, e ele vai.",
   "gabarito": "[e ~] [eu ~] [digo a este ~ digo para este ~ digo a um ~ digo-lhe ~ lhe digo] [vai ~ vá] e [ele ~] vai",
-  "aceitas": [],
+  "aceitas": [
+   "e a este digo vai e ele vai"
+  ],
   "distratores": [
    "e este me diz: Vai, e ele vai.",
    "e disse a este: Vai, e ele foi.",
