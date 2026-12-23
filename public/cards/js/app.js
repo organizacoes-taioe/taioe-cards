@@ -3297,13 +3297,23 @@ window.TaioeCardsApp = function (ctx) {
   /* dias → q: o logaritmo até os 90 dias (1 dia ≈ 0,15; 3 dias ≈ 0,31; 1 semana ≈ 0,46; 1 mês ≈ 0,76),
      depois em linha reta até os 180 */
   const qDaEspera = dias => (dias <= 0 ? 0 : dias < 90 ? Math.log1p(dias) / Math.log1p(90) : Math.min(2, 1 + (dias - 90) / 90));
-  /* dezesseis faixas: 0 = espera zero; 1 a 10, décimos do logaritmo até 90 dias; 11 a 14, de 90 a 180; 15, 180 ou mais */
-  const FAIXAS_DA_ESPERA = 16;
+  /* quarenta faixas finas, para a cor mudar aos poucos (com as dezesseis de antes, as esperas do
+     Gere, quase todas de 3 a 36 dias, cabiam em cinco, e o gráfico voltava a ter degraus, só de
+     outra cor; pedido dele, 23/12/2026): 0 = espera zero; 1 a 30, trigésimos do logaritmo até
+     90 dias; 31 a 38, de 90 a 180; 39, 180 ou mais */
+  const FAIXAS_DA_ESPERA = 40;
   const faixaDaEspera = dias => {
     const q = qDaEspera(dias);
-    return q <= 0 ? 0 : q >= 2 ? 15 : q >= 1 ? 11 + Math.min(3, Math.floor((q - 1) * 4)) : 1 + Math.min(9, Math.floor(q * 10));
+    return q <= 0 ? 0 : q >= 2 ? 39 : q >= 1 ? 31 + Math.min(7, Math.floor((q - 1) * 8)) : 1 + Math.min(29, Math.floor(q * 30));
   };
-  const qDaFaixa = k => (k === 0 ? 0 : k <= 10 ? (k - 0.5) / 10 : k < 15 ? 1 + (k - 10.5) / 4 : 2);
+  const qDaFaixa = k => (k === 0 ? 0 : k <= 30 ? (k - 0.5) / 30 : k < 39 ? 1 + (k - 30.5) / 8 : 2);
+  /* de 0 a 1, sempre o mesmo para o mesmo texto: a variação da estimativa não muda de uma abertura para outra */
+  const sorteDoTexto = txt => {
+    let h = 2166136261;
+    for (let i = 0; i < txt.length; i++) { h ^= txt.charCodeAt(i); h = Math.imul(h, 16777619); }
+    h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13;
+    return ((h >>> 0) % 100000) / 100000;
+  };
 
   function graficoDoCaminho() {
     const bruta = TaioeSincronia.limparSerie(progresso.serie);
@@ -3315,8 +3325,27 @@ window.TaioeCardsApp = function (ctx) {
     if (idx[idx.length - 1] !== n - 1) idx.push(n - 1);
 
     /* os recordes em ordem de resposta; a varredura leva a maior espera de cada card até cada ponto */
+    /* Recorde estimado (a semente de sincronia.js, e o que veio de outro aparelho no fim do dia) cai
+       sempre na última resposta de um dia: todos os do dia mudavam de cor de uma vez, em degrau.
+       Só no desenho, cada um deles vai para um ponto sorteado dentro do dia, e a espera varia de
+       uns 20% para menos a 25% para mais, para a passagem de cor sair aos poucos («faça uma
+       estimativa com variações aleatórias», Gere, 23/12/2026). O sorteio da volta não vê nada disso. */
+    const inicioDoDia = new Map();
+    {
+      const dias = Object.keys(progresso.diario || {}).sort(), n = d => (progresso.diario[d] || {}).n || 0;
+      let conta = ((progresso.totais && progresso.totais.respostas) || 0) - dias.reduce((a, d) => a + n(d), 0);
+      dias.forEach(d => {
+        const ini = Math.max(0, conta);
+        conta += n(d);
+        if (conta > ini && !inicioDoDia.has(conta)) inicioDoDia.set(conta, ini);
+      });
+    }
     const recordes = [];
-    for (const id in progresso.esperas) (progresso.esperas[id] || []).forEach(r => recordes.push([r[0], id, r[1]]));
+    for (const id in progresso.esperas) (progresso.esperas[id] || []).forEach(r => {
+      const ini = inicioDoDia.get(r[0]);
+      if (ini === undefined) { recordes.push([r[0], id, r[1]]); return; }
+      recordes.push([ini + (r[0] - ini) * sorteDoTexto(id + ':' + r[0]), id, r[1] * Math.pow(1.25, 2 * sorteDoTexto(r[0] + ':' + id) - 1)]);
+    });
     recordes.sort((a, b) => a[0] - b[0]);
     const maior = Object.create(null), h = new Array(FAIXAS_DA_ESPERA).fill(0);
     let k = 0, comEspera = 0;
@@ -3324,6 +3353,7 @@ window.TaioeCardsApp = function (ctx) {
       const p = bruta[i];
       while (k < recordes.length && recordes[k][0] <= p[0]) {
         const [, id, dias] = recordes[k++];
+        if (maior[id] !== undefined && !(dias > maior[id])) continue;   // a variação não faz a maior espera cair
         if (maior[id] === undefined) comEspera++; else h[faixaDaEspera(maior[id])]--;
         maior[id] = dias;
         h[faixaDaEspera(dias)]++;
