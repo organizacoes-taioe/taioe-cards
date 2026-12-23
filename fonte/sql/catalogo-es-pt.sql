@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-pt, leva 7c44f27a, 2859 cards.
+-- Catálogo do curso es-pt, leva 51a152df, 2859 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-pt', '7c44f27a', '2859 cards')
+values ('es-pt', '51a152df', '2859 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -2561,7 +2561,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'p1410', 'palavra', 'C1', array['substantivo', 'saúde']::text[], null, 'c9a7fce5', array['o antídoto', 'o perfume', 'o remédio', 'o veneno', 'o ácido']::text[]),
   ('es-pt', 'p1411', 'palavra', 'B1', array['verbo', 'animais']::text[], null, 'e50cd09b', array['caçar', 'criar', 'domar', 'pescar', 'soltar']::text[]),
   ('es-pt', 'p1412', 'palavra', 'C1', array['substantivo', 'objetos']::text[], null, '9659cc62', array['a rédea', 'a sela', 'o alforje', 'o chicote', 'o estribo']::text[]),
-  ('es-pt', 'p1413', 'palavra', 'C1', array['substantivo', 'cotidiano']::text[], null, 'ca479b6d', array['a corda', 'o cabo', 'o fardo', 'o laço', 'o nó']::text[]),
+  ('es-pt', 'p1413', 'palavra', 'C1', array['substantivo', 'cotidiano']::text[], null, '8658518a', array['a corda (fio trançado)', 'o cabo (de ferramenta)', 'o fardo (volume amarrado)', 'o laço (nó de fita)', 'o nó (laço apertado)']::text[]),
   ('es-pt', 'p1414', 'palavra', 'C1', array['verbo', 'cultura']::text[], null, '48de5144', array['abençoar', 'blasfemar', 'confessar', 'louvar', 'rezar']::text[]),
   ('es-pt', 'p1415', 'palavra', 'C1', array['verbo', 'natureza']::text[], null, 'e813497c', array['assobiar / apitar', 'cantar / entoar', 'gemer / lamentar', 'rugir / bramir', 'sussurrar / murmurar']::text[]),
   ('es-pt', 'p1416', 'palavra', 'C1', array['verbo', 'natureza']::text[], null, 'f817d523', array['afundar / sumir', 'apodrecer / estragar', 'brotar / nascer', 'enterrar / cobrir', 'murchar / secar']::text[]),
