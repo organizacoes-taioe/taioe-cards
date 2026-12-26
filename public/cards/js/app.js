@@ -3297,16 +3297,12 @@ window.TaioeCardsApp = function (ctx) {
   /* dias → q: o logaritmo até os 90 dias (1 dia ≈ 0,15; 3 dias ≈ 0,31; 1 semana ≈ 0,46; 1 mês ≈ 0,76),
      depois em linha reta até os 180 */
   const qDaEspera = dias => (dias <= 0 ? 0 : dias < 90 ? Math.log1p(dias) / Math.log1p(90) : Math.min(2, 1 + (dias - 90) / 90));
-  /* quarenta faixas finas, para a cor mudar aos poucos (com as dezesseis de antes, as esperas do
-     Gere, quase todas de 3 a 36 dias, cabiam em cinco, e o gráfico voltava a ter degraus, só de
-     outra cor; pedido dele, 23/12/2026): 0 = espera zero; 1 a 30, trigésimos do logaritmo até
-     90 dias; 31 a 38, de 90 a 180; 39, 180 ou mais */
-  const FAIXAS_DA_ESPERA = 40;
-  const faixaDaEspera = dias => {
-    const q = qDaEspera(dias);
-    return q <= 0 ? 0 : q >= 2 ? 39 : q >= 1 ? 31 + Math.min(7, Math.floor((q - 1) * 8)) : 1 + Math.min(29, Math.floor(q * 30));
-  };
-  const qDaFaixa = k => (k === 0 ? 0 : k <= 30 ? (k - 0.5) / 30 : k < 39 ? 1 + (k - 30.5) / 8 : 2);
+  /* Cor palavra por palavra (pedido do Gere, 26/12/2026: «Sim, por palavra!»; antes eram 16 e
+     depois 40 faixas, cada uma com uma cor só, e as passagens se viam). Em cada ponto, as palavras
+     da volta vão da menor para a maior espera, cada uma com a cor da sua espera. No desenho, a cor
+     muda de DQ em DQ de q (201 tons da ida ao branco, uns 100 só entre 1 dia e 3 meses): a
+     diferença entre dois tons vizinhos fica abaixo do que o olho separa. */
+  const DQ = 0.01, TONS = Math.round(2 / DQ) + 1;
   /* de 0 a 1, sempre o mesmo para o mesmo texto: a variação da estimativa não muda de uma abertura para outra */
   const sorteDoTexto = txt => {
     let h = 2166136261;
@@ -3347,24 +3343,29 @@ window.TaioeCardsApp = function (ctx) {
       recordes.push([ini + (r[0] - ini) * sorteDoTexto(id + ':' + r[0]), id, r[1] * Math.pow(1.25, 2 * sorteDoTexto(r[0] + ':' + id) - 1)]);
     });
     recordes.sort((a, b) => a[0] - b[0]);
-    const maior = Object.create(null), h = new Array(FAIXAS_DA_ESPERA).fill(0);
+    const maior = Object.create(null);
     let k = 0, comEspera = 0;
     const pontos = idx.map(i => {
       const p = bruta[i];
       while (k < recordes.length && recordes[k][0] <= p[0]) {
         const [, id, dias] = recordes[k++];
         if (maior[id] !== undefined && !(dias > maior[id])) continue;   // a variação não faz a maior espera cair
-        if (maior[id] === undefined) comEspera++; else h[faixaDaEspera(maior[id])]--;
+        if (maior[id] === undefined) comEspera++;
         maior[id] = dias;
-        h[faixaDaEspera(dias)]++;
       }
       const ida = TRILHAS ? 0 : p[1];
       const volta = p.slice(1).reduce((a, b) => a + b, 0) - ida;
-      /* recorde de card que saiu do jogo (arquivado, recomeçado) sobra: as faixas encolhem por igual */
-      const f = comEspera > volta ? volta / comEspera : 1;
-      const linha = h.map(x => Math.round(x * f));
-      linha[0] = Math.max(0, volta - linha.reduce((a, b) => a + b, 0) + linha[0]);
-      return { r: p[0], ida: ida, volta: volta, faixas: linha };
+      /* card da volta ainda sem recorde fica embaixo, com espera zero; recorde de card que saiu do
+         jogo (arquivado, recomeçado) sobra, e então as palavras encolhem por igual */
+      /* abaixo[m]: quantas palavras têm o tom menor que m; card da volta ainda sem recorde fica
+         embaixo, com espera zero; recorde de card que saiu do jogo (arquivado, recomeçado) sobra,
+         e então as palavras encolhem por igual */
+      const conta = new Array(TONS).fill(0);
+      conta[0] = Math.max(0, volta - comEspera);
+      for (const id in maior) conta[Math.min(TONS - 1, Math.floor(qDaEspera(maior[id]) / DQ))]++;
+      const fator = volta / Math.max(1, conta.reduce((a, b) => a + b, 0)), abaixo = [0];
+      for (let m = 0; m < TONS; m++) abaixo.push(abaixo[m] + conta[m] * fator);
+      return { r: p[0], ida: ida, volta: volta, abaixo: abaixo };
     });
 
     const L = 34, R = 634, T = 10, B = 330, ALT = 352;
@@ -3379,19 +3380,19 @@ window.TaioeCardsApp = function (ctx) {
       svg += '<line x1="' + L + '" y1="' + y(v) + '" x2="' + R + '" y2="' + y(v) + '" class="malha"/>' +
         '<text x="' + (L - 6) + '" y="' + (Number(y(v)) + 3.5).toFixed(1) + '" class="eixo" text-anchor="end">' + v + '</text>';
     }
-    /* de baixo para cima: a ida, e a volta da espera zero à maior; faixas coladas, para o degradê
-       se ler inteiro (a borda na cor da faixa fecha a fresta do antisserrilhado) */
-    let base = pontos.map(() => 0);
-    const banda = (valores, cor) => {
-      if (!valores.some(v => v > 0)) return;
-      const cima = base.map((b, i) => b + valores[i]);
-      svg += '<path d="M' + pontos.map((p, i) => x(p) + ' ' + y(cima[i])).concat(pontos.map((p, i) => x(p) + ' ' + y(base[i])).reverse()).join('L') +
-        'Z" fill="' + cor + '" stroke="' + cor + '" stroke-width=".6"/>';
-      base = cima;
-    };
-    banda(pontos.map(p => p.ida), COR_IDA);
-    if (!TRILHAS) svg += '<path d="M' + pontos.map((p, i) => x(p) + ' ' + y(base[i])).join('L') + '" fill="none" class="fresta"/>';
-    for (let f = 0; f < FAIXAS_DA_ESPERA; f++) banda(pontos.map(p => p.faixas[f]), corDaEspera(qDaFaixa(f)));
+    /* a volta, de cima para baixo: cada tom pinta do eixo até o alto das palavras dele, e o tom
+       de baixo cobre o resto (pintura sobreposta: entre dois tons não sobra fresta); a ida por cima */
+    for (let m = TONS - 1; m >= 0; m--) {
+      if (!pontos.some(p => p.abaixo[m + 1] > p.abaixo[m])) continue;
+      const cor = corDaEspera(Math.min(2, (m + 0.5) * DQ));
+      svg += '<path d="M' + x(pontos[0]) + ' ' + B + 'L' + pontos.map(p => x(p) + ' ' + y(p.ida + p.abaixo[m + 1])).join('L') +
+        'L' + x(pontos[pontos.length - 1]) + ' ' + B + 'Z" fill="' + cor + '" stroke="' + cor + '" stroke-width=".6"/>';
+    }
+    if (!TRILHAS && pontos.some(p => p.ida > 0)) {
+      svg += '<path d="M' + x(pontos[0]) + ' ' + B + 'L' + pontos.map(p => x(p) + ' ' + y(p.ida)).join('L') +
+        'L' + x(pontos[pontos.length - 1]) + ' ' + B + 'Z" fill="' + COR_IDA + '" stroke="' + COR_IDA + '" stroke-width=".6"/>';
+      svg += '<path d="M' + pontos.map(p => x(p) + ' ' + y(p.ida)).join('L') + '" fill="none" class="fresta"/>';
+    }
 
     const passoX = vao > 2000 ? 500 : vao > 800 ? 250 : vao > 300 ? 100 : 50;
     for (let v = Math.ceil(xIni / passoX) * passoX; v <= xIni + vao; v += passoX) {
