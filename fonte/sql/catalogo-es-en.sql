@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-en, leva a4621e19, 2787 cards.
+-- Catálogo do curso es-en, leva 8c9cea50, 2787 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-en', 'a4621e19', '2787 cards')
+values ('es-en', '8c9cea50', '2787 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -2489,7 +2489,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1410', 'palavra', 'C1', array['substantivo', 'saúde']::text[], null, 'c9a7fce5', array['the acid', 'the antidote', 'the medicine', 'the perfume', 'the poison']::text[]),
   ('es-en', 'p1411', 'palavra', 'B1', array['verbo', 'animais']::text[], null, 'e50cd09b', array['to fish', 'to hunt', 'to raise', 'to release', 'to tame']::text[]),
   ('es-en', 'p1412', 'palavra', 'C1', array['substantivo', 'objetos']::text[], null, '9659cc62', array['the rein', 'the saddle', 'the saddlebag', 'the stirrup', 'the whip']::text[]),
-  ('es-en', 'p1413', 'palavra', 'C1', array['substantivo', 'cotidiano']::text[], null, 'ca479b6d', array['the bow', 'the bundle', 'the handle', 'the knot', 'the rope']::text[]),
+  ('es-en', 'p1413', 'palavra', 'C1', array['substantivo', 'cotidiano']::text[], null, '8658518a', array['the bow', 'the bundle', 'the handle', 'the knot', 'the rope']::text[]),
   ('es-en', 'p1414', 'palavra', 'C1', array['verbo', 'cultura']::text[], null, '48de5144', array['to blaspheme', 'to bless', 'to confess', 'to praise', 'to pray']::text[]),
   ('es-en', 'p1415', 'palavra', 'C1', array['verbo', 'natureza']::text[], null, 'e813497c', array['to moan / to lament', 'to roar / to bellow', 'to sing / to chant', 'to whisper / to murmur', 'to whistle / to blow']::text[]),
   ('es-en', 'p1416', 'palavra', 'C1', array['verbo', 'natureza']::text[], null, 'f817d523', array['to bury / to cover', 'to rot / to spoil', 'to sink / to vanish', 'to sprout / to well up', 'to wither / to dry up']::text[]),
