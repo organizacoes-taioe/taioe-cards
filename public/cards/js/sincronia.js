@@ -629,30 +629,41 @@
       var g = await gravarEsperas(linhas);
       return !g.error;
     }
+    /* Até onde este aparelho já leu as esperas: a marca mora no progresso, junto com elas, e as
+       duas se gravam juntas. Até 27/12/2026 ela ficava na fila, que se grava na hora, e o
+       progresso um pouco depois: o celular que fechava o app nesse meio-tempo ficava com a
+       marca e sem as esperas, e o gráfico do latim dele saía de uma cor só (o do PC, certo).
+       Progresso sem a marca (todo aparelho, na primeira abertura depois dessa mudança) relê
+       todas as esperas do curso uma vez. */
     async function juntarEsperas() {
       var p = o.progresso();
       p.esperas = p.esperas || {};
-      var novas = await lerTudo('esperas', 'card_id,respostas,dias,criado_em', ['criado_em', 'card_id', 'respostas'], fila.esperasAte || null);
+      var ler = function () {
+        var ate = o.progresso().esperasAte || null;
+        return lerTudo('esperas', 'card_id,respostas,dias,criado_em', ['criado_em', 'card_id', 'respostas'], ate);
+      };
+      var novas = await ler();
       if (!novas) return false;
       if (!fila.esperasSemeadas) {
         var semeada = novas.some(function (l) { return l.card_id === SEMENTE; });
-        if (!semeada && fila.esperasAte) {   // aparelho que já tinha lido antes de a semente existir: confere
+        if (!semeada && p.esperasAte) {   // aparelho que já tinha lido antes de a semente existir: confere
           var s = await sb.schema('cards').from('esperas').select('card_id').eq('usuario_id', uid).eq('curso', curso).eq('card_id', SEMENTE).limit(1);
           if (s.error) return false;
           semeada = (s.data || []).length > 0;
         }
         if (!semeada) {
           if (!(await semearEsperas(p))) return false;
-          novas = await lerTudo('esperas', 'card_id,respostas,dias,criado_em', ['criado_em', 'card_id', 'respostas'], fila.esperasAte || null);
+          novas = await ler();
           if (!novas) return false;
         }
         fila.esperasSemeadas = true;
+        salvarFila();
       }
       p = o.progresso();
       p.esperas = p.esperas || {};
       novas.forEach(function (l) { juntarEspera(p, l.card_id, l.respostas, l.dias); });
-      if (novas.length) fila.esperasAte = novas[novas.length - 1].criado_em;
-      salvarFila();
+      if (novas.length) p.esperasAte = novas[novas.length - 1].criado_em;
+      delete fila.esperasAte;   // a marca velha, da fila
       return true;
     }
 
