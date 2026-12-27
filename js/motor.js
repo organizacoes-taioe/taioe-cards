@@ -2036,9 +2036,8 @@ window.Motor = (function () {
     return k;
   }
 
-  /* A palavra que segura o próximo verso, quando é a única que falta nele (ou null): o card dela
-     passa à frente das revisões (pedido do Gere, 27/11/2026: os versos paravam dias numa palavra
-     que voltava a cada 4 ou 5 dias). Devolve o id que está na fila: o da própria palavra, ou o
+  /* A palavra que segura o próximo verso, quando é a única que falta nele (ou null). De 27/11 a
+     27/12/2026 o card dela passava à frente de tudo; o app não usa mais (ver pesosDosTextos). Devolve o id que está na fila: o da própria palavra, ou o
      card que conta por ela (a flexão que dorme, a variante). */
   function palavraQueSeguraVerso(texto, estados, arquivados, vistos) {
     const vs = versosDoTexto(texto);
@@ -2065,6 +2064,35 @@ window.Motor = (function () {
       }
     }
     return faltam;
+  }
+
+  /* ── o peso da palavra que um texto espera ──
+     A palavra que um texto ativo ainda espera para ser lido (a ida aberta, em verso não lido)
+     vale PESO_DO_TEXTO vezes na escolha da ida (escolherNaFila) e, onde o card já estreia na
+     volta (latim), no sorteio da volta. Pedido do Gere, 27/12/2026: o furo de 27/11 (a única
+     palavra que faltava no PRÓXIMO VERSO passava à frente de tudo) servia quase só ao verso
+     curto; os poemas saíam depressa e as prosas travavam. Agora o peso é o mesmo para toda
+     palavra que falta no texto inteiro, poema ou prosa, e nada passa «à frente de tudo».
+     Simulado (fonte/simular-textos.js, espanhol, 120 dias, 4 sementes), textos lidos poema/prosa:
+     com o furo 11,2/8,2; sem nada 5,2/3,0; peso 5: 11,8/11,5. Custo: a ida das outras palavras
+     fecha em 3,6 dias, e não 3,0; os cards novos por dia não mudam.
+     No sorteio da volta o peso é outro, PESO_DO_TEXTO_NA_VOLTA: lá os pesos vão de 0,0004 a
+     centenas, e 5 não mexia (latim simulado, 120 dias, 2 sementes, textos lidos: com o furo 6,5;
+     peso 5: 6,5; peso 20: 13; a volta das outras palavras de 10,5 para 12 dias).
+     Devolve a função id → peso da ida (1 para as outras), ou null sem texto ativo. */
+  const PESO_DO_TEXTO = 5;
+  const PESO_DO_TEXTO_NA_VOLTA = 20;
+
+  function pesosDosTextos(ativos, estados, arquivados, lidos) {
+    const quais = new Set();
+    for (const t of ativos || []) {
+      for (const id of faltamNoTexto(t, estados, arquivados, versosVistos(t, lidos))) {
+        if (String(id)[0] === '+') continue;
+        quais.add(id);
+        quais.add(quemConta(id, estados || {}));
+      }
+    }
+    return quais.size ? (id => (quais.has(id) ? PESO_DO_TEXTO : 1)) : null;
   }
 
   /* Quantos versos a pessoa já viu (textos.lidos guarda «<id>#<k>» por verso,
@@ -2360,13 +2388,13 @@ window.Motor = (function () {
   }
 
   /* O índice, dentro da fila, do card que sai agora. */
-  function escolherNaFila(fila, estados, respostas) {
+  function escolherNaFila(fila, estados, respostas, peso) {
     if (!fila.length) return -1;
     const devidos = fila.some(id => cumpriu(estados[id], respostas));
     let melhor = -1, maior = -Infinity;
     fila.forEach((id, i) => {
       if (devidos && !cumpriu(estados[id], respostas)) return;
-      const u = urgencia(estados[id], respostas);
+      const u = urgencia(estados[id], respostas) * ((peso && peso(id)) || 1);
       if (u > maior) { maior = u; melhor = i; }
     });
     return melhor;
@@ -2559,11 +2587,11 @@ window.Motor = (function () {
   }
 
   /* O sorteio: devolve o id, ou null se a lista está vazia. */
-  function sortearDaVolta(ids, estadoDe, esperaDe, agoraMs) {
+  function sortearDaVolta(ids, estadoDe, esperaDe, agoraMs, peso) {
     let total = 0;
     const pesos = ids.map(id => {
       const e = estadoDe(id);
-      const p = e ? pesoNaVolta(e, esperaDe ? esperaDe(id) : 0, agoraMs) : 0;
+      const p = e ? pesoNaVolta(e, esperaDe ? esperaDe(id) : 0, agoraMs) * (peso && peso(id) > 1 ? PESO_DO_TEXTO_NA_VOLTA : 1) : 0;
       total += p;
       return p;
     });
@@ -2594,11 +2622,11 @@ window.Motor = (function () {
       if (Math.random() < chanceDoProximoNovo(c)) return { grupo: 'novo' };
       const ida = soIda() ? [] : ((c.livres && c.livres.esPt) || []);
       if (ida.length && (!c.volta.length || Math.random() < SORTEIO.parteDaIda)) {
-        return { grupo: 'revisao', fila: 'esPt', id: ida[escolherNaFila(ida, c.estados, c.respostas)] };
+        return { grupo: 'revisao', fila: 'esPt', id: ida[escolherNaFila(ida, c.estados, c.respostas, c.pesoDoTexto)] };
       }
       if (!c.volta.length) return null;
       const estadoDe = c.estadoDe || (id => c.estados[id]);
-      return { grupo: 'revisao', fila: 'volta', id: sortearDaVolta(c.volta, estadoDe, c.esperaDe, Date.parse(c.agora) || Date.now()) };
+      return { grupo: 'revisao', fila: 'volta', id: sortearDaVolta(c.volta, estadoDe, c.esperaDe, Date.parse(c.agora) || Date.now(), c.pesoDoTexto) };
     }
     const g = gruposProntos(c);
     if (Math.random() < chanceDoProximoNovo(c)) return { grupo: 'novo' };
@@ -5205,7 +5233,7 @@ window.Motor = (function () {
     urgencia, cumpriu, escolherNaFila, podeVoltar, INTERVALO_MINIMO, vezDoDominado, ESPACO_DOMINADO,
     ALVO_IDA_MIN, ALVO_IDA_MAX, alvoDaFila, acertoRecente, atrasadoQueFura,
     MAX_TEXTOS, TEXTO_A_CADA, vezDoTexto, idaFechada, dominadosNoTotal, versosDoTexto, versosProntos, faltamNoTexto, versosVistos, textoTerminado,
-    andamentoDoTexto, palavraQueSeguraVerso, acordada, textosAutomaticos, escolhaDosTextos, textosAtivos, textosQueSoltamPalavras, palavrasDosTextos, ehLeitura,
+    andamentoDoTexto, palavraQueSeguraVerso, pesosDosTextos, PESO_DO_TEXTO, PESO_DO_TEXTO_NA_VOLTA, acordada, textosAutomaticos, escolhaDosTextos, textosAtivos, textosQueSoltamPalavras, palavrasDosTextos, ehLeitura,
     partesDaObra, parteDaVez, parteSeguinte, textoEscolhivel,
     liberado, liberadaEm, venceuEm, requeridas, arquivado, sabidaEm,
     situacaoDaFrase, atualizarEmVista, palavrasEmVista, FRASES_EM_VISTA,

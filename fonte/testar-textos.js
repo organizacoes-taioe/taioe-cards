@@ -200,5 +200,22 @@ secao('a palavra que segura o verso');
   ok(M.palavraQueSeguraVerso(T, { a: dominado('a'), b: dominado('b'), c: dominado('c'), d: dominado('d'), e: dominado('e') }, {}, 0) === null, 'tudo pronto: nada');
 }
 
+/* ═══════════ o peso da palavra que o texto espera (27/12/2026) ═══════════ */
+secao('o peso da palavra que o texto espera');
+{
+  const T = { id: 'pw', blocos: [[{ t: '1', requer: ['a', 'b'] }, { t: '2', requer: ['c'] }, { t: '3', requer: ['d', '+x'] }]] };
+  const naIdaW = id => ({ id, etapa: 'escrita', vistas: 2, acertos: 2, erros: 0 });
+  const est = { a: dominado('a'), b: naIdaW('b'), c: naIdaW('c') };
+  const w = M.pesosDosTextos([T], est, {}, {});
+  ok(w('b') === M.PESO_DO_TEXTO && w('c') === M.PESO_DO_TEXTO && w('d') === M.PESO_DO_TEXTO, 'toda palavra que falta no texto inteiro pesa, e não só a do próximo verso');
+  ok(w('a') === 1 && w('zz') === 1 && w('+x') === 1, 'a que já fecha a ida, a de fora e a sem card não pesam');
+  ok(M.pesosDosTextos([T], est, {}, { 'pw#1': 1 })('b') === 1, 'palavra de verso já lido não pesa');
+  ok(M.pesosDosTextos([], est, {}, {}) === null && M.pesosDosTextos([T], est, {}, { pw: 1 }) === null, 'sem texto ativo, ou com o texto lido, nada');
+  /* na ida, entre dois que já cumpriram a distância, sai o do texto mesmo tendo esperado menos */
+  const fila = { x: Object.assign(naIdaW('x'), { naFila: { desde: 0, distancia: 60 } }), b: Object.assign(naIdaW('b'), { naFila: { desde: 30, distancia: 60 } }) };
+  ok(M.escolherNaFila(['x', 'b'], fila, 100) === 0 && M.escolherNaFila(['x', 'b'], fila, 100, w) === 1, 'na ida, a palavra do texto passa na frente');
+  ok(M.escolherNaFila(['x', 'b'], fila, 70, w) === 0, 'mas não antes de cumprir a distância, se outro já cumpriu');
+}
+
 console.log('\n  ' + feitas + ' conferências' + (falhas ? ', ' + falhas + ' falharam' : ', todas passaram') + '\n');
 process.exit(falhas ? 1 : 0);
