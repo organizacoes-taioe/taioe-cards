@@ -3364,7 +3364,8 @@ window.TaioeCardsApp = function (ctx) {
         '<text x="' + (L - 6) + '" y="' + (Number(y(v)) + 3.5).toFixed(1) + '" class="eixo" text-anchor="end">' + v + '</text>';
     }
     /* a volta, de cima para baixo: cada tom pinta do eixo até o alto das palavras dele, e o tom
-       de baixo cobre o resto (pintura sobreposta: entre dois tons não sobra fresta); a ida por cima */
+       de baixo cobre o resto (pintura sobreposta: entre dois tons não sobra fresta); a ida por cima,
+       sem linha entre ela e a volta (a linha escura saiu a pedido do Gere, 27/12/2026) */
     for (let m = TONS - 1; m >= 0; m--) {
       if (!pontos.some(p => p.abaixo[m + 1] > p.abaixo[m])) continue;
       const cor = corDaEspera(Math.min(2, (m + 0.5) * DQ));
@@ -3374,7 +3375,6 @@ window.TaioeCardsApp = function (ctx) {
     if (!TRILHAS && pontos.some(p => p.ida > 0)) {
       svg += '<path d="M' + x(pontos[0]) + ' ' + B + 'L' + pontos.map(p => x(p) + ' ' + y(p.ida)).join('L') +
         'L' + x(pontos[pontos.length - 1]) + ' ' + B + 'Z" fill="' + COR_IDA + '" stroke="' + COR_IDA + '" stroke-width=".6"/>';
-      svg += '<path d="M' + pontos.map(p => x(p) + ' ' + y(p.ida)).join('L') + '" fill="none" class="fresta"/>';
     }
 
     const passoX = vao > 2000 ? 500 : vao > 800 ? 250 : vao > 300 ? 100 : 50;
