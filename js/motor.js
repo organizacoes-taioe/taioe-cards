@@ -2360,13 +2360,13 @@ window.Motor = (function () {
   }
 
   /* O índice, dentro da fila, do card que sai agora. */
-  function escolherNaFila(fila, estados, respostas) {
+  function escolherNaFila(fila, estados, respostas, peso) {
     if (!fila.length) return -1;
     const devidos = fila.some(id => cumpriu(estados[id], respostas));
     let melhor = -1, maior = -Infinity;
     fila.forEach((id, i) => {
       if (devidos && !cumpriu(estados[id], respostas)) return;
-      const u = urgencia(estados[id], respostas);
+      const u = urgencia(estados[id], respostas) * ((peso && peso(id)) || 1);
       if (u > maior) { maior = u; melhor = i; }
     });
     return melhor;
@@ -2594,7 +2594,7 @@ window.Motor = (function () {
       if (Math.random() < chanceDoProximoNovo(c)) return { grupo: 'novo' };
       const ida = soIda() ? [] : ((c.livres && c.livres.esPt) || []);
       if (ida.length && (!c.volta.length || Math.random() < SORTEIO.parteDaIda)) {
-        return { grupo: 'revisao', fila: 'esPt', id: ida[escolherNaFila(ida, c.estados, c.respostas)] };
+        return { grupo: 'revisao', fila: 'esPt', id: ida[escolherNaFila(ida, c.estados, c.respostas, c.pesoNaIda)] };
       }
       if (!c.volta.length) return null;
       const estadoDe = c.estadoDe || (id => c.estados[id]);
