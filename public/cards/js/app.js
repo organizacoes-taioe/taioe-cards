@@ -1488,27 +1488,12 @@ window.TaioeCardsApp = function (ctx) {
       c.volta = c.todosDaVolta.filter(id => livre(id) && ultimosRespondidos.indexOf(id) < 0);
       c.esperaDe = esperaDe;
     }
-    return c;
-  }
-
-  /* A palavra que é a única que falta no próximo verso de um texto ativo passa à frente de tudo,
-     depois de esperar o intervalo mínimo (pedido do Gere, 27/11/2026: os versos paravam dias numa
-     palavra que voltava a cada 4 ou 5 dias). Se ela ainda não estreou, estreia agora. Tira da
-     fila e devolve o id, ou null. */
-  function palavraDoVerso(c) {
-    const lidos = progresso.textos.lidos;
-    for (const txt of textosAtivosAgora()) {
-      const id = Motor.palavraQueSeguraVerso(txt, progresso.cards, progresso.arquivados || {}, Motor.versosVistos(txt, lidos));
-      if (!id) continue;
-      for (const k of ['esPt', 'ptEs']) {
-        if (c.livres[k].indexOf(id) < 0) continue;
-        const fila = k === 'esPt' ? progresso.filaEsPt : progresso.filaPtEs;
-        return fila.splice(fila.indexOf(id), 1)[0];
-      }
-      const i = progresso.ineditos.indexOf(id);
-      if (i >= 0) return progresso.ineditos.splice(i, 1)[0];
+    /* a palavra que um texto ativo espera pesa mais, na ida e (latim) na volta: Motor.pesosDosTextos */
+    if (COM_TEXTOS) {
+      c.pesoDoTexto = Motor.pesosDosTextos(textosAtivosAgora(), progresso.cards, progresso.arquivados || {},
+        (progresso.textos && progresso.textos.lidos) || {});
     }
-    return null;
+    return c;
   }
 
   function escolherProximoId() {
@@ -1520,8 +1505,6 @@ window.TaioeCardsApp = function (ctx) {
       return v !== null ? progresso.dominados.splice(v, 1)[0] : null;
     }
     const c = contextoDaEscolha();
-    const doVerso = palavraDoVerso(c);
-    if (doVerso) return doVerso;
     const filaDe = k => (k === 'esPt' ? progresso.filaEsPt : progresso.filaPtEs);
     const tirar = (k, id) => filaDe(k).splice(filaDe(k).indexOf(id), 1)[0];
     const e = Motor.escolherProximo(c);

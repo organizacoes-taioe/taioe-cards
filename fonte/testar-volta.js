@@ -58,6 +58,11 @@ let x = 0;
 for (let i = 0; i < 3000; i++) if (M.sortearDaVolta(['x', 'y'], id => dois[id], id => (id === 'x' ? 4 : 120), AGORA) === 'x') x++;
 ok(x > 2900, 'entre dois parados há 20 dias, sai quase sempre o que só aguentou 4');
 
+/* a palavra que um texto espera pesa mais no sorteio (27/12/2026) */
+let y = 0;
+for (let i = 0; i < 3000; i++) if (M.sortearDaVolta(['x', 'y'], id => dois[id], () => 4, AGORA, id => (id === 'y' ? M.PESO_DO_TEXTO : 1)) === 'y') y++;
+ok(Math.abs(y / 3000 - M.PESO_DO_TEXTO_NA_VOLTA / (M.PESO_DO_TEXTO_NA_VOLTA + 1)) < 0.03, 'entre dois iguais, o do texto sai na proporção do peso da volta');
+
 /* a regra antiga continua lá */
 M.usarDegraus(true);
 ok(!M.semDegraus() && M.escolherProximo(ctx({ vencidos: 0 })).fila !== 'volta', 'usarDegraus(true) devolve a regra antiga');

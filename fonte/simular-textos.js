@@ -10,18 +10,20 @@
    com uma volta parecida com a do Gere em 19/12 e parte das palavras dos textos já sabida.
    Ficam ativos um poema e uma prosa; terminou um, entra o seguinte do mesmo tipo.
 
-   Uso: node fonte/simular-textos.js [--regra=atual|semfuro|peso] [--peso=2] [--fim=3] [--poucas=6]
+   Uso: node fonte/simular-textos.js [--regra=peso|atual|semfuro|varia] [--peso=2] [--fim=3] [--poucas=6] [--latim]
                                      [--dias=120] [--semente=11] [--sabe=50] [--lingua=es] [--todos]
-     atual    a única palavra que falta no próximo verso passa à frente de tudo (27/11)
+     peso     a regra no ar desde 27/12/2026: Motor.pesosDosTextos (o padrão)
+     atual    a de 27/11 a 27/12: a única palavra que falta no próximo verso passa à frente de tudo
      semfuro  sem isso, e sem peso nenhum
-     peso     sem o furo; a palavra que um texto ativo espera pesa --peso na ida, e sobe até
+     varia    para experimentar: a palavra que um texto ativo espera pesa --peso, e sobe até
               --fim quando faltam --poucas ou menos no texto inteiro
+     --latim  o modo trilhas (o card já estreia na volta), com --lingua=la
    ──────────────────────────────────────────────────────────────── */
 'use strict';
 const fs = require('fs'), path = require('path');
 const arg = (n, p) => { const a = process.argv.find(x => x.startsWith('--' + n + '=')); return a ? a.split('=')[1] : p; };
 const tem = n => process.argv.includes('--' + n);
-const REGRA = arg('regra', 'atual'), DIAS = Number(arg('dias', 120)), SABE = Number(arg('sabe', 50)) / 100, LINGUA = arg('lingua', 'es');
+const REGRA = arg('regra', 'peso'), DIAS = Number(arg('dias', 120)), SABE = Number(arg('sabe', 50)) / 100, LINGUA = arg('lingua', 'es');
 const PESO = Number(arg('peso', 2)), FIM = Number(arg('fim', 3)), POUCAS = Number(arg('poucas', 6)), TODOS = tem('todos'), CALADO = tem('calado');
 
 let semente = Number(arg('semente', 11));
@@ -43,6 +45,7 @@ const janela = {};
 new Function('window', 'Date', fs.readFileSync(path.join(__dirname, '..', 'js', 'motor.js'), 'utf8'))(janela, DataFalsa);
 const M = janela.Motor;
 M.usarBaralho(LINGUA, 'pt');
+if (tem('latim')) M.usarModo('trilhas');
 const jt = { TEXTOS: {} };
 new Function('window', fs.readFileSync(path.join(__dirname, '..', 'public', 'cards', 'data', 'textos-' + LINGUA + '.js'), 'utf8'))(jt);
 const requerDe = t => [...new Set(M.versosDoTexto(t).flatMap(l => (l && l.requer) || []))];
@@ -135,10 +138,12 @@ function escolher() {
       const id = M.palavraQueSeguraVerso(t, p.cards, p.arquivados, M.versosVistos(t, p.lidos));
       if (!id) continue;
       if (c.livres.esPt.indexOf(id) >= 0) { furos[t.tipo]++; return p.ida.splice(p.ida.indexOf(id), 1)[0]; }
+      if (M.soIda() && c.volta.indexOf(id) >= 0) { furos[t.tipo]++; return p.volta.splice(p.volta.indexOf(id), 1)[0]; }
       if (!p.cards[id]) { furos[t.tipo]++; return id; }
     }
   }
-  if (REGRA === 'peso') { const w = pesosDosTextos(); c.pesoNaIda = id => w.get(id) || 1; }
+  if (REGRA === 'varia') { const w = pesosDosTextos(); c.pesoDoTexto = id => w.get(id) || 1; }
+  if (REGRA === 'peso') c.pesoDoTexto = M.pesosDosTextos(ativos(), p.cards, p.arquivados, p.lidos);
   ultimaChance = M.chanceDoProximoNovo(c);
   const e = M.escolherProximo(c);
   if (!e || e.grupo === 'novo') return proximoNovo();
@@ -163,8 +168,8 @@ function responder(id) {
   const g = p.diario[dia] || (p.diario[dia] = { n: 0, ok: 0 });
   g.n++; if (r.acertou) g.ok++;
   est.naFila = { desde: p.respostas, distancia: M.distanciaNaFila(est, r) };
-  if (M.filaDe(est) === 'esPt') p.ida.push(id);
-  else { if (!est.fechouIda) est.fechouIda = AGORA; p.volta.push(id); }
+  if (!est.fechouIda && M.idaFechada(id, p.cards, p.arquivados)) est.fechouIda = AGORA;
+  if (M.filaDe(est) === 'esPt' && !M.soIda()) p.ida.push(id); else p.volta.push(id);
   return estreia;
 }
 
@@ -204,7 +209,7 @@ const ateIda = doTexto => med(meio.filter(e => !!e.doTexto === doTexto).map(e =>
 resumo.geral = { novosDia: media(DIARIO.filter(r => r.d > 10).map(r => r.novos)), ida: media(DIARIO.filter(r => r.d > 10).map(r => r.ida)),
   idaTexto: ateIda(true), idaOutras: ateIda(false) };
 if (tem('json')) { console.log(JSON.stringify(resumo)); process.exit(0); }
-console.log('\nregra: ' + REGRA + (REGRA === 'peso' ? ' (' + PESO + ' a ' + FIM + ', poucas = ' + POUCAS + ')' : '') + ' · ' + DIAS + ' dias · sabe ' + Math.round(SABE * 100) + '% das palavras dos textos');
+console.log('\nregra: ' + REGRA + (REGRA === 'varia' ? ' (' + PESO + ' a ' + FIM + ', poucas = ' + POUCAS + ')' : '') + ' · ' + DIAS + ' dias · sabe ' + Math.round(SABE * 100) + '% das palavras dos textos');
 for (const tipo of ['poema', 'prosa']) {
   const r = resumo[tipo];
   console.log('  ' + tipo + ': ' + r.textos + ' lidos · ' + r.dias.toFixed(1) + ' dias por texto (' + r.faltavam.toFixed(0) + ' palavras faltando, ' + r.porPalavra.toFixed(2) +
