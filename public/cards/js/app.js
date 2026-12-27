@@ -1489,7 +1489,7 @@ window.TaioeCardsApp = function (ctx) {
       c.esperaDe = esperaDe;
     }
     /* a palavra que um texto ativo espera pesa mais, na ida e (latim) na volta: Motor.pesosDosTextos */
-    if (COM_TEXTOS) {
+    if (TEXTOS.length) {
       c.pesoDoTexto = Motor.pesosDosTextos(textosAtivosAgora(), progresso.cards, progresso.arquivados || {},
         (progresso.textos && progresso.textos.lidos) || {});
     }
