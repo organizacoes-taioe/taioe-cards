@@ -1,0 +1,448 @@
+{
+ "id": "catulo/quinti-si-tibi-vis",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Quinti, si tibi vis",
+ "autor": "Catulo",
+ "ano": null,
+ "biblioteca": "/biblioteca/catulo/quinti-si-tibi-vis/",
+ "ordem": 138,
+ "fonte": "Poemas, 82",
+ "blocos": [
+  [
+   {
+    "t": "Quinti, si tibi vis oculos debere Catullum",
+    "p": [
+     [
+      "Quinti",
+      "quinti"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vis",
+      "vis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "oculos",
+      "oculos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "debere",
+      "debere"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Catullum",
+      "catullum"
+     ]
+    ],
+    "flexoes": [
+     "la-v049",
+     "la-v352",
+     "la-v2086",
+     "la-v2498"
+    ]
+   },
+   {
+    "t": "aut aliud si quid carius est oculis,",
+    "p": [
+     [
+      "aut",
+      "aut"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "aliud",
+      "aliud"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quid",
+      "quid"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "carius",
+      "carius"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "oculis",
+      "oculis"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2500",
+     "la-v514",
+     "la-v2542",
+     "la-v010",
+     "la-v2148"
+    ]
+   },
+   {
+    "t": "eripere ei noli multo quod carius illi",
+    "p": [
+     [
+      "eripere",
+      "eripere"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ei",
+      "ei"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "noli",
+      "noli"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "multo",
+      "multo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quod",
+      "quod"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "carius",
+      "carius"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "illi",
+      "illi"
+     ]
+    ],
+    "flexoes": [
+     "la-v1605",
+     "la-v383",
+     "la-v108",
+     "la-v2438",
+     "la-v173",
+     "la-v2542",
+     "la-v449"
+    ]
+   },
+   {
+    "t": "est oculis seu quid carius est oculis.",
+    "p": [
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "oculis",
+      "oculis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "seu",
+      "seu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quid",
+      "quid#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "carius",
+      "carius"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "oculis",
+      "oculis"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010",
+     "la-v2148",
+     "la-v514",
+     "la-v2542"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "quinti": {
+   "lema": "Quintius",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Quíntio, o amigo a quem Catulo pede que não lhe tire a amada."
+   ],
+   "forma": "vocativo singular",
+   "funcao": "a quem se fala"
+  },
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "card": "la-p154",
+   "wiki": "https://en.wiktionary.org/wiki/si#Latin"
+  },
+  "tibi": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "com debere, a quem: a ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "vis": {
+   "lema": "volo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "queres",
+   "card": "la-p155",
+   "wiki": "https://en.wiktionary.org/wiki/volo#Latin"
+  },
+  "oculos": {
+   "lema": "oculus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo plural",
+   "funcao": "objeto de debere: os olhos",
+   "card": "la-p1256",
+   "wiki": "https://en.wiktionary.org/wiki/oculus#Latin"
+  },
+  "debere": {
+   "lema": "debeo",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "oração infinitiva, depende de vis: dever",
+   "card": "la-p991",
+   "wiki": "https://en.wiktionary.org/wiki/debeo#Latin"
+  },
+  "catullum": {
+   "lema": "Catullus",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Catulo, o próprio poeta."
+   ],
+   "forma": "acusativo singular",
+   "funcao": "sujeito de debere"
+  },
+  "aut": {
+   "lema": "aut",
+   "classe": "conjunção",
+   "card": "la-p291",
+   "wiki": "https://en.wiktionary.org/wiki/aut#Latin"
+  },
+  "aliud": {
+   "lema": "alius",
+   "classe": "adjetivo",
+   "forma": "acusativo neutro singular",
+   "funcao": "com quid, objeto de debere: outra (coisa)",
+   "card": "la-p1002",
+   "wiki": "https://en.wiktionary.org/wiki/alius#Latin"
+  },
+  "quid": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "indefinido, depois de si: alguma coisa",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "carius": {
+   "lema": "carus",
+   "classe": "adjetivo",
+   "forma": "comparativo, nominativo neutro singular",
+   "funcao": "predicativo de est: mais caro, mais querido",
+   "card": "la-p1309",
+   "wiki": "https://en.wiktionary.org/wiki/carus#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "é",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "oculis": {
+   "lema": "oculus",
+   "classe": "substantivo masculino",
+   "forma": "ablativo plural",
+   "funcao": "comparação: do que os olhos",
+   "card": "la-p1256",
+   "wiki": "https://en.wiktionary.org/wiki/oculus#Latin"
+  },
+  "eripere": {
+   "lema": "eripio",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "depende de noli: arrancar",
+   "card": "la-p1005",
+   "wiki": "https://en.wiktionary.org/wiki/eripio#Latin"
+  },
+  "ei": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "dativo masculino singular",
+   "funcao": "com eripere, de quem: dele, a ele",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "noli": {
+   "lema": "nolo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "com infinitivo, proibição: não",
+   "card": "la-p034",
+   "wiki": "https://en.wiktionary.org/wiki/nolo#Latin"
+  },
+  "multo": {
+   "lema": "multus",
+   "classe": "adjetivo",
+   "forma": "ablativo neutro singular",
+   "funcao": "medida, com carius: muito",
+   "card": "la-p214",
+   "wiki": "https://en.wiktionary.org/wiki/multus#Latin"
+  },
+  "quod": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "relativo, sujeito de est: o que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "illi": {
+   "lema": "ille",
+   "classe": "pronome",
+   "forma": "dativo masculino singular",
+   "funcao": "para quem: para ele",
+   "card": "la-p215",
+   "wiki": "https://en.wiktionary.org/wiki/ille#Latin"
+  },
+  "seu": {
+   "lema": "seu",
+   "classe": "conjunção",
+   "funcao": "ou",
+   "card": "la-p260",
+   "wiki": "https://en.wiktionary.org/wiki/seu#Latin"
+  },
+  "quid#2": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "indefinido: alguma coisa que",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  }
+ }
+}

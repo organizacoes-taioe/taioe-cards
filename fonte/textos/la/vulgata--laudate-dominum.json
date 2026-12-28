@@ -1,0 +1,382 @@
+{
+ "id": "vulgata/laudate-dominum",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Laudate Dominum",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 118,
+ "fonte": "Vulgata Clementina, Sl 116 (117)",
+ "blocos": [
+  [
+   {
+    "t": "Laudate Dominum, omnes gentes;",
+    "p": [
+     [
+      "Laudate",
+      "laudate"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dominum",
+      "dominum"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "omnes",
+      "omnes"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "gentes",
+      "gentes"
+     ],
+     [
+      ";",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v071",
+     "la-v056",
+     "la-v074",
+     "la-v078"
+    ]
+   },
+   {
+    "t": "laudate eum, omnes populi.",
+    "p": [
+     [
+      "laudate",
+      "laudate"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eum",
+      "eum"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "omnes",
+      "omnes#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "populi",
+      "populi"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v071",
+     "la-v384",
+     "la-v074",
+     "la-v654"
+    ]
+   },
+   {
+    "t": "Quoniam confirmata est super nos misericordia eius,",
+    "p": [
+     [
+      "Quoniam",
+      "quoniam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "confirmata",
+      "confirmata"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "super",
+      "super"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nos",
+      "nos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "misericordia",
+      "misericordia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eius",
+      "eius"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2534",
+     "la-v010",
+     "la-v382"
+    ]
+   },
+   {
+    "t": "et veritas Domini manet in aeternum.",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "veritas",
+      "veritas"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Domini",
+      "domini"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "manet",
+      "manet"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "in",
+      "in"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "aeternum",
+      "aeternum"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v054",
+     "la-v2446",
+     "la-v976"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "laudate": {
+   "lema": "laudo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do plural",
+   "funcao": "louvai",
+   "card": "la-p018",
+   "wiki": "https://en.wiktionary.org/wiki/laudo#Latin"
+  },
+  "dominum": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de laudate: o Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "omnes": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "vocativo feminino plural",
+   "funcao": "concorda com gentes: todas",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "gentes": {
+   "lema": "gens",
+   "classe": "substantivo feminino",
+   "forma": "vocativo plural",
+   "funcao": "a quem se fala: nações",
+   "card": "la-p020",
+   "wiki": "https://en.wiktionary.org/wiki/gens#Latin"
+  },
+  "eum": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "acusativo masculino singular",
+   "funcao": "objeto de laudate: o",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "omnes#2": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "vocativo masculino plural",
+   "funcao": "concorda com populi: todos",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "populi": {
+   "lema": "populus",
+   "classe": "substantivo masculino",
+   "forma": "vocativo plural",
+   "funcao": "a quem se fala: povos",
+   "card": "la-p312",
+   "wiki": "https://en.wiktionary.org/wiki/populus#Latin"
+  },
+  "quoniam": {
+   "lema": "quoniam",
+   "classe": "conjunção",
+   "funcao": "porque",
+   "card": "la-p1156",
+   "wiki": "https://en.wiktionary.org/wiki/quoniam#Latin"
+  },
+  "confirmata": {
+   "lema": "confirmo",
+   "classe": "verbo",
+   "forma": "particípio perfeito, nominativo feminino singular",
+   "funcao": "com est: foi confirmada (perfeito passivo)",
+   "card": "la-p1298",
+   "wiki": "https://en.wiktionary.org/wiki/confirmo#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "com confirmata: foi confirmada",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "super": {
+   "lema": "super",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p408",
+   "wiki": "https://en.wiktionary.org/wiki/super#Latin"
+  },
+  "nos": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "acusativo plural",
+   "funcao": "depois de super: sobre nós",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  },
+  "misericordia": {
+   "lema": "misericordia",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de confirmata est: a misericórdia",
+   "card": "la-p658",
+   "wiki": "https://en.wiktionary.org/wiki/misericordia#Latin"
+  },
+  "eius": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "genitivo singular",
+   "funcao": "de quem: dele",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "veritas": {
+   "lema": "veritas",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de manet: a verdade",
+   "card": "la-p010",
+   "wiki": "https://en.wiktionary.org/wiki/veritas#Latin"
+  },
+  "domini": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "genitivo singular",
+   "funcao": "de quem: do Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "manet": {
+   "lema": "maneo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "permanece",
+   "card": "la-p357",
+   "wiki": "https://en.wiktionary.org/wiki/maneo#Latin"
+  },
+  "in": {
+   "lema": "in",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p022",
+   "wiki": "https://en.wiktionary.org/wiki/in#Latin"
+  },
+  "aeternum": {
+   "lema": "aeternus",
+   "classe": "adjetivo",
+   "forma": "acusativo neutro singular",
+   "funcao": "substantivado, depois de in: para sempre",
+   "card": "la-p452",
+   "wiki": "https://en.wiktionary.org/wiki/aeternus#Latin"
+  }
+ }
+}

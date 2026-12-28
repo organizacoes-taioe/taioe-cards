@@ -1,0 +1,259 @@
+{
+ "id": "marcial/cum-voco-te-dominum",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Cum voco te dominum",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/cum-voco-te-dominum/",
+ "ordem": 120,
+ "fonte": "Epigramas, V,57",
+ "blocos": [
+  [
+   {
+    "t": "Cum voco te dominum, noli tibi, Cinna, placere:",
+    "p": [
+     [
+      "Cum",
+      "cum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "voco",
+      "voco"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dominum",
+      "dominum"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "noli",
+      "noli"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Cinna",
+      "cinna"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "placere",
+      "placere"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v050",
+     "la-v056",
+     "la-v108",
+     "la-v049",
+     "la-v2488"
+    ]
+   },
+   {
+    "t": "saepe etiam servum sic resaluto tuum.",
+    "p": [
+     [
+      "saepe",
+      "saepe"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "etiam",
+      "etiam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "servum",
+      "servum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sic",
+      "sic"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "resaluto",
+      "resaluto"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tuum",
+      "tuum"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2084",
+     "la-v161"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "cum": {
+   "lema": "cum",
+   "classe": "conjunção",
+   "funcao": "conjunção: quando",
+   "card": "la-p618",
+   "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+  },
+  "voco": {
+   "lema": "voco",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "chamo",
+   "card": "la-p1199",
+   "wiki": "https://en.wiktionary.org/wiki/voco#Latin"
+  },
+  "te": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de voco: te",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "dominum": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "predicativo de te: senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "noli": {
+   "lema": "nolo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "com infinitivo, proibição: não",
+   "card": "la-p034",
+   "wiki": "https://en.wiktionary.org/wiki/nolo#Latin"
+  },
+  "tibi": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "com placere, a quem: a ti mesmo",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "cinna": {
+   "lema": "Cinna",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Cina, um dos alvos dos epigramas de Marcial."
+   ],
+   "forma": "vocativo singular",
+   "funcao": "a quem se fala"
+  },
+  "placere": {
+   "lema": "placeo",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "depende de noli: agradar",
+   "card": "la-p913",
+   "wiki": "https://en.wiktionary.org/wiki/placeo#Latin"
+  },
+  "saepe": {
+   "lema": "saepe",
+   "classe": "advérbio",
+   "card": "la-p1300",
+   "wiki": "https://en.wiktionary.org/wiki/saepe#Latin"
+  },
+  "etiam": {
+   "lema": "etiam",
+   "classe": "advérbio",
+   "funcao": "até",
+   "card": "la-p464",
+   "wiki": "https://en.wiktionary.org/wiki/etiam#Latin"
+  },
+  "servum": {
+   "lema": "servus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de resaluto: o escravo",
+   "card": "la-p1255",
+   "wiki": "https://en.wiktionary.org/wiki/servus#Latin"
+  },
+  "sic": {
+   "lema": "sic",
+   "classe": "advérbio",
+   "funcao": "assim, desse modo",
+   "card": "la-p1024",
+   "wiki": "https://en.wiktionary.org/wiki/sic#Latin"
+  },
+  "resaluto": {
+   "lema": "resaluto",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "cumprimento de volta",
+   "card": "la-p1301",
+   "wiki": "https://en.wiktionary.org/wiki/resaluto#Latin"
+  },
+  "tuum": {
+   "lema": "tuus",
+   "classe": "adjetivo",
+   "forma": "acusativo masculino singular",
+   "funcao": "concorda com servum: teu",
+   "card": "la-p055",
+   "wiki": "https://en.wiktionary.org/wiki/tuus#Latin"
+  }
+ }
+}

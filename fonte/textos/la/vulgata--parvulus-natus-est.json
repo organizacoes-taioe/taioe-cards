@@ -1,0 +1,519 @@
+{
+ "id": "vulgata/parvulus-natus-est",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Parvulus natus est nobis",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 128,
+ "fonte": "Vulgata Clementina, Is 9,6",
+ "blocos": [
+  [
+   {
+    "t": "Parvulus enim natus est nobis,",
+    "p": [
+     [
+      "Parvulus",
+      "parvulus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "enim",
+      "enim"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "natus",
+      "natus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nobis",
+      "nobis"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v683",
+     "la-v010",
+     "la-v213"
+    ]
+   },
+   {
+    "t": "et filius datus est nobis,",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "filius",
+      "filius"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "datus",
+      "datus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nobis",
+      "nobis#2"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v799",
+     "la-v010",
+     "la-v213"
+    ]
+   },
+   {
+    "t": "et factus est principatus super humerum eius:",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "factus",
+      "factus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est#3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "principatus",
+      "principatus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "super",
+      "super"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "humerum",
+      "humerum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eius",
+      "eius"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v777",
+     "la-v010",
+     "la-v2552",
+     "la-v382"
+    ]
+   },
+   {
+    "t": "et vocabitur nomen eius, Admirabilis, Consiliarius, Deus, Fortis,",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vocabitur",
+      "vocabitur"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nomen",
+      "nomen"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eius",
+      "eius"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Admirabilis",
+      "admirabilis"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Consiliarius",
+      "consiliarius"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Deus",
+      "deus"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Fortis",
+      "fortis"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2518",
+     "la-v382"
+    ]
+   },
+   {
+    "t": "Pater futuri saeculi, Princeps pacis.",
+    "p": [
+     [
+      "Pater",
+      "pater"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "futuri",
+      "futuri"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "saeculi",
+      "saeculi"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Princeps",
+      "princeps"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pacis",
+      "pacis"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2401",
+     "la-v790",
+     "la-v146"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "parvulus": {
+   "lema": "parvulus",
+   "classe": "adjetivo",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de natus est: um menino",
+   "card": "la-p1324",
+   "wiki": "https://en.wiktionary.org/wiki/parvulus#Latin"
+  },
+  "enim": {
+   "lema": "enim",
+   "classe": "conjunção",
+   "funcao": "pois",
+   "card": "la-p895",
+   "wiki": "https://en.wiktionary.org/wiki/enim#Latin"
+  },
+  "natus": {
+   "lema": "nascor",
+   "classe": "verbo",
+   "forma": "particípio perfeito, nominativo masculino singular",
+   "funcao": "depoente, com est: nasceu",
+   "card": "la-p334",
+   "wiki": "https://en.wiktionary.org/wiki/nascor#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "com natus: nasceu",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "nobis": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "dativo plural",
+   "funcao": "para quem: para nós",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "filius": {
+   "lema": "filius",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de datus est: um filho",
+   "card": "la-p043",
+   "wiki": "https://en.wiktionary.org/wiki/filius#Latin"
+  },
+  "datus": {
+   "lema": "do",
+   "classe": "verbo",
+   "forma": "particípio perfeito, nominativo masculino singular",
+   "funcao": "com est: foi dado (perfeito passivo)",
+   "card": "la-p099",
+   "wiki": "https://en.wiktionary.org/wiki/do#Latin"
+  },
+  "est#2": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "com datus: foi dado",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "nobis#2": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "dativo plural",
+   "funcao": "a quem: a nós",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  },
+  "factus": {
+   "lema": "fio",
+   "classe": "verbo",
+   "forma": "particípio perfeito, nominativo masculino singular",
+   "funcao": "com est: foi posto, ficou",
+   "card": "la-p069",
+   "wiki": "https://en.wiktionary.org/wiki/fio#Latin"
+  },
+  "est#3": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "com factus: foi posto",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "principatus": {
+   "lema": "principatus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de factus est: o principado, o poder",
+   "card": "la-p1325",
+   "wiki": "https://en.wiktionary.org/wiki/principatus#Latin"
+  },
+  "super": {
+   "lema": "super",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p408",
+   "wiki": "https://en.wiktionary.org/wiki/super#Latin"
+  },
+  "humerum": {
+   "lema": "umerus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "depois de super: sobre o ombro",
+   "card": "la-p1326",
+   "wiki": "https://en.wiktionary.org/wiki/umerus#Latin"
+  },
+  "eius": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "genitivo singular",
+   "funcao": "de quem: dele",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "vocabitur": {
+   "lema": "voco",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 3ª pessoa do singular, voz passiva",
+   "funcao": "será chamado",
+   "card": "la-p1199",
+   "wiki": "https://en.wiktionary.org/wiki/voco#Latin"
+  },
+  "nomen": {
+   "lema": "nomen",
+   "classe": "substantivo neutro",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de vocabitur: o nome",
+   "card": "la-p092",
+   "wiki": "https://en.wiktionary.org/wiki/nomen#Latin"
+  },
+  "admirabilis": {
+   "lema": "admirabilis",
+   "classe": "adjetivo",
+   "forma": "nominativo masculino singular",
+   "funcao": "predicativo de vocabitur: Admirável",
+   "card": "la-p727",
+   "wiki": "https://en.wiktionary.org/wiki/admirabilis#Latin"
+  },
+  "consiliarius": {
+   "lema": "consiliarius",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de vocabitur: Conselheiro",
+   "card": "la-p1327",
+   "wiki": "https://en.wiktionary.org/wiki/consiliarius#Latin"
+  },
+  "deus": {
+   "lema": "deus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de vocabitur: Deus",
+   "card": "la-p001",
+   "wiki": "https://en.wiktionary.org/wiki/deus#Latin"
+  },
+  "fortis": {
+   "lema": "fortis",
+   "classe": "adjetivo",
+   "forma": "nominativo masculino singular",
+   "funcao": "concorda com Deus: Forte",
+   "card": "la-p1110",
+   "wiki": "https://en.wiktionary.org/wiki/fortis#Latin"
+  },
+  "pater": {
+   "lema": "pater",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de vocabitur: Pai",
+   "card": "la-p072",
+   "wiki": "https://en.wiktionary.org/wiki/pater#Latin"
+  },
+  "futuri": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "particípio futuro, genitivo neutro singular",
+   "funcao": "concorda com saeculi: que há de vir, futuro",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "saeculi": {
+   "lema": "saeculum",
+   "classe": "substantivo neutro",
+   "forma": "genitivo singular",
+   "funcao": "de quê: do século",
+   "card": "la-p088",
+   "wiki": "https://en.wiktionary.org/wiki/saeculum#Latin"
+  },
+  "princeps": {
+   "lema": "princeps",
+   "classe": "adjetivo",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de vocabitur: Príncipe",
+   "card": "la-p316",
+   "wiki": "https://en.wiktionary.org/wiki/princeps#Latin"
+  },
+  "pacis": {
+   "lema": "pax",
+   "classe": "substantivo feminino",
+   "forma": "genitivo singular",
+   "funcao": "de quê: da paz",
+   "card": "la-p048",
+   "wiki": "https://en.wiktionary.org/wiki/pax#Latin"
+  }
+ }
+}

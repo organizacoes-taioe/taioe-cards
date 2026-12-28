@@ -1,0 +1,455 @@
+{
+ "id": "fedro/vulpes-ad-personam-tragicam",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Vulpes ad personam tragicam",
+ "autor": "Fedro",
+ "ano": null,
+ "biblioteca": "/biblioteca/fedro/vulpes-ad-personam-tragicam/",
+ "ordem": 142,
+ "fonte": "Fábulas, I,7",
+ "blocos": [
+  [
+   {
+    "t": "Personam tragicam forte vulpes viderat:",
+    "p": [
+     [
+      "Personam",
+      "personam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tragicam",
+      "tragicam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "forte",
+      "forte"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vulpes",
+      "vulpes"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "viderat",
+      "viderat"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2360",
+     "la-v2599",
+     "la-v2410"
+    ]
+   },
+   {
+    "t": "«O quanta species», inquit, «cerebrum non habet!»",
+    "p": [
+     [
+      "«",
+      null
+     ],
+     [
+      "O",
+      "o"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quanta",
+      "quanta"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "species",
+      "species"
+     ],
+     [
+      "», ",
+      null
+     ],
+     [
+      "inquit",
+      "inquit"
+     ],
+     [
+      ", «",
+      null
+     ],
+     [
+      "cerebrum",
+      "cerebrum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "habet",
+      "habet"
+     ],
+     [
+      "!»",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v1756",
+     "la-v431",
+     "la-v1384"
+    ]
+   },
+   {
+    "t": "Hoc illis dictum est, quibus honorem et gloriam",
+    "p": [
+     [
+      "Hoc",
+      "hoc"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "illis",
+      "illis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dictum",
+      "dictum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quibus",
+      "quibus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "honorem",
+      "honorem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "gloriam",
+      "gloriam"
+     ]
+    ],
+    "flexoes": [
+     "la-v303",
+     "la-v456",
+     "la-v2186",
+     "la-v010",
+     "la-v182",
+     "la-v1130",
+     "la-v150"
+    ]
+   },
+   {
+    "t": "Fortuna tribuit, sensum communem abstulit.",
+    "p": [
+     [
+      "Fortuna",
+      "fortuna"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tribuit",
+      "tribuit"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sensum",
+      "sensum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "communem",
+      "communem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "abstulit",
+      "abstulit"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v597",
+     "la-v2473",
+     "la-v2600",
+     "la-v1292"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "personam": {
+   "lema": "persona",
+   "classe": "substantivo feminino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de viderat: a máscara",
+   "card": "la-p839",
+   "wiki": "https://en.wiktionary.org/wiki/persona#Latin"
+  },
+  "tragicam": {
+   "lema": "tragicus",
+   "classe": "adjetivo",
+   "forma": "acusativo feminino singular",
+   "funcao": "concorda com personam: trágica",
+   "card": "la-p1381",
+   "wiki": "https://en.wiktionary.org/wiki/tragicus#Latin"
+  },
+  "forte": {
+   "lema": "forte",
+   "classe": "advérbio",
+   "funcao": "por acaso",
+   "card": "la-p1382",
+   "wiki": "https://en.wiktionary.org/wiki/forte#Latin"
+  },
+  "vulpes": {
+   "lema": "vulpes",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de viderat: a raposa",
+   "card": "la-p980",
+   "wiki": "https://en.wiktionary.org/wiki/vulpes#Latin"
+  },
+  "viderat": {
+   "lema": "video",
+   "classe": "verbo",
+   "forma": "mais-que-perfeito do indicativo, 3ª pessoa do singular",
+   "funcao": "tinha visto",
+   "card": "la-p039",
+   "wiki": "https://en.wiktionary.org/wiki/video#Latin"
+  },
+  "o": {
+   "lema": "o",
+   "classe": "interjeição",
+   "card": "la-p365",
+   "wiki": "https://en.wiktionary.org/wiki/o#Latin"
+  },
+  "quanta": {
+   "lema": "quantus",
+   "classe": "adjetivo",
+   "forma": "nominativo feminino singular",
+   "funcao": "concorda com species: que grande",
+   "card": "la-p1028",
+   "wiki": "https://en.wiktionary.org/wiki/quantus#Latin"
+  },
+  "species": {
+   "lema": "species",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "exclamação: a aparência, a beleza",
+   "card": "la-p1383",
+   "wiki": "https://en.wiktionary.org/wiki/species#Latin"
+  },
+  "inquit": {
+   "lema": "inquam",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "diz a raposa",
+   "card": "la-p197",
+   "wiki": "https://en.wiktionary.org/wiki/inquam#Latin"
+  },
+  "cerebrum": {
+   "lema": "cerebrum",
+   "classe": "substantivo neutro",
+   "forma": "acusativo singular",
+   "funcao": "objeto de habet: o cérebro",
+   "card": "la-p1384",
+   "wiki": "https://en.wiktionary.org/wiki/cerebrum#Latin"
+  },
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "habet": {
+   "lema": "habeo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "tem",
+   "card": "la-p504",
+   "wiki": "https://en.wiktionary.org/wiki/habeo#Latin"
+  },
+  "hoc": {
+   "lema": "hic",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "sujeito de dictum est: isto",
+   "card": "la-p124",
+   "wiki": "https://en.wiktionary.org/wiki/hic#Latin"
+  },
+  "illis": {
+   "lema": "ille",
+   "classe": "pronome",
+   "forma": "dativo masculino plural",
+   "funcao": "para quem: para aqueles",
+   "card": "la-p215",
+   "wiki": "https://en.wiktionary.org/wiki/ille#Latin"
+  },
+  "dictum": {
+   "lema": "dico",
+   "classe": "verbo",
+   "forma": "particípio perfeito, nominativo neutro singular",
+   "funcao": "com est: foi dito (perfeito passivo)",
+   "card": "la-p122",
+   "wiki": "https://en.wiktionary.org/wiki/dico#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "com dictum: foi dito",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "quibus": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "dativo masculino plural",
+   "funcao": "relativo, retoma illis, a quem: aos quais",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "honorem": {
+   "lema": "honor",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de tribuit: a honra",
+   "card": "la-p569",
+   "wiki": "https://en.wiktionary.org/wiki/honor#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "gloriam": {
+   "lema": "gloria",
+   "classe": "substantivo feminino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de tribuit: a glória",
+   "card": "la-p051",
+   "wiki": "https://en.wiktionary.org/wiki/gloria#Latin"
+  },
+  "fortuna": {
+   "lema": "fortuna",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de tribuit e de abstulit: a Fortuna",
+   "card": "la-p148",
+   "wiki": "https://en.wiktionary.org/wiki/fortuna#Latin"
+  },
+  "tribuit": {
+   "lema": "tribuo",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 3ª pessoa do singular",
+   "funcao": "concedeu, deu",
+   "card": "la-p263",
+   "wiki": "https://en.wiktionary.org/wiki/tribuo#Latin"
+  },
+  "sensum": {
+   "lema": "sensus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de abstulit: o senso",
+   "card": "la-p554",
+   "wiki": "https://en.wiktionary.org/wiki/sensus#Latin"
+  },
+  "communem": {
+   "lema": "communis",
+   "classe": "adjetivo",
+   "forma": "acusativo masculino singular",
+   "funcao": "concorda com sensum: comum",
+   "card": "la-p1385",
+   "wiki": "https://en.wiktionary.org/wiki/communis#Latin"
+  },
+  "abstulit": {
+   "lema": "aufero",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 3ª pessoa do singular",
+   "funcao": "tirou",
+   "card": "la-p687",
+   "wiki": "https://en.wiktionary.org/wiki/aufero#Latin"
+  }
+ }
+}

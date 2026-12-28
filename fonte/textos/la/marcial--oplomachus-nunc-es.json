@@ -1,0 +1,211 @@
+{
+ "id": "marcial/oplomachus-nunc-es",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Oplomachus nunc es",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/oplomachus-nunc-es/",
+ "ordem": 126,
+ "fonte": "Epigramas, VIII,74",
+ "blocos": [
+  [
+   {
+    "t": "Oplomachus nunc es, fueras opthalmicus ante.",
+    "p": [
+     [
+      "Oplomachus",
+      "oplomachus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nunc",
+      "nunc"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "es",
+      "es"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "fueras",
+      "fueras"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "opthalmicus",
+      "opthalmicus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ante",
+      "ante"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v009",
+     "la-v2400",
+     "la-v2547"
+    ]
+   },
+   {
+    "t": "Fecisti medicus quod facis oplomachus.",
+    "p": [
+     [
+      "Fecisti",
+      "fecisti"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "medicus",
+      "medicus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quod",
+      "quod"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "facis",
+      "facis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "oplomachus",
+      "oplomachus#2"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v373",
+     "la-v173",
+     "la-v1325"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "oplomachus": {
+   "lema": "oplomachus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de es: gladiador",
+   "card": "la-p1317",
+   "wiki": "https://en.wiktionary.org/wiki/oplomachus#Latin"
+  },
+  "nunc": {
+   "lema": "nunc",
+   "classe": "advérbio",
+   "card": "la-p086",
+   "wiki": "https://en.wiktionary.org/wiki/nunc#Latin"
+  },
+  "es": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "és",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "fueras": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "mais-que-perfeito do indicativo, 2ª pessoa do singular",
+   "funcao": "tinhas sido, eras",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "opthalmicus": {
+   "lema": "ophthalmicus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de fueras: oculista",
+   "card": "la-p1318",
+   "wiki": "https://en.wiktionary.org/wiki/ophthalmicus#Latin"
+  },
+  "ante": {
+   "lema": "ante",
+   "classe": "preposição",
+   "forma": "advérbio",
+   "funcao": "advérbio: antes",
+   "card": "la-p457",
+   "wiki": "https://en.wiktionary.org/wiki/ante#Latin"
+  },
+  "fecisti": {
+   "lema": "facio",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 2ª pessoa do singular",
+   "funcao": "fizeste",
+   "card": "la-p165",
+   "wiki": "https://en.wiktionary.org/wiki/facio#Latin"
+  },
+  "medicus": {
+   "lema": "medicus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "em aposição ao sujeito, tu: quando médico",
+   "card": "la-p889",
+   "wiki": "https://en.wiktionary.org/wiki/medicus#Latin"
+  },
+  "quod": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "relativo, objeto de facis: o que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "facis": {
+   "lema": "facio",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "fazes",
+   "card": "la-p165",
+   "wiki": "https://en.wiktionary.org/wiki/facio#Latin"
+  },
+  "oplomachus#2": {
+   "lema": "oplomachus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "em aposição ao sujeito, tu: como gladiador",
+   "card": "la-p1317",
+   "wiki": "https://en.wiktionary.org/wiki/oplomachus#Latin"
+  }
+ }
+}
