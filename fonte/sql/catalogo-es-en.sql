@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-en, leva 842acb40, 2872 cards.
+-- Catálogo do curso es-en, leva 998f7b76, 2872 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-en', '842acb40', '2872 cards')
+values ('es-en', '998f7b76', '2872 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -2799,7 +2799,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1608', 'palavra', 'A2', array['advérbio', 'viagem']::text[], null, '5ab144f2', array['since when?', 'until when?', 'where from?', 'where to?', 'which way?']::text[]),
   ('es-en', 'p1609', 'palavra', 'B1', array['verbo', 'cotidiano']::text[], null, 'a24108be', array['to abandon', 'to chase', 'to hide', 'to let go', 'to reach']::text[]),
   ('es-en', 'p1610', 'palavra', 'C1', array['substantivo', 'natureza']::text[], null, '2c7442ab', array['the atmosphere', 'the fog', 'the humidity', 'the landscape', 'the temperature']::text[]),
-  ('es-en', 'p1611', 'palavra', 'B2', array['substantivo', 'natureza']::text[], null, '42c0bd66', array['the ash / the soot', 'the dust', 'the mud', 'the sand', 'the stone / the gravel']::text[]),
+  ('es-en', 'p1611', 'palavra', 'B2', array['substantivo', 'natureza']::text[], null, '26f7a0e2', array['the ash / the soot', 'the dust', 'the mud', 'the sand', 'the stone / the gravel']::text[]),
   ('es-en', 'p1612', 'palavra', 'A2', array['verbo', 'social']::text[], null, '25c3ff26', array['to caress', 'to greet', 'to hug', 'to kiss', 'to smell']::text[]),
   ('es-en', 'p1613', 'palavra', 'B2', array['adjetivo', 'social']::text[], null, '831555b0', array['cunning / clever', 'delicate / refined', 'lazy / slow', 'rough / rude', 'shy / withdrawn']::text[]),
   ('es-en', 'p1614', 'palavra', 'B1', array['substantivo', 'objetos']::text[], null, 'f2d16c5a', array['the bell', 'the doorbell', 'the drum', 'the horn', 'the whistle']::text[]),
@@ -2811,7 +2811,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1620', 'palavra', 'A2', array['adjetivo', 'cotidiano']::text[], null, '8296c581', array['asleep', 'awake', 'distracted', 'lying down', 'tired']::text[]),
   ('es-en', 'p1621', 'palavra', 'B1', array['adjetivo', 'cotidiano']::text[], null, 'e97dfcf2', array['fatal / awful', 'great / excellent', 'light / mild', 'normal / common', 'quick / brief']::text[]),
   ('es-en', 'p1622', 'palavra', 'C1', array['substantivo', 'objetos']::text[], null, '5af4345d', array['the accordion', 'the bagpipe', 'the flute', 'the horn', 'the viola']::text[]),
-  ('es-en', 'p1623', 'palavra', 'B1', array['adjetivo', 'cotidiano']::text[], null, '8e05077e', array['immense', 'invisible', 'motionless', 'transparent', 'visible']::text[]),
+  ('es-en', 'p1623', 'palavra', 'B1', array['adjetivo', 'cotidiano']::text[], null, '3052cda8', array['immense', 'invisible', 'motionless', 'transparent', 'visible']::text[]),
   ('es-en', 'p1624', 'palavra', 'B1', array['advérbio', 'cotidiano']::text[], null, '65c99442', array['almost', 'always', 'never', 'soon', 'still']::text[]),
   ('es-en', 'p1625', 'palavra', 'B1', array['substantivo', 'escola']::text[], null, '1314808e', array['the answer', 'the exam', 'the homework', 'the lesson', 'the subject']::text[]),
   ('es-en', 'p1626', 'palavra', 'A1', array['verbo', 'cotidiano']::text[], null, '6ac7aeaf', array['to complain', 'to fight', 'to flee', 'to give up', 'to win']::text[]),
@@ -2826,7 +2826,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1635', 'palavra', 'C1', array['verbo', 'casa']::text[], null, '61d9330b', array['to boil / to heat', 'to fill / to pack', 'to freeze / to cool', 'to pour / to spill', 'to stir / to mix']::text[]),
   ('es-en', 'p1636', 'palavra', 'C1', array['substantivo', 'escola']::text[], null, '08ac0315', array['the angle', 'the center', 'the curve', 'the side', 'the straight line']::text[]),
   ('es-en', 'p1637', 'palavra', 'C1', array['verbo', 'natureza']::text[], null, 'fb9c9dcc', array['to cool / to air', 'to dry / to wipe', 'to light / to brighten', 'to scorch', 'to wet / to dampen']::text[]),
-  ('es-en', 'p1638', 'palavra', 'C2', array['adjetivo', 'animais']::text[], null, '2c8852ed', array['asinine', 'bovine', 'canine', 'divine', 'equine']::text[]),
+  ('es-en', 'p1638', 'palavra', 'C2', array['adjetivo', 'animais']::text[], null, 'fbfe3d2a', array['asinine', 'bovine', 'canine', 'divine', 'equine']::text[]),
   ('es-en', 'p1639', 'palavra', 'C1', array['substantivo', 'animais']::text[], null, 'cf7ad747', array['the colt', 'the donkey', 'the kid', 'the piglet', 'the young bull']::text[]),
   ('es-en', 'p1640', 'palavra', 'C1', array['verbo', 'cotidiano', 'falso-amigo']::text[], null, '1de1682c', array['to glue', 'to hang', 'to pull out', 'to slip in', 'to squeeze']::text[]),
   ('es-en', 'p1641', 'palavra', 'C1', array['adjetivo', 'cultura']::text[], null, 'e8b9be9e', array['complementary', 'contrary / opposite', 'equal / identical', 'original / first', 'secondary / minor']::text[]),
@@ -2836,10 +2836,10 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'p1645', 'palavra', 'C1', array['verbo', 'social']::text[], null, '9065a6e4', array['to criticize', 'to ignore', 'to imitate', 'to offend', 'to praise']::text[]),
   ('es-en', 'p1646', 'palavra', 'C1', array['verbo', 'cotidiano']::text[], null, '2a70ae39', array['to line up', 'to mix', 'to scatter', 'to separate', 'to stack']::text[]),
   ('es-en', 'p1647', 'palavra', 'C2', array['substantivo', 'natureza']::text[], null, '2bac3965', array['the backyard', 'the orchard', 'the pasture', 'the wasteland', 'the woods']::text[]),
-  ('es-en', 'p1648', 'palavra', 'C2', array['substantivo', 'cultura']::text[], null, 'f26af21b', array['the little fable', 'the little joke', 'the little song', 'the riddle', 'the true little story']::text[]),
+  ('es-en', 'p1648', 'palavra', 'C2', array['substantivo', 'cultura']::text[], null, '61829452', array['the little fable', 'the little joke', 'the little song', 'the riddle', 'the true little story']::text[]),
   ('es-en', 'p1649', 'palavra', 'C1', array['verbo', 'viagem']::text[], null, '17190dbe', array['to return / to come back', 'to run / to dash', 'to sleep / to doze', 'to stop / to rest', 'to walk / to march']::text[]),
   ('es-en', 'p1650', 'palavra', 'C1', array['substantivo', 'natureza']::text[], null, 'ec0791ed', array['the marsh', 'the meadow', 'the orchard', 'the swamp', 'the woods']::text[]),
-  ('es-en', 'p1651', 'palavra', 'C2', array['substantivo', 'animais']::text[], null, '9dbb1b67', array['the bellow', 'the sneeze', 'the snore', 'the snort', 'the sob']::text[]),
+  ('es-en', 'p1651', 'palavra', 'C2', array['substantivo', 'animais']::text[], null, '018fb99e', array['the bellow', 'the sneeze', 'the snore', 'the snort', 'the sob']::text[]),
   ('es-en', 'p1652', 'palavra', 'C2', array['substantivo', 'natureza']::text[], null, '8c249c67', array['the flowering', 'the harvest', 'the ripeness', 'the rot', 'the sowing']::text[]),
   ('es-en', 'p1653', 'palavra', 'B2', array['verbo', 'natureza']::text[], null, 'b2dceba6', array['to harvest', 'to prune', 'to pull up', 'to sow', 'to water']::text[]),
   ('es-en', 'p1654', 'palavra', 'B2', array['substantivo', 'corpo']::text[], null, 'de5b7914', array['the moan', 'the sigh', 'the sob', 'the whisper', 'the yawn']::text[]),
@@ -2858,7 +2858,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'u900', 'frase', 'B1', array['substantivo', 'cidade']::text[], 'p1614', '318776c2', array['The village bells are ringing.', 'The village cars are passing.', 'The village clocks are striking.', 'The village dogs are barking.', 'The village drums are playing.']::text[]),
   ('es-en', 'u901', 'frase', 'B1', array['substantivo', 'social']::text[], 'p1615', '5a9a99cf', array['How nice to see you here!', 'How odd to see you here!', 'What a coincidence to see you here!', 'What a pity to see you here!', 'What a surprise to see you here!']::text[]),
   ('es-en', 'u902', 'frase', 'B2', array['adjetivo', 'animais']::text[], 'p1616', 'c456bee4', array['His dog is blind.', 'His dog is deaf.', 'His dog is lame.', 'His dog is sick.', 'His dog is thin.']::text[]),
-  ('es-en', 'u903', 'frase', 'A2', array['adjetivo', 'família']::text[], 'p1617', '25771160', array['My brother thinks the best.', 'My brother thinks the opposite.', 'My brother thinks the same.', 'My brother thinks the worst.', 'My brother thinks what is possible.']::text[]),
+  ('es-en', 'u903', 'frase', 'A2', array['adjetivo', 'família']::text[], 'p1617', 'ae1b555c', array['My brother thinks the best.', 'My brother thinks the opposite.', 'My brother thinks the same.', 'My brother thinks the worst.', 'My brother thinks what is possible.']::text[]),
   ('es-en', 'u904', 'frase', 'A1', array['verbo', 'trabalho']::text[], 'p1618', 'c96306be', array['They want to buy a new company.', 'They want to close a new company.', 'They want to create a new company.', 'They want to look for a new company.', 'They want to sell a new company.']::text[]),
   ('es-en', 'u905', 'frase', 'C1', array['substantivo', 'escola']::text[], 'p1619', 'c8a8736f', array['There is a circle on the wall.', 'There is a hole in the wall.', 'There is a mirror on the wall.', 'There is a square on the wall.', 'There is a triangle on the wall.']::text[]),
   ('es-en', 'u906', 'frase', 'A2', array['adjetivo', 'cotidiano']::text[], 'p1620', '711210a6', array['I have been alone since five.', 'I have been awake since five.', 'I have been busy since five.', 'I have been sick since five.', 'I have been standing still since five.']::text[]),
