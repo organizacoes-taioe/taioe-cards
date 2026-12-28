@@ -936,7 +936,7 @@ CORTES = {
     ],
     'marcial/di-tibi-dent': [
         [(0, 7)],  # Di tibi dent et tu, Caesar, quaecumque mereris
-        [(8, 16)],  # di mihi dent et tu, quae volo, si merui
+        [(8, 10), (13, 16)],  # di mihi dent / quae volo, si merui
     ],
     'vulgata/deus-caritas-est': [
         [(0, 8)],  # Carissimi, diligamus nos invicem: quia caritas ex Deo est
@@ -960,7 +960,7 @@ CORTES = {
     ],
     'marcial/oplomachus-nunc-es': [
         [(0, 5)],  # Oplomachus nunc es, fueras opthalmicus ante
-        [(6, 10)],  # Fecisti medicus quod facis oplomachus
+        [(3, 10)],  # fueras opthalmicus ante. Fecisti medicus quod facis oplomachus
     ],
     'vulgata/miserere': [
         [(0, 6)],  # Miserere mei, Deus, secundum magnam misericordiam tuam
@@ -1077,8 +1077,8 @@ CORTES = {
         [(25, 30)],  # nec desistere amare, omnia si facias
     ],
     'vulgata/caritas-patiens-est': [
-        [(0, 4)],  # Caritas patiens est, benigna est
-        [(5, 12)],  # Caritas non aemulatur, non agit perperam, non inflatur
+        [(0, 7)],  # Caritas patiens est, benigna est. Caritas non aemulatur
+        [(0, 0), (8, 12)],  # Caritas / non agit perperam, non inflatur
         [(13, 20)],  # non est ambitiosa, non quaerit quae sua sunt
         [(21, 25)],  # non irritatur, non cogitat malum
         [(26, 32)],  # non gaudet super iniquitate, congaudet autem veritati
