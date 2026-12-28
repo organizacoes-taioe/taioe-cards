@@ -1147,3 +1147,16 @@ Fedro I,7), que estão também na Biblioteca.
   do `HEAD` os cards antigos que eles mexeram, antes do commit.
 - **CI**: `testar-latim.js --parte=K/N`; o workflow «Cópias» roda 4 partes lado a lado. Sem o parâmetro, o
   teste inteiro.
+
+## 23. Frases de autores (28/12/2026)
+Pedido, depois da medida do §22 (o latim seguia com 3 textos a até 5 palavras): 20 textos de **uma frase só**,
+de Sêneca, Ovídio, Cícero e Fedro, sem Vulgata, com até 5 palavras faltando em cada um. Só por escolha; estão
+também na Biblioteca.
+- **Como se acharam**: frases do corpus com quase todas as formas sabidas, e só as que fecham o sentido
+  sozinhas. Ficou de fora a frase que já era card ou parte de texto do app.
+- **A conta que vale é a do motor** (`estoque-de-textos.js`), que soma o lema e a forma: *amicus certus* pede
+  *certus* e, à parte, *amicus*. A primeira escolha, medida só pelas formas do corpus, trazia 7 frases com 6 a 8;
+  foram trocadas antes de publicar. Medir pelo motor **antes** de escrever cards.
+- **Ids**: palavras p1386–1399 (`52-palavras-13`), trechos t932–951 (`53-trechos-13`), frases de uso u1095–1105
+  (`54-usos-n`), flexões v2657–2674. Textos de `ordem` 143 a 162. Um trecho por texto: a frase inteira.
+- Sem frase de uso (nada curto no corpus com o vocabulário do baralho): agito, calesco, misceo.

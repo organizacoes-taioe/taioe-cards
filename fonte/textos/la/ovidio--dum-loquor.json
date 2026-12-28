@@ -1,0 +1,88 @@
+{
+ "id": "ovidio/dum-loquor",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Dum loquor, hora fugit",
+ "autor": "Ovídio",
+ "ano": null,
+ "biblioteca": "/biblioteca/ovidio/dum-loquor/",
+ "ordem": 149,
+ "fonte": "Amores, I,11,15",
+ "blocos": [
+  [
+   {
+    "t": "Dum loquor, hora fugit.",
+    "p": [
+     [
+      "Dum",
+      "dum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "loquor",
+      "loquor"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "hora",
+      "hora"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fugit",
+      "fugit"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v319"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "dum": {
+   "lema": "dum",
+   "classe": "conjunção",
+   "funcao": "enquanto",
+   "card": "la-p131",
+   "wiki": "https://en.wiktionary.org/wiki/dum#Latin"
+  },
+  "loquor": {
+   "lema": "loquor",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "falo",
+   "card": "la-p273",
+   "wiki": "https://en.wiktionary.org/wiki/loquor#Latin"
+  },
+  "hora": {
+   "lema": "hora",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de fugit: a hora",
+   "card": "la-p118",
+   "wiki": "https://en.wiktionary.org/wiki/hora#Latin"
+  },
+  "fugit": {
+   "lema": "fugio",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "foge",
+   "card": "la-p127",
+   "wiki": "https://en.wiktionary.org/wiki/fugio#Latin"
+  }
+ }
+}

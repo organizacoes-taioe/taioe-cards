@@ -1,0 +1,119 @@
+{
+ "id": "fedro/numquam-est-fidelis",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Numquam est fidelis",
+ "autor": "Fedro",
+ "ano": null,
+ "biblioteca": "/biblioteca/fedro/numquam-est-fidelis/",
+ "ordem": 162,
+ "fonte": "Fábulas, I,5,1",
+ "blocos": [
+  [
+   {
+    "t": "Numquam est fidelis cum potente societas.",
+    "p": [
+     [
+      "Numquam",
+      "numquam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fidelis",
+      "fidelis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cum",
+      "cum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "potente",
+      "potente"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "societas",
+      "societas"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010",
+     "la-v2661"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "numquam": {
+   "lema": "numquam",
+   "classe": "advérbio",
+   "funcao": "nunca",
+   "card": "la-p1377",
+   "wiki": "https://en.wiktionary.org/wiki/numquam#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "fidelis": {
+   "lema": "fidelis",
+   "classe": "adjetivo",
+   "forma": "nominativo feminino singular",
+   "funcao": "concorda com societas: fiel, segura",
+   "card": "la-p416",
+   "wiki": "https://en.wiktionary.org/wiki/fidelis#Latin"
+  },
+  "cum": {
+   "lema": "cum",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p053",
+   "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+  },
+  "potente": {
+   "lema": "potens",
+   "classe": "adjetivo",
+   "forma": "ablativo masculino singular",
+   "funcao": "substantivado, depois de cum: o poderoso",
+   "card": "la-p315",
+   "wiki": "https://en.wiktionary.org/wiki/potens#Latin"
+  },
+  "societas": {
+   "lema": "societas",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: a aliança",
+   "card": "la-p1396",
+   "wiki": "https://en.wiktionary.org/wiki/societas#Latin"
+  }
+ }
+}

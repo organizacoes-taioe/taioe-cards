@@ -2,7 +2,7 @@
  "versao": 1,
  "idioma": "la",
  "gerado_em": "2026-12-28",
- "total": 11800,
+ "total": 11967,
  "cards": [
   {
    "idioma": "la",
@@ -185133,6 +185133,3280 @@
   },
   {
    "idioma": "la",
+   "id": "la-xt932-2",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Sed ubi est veritas?",
+   "ocorrencia": 1,
+   "de": "la-t932",
+   "fonte": "Da natureza dos deuses, I,67",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular, está.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt932-3",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "veritas",
+   "frase": "Sed ubi est veritas?",
+   "ocorrencia": 1,
+   "de": "la-t932",
+   "fonte": "Da natureza dos deuses, I,67",
+   "lema": "la-p010",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "veritas: nominativo singular, sujeito de est: a verdade.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt933-0",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "Qui",
+   "frase": "Qui nimium multis «non amo» dicit, amat.",
+   "ocorrencia": 1,
+   "de": "la-t933",
+   "fonte": "Remédios do amor, 648",
+   "lema": "la-p064",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "ablativo",
+    "vocativo",
+    "acusativo",
+    "genitivo"
+   ],
+   "nota": "Qui: nominativo masculino singular, relativo, sujeito de dicit: quem.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt933-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "multis",
+   "frase": "Qui nimium multis «non amo» dicit, amat.",
+   "ocorrencia": 1,
+   "de": "la-t933",
+   "fonte": "Remédios do amor, 648",
+   "lema": "la-p214",
+   "pt": "dativo",
+   "aceitas": [
+    "caso dativo",
+    "dat"
+   ],
+   "distratores": [
+    "ablativo",
+    "genitivo",
+    "nominativo",
+    "acusativo"
+   ],
+   "nota": "multis: dativo masculino plural, substantivado, a quem: a muitos.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g005"
+   ],
+   "dificuldade": 3.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "multus, multa, multum",
+   "distratoresDicionario": [
+    "multis, multe",
+    "multus, multis",
+    "multer, multera, multerum",
+    "multer, multeris, multere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt933-4",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "amo",
+   "frase": "Qui nimium multis «non amo» dicit, amat.",
+   "ocorrencia": 1,
+   "de": "la-t933",
+   "fonte": "Remédios do amor, 648",
+   "lema": "la-p037",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "amo: presente do indicativo, 1ª pessoa do singular, a fala: amo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do singular",
+   "distratoresPessoa": [
+    "1ª pessoa do plural",
+    "2ª pessoa do singular",
+    "3ª pessoa do singular",
+    "2ª pessoa do plural"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt933-5",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "dicit",
+   "frase": "Qui nimium multis «non amo» dicit, amat.",
+   "ocorrencia": 1,
+   "de": "la-t933",
+   "fonte": "Remédios do amor, 648",
+   "lema": "la-p122",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "dicit: presente do indicativo, 3ª pessoa do singular, diz.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "dico, dicere, dixi, dictum",
+   "distratoresDicionario": [
+    "diceo, dicere, dicui, dicitum",
+    "dicio, dicere, dixi, dictum",
+    "dico, dicare, dicavi, dicatum",
+    "dicio, dicire, dicivi, dicitum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt933-6",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "amat",
+   "frase": "Qui nimium multis «non amo» dicit, amat.",
+   "ocorrencia": 1,
+   "de": "la-t933",
+   "fonte": "Remédios do amor, 648",
+   "lema": "la-p037",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "amat: presente do indicativo, 3ª pessoa do singular, ama.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "amo, amare, amavi, amatum",
+   "distratoresDicionario": [
+    "amo, amere, amavi, amatum",
+    "ameo, amere, amui, amitum",
+    "amio, amire, amivi, amitum",
+    "amio, amere, amavi, amatum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt934-0",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "Patria",
+   "frase": "Patria est, ubicumque est bene.",
+   "ocorrencia": 1,
+   "de": "la-t934",
+   "fonte": "Tusculanas, V,108 (verso de um poeta trágico)",
+   "lema": "la-p161",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "ablativo",
+    "acusativo",
+    "genitivo"
+   ],
+   "nota": "Patria: nominativo singular, sujeito de est: a pátria.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt934-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Patria est, ubicumque est bene.",
+   "ocorrencia": 1,
+   "de": "la-t934",
+   "fonte": "Tusculanas, V,108 (verso de um poeta trágico)",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt935-0",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "Quidquid",
+   "frase": "Quidquid id est, timeo.",
+   "ocorrencia": 1,
+   "de": "la-t935",
+   "fonte": "Heroides, XIX,203",
+   "lema": "la-p259",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "Quidquid: nominativo neutro singular, predicativo de est: o que quer que.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "dicionario": "quisquis, quidquid",
+   "distratoresDicionario": [
+    "quisquis, quidquit",
+    "quisqui, quidquid",
+    "quisquis, quidquud",
+    "quisquus, quidquid"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt935-1",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "id",
+   "frase": "Quidquid id est, timeo.",
+   "ocorrencia": 1,
+   "de": "la-t935",
+   "fonte": "Heroides, XIX,203",
+   "lema": "la-p171",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "acusativo",
+    "vocativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "id: nominativo neutro singular, sujeito de est: isso.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "is, ea, id",
+   "distratoresDicionario": [
+    "is, eae, id",
+    "is, ea, it",
+    "i, ea, id",
+    "is, eus, id"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt935-2",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Quidquid id est, timeo.",
+   "ocorrencia": 1,
+   "de": "la-t935",
+   "fonte": "Heroides, XIX,203",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular, seja.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt935-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "timeo",
+   "frase": "Quidquid id est, timeo.",
+   "ocorrencia": 1,
+   "de": "la-t935",
+   "fonte": "Heroides, XIX,203",
+   "lema": "la-p203",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "timeo: presente do indicativo, 1ª pessoa do singular, temo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do singular",
+   "distratoresPessoa": [
+    "1ª pessoa do plural",
+    "2ª pessoa do singular",
+    "3ª pessoa do singular",
+    "2ª pessoa do plural"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt936-1",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "qui",
+   "frase": "Non qui fuerimus, sed qui nunc simus vide.",
+   "ocorrencia": 1,
+   "de": "la-t936",
+   "fonte": "Fábulas, apêndice, 29,10",
+   "lema": "la-p064",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "ablativo",
+    "vocativo",
+    "acusativo",
+    "genitivo"
+   ],
+   "nota": "qui: nominativo masculino plural, interrogativo indireto, predicativo de fuerimus: quem.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt936-2",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "fuerimus",
+   "frase": "Non qui fuerimus, sed qui nunc simus vide.",
+   "ocorrencia": 1,
+   "de": "la-t936",
+   "fonte": "Fábulas, apêndice, 29,10",
+   "lema": "la-p003",
+   "pt": "perfeito do subjuntivo",
+   "aceitas": [
+    "subjuntivo perfeito"
+   ],
+   "distratores": [
+    "futuro do indicativo",
+    "perfeito do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do subjuntivo"
+   ],
+   "nota": "fuerimus: perfeito do subjuntivo, 1ª pessoa do plural, tenhamos sido, fomos.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g018"
+   ],
+   "dificuldade": 4.5,
+   "sempre": true,
+   "ambigua": true,
+   "pessoa": "1ª pessoa do plural",
+   "distratoresPessoa": [
+    "1ª pessoa do singular",
+    "2ª pessoa do plural",
+    "3ª pessoa do plural",
+    "2ª pessoa do singular"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt936-6",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "simus",
+   "frase": "Non qui fuerimus, sed qui nunc simus vide.",
+   "ocorrencia": 1,
+   "de": "la-t936",
+   "fonte": "Fábulas, apêndice, 29,10",
+   "lema": "la-p003",
+   "pt": "presente do subjuntivo",
+   "aceitas": [
+    "subjuntivo presente"
+   ],
+   "distratores": [
+    "futuro do indicativo",
+    "presente do indicativo",
+    "imperativo",
+    "imperfeito do subjuntivo"
+   ],
+   "nota": "simus: presente do subjuntivo, 1ª pessoa do plural, sejamos, somos.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g012"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do plural",
+   "distratoresPessoa": [
+    "1ª pessoa do singular",
+    "2ª pessoa do plural",
+    "3ª pessoa do plural",
+    "2ª pessoa do singular"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt936-7",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "vide",
+   "frase": "Non qui fuerimus, sed qui nunc simus vide.",
+   "ocorrencia": 1,
+   "de": "la-t936",
+   "fonte": "Fábulas, apêndice, 29,10",
+   "lema": "la-p039",
+   "pt": "imperativo",
+   "aceitas": [
+    "imperativo"
+   ],
+   "distratores": [
+    "presente do indicativo",
+    "infinitivo",
+    "presente do subjuntivo",
+    "futuro do indicativo"
+   ],
+   "nota": "vide: imperativo presente, 2ª pessoa do singular, vê.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g011"
+   ],
+   "dificuldade": 0.5,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "2ª pessoa do singular",
+   "distratoresPessoa": [
+    "2ª pessoa do plural",
+    "1ª pessoa do singular",
+    "3ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "video, videre, vidi, visum",
+   "distratoresDicionario": [
+    "vido, videre, vidi, visum",
+    "vido, vidare, vidavi, vidatum",
+    "vidio, vidire, vidivi, viditum",
+    "vidio, videre, vidi, visum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt937-1",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "plena",
+   "frase": "Sed plena errorum sunt omnia.",
+   "ocorrencia": 1,
+   "de": "la-t937",
+   "fonte": "Tusculanas, I,104",
+   "lema": "la-p111",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "ablativo",
+    "genitivo"
+   ],
+   "nota": "plena: nominativo neutro plural, predicativo de omnia: cheias.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 3,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "plenus, plena, plenum",
+   "distratoresDicionario": [
+    "plenis, plene",
+    "plenus, plenis",
+    "plener, plenera, plenerum",
+    "plener, pleneris, plenere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt937-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "errorum",
+   "frase": "Sed plena errorum sunt omnia.",
+   "ocorrencia": 1,
+   "de": "la-t937",
+   "fonte": "Tusculanas, I,104",
+   "lema": "la-p1398",
+   "pt": "genitivo",
+   "aceitas": [
+    "caso genitivo",
+    "gen"
+   ],
+   "distratores": [
+    "dativo",
+    "nominativo",
+    "ablativo",
+    "acusativo"
+   ],
+   "nota": "errorum: genitivo plural, de que estão cheias: de erros.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g004"
+   ],
+   "dificuldade": 2,
+   "sempre": true,
+   "ambigua": false,
+   "dicionario": "error, erroris, m.",
+   "distratoresDicionario": [
+    "errorus, errori, m.",
+    "errorum, errori, n.",
+    "errorus, errorus, m.",
+    "errora, errorae, f."
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt937-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "sunt",
+   "frase": "Sed plena errorum sunt omnia.",
+   "ocorrencia": 1,
+   "de": "la-t937",
+   "fonte": "Tusculanas, I,104",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "sunt: presente do indicativo, 3ª pessoa do plural, estão.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt937-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "omnia",
+   "frase": "Sed plena errorum sunt omnia.",
+   "ocorrencia": 1,
+   "de": "la-t937",
+   "fonte": "Tusculanas, I,104",
+   "lema": "la-p019",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "omnia: nominativo neutro plural, sujeito de sunt: todas as coisas, tudo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "omnis, omne",
+   "distratoresDicionario": [
+    "omnus, omna, omnum",
+    "omnis, omnis",
+    "omner, omnera, omnerum",
+    "omner, omneris, omnere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt938-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "loquor",
+   "frase": "Dum loquor, hora fugit.",
+   "ocorrencia": 1,
+   "de": "la-t938",
+   "fonte": "Amores, I,11,15",
+   "lema": "la-p273",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "loquor: presente do indicativo, 1ª pessoa do singular, falo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do singular",
+   "distratoresPessoa": [
+    "1ª pessoa do plural",
+    "2ª pessoa do singular",
+    "3ª pessoa do singular",
+    "2ª pessoa do plural"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt938-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "hora",
+   "frase": "Dum loquor, hora fugit.",
+   "ocorrencia": 1,
+   "de": "la-t938",
+   "fonte": "Amores, I,11,15",
+   "lema": "la-p118",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "ablativo",
+    "acusativo",
+    "genitivo"
+   ],
+   "nota": "hora: nominativo singular, sujeito de fugit: a hora.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt938-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "fugit",
+   "frase": "Dum loquor, hora fugit.",
+   "ocorrencia": 1,
+   "de": "la-t938",
+   "fonte": "Amores, I,11,15",
+   "lema": "la-p127",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "fugit: presente do indicativo, 3ª pessoa do singular, foge.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "fugio, fugere, fugi, fugitum",
+   "distratoresDicionario": [
+    "fugio, fugire, fugivi, fugitum",
+    "fugeo, fugere, fugui, fugitum",
+    "fugio, fugire, fugi, fugitum",
+    "fugio, fugere, fugivi, fugitum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt939-2",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "vivere",
+   "frase": "Non enim vivere bonum est, sed bene vivere.",
+   "ocorrencia": 1,
+   "de": "la-t939",
+   "fonte": "Cartas a Lucílio, 70,4",
+   "lema": "la-p508",
+   "pt": "infinitivo",
+   "aceitas": [
+    "infinitivo"
+   ],
+   "distratores": [
+    "imperativo",
+    "imperfeito do subjuntivo",
+    "presente do indicativo",
+    "particípio presente"
+   ],
+   "nota": "vivere: infinitivo presente, sujeito de est: viver.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g013"
+   ],
+   "dificuldade": 0.5,
+   "sempre": false,
+   "ambigua": false,
+   "dicionario": "vivo, vivere, vixi, victum",
+   "distratoresDicionario": [
+    "viveo, vivere, vivui, vivitum",
+    "vivio, vivere, vixi, victum",
+    "vivo, vivare, vivavi, vivatum",
+    "vivio, vivire, vivivi, vivitum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt939-3",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "bonum",
+   "frase": "Non enim vivere bonum est, sed bene vivere.",
+   "ocorrencia": 1,
+   "de": "la-t939",
+   "fonte": "Cartas a Lucílio, 70,4",
+   "lema": "la-p006",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "bonum: nominativo neutro singular, predicativo de vivere: um bem.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true,
+   "dicionario": "bonus, bona, bonum",
+   "distratoresDicionario": [
+    "bonis, bone",
+    "bonus, bonis",
+    "boner, bonera, bonerum",
+    "boner, boneris, bonere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt939-4",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Non enim vivere bonum est, sed bene vivere.",
+   "ocorrencia": 1,
+   "de": "la-t939",
+   "fonte": "Cartas a Lucílio, 70,4",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt940-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Nusquam est, qui ubique est.",
+   "ocorrencia": 1,
+   "de": "la-t940",
+   "fonte": "Cartas a Lucílio, 2,2",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular, está.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt940-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "qui",
+   "frase": "Nusquam est, qui ubique est.",
+   "ocorrencia": 1,
+   "de": "la-t940",
+   "fonte": "Cartas a Lucílio, 2,2",
+   "lema": "la-p064",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "ablativo",
+    "vocativo",
+    "acusativo",
+    "genitivo"
+   ],
+   "nota": "qui: nominativo masculino singular, relativo, sujeito do segundo est: quem.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt941-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "difficilia",
+   "frase": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+   "ocorrencia": 1,
+   "de": "la-t941",
+   "fonte": "Cartas a Lucílio, 104,26",
+   "lema": "la-p914",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "difficilia: nominativo neutro plural, substantivado, predicativo: difíceis (as coisas).",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "difficilis, difficile",
+   "distratoresDicionario": [
+    "difficilus, difficila, difficilum",
+    "difficilis, difficilis",
+    "difficiler, difficilera, difficilerum",
+    "difficiler, difficileris, difficilere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt941-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "sunt",
+   "frase": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+   "ocorrencia": 1,
+   "de": "la-t941",
+   "fonte": "Cartas a Lucílio, 104,26",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "sunt: presente do indicativo, 3ª pessoa do plural.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt941-5",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "audemus",
+   "frase": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+   "ocorrencia": 1,
+   "de": "la-t941",
+   "fonte": "Cartas a Lucílio, 104,26",
+   "lema": "la-p139",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "audemus: presente do indicativo, 1ª pessoa do plural, ousamos.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do plural",
+   "distratoresPessoa": [
+    "1ª pessoa do singular",
+    "2ª pessoa do plural",
+    "3ª pessoa do plural",
+    "2ª pessoa do singular"
+   ],
+   "dicionario": "audeo, audere, ausus sum",
+   "distratoresDicionario": [
+    "audo, audere, ausus sum",
+    "audo, audare, audavi",
+    "audio, audere, ausus sum",
+    "audeo, audire, ausus sum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt942-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "potest",
+   "frase": "Non potest amor cum timore misceri.",
+   "ocorrencia": 1,
+   "de": "la-t942",
+   "fonte": "Cartas a Lucílio, 47,18",
+   "lema": "la-p121",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "potest: presente do indicativo, 3ª pessoa do singular, pode.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "possum, posse, potui",
+   "distratoresDicionario": [
+    "possum, possere, potui",
+    "possum, posse, potavi",
+    "possuo, posse, potui",
+    "possum, posse, potuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt942-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "amor",
+   "frase": "Non potest amor cum timore misceri.",
+   "ocorrencia": 1,
+   "de": "la-t942",
+   "fonte": "Cartas a Lucílio, 47,18",
+   "lema": "la-p031",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "amor: nominativo singular, sujeito de potest: o amor.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt942-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "timore",
+   "frase": "Non potest amor cum timore misceri.",
+   "ocorrencia": 1,
+   "de": "la-t942",
+   "fonte": "Cartas a Lucílio, 47,18",
+   "lema": "la-p610",
+   "pt": "ablativo",
+   "aceitas": [
+    "caso ablativo",
+    "abl"
+   ],
+   "distratores": [
+    "dativo",
+    "acusativo",
+    "genitivo",
+    "nominativo"
+   ],
+   "nota": "timore: ablativo singular, depois de cum: o temor. Vem depois de «cum», preposição com ablativo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g006"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": false,
+   "dicionario": "timor, timoris, m.",
+   "distratoresDicionario": [
+    "timorus, timori, m.",
+    "timores, timorei, f.",
+    "timora, timorae, f.",
+    "timorum, timori, n."
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt942-5",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "misceri",
+   "frase": "Non potest amor cum timore misceri.",
+   "ocorrencia": 1,
+   "de": "la-t942",
+   "fonte": "Cartas a Lucílio, 47,18",
+   "lema": "la-p1397",
+   "pt": "infinitivo",
+   "aceitas": [
+    "infinitivo"
+   ],
+   "distratores": [
+    "imperativo",
+    "imperfeito do subjuntivo",
+    "presente do indicativo",
+    "particípio presente"
+   ],
+   "nota": "misceri: infinitivo presente, voz passiva, depois de potest: ser misturado.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g013"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": false,
+   "dicionario": "misceo, miscere, miscui, mixtum",
+   "distratoresDicionario": [
+    "misco, miscere, miscui, mixtum",
+    "misco, miscare, miscavi, miscatum",
+    "miscio, miscire, miscivi, miscitum",
+    "miscio, miscere, miscui, mixtum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt943-0",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "Periculosum",
+   "frase": "Periculosum est credere et non credere.",
+   "ocorrencia": 1,
+   "de": "la-t943",
+   "fonte": "Fábulas, III,10,1",
+   "lema": "la-p1399",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "Periculosum: nominativo neutro singular, predicativo de credere: perigoso.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true,
+   "dicionario": "periculosus, periculosa, periculosum",
+   "distratoresDicionario": [
+    "periculosis, periculose",
+    "periculosus, periculosis",
+    "periculoser, periculosera, periculoserum",
+    "periculoser, periculoseris, periculosere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt943-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Periculosum est credere et non credere.",
+   "ocorrencia": 1,
+   "de": "la-t943",
+   "fonte": "Fábulas, III,10,1",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt943-2",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "credere",
+   "frase": "Periculosum est credere et non credere.",
+   "ocorrencia": 1,
+   "de": "la-t943",
+   "fonte": "Fábulas, III,10,1",
+   "lema": "la-p021",
+   "pt": "infinitivo",
+   "aceitas": [
+    "infinitivo"
+   ],
+   "distratores": [
+    "futuro do indicativo",
+    "imperativo",
+    "imperfeito do subjuntivo",
+    "presente do indicativo"
+   ],
+   "nota": "credere: infinitivo presente, sujeito de est: crer.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g013"
+   ],
+   "dificuldade": 2,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "credo, credere, credidi, creditum",
+   "distratoresDicionario": [
+    "credeo, credere, credui, creditum",
+    "credio, credere, credidi, creditum",
+    "credo, credare, credavi, credatum",
+    "credio, credire, credivi, creditum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt944-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "ea",
+   "frase": "Non semper ea sunt quae videntur.",
+   "ocorrencia": 1,
+   "de": "la-t944",
+   "fonte": "Fábulas, IV,2,5",
+   "lema": "la-p171",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "acusativo",
+    "ablativo",
+    "vocativo",
+    "genitivo"
+   ],
+   "nota": "ea: nominativo neutro plural, sujeito de sunt, antecedente de quae: as coisas.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 4,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "is, ea, id",
+   "distratoresDicionario": [
+    "is, eae, id",
+    "is, ea, it",
+    "i, ea, id",
+    "is, eus, id"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt944-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "sunt",
+   "frase": "Non semper ea sunt quae videntur.",
+   "ocorrencia": 1,
+   "de": "la-t944",
+   "fonte": "Fábulas, IV,2,5",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "sunt: presente do indicativo, 3ª pessoa do plural.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt944-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "quae",
+   "frase": "Non semper ea sunt quae videntur.",
+   "ocorrencia": 1,
+   "de": "la-t944",
+   "fonte": "Fábulas, IV,2,5",
+   "lema": "la-p064",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "acusativo",
+    "vocativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "quae: nominativo neutro plural, relativo, retoma ea: o que.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "qui, quae, quod",
+   "distratoresDicionario": [
+    "qui, qua, quod",
+    "qui, quae, quud",
+    "qui, qui, quod",
+    "qui, quae, quid"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt944-5",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "videntur",
+   "frase": "Non semper ea sunt quae videntur.",
+   "ocorrencia": 1,
+   "de": "la-t944",
+   "fonte": "Fábulas, IV,2,5",
+   "lema": "la-p039",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "videntur: presente do indicativo, 3ª pessoa do plural, voz passiva, parecem.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "video, videre, vidi, visum",
+   "distratoresDicionario": [
+    "vido, videre, vidi, visum",
+    "vido, vidare, vidavi, vidatum",
+    "vidio, vidire, vidivi, viditum",
+    "vidio, videre, vidi, visum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt945-0",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "Omnia",
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "ocorrencia": 1,
+   "de": "la-t945",
+   "fonte": "Cartas a Lucílio, 1,3",
+   "lema": "la-p019",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "Omnia: nominativo neutro plural, substantivado, sujeito de sunt: tudo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "omnis, omne",
+   "distratoresDicionario": [
+    "omnus, omna, omnum",
+    "omnis, omnis",
+    "omner, omnera, omnerum",
+    "omner, omneris, omnere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt945-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "aliena",
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "ocorrencia": 1,
+   "de": "la-t945",
+   "fonte": "Cartas a Lucílio, 1,3",
+   "lema": "la-p995",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "ablativo",
+    "genitivo"
+   ],
+   "nota": "aliena: nominativo neutro plural, predicativo de omnia: alheias.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 3,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "alienus, aliena, alienum",
+   "distratoresDicionario": [
+    "alienis, aliene",
+    "alienus, alienis",
+    "aliener, alienera, alienerum",
+    "aliener, alieneris, alienere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt945-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "sunt",
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "ocorrencia": 1,
+   "de": "la-t945",
+   "fonte": "Cartas a Lucílio, 1,3",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "sunt: presente do indicativo, 3ª pessoa do plural.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt945-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "tempus",
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "ocorrencia": 1,
+   "de": "la-t945",
+   "fonte": "Cartas a Lucílio, 1,3",
+   "lema": "la-p126",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "tempus: nominativo singular, sujeito de est: o tempo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt945-6",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "nostrum",
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "ocorrencia": 1,
+   "de": "la-t945",
+   "fonte": "Cartas a Lucílio, 1,3",
+   "lema": "la-p089",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "nostrum: nominativo neutro singular, predicativo de tempus: nosso.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "noster, nostra, nostrum",
+   "distratoresDicionario": [
+    "nostris, nostre",
+    "noster, nostris",
+    "nostrus, nostra, nostrum",
+    "noster, nostris, nostre"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt945-7",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "ocorrencia": 1,
+   "de": "la-t945",
+   "fonte": "Cartas a Lucílio, 1,3",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt946-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Prope est a te deus, tecum est, intus est.",
+   "ocorrencia": 1,
+   "de": "la-t946",
+   "fonte": "Cartas a Lucílio, 41,1",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular, está.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt946-3",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "te",
+   "frase": "Prope est a te deus, tecum est, intus est.",
+   "ocorrencia": 1,
+   "de": "la-t946",
+   "fonte": "Cartas a Lucílio, 41,1",
+   "lema": "la-p007",
+   "pt": "ablativo",
+   "aceitas": [
+    "caso ablativo",
+    "abl"
+   ],
+   "distratores": [
+    "acusativo",
+    "dativo",
+    "genitivo",
+    "nominativo"
+   ],
+   "nota": "te: ablativo singular, depois de a: ti. Vem depois de «a», preposição com ablativo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g006"
+   ],
+   "dificuldade": 3,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "tu, tui",
+   "distratoresDicionario": [
+    "tu, tuis",
+    "tus, tui",
+    "tu, tuae",
+    "tu, tuo"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt946-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "deus",
+   "frase": "Prope est a te deus, tecum est, intus est.",
+   "ocorrencia": 1,
+   "de": "la-t946",
+   "fonte": "Cartas a Lucílio, 41,1",
+   "lema": "la-p001",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "deus: nominativo singular, sujeito de est: o deus.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt947-0",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "Video",
+   "frase": "Video meliora proboque, deteriora sequor.",
+   "ocorrencia": 1,
+   "de": "la-t947",
+   "fonte": "Metamorfoses, VII,20–21",
+   "lema": "la-p039",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "Video: presente do indicativo, 1ª pessoa do singular, vejo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do singular",
+   "distratoresPessoa": [
+    "1ª pessoa do plural",
+    "2ª pessoa do singular",
+    "3ª pessoa do singular",
+    "2ª pessoa do plural"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt947-1",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "meliora",
+   "frase": "Video meliora proboque, deteriora sequor.",
+   "ocorrencia": 1,
+   "de": "la-t947",
+   "fonte": "Metamorfoses, VII,20–21",
+   "lema": "la-p258",
+   "pt": "acusativo",
+   "aceitas": [
+    "caso acusativo",
+    "acus",
+    "ac"
+   ],
+   "distratores": [
+    "nominativo",
+    "vocativo",
+    "ablativo",
+    "genitivo"
+   ],
+   "nota": "meliora: acusativo neutro plural, substantivado, objeto de video e de probo: as coisas melhores.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g003"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "melior, melius",
+   "distratoresDicionario": [
+    "melior, melium",
+    "melier, melius",
+    "melior, meliis",
+    "melior, melior"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt947-2",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "probo",
+   "frase": "Video meliora proboque, deteriora sequor.",
+   "ocorrencia": 1,
+   "de": "la-t947",
+   "fonte": "Metamorfoses, VII,20–21",
+   "lema": "la-p1041",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "probo: presente do indicativo, 1ª pessoa do singular, aprovo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do singular",
+   "distratoresPessoa": [
+    "1ª pessoa do plural",
+    "2ª pessoa do singular",
+    "3ª pessoa do singular",
+    "2ª pessoa do plural"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt947-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "deteriora",
+   "frase": "Video meliora proboque, deteriora sequor.",
+   "ocorrencia": 1,
+   "de": "la-t947",
+   "fonte": "Metamorfoses, VII,20–21",
+   "lema": "la-p1394",
+   "pt": "acusativo",
+   "aceitas": [
+    "caso acusativo",
+    "acus",
+    "ac"
+   ],
+   "distratores": [
+    "nominativo",
+    "vocativo",
+    "ablativo",
+    "genitivo"
+   ],
+   "nota": "deteriora: acusativo neutro plural, substantivado, objeto de sequor: as coisas piores.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g003"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "deterior, deterius",
+   "distratoresDicionario": [
+    "deterior, deterium",
+    "deterier, deterius",
+    "deterior, deteriis",
+    "deterior, deterior"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt947-5",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "sequor",
+   "frase": "Video meliora proboque, deteriora sequor.",
+   "ocorrencia": 1,
+   "de": "la-t947",
+   "fonte": "Metamorfoses, VII,20–21",
+   "lema": "la-p065",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "sequor: presente do indicativo, 1ª pessoa do singular, sigo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do singular",
+   "distratoresPessoa": [
+    "1ª pessoa do plural",
+    "2ª pessoa do singular",
+    "3ª pessoa do singular",
+    "2ª pessoa do plural"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt948-0",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "Ducunt",
+   "frase": "Ducunt volentem fata, nolentem trahunt.",
+   "ocorrencia": 1,
+   "de": "la-t948",
+   "fonte": "Cartas a Lucílio, 107,11",
+   "lema": "la-p1390",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "Ducunt: presente do indicativo, 3ª pessoa do plural, conduzem.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "duco, ducere, duxi, ductum",
+   "distratoresDicionario": [
+    "duceo, ducere, ducui, ducitum",
+    "ducio, ducere, duxi, ductum",
+    "duco, ducare, ducavi, ducatum",
+    "ducio, ducire, ducivi, ducitum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt948-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "volentem",
+   "frase": "Ducunt volentem fata, nolentem trahunt.",
+   "ocorrencia": 1,
+   "de": "la-t948",
+   "fonte": "Cartas a Lucílio, 107,11",
+   "lema": "la-p155",
+   "pt": "particípio presente",
+   "aceitas": [
+    "participio presente"
+   ],
+   "distratores": [
+    "particípio perfeito",
+    "presente do indicativo",
+    "infinitivo",
+    "imperativo"
+   ],
+   "nota": "volentem: particípio presente, acusativo masculino singular, substantivado, objeto de ducunt: quem quer.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g019"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": false,
+   "dicionario": "volo, velle, volui",
+   "distratoresDicionario": [
+    "volo, vellere, volui",
+    "volo, velle, volavi",
+    "voleo, velle, volui",
+    "volo, velle, voluivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt948-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "fata",
+   "frase": "Ducunt volentem fata, nolentem trahunt.",
+   "ocorrencia": 1,
+   "de": "la-t948",
+   "fonte": "Cartas a Lucílio, 107,11",
+   "lema": "la-p211",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "fata: nominativo plural, sujeito de ducunt e de trahunt: os fados.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": true,
+   "dicionario": "fatum, fati, n.",
+   "distratoresDicionario": [
+    "fatis, fatis, n.",
+    "fates, fatei, f.",
+    "fatum, fatis, n.",
+    "fatium, fati, n."
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt948-3",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "nolentem",
+   "frase": "Ducunt volentem fata, nolentem trahunt.",
+   "ocorrencia": 1,
+   "de": "la-t948",
+   "fonte": "Cartas a Lucílio, 107,11",
+   "lema": "la-p034",
+   "pt": "particípio presente",
+   "aceitas": [
+    "participio presente"
+   ],
+   "distratores": [
+    "particípio perfeito",
+    "presente do indicativo",
+    "infinitivo",
+    "imperativo"
+   ],
+   "nota": "nolentem: particípio presente, acusativo masculino singular, substantivado, objeto de trahunt: quem não quer.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g019"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": false,
+   "dicionario": "nolo, nolle, nolui",
+   "distratoresDicionario": [
+    "nolo, nollere, nolui",
+    "nolo, nolle, nolavi",
+    "noleo, nolle, nolui",
+    "nolo, nolle, noluivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt948-4",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "trahunt",
+   "frase": "Ducunt volentem fata, nolentem trahunt.",
+   "ocorrencia": 1,
+   "de": "la-t948",
+   "fonte": "Cartas a Lucílio, 107,11",
+   "lema": "la-p1391",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "trahunt: presente do indicativo, 3ª pessoa do plural, arrastam.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do plural",
+   "distratoresPessoa": [
+    "3ª pessoa do singular",
+    "1ª pessoa do plural",
+    "2ª pessoa do plural",
+    "1ª pessoa do singular"
+   ],
+   "dicionario": "traho, trahere, traxi, tractum",
+   "distratoresDicionario": [
+    "traheo, trahere, trahui, trahitum",
+    "trahio, trahere, traxi, tractum",
+    "traho, trahare, trahavi, trahatum",
+    "trahio, trahire, trahivi, trahitum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt949-0",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "Est",
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "ocorrencia": 1,
+   "de": "la-t949",
+   "fonte": "Fastos, VI,5",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "Est: presente do indicativo, 3ª pessoa do singular, há.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt949-1",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "deus",
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "ocorrencia": 1,
+   "de": "la-t949",
+   "fonte": "Fastos, VI,5",
+   "lema": "la-p001",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "deus: nominativo singular, sujeito de est: um deus.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt949-3",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "nobis",
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "ocorrencia": 1,
+   "de": "la-t949",
+   "fonte": "Fastos, VI,5",
+   "lema": "la-p079",
+   "pt": "ablativo",
+   "aceitas": [
+    "caso ablativo",
+    "abl"
+   ],
+   "distratores": [
+    "dativo",
+    "acusativo",
+    "genitivo",
+    "nominativo"
+   ],
+   "nota": "nobis: ablativo plural, depois de in: nós. Vem depois de «in», preposição com ablativo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g006"
+   ],
+   "dificuldade": 3,
+   "sempre": true,
+   "ambigua": true,
+   "dicionario": "nos, nostri",
+   "distratoresDicionario": [
+    "nos, nostris",
+    "nom, nostri",
+    "nos, nostrae",
+    "nos, nostro"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt949-4",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "agitante",
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "ocorrencia": 1,
+   "de": "la-t949",
+   "fonte": "Fastos, VI,5",
+   "lema": "la-p1392",
+   "pt": "particípio presente",
+   "aceitas": [
+    "participio presente"
+   ],
+   "distratores": [
+    "particípio perfeito",
+    "presente do indicativo",
+    "infinitivo",
+    "imperativo"
+   ],
+   "nota": "agitante: particípio presente, ablativo masculino singular, concorda com illo: ablativo absoluto.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g019"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": false,
+   "dicionario": "agito, agitare, agitavi, agitatum",
+   "distratoresDicionario": [
+    "agito, agitere, agitavi, agitatum",
+    "agiteo, agitere, agitui, agititum",
+    "agitio, agitire, agitivi, agititum",
+    "agitio, agitere, agitavi, agitatum"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt949-5",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "calescimus",
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "ocorrencia": 1,
+   "de": "la-t949",
+   "fonte": "Fastos, VI,5",
+   "lema": "la-p1393",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "calescimus: presente do indicativo, 1ª pessoa do plural, aquecemo-nos, ardemos.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "1ª pessoa do plural",
+   "distratoresPessoa": [
+    "1ª pessoa do singular",
+    "2ª pessoa do plural",
+    "3ª pessoa do plural",
+    "2ª pessoa do singular"
+   ],
+   "dicionario": "calesco, calescere, calui",
+   "distratoresDicionario": [
+    "calesceo, calescere, calescui",
+    "calescio, calescere, calui",
+    "calesco, calescare, calescavi",
+    "calescio, calescire, calescivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt949-6",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "illo",
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "ocorrencia": 1,
+   "de": "la-t949",
+   "fonte": "Fastos, VI,5",
+   "lema": "la-p215",
+   "pt": "ablativo",
+   "aceitas": [
+    "caso ablativo",
+    "abl"
+   ],
+   "distratores": [
+    "dativo",
+    "acusativo",
+    "genitivo",
+    "nominativo"
+   ],
+   "nota": "illo: ablativo masculino singular, retoma deus; com agitante: quando ele nos agita.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g006"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": false,
+   "dicionario": "ille, illa, illud",
+   "distratoresDicionario": [
+    "ille, illae, illud",
+    "ille, illa, illum",
+    "illis, illa, illud",
+    "ille, illus, illud"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt950-0",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "Est",
+   "frase": "Est enim is qui est tamquam alter idem.",
+   "ocorrencia": 1,
+   "de": "la-t950",
+   "fonte": "Da amizade, 80",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "Est: presente do indicativo, 3ª pessoa do singular.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt950-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "is",
+   "frase": "Est enim is qui est tamquam alter idem.",
+   "ocorrencia": 1,
+   "de": "la-t950",
+   "fonte": "Da amizade, 80",
+   "lema": "la-p171",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "ablativo",
+    "dativo",
+    "vocativo",
+    "acusativo"
+   ],
+   "nota": "is: nominativo masculino singular, antecedente de qui: aquele.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 4,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt950-3",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "qui",
+   "frase": "Est enim is qui est tamquam alter idem.",
+   "ocorrencia": 1,
+   "de": "la-t950",
+   "fonte": "Da amizade, 80",
+   "lema": "la-p064",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "ablativo",
+    "vocativo",
+    "acusativo",
+    "genitivo"
+   ],
+   "nota": "qui: nominativo masculino singular, relativo, sujeito do segundo est: que.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt950-6",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "alter",
+   "frase": "Est enim is qui est tamquam alter idem.",
+   "ocorrencia": 1,
+   "de": "la-t950",
+   "fonte": "Da amizade, 80",
+   "lema": "la-p672",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "alter: nominativo masculino singular, com idem: um outro.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 0,
+   "sempre": false,
+   "ambigua": false
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt950-7",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "idem",
+   "frase": "Est enim is qui est tamquam alter idem.",
+   "ocorrencia": 1,
+   "de": "la-t950",
+   "fonte": "Da amizade, 80",
+   "lema": "la-p180",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "acusativo",
+    "vocativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "idem: nominativo masculino singular, com alter: outro eu, outro igual a si.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 2.5,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt951-1",
+   "tipo": "forma",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Numquam est fidelis cum potente societas.",
+   "ocorrencia": 1,
+   "de": "la-t951",
+   "fonte": "Fábulas, I,5,1",
+   "lema": "la-p003",
+   "pt": "presente do indicativo",
+   "aceitas": [
+    "indicativo presente"
+   ],
+   "distratores": [
+    "perfeito do indicativo",
+    "futuro do indicativo",
+    "presente do subjuntivo",
+    "imperfeito do indicativo"
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "forma verbal"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false,
+   "pessoa": "3ª pessoa do singular",
+   "distratoresPessoa": [
+    "3ª pessoa do plural",
+    "1ª pessoa do singular",
+    "2ª pessoa do singular",
+    "1ª pessoa do plural"
+   ],
+   "dicionario": "sum, esse, fui",
+   "distratoresDicionario": [
+    "sum, essere, fui",
+    "sum, esse, favi",
+    "suo, esse, fui",
+    "sum, esse, fuivi"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt951-2",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "fidelis",
+   "frase": "Numquam est fidelis cum potente societas.",
+   "ocorrencia": 1,
+   "de": "la-t951",
+   "fonte": "Fábulas, I,5,1",
+   "lema": "la-p416",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "fidelis: nominativo feminino singular, concorda com societas: fiel, segura.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 4,
+   "sempre": true,
+   "ambigua": true
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt951-4",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "potente",
+   "frase": "Numquam est fidelis cum potente societas.",
+   "ocorrencia": 1,
+   "de": "la-t951",
+   "fonte": "Fábulas, I,5,1",
+   "lema": "la-p315",
+   "pt": "ablativo",
+   "aceitas": [
+    "caso ablativo",
+    "abl"
+   ],
+   "distratores": [
+    "dativo",
+    "acusativo",
+    "genitivo",
+    "nominativo"
+   ],
+   "nota": "potente: ablativo masculino singular, substantivado, depois de cum: o poderoso. Vem depois de «cum», preposição com ablativo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g006"
+   ],
+   "dificuldade": 1.5,
+   "sempre": false,
+   "ambigua": false,
+   "dicionario": "potens, potentis",
+   "distratoresDicionario": [
+    "potentus, potenta, potentum",
+    "potentis, potente",
+    "potenter, potentera, potenterum",
+    "potenter, potenteris, potentere"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-xt951-5",
+   "tipo": "forma",
+   "familia": "caso",
+   "la": "societas",
+   "frase": "Numquam est fidelis cum potente societas.",
+   "ocorrencia": 1,
+   "de": "la-t951",
+   "fonte": "Fábulas, I,5,1",
+   "lema": "la-p1396",
+   "pt": "nominativo",
+   "aceitas": [
+    "caso nominativo",
+    "nom"
+   ],
+   "distratores": [
+    "vocativo",
+    "acusativo",
+    "genitivo",
+    "ablativo"
+   ],
+   "nota": "societas: nominativo singular, sujeito de est: a aliança.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "caso"
+   ],
+   "conceitos": [
+    "la-g001"
+   ],
+   "dificuldade": 1,
+   "sempre": false,
+   "ambigua": false
+  },
+  {
+   "idioma": "la",
    "id": "la-p164",
    "tipo": "palavra",
    "la": "odi",
@@ -267854,6 +271128,7 @@
     "la-g013",
     "la-g015"
    ],
+   "terminacao": "2ª conjugação: infinitivo presente, voz passiva (-ri)",
    "grupoConceito": "la-g027"
   },
   {
@@ -283233,6 +286508,567 @@
     "la-g003"
    ],
    "terminacao": "adjetivo de 3ª: -ia → plural: nominativo ou acusativo"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2657",
+   "tipo": "flexao",
+   "la": "fuerimus",
+   "lema": "la-p003",
+   "analise": "perfeito do subjuntivo, 1ª pessoa do plural; também futuro perfeito do indicativo, 1ª pessoa do plural",
+   "pt": "que tenhamos sido",
+   "outras": [
+    "teremos sido"
+   ],
+   "aceitas": [
+    "que tenhamos sido",
+    "tenhamos sido",
+    "teremos sido",
+    "fomos",
+    "que tenhamos estado",
+    "teremos estado",
+    "tivermos sido"
+   ],
+   "distratores": [
+    "que sejamos",
+    "fôssemos",
+    "que tenhais sido",
+    "éramos"
+   ],
+   "nota": "fuerimus: perfeito do subjuntivo, 1ª pessoa do plural de sum.\n-erimus se junta ao perfeito, fu-.\nEm «Non qui fuerimus» (Fedro), pergunta indireta: «não quem fomos».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g018"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2658",
+   "tipo": "flexao",
+   "la": "nolentem",
+   "lema": "la-p034",
+   "analise": "particípio presente, acusativo masculino singular; também acusativo feminino singular",
+   "pt": "quem não quer",
+   "aceitas": [
+    "quem não quer",
+    "o que não quer",
+    "a que não quer",
+    "aquele que não quer",
+    "não querendo",
+    "que não quer",
+    "que resiste"
+   ],
+   "distratores": [
+    "os que não querem",
+    "não querer",
+    "não queremos",
+    "não quiseste"
+   ],
+   "nota": "nolentem: particípio presente de nolo, acusativo singular.\n-entem é o acusativo do particípio presente.\nEm «nolentem trahunt» (Sêneca): «arrastam quem não quer».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g003",
+    "la-g019"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2659",
+   "tipo": "flexao",
+   "la": "volentem",
+   "lema": "la-p155",
+   "analise": "particípio presente, acusativo masculino singular; também acusativo feminino singular",
+   "pt": "quem quer",
+   "aceitas": [
+    "quem quer",
+    "o que quer",
+    "a que quer",
+    "aquele que quer",
+    "querendo",
+    "que quer",
+    "que consente"
+   ],
+   "distratores": [
+    "os que querem",
+    "querer",
+    "queremos",
+    "quiseste"
+   ],
+   "nota": "volentem: particípio presente de volo, acusativo singular.\n-entem é o acusativo do particípio presente.\nEm «Ducunt volentem fata» (Sêneca): «os fados conduzem quem quer».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g003",
+    "la-g019"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2660",
+   "tipo": "flexao",
+   "la": "meliora",
+   "lema": "la-p258",
+   "analise": "acusativo neutro plural; também nominativo neutro plural; também vocativo neutro plural",
+   "familia": "caso",
+   "pt": "plural: nominativo ou acusativo",
+   "sentido": "as coisas melhores (objeto); as coisas melhores (sujeito)",
+   "distratores": [
+    "plural: dativo ou ablativo",
+    "singular: nominativo ou acusativo",
+    "singular: genitivo ou dativo",
+    "plural: genitivo ou dativo"
+   ],
+   "nota": "meliora: neutro plural de melior, acusativo ou nominativo.\n-ora é o neutro plural dos comparativos.\nEm «Video meliora» (Ovídio): objeto de video, «vejo o melhor».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2661",
+   "tipo": "flexao",
+   "la": "potente",
+   "lema": "la-p315",
+   "analise": "ablativo masculino singular; também ablativo feminino singular; também ablativo neutro singular",
+   "familia": "caso",
+   "pt": "singular: ablativo",
+   "sentido": "com o poderoso",
+   "distratores": [
+    "singular: acusativo",
+    "singular: dativo",
+    "singular: genitivo",
+    "singular: nominativo"
+   ],
+   "nota": "potente: ablativo singular de potens, nos três gêneros.\n-e é aqui o ablativo do particípio usado como nome; como adjetivo, potenti. Radical: potent- (do genitivo potentis).\nEm «cum potente» (Fedro): «com o poderoso».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g006"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2662",
+   "tipo": "flexao",
+   "la": "timoris",
+   "lema": "la-p610",
+   "analise": "genitivo singular",
+   "familia": "caso",
+   "pt": "singular: genitivo",
+   "sentido": "do temor",
+   "distratores": [
+    "singular: ablativo",
+    "singular: dativo",
+    "singular: vocativo",
+    "singular: acusativo"
+   ],
+   "nota": "timoris: genitivo singular de timor.\n-is é o genitivo singular da 3ª declinação.\nEm «Plena timoris et erroris omnia» (Cícero): «tudo cheio de medo e de engano».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g004"
+   ],
+   "terminacao": "3ª declinação: -is → singular: genitivo",
+   "grupoConceito": "la-g023"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2663",
+   "tipo": "flexao",
+   "la": "difficilia",
+   "lema": "la-p914",
+   "analise": "nominativo neutro plural; também acusativo neutro plural; também vocativo neutro plural",
+   "familia": "caso",
+   "pt": "plural: nominativo ou acusativo",
+   "sentido": "as coisas difíceis (sujeito); as coisas difíceis (objeto)",
+   "distratores": [
+    "plural: dativo ou ablativo",
+    "singular: nominativo ou acusativo",
+    "singular: dativo ou ablativo",
+    "plural: genitivo ou ablativo"
+   ],
+   "nota": "difficilia: neutro plural de difficilis, nominativo ou acusativo.\n-ia é o neutro plural dos adjetivos da 3ª declinação.\nEm «Non quia difficilia sunt» (Sêneca): «não porque as coisas são difíceis».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003"
+   ],
+   "terminacao": "adjetivo de 3ª: -ia → plural: nominativo ou acusativo"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2664",
+   "tipo": "flexao",
+   "la": "aliena",
+   "lema": "la-p995",
+   "analise": "nominativo neutro plural; também acusativo neutro plural; também nominativo feminino singular; também vocativo feminino singular; também ablativo feminino singular",
+   "familia": "caso",
+   "pt": "singular: nominativo ou ablativo; plural: nominativo ou acusativo",
+   "sentido": "as coisas alheias (sujeito); as coisas alheias (objeto); alheia; com a alheia",
+   "distratores": [
+    "singular: acusativo; plural: genitivo, dativo ou ablativo",
+    "singular: genitivo, dativo ou acusativo; plural: genitivo",
+    "singular: genitivo ou dativo; plural: dativo ou ablativo",
+    "singular: genitivo; plural: dativo ou ablativo"
+   ],
+   "nota": "aliena: neutro plural de alienus, nominativo ou acusativo; também feminino singular.\n-a é o neutro plural e o feminino singular.\nEm «Omnia… aliena sunt» (Sêneca): «tudo é alheio».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003",
+    "la-g006"
+   ],
+   "terminacao": "adjetivo de 1ª e 2ª: -a → singular: nominativo ou ablativo; plural: nominativo ou acusativo"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2665",
+   "tipo": "flexao",
+   "la": "ducunt",
+   "lema": "la-p1390",
+   "analise": "presente do indicativo, 3ª pessoa do plural",
+   "pt": "conduzem",
+   "aceitas": [
+    "conduzem",
+    "eles conduzem",
+    "elas conduzem",
+    "guiam",
+    "levam",
+    "puxam",
+    "consideram"
+   ],
+   "distratores": [
+    "conduz",
+    "conduzis",
+    "conduzirão",
+    "conduziram"
+   ],
+   "nota": "ducunt: presente do indicativo, 3ª pessoa do plural de duco.\n-unt é o «eles» do presente na 3ª conjugação.\nEm «Ducunt volentem fata» (Sêneca): «os fados conduzem quem quer».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "terminacao": "3ª conjugação: presente do indicativo, 3ª pessoa do plural (-nt)",
+   "grupoConceito": "la-g028"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2666",
+   "tipo": "flexao",
+   "la": "trahunt",
+   "lema": "la-p1391",
+   "analise": "presente do indicativo, 3ª pessoa do plural",
+   "pt": "arrastam",
+   "aceitas": [
+    "arrastam",
+    "eles arrastam",
+    "elas arrastam",
+    "puxam",
+    "atraem"
+   ],
+   "distratores": [
+    "arrasta",
+    "arrastais",
+    "arrastarão",
+    "arrastavam"
+   ],
+   "nota": "trahunt: presente do indicativo, 3ª pessoa do plural de traho.\n-unt é o «eles» do presente na 3ª conjugação.\nEm «nolentem trahunt» (Sêneca): «arrastam quem não quer».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "terminacao": "3ª conjugação: presente do indicativo, 3ª pessoa do plural (-nt)",
+   "grupoConceito": "la-g028"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2667",
+   "tipo": "flexao",
+   "la": "traxit",
+   "lema": "la-p1391",
+   "analise": "perfeito do indicativo, 3ª pessoa do singular",
+   "pt": "arrastou",
+   "aceitas": [
+    "arrastou",
+    "ele arrastou",
+    "ela arrastou",
+    "puxou",
+    "atraiu",
+    "tirou",
+    "tomou"
+   ],
+   "distratores": [
+    "arrasta",
+    "arrastará",
+    "arrastaram",
+    "arrastei"
+   ],
+   "nota": "traxit: perfeito do indicativo, 3ª pessoa do singular de traho.\nO perfeito é trax-; o presente é trahit.\nEm «nomen traxit ab illo» (Ovídio): «tirou dele o nome».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g009"
+   ],
+   "grupoConceito": "la-g028"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2668",
+   "tipo": "flexao",
+   "la": "agitante",
+   "lema": "la-p1392",
+   "analise": "particípio presente, ablativo masculino singular; também ablativo feminino singular; também ablativo neutro singular",
+   "pt": "agitando",
+   "aceitas": [
+    "agitando",
+    "ao agitar",
+    "quando agita",
+    "enquanto agita",
+    "que agita",
+    "impelindo",
+    "movendo"
+   ],
+   "distratores": [
+    "agitar",
+    "agitas",
+    "agitado",
+    "agitarão"
+   ],
+   "nota": "agitante: particípio presente de agito, ablativo singular.\n-ante é o ablativo do particípio presente na 1ª conjugação.\nEm «agitante calescimus illo» (Ovídio): ablativo absoluto, «quando ele nos agita».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g006",
+    "la-g019"
+   ],
+   "grupoConceito": "la-g026"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2669",
+   "tipo": "flexao",
+   "la": "calescimus",
+   "lema": "la-p1393",
+   "analise": "presente do indicativo, 1ª pessoa do plural",
+   "pt": "aquecemo-nos",
+   "aceitas": [
+    "aquecemo-nos",
+    "nos aquecemos",
+    "nós nos aquecemos",
+    "aquecemos",
+    "esquentamos",
+    "ardemos",
+    "ficamos quentes"
+   ],
+   "distratores": [
+    "aqueço-me",
+    "aquecem-se",
+    "aquecer-se",
+    "aqueceu-se"
+   ],
+   "nota": "calescimus: presente do indicativo, 1ª pessoa do plural de calesco.\n-sc- é a marca do verbo que diz «ir ficando»; -mus é «nós».\nEm «agitante calescimus illo» (Ovídio): «quando ele nos agita, ardemos».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g007"
+   ],
+   "terminacao": "3ª conjugação: presente do indicativo, 1ª pessoa do plural (-us)",
+   "grupoConceito": "la-g028"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2670",
+   "tipo": "flexao",
+   "la": "deteriora",
+   "lema": "la-p1394",
+   "analise": "acusativo neutro plural; também nominativo neutro plural; também vocativo neutro plural",
+   "familia": "caso",
+   "pt": "plural: nominativo ou acusativo",
+   "sentido": "as coisas piores (objeto); as coisas piores (sujeito)",
+   "distratores": [
+    "plural: dativo ou ablativo",
+    "singular: nominativo ou ablativo",
+    "singular: genitivo ou dativo",
+    "singular: acusativo; plural: genitivo"
+   ],
+   "nota": "deteriora: neutro plural de deterior, acusativo ou nominativo.\n-ora é o neutro plural dos comparativos.\nEm «deteriora sequor» (Ovídio): objeto de sequor, «sigo o pior».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2671",
+   "tipo": "flexao",
+   "la": "misceri",
+   "lema": "la-p1397",
+   "analise": "infinitivo presente, voz passiva",
+   "pt": "ser misturado",
+   "aceitas": [
+    "ser misturado",
+    "ser misturada",
+    "misturar-se",
+    "se misturar",
+    "ser mesclado",
+    "mesclar-se",
+    "ser juntado"
+   ],
+   "distratores": [
+    "misturar",
+    "ter misturado",
+    "é misturado",
+    "mistura tu!"
+   ],
+   "nota": "misceri: infinitivo presente passivo de misceo.\n-eri, com i longo, é o passivo de -ere na 2ª conjugação.\nEm «cum timore misceri» (Sêneca): «misturar-se com o temor».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g013",
+    "la-g015"
+   ],
+   "terminacao": "2ª conjugação: infinitivo presente, voz passiva (-ri)",
+   "grupoConceito": "la-g027"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2672",
+   "tipo": "flexao",
+   "la": "erroris",
+   "lema": "la-p1398",
+   "analise": "genitivo singular",
+   "familia": "caso",
+   "pt": "singular: genitivo",
+   "sentido": "do erro",
+   "distratores": [
+    "singular: nominativo",
+    "singular: vocativo",
+    "singular: acusativo",
+    "singular: dativo"
+   ],
+   "nota": "erroris: genitivo singular de error.\n-is é o genitivo singular da 3ª declinação.\nEm «Plena timoris et erroris omnia» (Cícero): «tudo cheio de medo e de engano».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g004"
+   ],
+   "terminacao": "3ª declinação: -is → singular: genitivo",
+   "grupoConceito": "la-g023"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2673",
+   "tipo": "flexao",
+   "la": "errorum",
+   "lema": "la-p1398",
+   "analise": "genitivo plural",
+   "familia": "caso",
+   "pt": "plural: genitivo",
+   "sentido": "dos erros",
+   "distratores": [
+    "plural: nominativo",
+    "plural: acusativo",
+    "singular: genitivo",
+    "plural: ablativo"
+   ],
+   "nota": "errorum: genitivo plural de error.\n-um é o genitivo plural da 3ª declinação.\nEm «Sed plena errorum sunt omnia» (Cícero): «cheio de erros».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g004"
+   ],
+   "terminacao": "3ª declinação: -um → plural: genitivo",
+   "grupoConceito": "la-g023"
+  },
+  {
+   "idioma": "la",
+   "id": "la-v2674",
+   "tipo": "flexao",
+   "la": "periculosum",
+   "lema": "la-p1399",
+   "analise": "nominativo neutro singular; também acusativo neutro singular; também vocativo neutro singular; também acusativo masculino singular",
+   "familia": "caso",
+   "pt": "singular: nominativo ou acusativo",
+   "sentido": "a coisa perigosa (sujeito); a coisa perigosa (objeto); o perigoso (objeto)",
+   "distratores": [
+    "singular: dativo ou ablativo",
+    "singular: genitivo ou dativo",
+    "plural: nominativo ou acusativo",
+    "plural: dativo ou ablativo"
+   ],
+   "nota": "periculosum: neutro singular de periculosus, nominativo e acusativo iguais; também acusativo masculino.\n-um é o neutro da 2ª declinação.\nEm «Periculosum est credere» (Fedro): «é perigoso acreditar».",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "flexão"
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003"
+   ],
+   "terminacao": "adjetivo de 1ª e 2ª: -um → singular: nominativo ou acusativo"
   },
   {
    "idioma": "la",
@@ -326907,6 +330743,449 @@
   },
   {
    "idioma": "la",
+   "id": "la-at932-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Sed ubi est veritas?",
+   "de": "la-t932",
+   "pt": "est",
+   "distratores": [
+    "veritas",
+    "ubi"
+   ],
+   "pergunta": "Qual é o verbo desta frase?",
+   "nota": "est, presente: está. Veritas é nome no nominativo, o sujeito.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Da natureza dos deuses, I,67"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at933-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "amat",
+   "frase": "Qui nimium multis «non amo» dicit, amat.",
+   "de": "la-t933",
+   "pt": "amat",
+   "distratores": [
+    "dicit",
+    "amo",
+    "multis"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "amat, presente: ama. Dicit é o verbo da oração de qui; amo está dentro da fala.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Remédios do amor, 648"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at935-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "timeo",
+   "frase": "Quidquid id est, timeo.",
+   "de": "la-t935",
+   "pt": "timeo",
+   "distratores": [
+    "est",
+    "Quidquid",
+    "id"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "timeo, presente: temo. Est é o verbo da oração de quidquid.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Heroides, XIX,203"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at936-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "vide",
+   "frase": "Non qui fuerimus, sed qui nunc simus vide.",
+   "de": "la-t936",
+   "pt": "vide",
+   "distratores": [
+    "fuerimus",
+    "simus",
+    "nunc"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "vide, imperativo: vê. Fuerimus e simus são os verbos das perguntas indiretas.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Fábulas, apêndice, 29,10"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at937-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "sunt",
+   "frase": "Sed plena errorum sunt omnia.",
+   "de": "la-t937",
+   "pt": "sunt",
+   "distratores": [
+    "plena",
+    "errorum",
+    "omnia"
+   ],
+   "pergunta": "Qual é o verbo desta frase?",
+   "nota": "sunt, presente: estão. Plena é o predicativo, e omnia o sujeito.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Tusculanas, I,104"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at938-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "fugit",
+   "frase": "Dum loquor, hora fugit.",
+   "de": "la-t938",
+   "pt": "fugit",
+   "distratores": [
+    "loquor",
+    "hora"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "fugit, presente: foge. Loquor é o verbo da oração de dum.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Amores, I,11,15"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at939-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Non enim vivere bonum est, sed bene vivere.",
+   "de": "la-t939",
+   "pt": "est",
+   "distratores": [
+    "vivere",
+    "bonum"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "est, presente: é. Vivere é infinitivo e faz de sujeito; bonum é o predicativo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Cartas a Lucílio, 70,4"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at942-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "potest",
+   "frase": "Non potest amor cum timore misceri.",
+   "de": "la-t942",
+   "pt": "potest",
+   "distratores": [
+    "misceri",
+    "amor",
+    "timore"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "potest, presente: pode. Misceri é o infinitivo que ele pede.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Cartas a Lucílio, 47,18"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at943-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Periculosum est credere et non credere.",
+   "de": "la-t943",
+   "pt": "est",
+   "distratores": [
+    "credere",
+    "Periculosum"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "est, presente: é. Credere é infinitivo e faz de sujeito; periculosum é o predicativo.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Fábulas, III,10,1"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at944-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "sunt",
+   "frase": "Non semper ea sunt quae videntur.",
+   "de": "la-t944",
+   "pt": "sunt",
+   "distratores": [
+    "videntur",
+    "ea",
+    "semper"
+   ],
+   "pergunta": "Qual é o verbo principal desta frase?",
+   "nota": "sunt, presente: são. Videntur é o verbo da oração de quae.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Fábulas, IV,2,5"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at945-c2",
+   "tipo": "analise",
+   "familia": "concordancia",
+   "la": "aliena",
+   "ocorrencia": 1,
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "de": "la-t945",
+   "pt": "Omnia",
+   "distratores": [
+    "tempus",
+    "Lucili"
+   ],
+   "pergunta": "Com que palavra concorda a palavra destacada?",
+   "nota": "aliena, nominativo neutro plural, concorda com omnia: tudo é alheio.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Cartas a Lucílio, 1,3"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at945-c6",
+   "tipo": "analise",
+   "familia": "concordancia",
+   "la": "nostrum",
+   "ocorrencia": 1,
+   "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "de": "la-t945",
+   "pt": "tempus",
+   "distratores": [
+    "Omnia",
+    "Lucili"
+   ],
+   "pergunta": "Com que palavra concorda a palavra destacada?",
+   "nota": "nostrum, nominativo neutro singular, concorda com tempus: o tempo é nosso.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Cartas a Lucílio, 1,3"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at949-c4",
+   "tipo": "analise",
+   "familia": "concordancia",
+   "la": "agitante",
+   "ocorrencia": 1,
+   "frase": "Est deus in nobis; agitante calescimus illo.",
+   "de": "la-t949",
+   "pt": "illo",
+   "distratores": [
+    "deus",
+    "nobis"
+   ],
+   "pergunta": "Com que palavra concorda a palavra destacada?",
+   "nota": "agitante, ablativo masculino singular, concorda com illo: quando ele nos agita (ablativo absoluto).",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Fastos, VI,5"
+  },
+  {
+   "idioma": "la",
+   "id": "la-at951-v",
+   "tipo": "analise",
+   "familia": "verbo",
+   "la": "est",
+   "frase": "Numquam est fidelis cum potente societas.",
+   "de": "la-t951",
+   "pt": "est",
+   "distratores": [
+    "fidelis",
+    "potente",
+    "societas"
+   ],
+   "pergunta": "Qual é o verbo desta frase?",
+   "nota": "est, presente: é. Fidelis é adjetivo; societas, nome.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "fonte": "Fábulas, I,5,1"
+  },
+  {
+   "idioma": "la",
+   "id": "la-ap1397-r",
+   "tipo": "analise",
+   "familia": "regencia",
+   "la": "misceo, miscere, miscui, mixtum",
+   "lema": "la-p1397",
+   "pt": "alguém que mistura e algo que é misturado (acusativo)",
+   "distratores": [
+    "alguém que mistura e algo que é misturado (dativo)",
+    "alguém que mistura e algo que é misturado (genitivo)",
+    "alguém que mistura e algo que é misturado (ablativo)",
+    "só alguém que mistura, sem nada que seja misturado"
+   ],
+   "pergunta": "O que este verbo pede?",
+   "nota": "Em Non potest amor misceri, passivo: amor é o que se mistura, e cum timore, aquilo a que se junta.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "requerTodas": [
+    "la-p1397"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-ap1390-r",
+   "tipo": "analise",
+   "familia": "regencia",
+   "la": "duco, ducere, duxi, ductum",
+   "lema": "la-p1390",
+   "pt": "alguém que conduz e alguém que é conduzido (acusativo)",
+   "distratores": [
+    "alguém que conduz e alguém que é conduzido (dativo)",
+    "alguém que conduz e alguém que é conduzido (genitivo)",
+    "alguém que conduz e alguém que é conduzido (ablativo)",
+    "só alguém que conduz, sem ninguém que seja conduzido"
+   ],
+   "pergunta": "O que este verbo pede?",
+   "nota": "Em Ducunt volentem fata: fata conduzem, e volentem, acusativo, é o conduzido.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "requerTodas": [
+    "la-p1390"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-ap1391-r",
+   "tipo": "analise",
+   "familia": "regencia",
+   "la": "traho, trahere, traxi, tractum",
+   "lema": "la-p1391",
+   "pt": "alguém que arrasta e algo que é arrastado (acusativo)",
+   "distratores": [
+    "alguém que arrasta e algo que é arrastado (dativo)",
+    "alguém que arrasta e algo que é arrastado (genitivo)",
+    "alguém que arrasta e algo que é arrastado (ablativo)",
+    "só alguém que arrasta, sem nada que seja arrastado"
+   ],
+   "pergunta": "O que este verbo pede?",
+   "nota": "Em nolentem trahunt: os fados arrastam, e nolentem, acusativo, é o arrastado.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "requerTodas": [
+    "la-p1391"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-ap1392-r",
+   "tipo": "analise",
+   "familia": "regencia",
+   "la": "agito, agitare, agitavi, agitatum",
+   "lema": "la-p1392",
+   "pt": "alguém que agita e algo que é agitado (acusativo)",
+   "distratores": [
+    "alguém que agita e algo que é agitado (dativo)",
+    "alguém que agita e algo que é agitado (genitivo)",
+    "alguém que agita e algo que é agitado (ablativo)",
+    "só alguém que agita, sem nada que seja agitado"
+   ],
+   "pergunta": "O que este verbo pede?",
+   "nota": "Agitare aliquem ou aliquid, com acusativo. Em agitante illo, o objeto, «nos», fica subentendido.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "requerTodas": [
+    "la-p1392"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-ap1393-r",
+   "tipo": "analise",
+   "familia": "regencia",
+   "la": "calesco, calescere, calui",
+   "lema": "la-p1393",
+   "pt": "só alguém que se aquece, sem complemento",
+   "distratores": [
+    "alguém que aquece e algo que é aquecido (acusativo)",
+    "alguém que aquece e algo que é aquecido (dativo)",
+    "alguém que aquece e algo que é aquecido (genitivo)",
+    "nenhum sujeito: «esquenta», sem ninguém"
+   ],
+   "pergunta": "O que este verbo pede?",
+   "nota": "Em agitante calescimus illo: o sujeito é «nós», na terminação; não há objeto. Quem aquece outra coisa é calefacio.",
+   "nivel": "A1",
+   "tags": [
+    "gramática",
+    "análise"
+   ],
+   "requerTodas": [
+    "la-p1393"
+   ]
+  },
+  {
+   "idioma": "la",
    "id": "la-qt001a",
    "tipo": "compreensao",
    "la": "Gloria Patri, et Filio, et Spiritui Sancto.",
@@ -349681,6 +353960,300 @@
     "la-v597"
    ],
    "conjunto": "q-t930"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt933a",
+   "tipo": "compreensao",
+   "la": "Qui nimium multis «non amo» dicit, amat.",
+   "pergunta": "Quem ama, segundo a frase?",
+   "pt": "quem repete que não ama",
+   "aceitas": [
+    "quem repete que não ama."
+   ],
+   "distratores": [
+    "quem ouve que não é amado",
+    "quem ama muita gente",
+    "quem diz a todos que ama",
+    "quem não diz nada"
+   ],
+   "nota": "Qui, nominativo, é o sujeito de dicit, e a oração inteira é o sujeito de amat.\nMultis, dativo: são os que ouvem.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Remédios do amor, 648",
+   "de": "la-t933",
+   "requerTodas": [
+    "la-p064",
+    "la-p897",
+    "la-p214",
+    "la-p066",
+    "la-p037",
+    "la-p122",
+    "la-v171",
+    "la-v573",
+    "la-v299",
+    "la-v1360"
+   ],
+   "conjunto": "q-t933"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt939a",
+   "tipo": "compreensao",
+   "la": "Non enim vivere bonum est, sed bene vivere.",
+   "pergunta": "O que é um bem, segundo a frase?",
+   "pt": "viver bem",
+   "aceitas": [
+    "viver bem."
+   ],
+   "distratores": [
+    "viver muito",
+    "só viver",
+    "não viver",
+    "ser bom"
+   ],
+   "nota": "Sed bene vivere: depois de sed subentende-se bonum est.\nNon vai com vivere: só viver ainda não é o bem.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Cartas a Lucílio, 70,4",
+   "de": "la-t939",
+   "requerTodas": [
+    "la-p066",
+    "la-p895",
+    "la-p508",
+    "la-p006",
+    "la-p003",
+    "la-p107",
+    "la-p160",
+    "la-v1044",
+    "la-v047",
+    "la-v010"
+   ],
+   "conjunto": "q-t939"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt941a",
+   "tipo": "compreensao",
+   "la": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+   "pergunta": "Qual é a causa, segundo Sêneca?",
+   "pt": "a nossa falta de ousadia",
+   "aceitas": [
+    "a nossa falta de ousadia."
+   ],
+   "distratores": [
+    "a dificuldade das coisas",
+    "a ousadia dos outros",
+    "a nossa falta de força",
+    "o tamanho das coisas"
+   ],
+   "nota": "Sed quia non audemus: a causa verdadeira vem depois de sed.\nNon quia difficilia sunt: a causa negada.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Cartas a Lucílio, 104,26",
+   "de": "la-t941",
+   "requerTodas": [
+    "la-p066",
+    "la-p174",
+    "la-p914",
+    "la-p003",
+    "la-p139",
+    "la-p107",
+    "la-v2663",
+    "la-v013",
+    "la-v1821"
+   ],
+   "conjunto": "q-t941"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt945a",
+   "tipo": "compreensao",
+   "la": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "pergunta": "O que é nosso?",
+   "pt": "só o tempo",
+   "aceitas": [
+    "só o tempo."
+   ],
+   "distratores": [
+    "tudo",
+    "o que é dos outros",
+    "só Lucílio",
+    "nem o tempo"
+   ],
+   "nota": "Nostrum, neutro singular, é o predicativo de tempus.\nO predicativo de omnia é aliena.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Cartas a Lucílio, 1,3",
+   "de": "la-t945",
+   "requerTodas": [
+    "la-p019",
+    "la-p995",
+    "la-p003",
+    "la-p126",
+    "la-p125",
+    "la-p089",
+    "la-v076",
+    "la-v2664",
+    "la-v013",
+    "la-v224",
+    "la-v010"
+   ],
+   "conjunto": "q-t945"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt947a",
+   "tipo": "compreensao",
+   "la": "Video meliora proboque, deteriora sequor.",
+   "pergunta": "O que Medeia faz com o melhor?",
+   "pt": "vê e aprova",
+   "aceitas": [
+    "vê e aprova."
+   ],
+   "distratores": [
+    "vê e segue",
+    "aprova e segue",
+    "vê e despreza",
+    "segue sem ver"
+   ],
+   "nota": "Meliora, acusativo, é o objeto de video e de probo.\nO objeto de sequor é deteriora, o pior.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Metamorfoses, VII,20–21",
+   "de": "la-t947",
+   "requerTodas": [
+    "la-p039",
+    "la-p258",
+    "la-p1041",
+    "la-p028",
+    "la-p1394",
+    "la-p065",
+    "la-v2660",
+    "la-v2670"
+   ],
+   "conjunto": "q-t947"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt948a",
+   "tipo": "compreensao",
+   "la": "Ducunt volentem fata, nolentem trahunt.",
+   "pergunta": "Quem os fados arrastam?",
+   "pt": "quem não quer ir",
+   "aceitas": [
+    "quem não quer ir."
+   ],
+   "distratores": [
+    "quem quer ir",
+    "quem os conduz",
+    "todos os homens",
+    "quem vai depressa"
+   ],
+   "nota": "Nolentem, acusativo, é o objeto de trahunt.\nVolentem é o objeto de ducunt: esse os fados conduzem.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Cartas a Lucílio, 107,11",
+   "de": "la-t948",
+   "requerTodas": [
+    "la-p1390",
+    "la-p155",
+    "la-p211",
+    "la-p034",
+    "la-p1391",
+    "la-v2665",
+    "la-v2659",
+    "la-v479",
+    "la-v2658",
+    "la-v2666"
+   ],
+   "conjunto": "q-t948"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt949a",
+   "tipo": "compreensao",
+   "la": "Est deus in nobis; agitante calescimus illo.",
+   "pergunta": "Quem agita?",
+   "pt": "o deus",
+   "aceitas": [
+    "o deus."
+   ],
+   "distratores": [
+    "nós",
+    "o poeta",
+    "o calor",
+    "ninguém"
+   ],
+   "nota": "Illo retoma deus e, no ablativo com agitante, é quem agita.\nCalescimus, 1ª pessoa do plural: nós somos os que ardem.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Fastos, VI,5",
+   "de": "la-t949",
+   "requerTodas": [
+    "la-p003",
+    "la-p001",
+    "la-p022",
+    "la-p079",
+    "la-p1392",
+    "la-p1393",
+    "la-p215",
+    "la-v010",
+    "la-v213",
+    "la-v2668",
+    "la-v2669",
+    "la-v452"
+   ],
+   "conjunto": "q-t949"
+  },
+  {
+   "idioma": "la",
+   "id": "la-qt951a",
+   "tipo": "compreensao",
+   "la": "Numquam est fidelis cum potente societas.",
+   "pergunta": "O que nunca é fiel?",
+   "pt": "a aliança",
+   "aceitas": [
+    "a aliança."
+   ],
+   "distratores": [
+    "o poderoso",
+    "o amigo",
+    "o fraco",
+    "a promessa"
+   ],
+   "nota": "Fidelis, nominativo, é o predicativo de societas.\nPotente, ablativo com cum: com quem se faz a aliança.",
+   "nivel": "A1",
+   "tags": [
+    "compreensão"
+   ],
+   "fonte": "Fábulas, I,5,1",
+   "de": "la-t951",
+   "requerTodas": [
+    "la-p1377",
+    "la-p003",
+    "la-p416",
+    "la-p053",
+    "la-p315",
+    "la-p1396",
+    "la-v010",
+    "la-v2661"
+   ],
+   "conjunto": "q-t951"
   },
   {
    "idioma": "la",
@@ -493124,6 +497697,2721 @@
     "la-g007",
     "la-g005",
     "la-g013"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1386",
+   "tipo": "palavra",
+   "la": "nusquam",
+   "enunciado": "nusquam (advérbio)",
+   "pt": "em lugar nenhum",
+   "aceitas": [
+    "em lugar nenhum",
+    "em nenhum lugar",
+    "em parte alguma",
+    "em parte nenhuma",
+    "em lugar algum"
+   ],
+   "distratores": [
+    "nunca (em tempo nenhum)",
+    "em qualquer lugar",
+    "ninguém",
+    "de modo nenhum"
+   ],
+   "nota": "Advérbio de lugar, de ne (não) e usquam (em algum lugar). Não confundir com numquam, «nunca», que é de tempo. Nusquam est, qui ubique est: não está em lugar nenhum quem está em toda parte (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "advérbio"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1387",
+   "tipo": "palavra",
+   "la": "ubique",
+   "enunciado": "ubique (advérbio)",
+   "pt": "em toda parte",
+   "aceitas": [
+    "em toda parte",
+    "em toda a parte",
+    "em todo lugar",
+    "em todos os lugares",
+    "por toda parte",
+    "em todas as partes"
+   ],
+   "distratores": [
+    "e onde",
+    "em lugar nenhum",
+    "em algum lugar",
+    "para onde"
+   ],
+   "nota": "Advérbio de lugar, de ubi (onde): em todo lugar. Daí «ubíquo». Qui ubique est: quem está em toda parte (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "advérbio"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1388",
+   "tipo": "palavra",
+   "la": "prope",
+   "enunciado": "prope (advérbio e preposição)",
+   "pt": "perto (perto de)",
+   "aceitas": [
+    "perto",
+    "perto de",
+    "próximo",
+    "próximo de",
+    "quase",
+    "proximamente"
+   ],
+   "distratores": [
+    "por causa de",
+    "longe (afastado)",
+    "próprio (particular)",
+    "antes (primeiro)"
+   ],
+   "nota": "Advérbio: perto; como preposição, com acusativo: perto de. Prope est a te deus: o deus está perto de ti (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "advérbio",
+    "preposição"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1389",
+   "tipo": "palavra",
+   "la": "intus",
+   "enunciado": "intus (advérbio)",
+   "pt": "dentro (no interior)",
+   "aceitas": [
+    "dentro",
+    "no interior",
+    "por dentro",
+    "lá dentro",
+    "do lado de dentro"
+   ],
+   "distratores": [
+    "para dentro (com movimento)",
+    "entre (no meio de)",
+    "junto (ao lado)",
+    "fora (no exterior)"
+   ],
+   "nota": "Advérbio de lugar onde: dentro. Intus est: está dentro (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "advérbio"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1390",
+   "tipo": "palavra",
+   "la": "duco",
+   "enunciado": "duco, ducere, duxi, ductum",
+   "pt": "conduzir (guiar)",
+   "aceitas": [
+    "conduzir",
+    "guiar",
+    "levar",
+    "puxar",
+    "considerar",
+    "conduzo"
+   ],
+   "distratores": [
+    "durar (persistir)",
+    "dizer (falar)",
+    "dar (entregar)",
+    "duplicar (dobrar)"
+   ],
+   "nota": "3ª conjugação: ir à frente e levar consigo. Da mesma raiz de dux, «o guia». Ducunt volentem fata: os fados conduzem quem quer (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "verbo",
+    "3ª conjugação"
+   ],
+   "verbete": "la-g035"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1391",
+   "tipo": "palavra",
+   "la": "traho",
+   "enunciado": "traho, trahere, traxi, tractum",
+   "pt": "arrastar (puxar)",
+   "aceitas": [
+    "arrastar",
+    "puxar",
+    "atrair",
+    "levar à força",
+    "arrasto"
+   ],
+   "distratores": [
+    "trair (enganar)",
+    "trazer de volta (devolver)",
+    "tratar (cuidar)",
+    "entregar (passar)"
+   ],
+   "nota": "3ª conjugação: puxar atrás de si, arrastar. Daí «tração» e «atrair». Nolentem trahunt: arrastam quem não quer (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "verbo",
+    "3ª conjugação"
+   ],
+   "verbete": "la-g035"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1392",
+   "tipo": "palavra",
+   "la": "agito",
+   "enunciado": "agito, agitare, agitavi, agitatum",
+   "pt": "agitar (impelir)",
+   "aceitas": [
+    "agitar",
+    "impelir",
+    "mover",
+    "sacudir",
+    "excitar",
+    "incitar",
+    "agito"
+   ],
+   "distratores": [
+    "agir (fazer)",
+    "acalmar (sossegar)",
+    "agarrar (pegar)",
+    "ajudar (socorrer)"
+   ],
+   "nota": "1ª conjugação, frequentativo de ago (mover): mover com insistência, agitar. Agitante illo: quando ele nos agita (Ovídio).",
+   "nivel": "A1",
+   "tags": [
+    "verbo",
+    "1ª conjugação"
+   ],
+   "verbete": "la-g035"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1393",
+   "tipo": "palavra",
+   "la": "calesco",
+   "enunciado": "calesco, calescere, calui",
+   "pt": "aquecer-se (esquentar)",
+   "aceitas": [
+    "aquecer-se",
+    "aquecer se",
+    "esquentar",
+    "esquentar-se",
+    "ficar quente",
+    "inflamar-se",
+    "arder",
+    "aqueço-me"
+   ],
+   "distratores": [
+    "calar-se (fazer silêncio)",
+    "esfriar (perder o calor)",
+    "endurecer (ficar rijo)",
+    "crescer (aumentar)"
+   ],
+   "nota": "3ª conjugação, de caleo (estar quente): o -sco marca o começo da ação, «ir ficando quente». Agitante calescimus illo: quando ele nos agita, ardemos (Ovídio).",
+   "nivel": "A1",
+   "tags": [
+    "verbo",
+    "3ª conjugação"
+   ],
+   "verbete": "la-g035"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1394",
+   "tipo": "palavra",
+   "la": "deterior",
+   "enunciado": "deterior, deterius (comparativo)",
+   "pt": "pior (menos bom)",
+   "aceitas": [
+    "pior",
+    "menos bom",
+    "inferior",
+    "mais baixo"
+   ],
+   "distratores": [
+    "melhor (mais valioso)",
+    "posterior (de depois)",
+    "maior (mais alto)",
+    "exterior (de fora)"
+   ],
+   "nota": "Comparativo da 3ª declinação, sem grau positivo: pior, inferior. Daí «deteriorar». Deteriora sequor: sigo o pior (Ovídio).",
+   "nivel": "A1",
+   "tags": [
+    "adjetivo",
+    "3ª declinação"
+   ],
+   "verbete": "la-g034"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1395",
+   "tipo": "palavra",
+   "la": "ubicumque",
+   "enunciado": "ubicumque (advérbio relativo)",
+   "pt": "onde quer que",
+   "aceitas": [
+    "onde quer que",
+    "em qualquer lugar onde",
+    "em qualquer lugar que",
+    "em todo lugar onde",
+    "em qualquer lugar em que"
+   ],
+   "distratores": [
+    "quando quer que",
+    "quem quer que",
+    "em lugar nenhum",
+    "para onde"
+   ],
+   "nota": "De ubi (onde) e -cumque (quer que). Em latim vai com o indicativo; em português, com o subjuntivo. Ubicumque est bene: onde quer que se esteja bem (Cícero).",
+   "nivel": "A1",
+   "tags": [
+    "advérbio"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1396",
+   "tipo": "palavra",
+   "la": "societas",
+   "enunciado": "societas, societatis, f.",
+   "pt": "a sociedade (a aliança)",
+   "aceitas": [
+    "a sociedade",
+    "sociedade",
+    "a aliança",
+    "aliança",
+    "a associação",
+    "associação",
+    "a companhia",
+    "a parceria"
+   ],
+   "distratores": [
+    "o sócio (o companheiro)",
+    "a solidão (o isolamento)",
+    "a sobriedade (a medida)",
+    "a sorte (o acaso)"
+   ],
+   "nota": "3ª declinação, de socius (companheiro): a união de quem age junto. Cum potente societas: a aliança com o poderoso (Fedro). Radical: societat- (do genitivo societatis).",
+   "nivel": "A1",
+   "tags": [
+    "substantivo",
+    "3ª declinação"
+   ],
+   "verbete": "la-g033"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1397",
+   "tipo": "palavra",
+   "la": "misceo",
+   "enunciado": "misceo, miscere, miscui, mixtum",
+   "pt": "misturar (mesclar)",
+   "aceitas": [
+    "misturar",
+    "mesclar",
+    "juntar",
+    "combinar",
+    "confundir",
+    "misturo"
+   ],
+   "distratores": [
+    "mexer (tocar)",
+    "minguar (diminuir)",
+    "merecer (ganhar)",
+    "separar (dividir)"
+   ],
+   "nota": "2ª conjugação: juntar coisas numa só. O particípio mixtum deu «misto». Non potest amor cum timore misceri: o amor não pode misturar-se com o temor (Sêneca).",
+   "nivel": "A1",
+   "tags": [
+    "verbo",
+    "2ª conjugação"
+   ],
+   "verbete": "la-g035"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1398",
+   "tipo": "palavra",
+   "la": "error",
+   "enunciado": "error, erroris, m.",
+   "pt": "o erro (engano)",
+   "aceitas": [
+    "erro",
+    "o erro",
+    "engano",
+    "o engano"
+   ],
+   "distratores": [
+    "o horror (susto)",
+    "a honra (estima)",
+    "a errata (lista)",
+    "o acerto (correção)"
+   ],
+   "nota": "3ª declinação, masculino: o desvio de quem erra, e daí o engano. Sed plena errorum sunt omnia: mas tudo está cheio de erros (Cícero).",
+   "nivel": "A1",
+   "tags": [
+    "substantivo",
+    "3ª declinação"
+   ],
+   "verbete": "la-g033"
+  },
+  {
+   "idioma": "la",
+   "id": "la-p1399",
+   "tipo": "palavra",
+   "la": "periculosus",
+   "enunciado": "periculosus, periculosa, periculosum",
+   "pt": "perigoso (arriscado)",
+   "aceitas": [
+    "perigoso",
+    "arriscado",
+    "que traz perigo"
+   ],
+   "distratores": [
+    "peregrino (estrangeiro)",
+    "cuidadoso (atento)",
+    "amedrontado (com medo)",
+    "seguro (sem risco)"
+   ],
+   "nota": "Adjetivo da 1ª classe, de periculum (perigo): que traz perigo. Periculosum est credere: é perigoso acreditar (Fedro).",
+   "nivel": "A1",
+   "tags": [
+    "adjetivo",
+    "1ª declinação",
+    "2ª declinação"
+   ],
+   "verbete": "la-g034"
+  },
+  {
+   "idioma": "la",
+   "id": "la-t932",
+   "tipo": "frase",
+   "la": "Sed ubi est veritas?",
+   "pt": "Mas onde está a verdade?",
+   "gabarito": "mas onde [está ~ fica ~ é que está ~ se acha ~ se encontra] a verdade",
+   "aceitas": [],
+   "distratores": [
+    "Mas quando virá a verdade?",
+    "Mas onde estava a verdade?",
+    "Mas o que é a verdade?",
+    "Mas onde há verdades?"
+   ],
+   "nota": "est (estar): quem? veritas, a verdade. Onde? ubi, a pergunta.\nubi: onde.\nest: presente do indicativo, 3ª pessoa do singular, está.\nveritas: nominativo singular, sujeito de est: a verdade.\nPergunta de Cota, o acadêmico do diálogo, a um seguidor de Epicuro. Est com ubi é «está».",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Da natureza dos deuses, I,67",
+   "requerTodas": [
+    "la-p107",
+    "la-p082",
+    "la-p003",
+    "la-p010",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Sed",
+     "c": "la-p107"
+    },
+    {
+     "w": "ubi",
+     "c": "la-p082",
+     "fn": "onde"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    },
+    {
+     "w": "veritas",
+     "c": "la-p010",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: a verdade"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ],
+   "texto": "cicero/ubi-est-veritas",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t933",
+   "tipo": "frase",
+   "la": "Qui nimium multis «non amo» dicit, amat.",
+   "pt": "Quem diz «não amo» a gente demais, ama.",
+   "gabarito": "[quem ~ aquele que ~ o que] [diz não amo a [gente demais ~ pessoas demais ~ muitos demais ~ muita gente ~ demasiada gente ~ demasiadas pessoas ~ muitíssimos] ~ a [gente demais ~ pessoas demais ~ muitos demais ~ muita gente ~ demasiadas pessoas] diz não amo] [ama ~ está amando]",
+   "aceitas": [],
+   "distratores": [
+    "Quem diz «não amo» a gente demais, não ama.",
+    "Quem ama gente demais diz «não amo».",
+    "Quem disse «não amo» a gente demais, amava.",
+    "A quem muitos dizem «não amo», ama demais."
+   ],
+   "nota": "amat (amar): quem? qui… dicit, quem diz. · dicit (dizer): o quê? «non amo». A quem? nimium multis, a gente demais.\nQui: nominativo masculino singular, relativo, sujeito de dicit: quem.\nnimium: com multis: demais.\nmultis: dativo masculino plural, substantivado, a quem: a muitos.\namo: presente do indicativo, 1ª pessoa do singular, a fala: amo.\ndicit: presente do indicativo, 3ª pessoa do singular, diz.\namat: presente do indicativo, 3ª pessoa do singular, ama.\nNimium modifica multis: «a muitos em demasia». A oração de qui é o sujeito de amat.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Remédios do amor, 648",
+   "requerTodas": [
+    "la-p064",
+    "la-p897",
+    "la-p214",
+    "la-p066",
+    "la-p037",
+    "la-p122",
+    "la-v171",
+    "la-v573",
+    "la-v299",
+    "la-v1360"
+   ],
+   "palavras": [
+    {
+     "w": "Qui",
+     "c": "la-p064",
+     "f": "nominativo masculino singular",
+     "fn": "relativo, sujeito de dicit: quem"
+    },
+    {
+     "w": "nimium",
+     "c": "la-p897",
+     "fn": "com multis: demais"
+    },
+    {
+     "w": "multis",
+     "c": "la-p214",
+     "f": "dativo masculino plural",
+     "fn": "substantivado, a quem: a muitos"
+    },
+    {
+     "w": "non",
+     "c": "la-p066"
+    },
+    {
+     "w": "amo",
+     "c": "la-p037",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "a fala: amo"
+    },
+    {
+     "w": "dicit",
+     "c": "la-p122",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "diz"
+    },
+    {
+     "w": "amat",
+     "c": "la-p037",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "ama"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g005",
+    "la-g007"
+   ],
+   "texto": "ovidio/qui-nimium-multis",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t934",
+   "tipo": "frase",
+   "la": "Patria est, ubicumque est bene.",
+   "pt": "A pátria é onde quer que se esteja bem.",
+   "gabarito": "[a ~ ] [pátria ~ terra pátria] [é ~ está ~ fica] [onde quer que ~ em qualquer lugar onde ~ em qualquer lugar em que ~ em todo lugar onde] [se esteja bem ~ se viva bem ~ se está bem ~ se vive bem ~ se passe bem]",
+   "aceitas": [],
+   "distratores": [
+    "A pátria está bem onde quer que esteja.",
+    "A pátria era onde quer que se estivesse bem.",
+    "Onde quer que esteja a pátria, ela é boa.",
+    "A pátria não é onde quer que se esteja bem."
+   ],
+   "nota": "est (ser, estar): quem? patria, a pátria. Onde? ubicumque est bene, onde quer que se esteja bem.\nPatria: nominativo singular, sujeito de est: a pátria.\nest: presente do indicativo, 3ª pessoa do singular.\nubicumque: onde quer que.\nest: presente do indicativo, 3ª pessoa do singular, impessoal, com bene: se está.\nbene: bem.\nEst bene, sem sujeito: «está-se bem». Cícero cita o verso como fala de Teucro, que perdeu a pátria.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Tusculanas, V,108 (verso de um poeta trágico)",
+   "requerTodas": [
+    "la-p161",
+    "la-p003",
+    "la-p1395",
+    "la-p160",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Patria",
+     "c": "la-p161",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: a pátria"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "ubicumque",
+     "c": "la-p1395",
+     "fn": "onde quer que"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "impessoal, com bene: se está"
+    },
+    {
+     "w": "bene",
+     "c": "la-p160",
+     "fn": "bem"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ],
+   "texto": "cicero/patria-est",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t935",
+   "tipo": "frase",
+   "la": "Quidquid id est, timeo.",
+   "pt": "Seja isso o que for, tenho medo.",
+   "gabarito": "[[seja [isso ~ isto ~ ] o que for ~ seja lá o que for ~ seja [isso ~ isto ~ ] o que [seja ~ quer que seja] ~ o que quer que [seja ~ isso seja ~ isto seja] ~ qualquer coisa que [seja ~ isso seja]] [eu ~ ] [temo ~ tenho medo ~ estou com medo] ~ [eu ~ ] [temo ~ tenho medo] [seja [isso ~ isto ~ ] o que for ~ o que quer que [seja ~ isso seja]]]",
+   "aceitas": [],
+   "distratores": [
+    "Seja isso o que for, não temo.",
+    "Seja quem for, tenho medo dele.",
+    "Isso é tudo o que eu temo.",
+    "Fosse isso o que fosse, tive medo."
+   ],
+   "nota": "timeo (temer): quem? eu. O quê? quidquid id est, isso, seja o que for. · est (ser): quem? id, isso.\nQuidquid: nominativo neutro singular, predicativo de est: o que quer que.\nid: nominativo neutro singular, sujeito de est: isso.\nest: presente do indicativo, 3ª pessoa do singular, seja.\ntimeo: presente do indicativo, 1ª pessoa do singular, temo.\nQuidquid pede o indicativo em latim (est) e o subjuntivo em português (seja). Hero conta a Leandro um sonho mau.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Heroides, XIX,203",
+   "requerTodas": [
+    "la-p259",
+    "la-p171",
+    "la-p003",
+    "la-p203",
+    "la-v592",
+    "la-v381",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Quidquid",
+     "c": "la-p259",
+     "f": "nominativo neutro singular",
+     "fn": "predicativo de est: o que quer que"
+    },
+    {
+     "w": "id",
+     "c": "la-p171",
+     "f": "nominativo neutro singular",
+     "fn": "sujeito de est: isso"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "seja"
+    },
+    {
+     "w": "timeo",
+     "c": "la-p203",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "temo"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ],
+   "texto": "ovidio/quidquid-id-est",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t936",
+   "tipo": "frase",
+   "la": "Non qui fuerimus, sed qui nunc simus vide.",
+   "pt": "Vê não quem fomos, mas quem somos agora.",
+   "gabarito": "[[vê ~ olha ~ considera] não quem [fomos ~ nós fomos] ~ não [vejas ~ olhes ~ consideres] quem [fomos ~ nós fomos] ~ não quem [fomos ~ nós fomos]] [mas ~ mas sim] [[vê ~ olha ~ considera] ~ ] [quem [agora somos ~ somos agora ~ nós somos agora ~ somos hoje] [vê ~ olha ~ considera ~ ]]",
+   "aceitas": [],
+   "distratores": [
+    "Vê não quem somos agora, mas quem fomos.",
+    "Vê não quem foste, mas quem és agora.",
+    "Não vimos quem fomos, mas quem somos agora.",
+    "Vê não quem fomos, mas quem agora seremos."
+   ],
+   "nota": "vide (ver): quem? tu. O quê? non qui fuerimus, não quem fomos, sed qui nunc simus, mas quem somos agora.\nqui: nominativo masculino plural, interrogativo indireto, predicativo de fuerimus: quem.\nfuerimus: perfeito do subjuntivo, 1ª pessoa do plural, tenhamos sido, fomos.\nqui: nominativo masculino plural, interrogativo indireto, predicativo de simus: quem.\nnunc: agora.\nsimus: presente do subjuntivo, 1ª pessoa do plural, sejamos, somos.\nvide: imperativo presente, 2ª pessoa do singular, vê.\nA pergunta indireta pede em latim o subjuntivo (fuerimus, simus); em português, o indicativo. A borboleta gaba o que foi, e a vespa responde assim.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Fábulas, apêndice, 29,10",
+   "requerTodas": [
+    "la-p066",
+    "la-p064",
+    "la-p003",
+    "la-p107",
+    "la-p086",
+    "la-p039",
+    "la-v171",
+    "la-v2657",
+    "la-v035",
+    "la-v546"
+   ],
+   "palavras": [
+    {
+     "w": "Non",
+     "c": "la-p066"
+    },
+    {
+     "w": "qui",
+     "c": "la-p064",
+     "f": "nominativo masculino plural",
+     "fn": "interrogativo indireto, predicativo de fuerimus: quem"
+    },
+    {
+     "w": "fuerimus",
+     "c": "la-p003",
+     "f": "perfeito do subjuntivo, 1ª pessoa do plural",
+     "fn": "tenhamos sido, fomos"
+    },
+    {
+     "w": "sed",
+     "c": "la-p107"
+    },
+    {
+     "w": "qui",
+     "c": "la-p064",
+     "f": "nominativo masculino plural",
+     "fn": "interrogativo indireto, predicativo de simus: quem"
+    },
+    {
+     "w": "nunc",
+     "c": "la-p086",
+     "fn": "agora"
+    },
+    {
+     "w": "simus",
+     "c": "la-p003",
+     "f": "presente do subjuntivo, 1ª pessoa do plural",
+     "fn": "sejamos, somos"
+    },
+    {
+     "w": "vide",
+     "c": "la-p039",
+     "f": "imperativo presente, 2ª pessoa do singular",
+     "fn": "vê"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g011",
+    "la-g012",
+    "la-g018"
+   ],
+   "texto": "fedro/non-qui-fuerimus",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t937",
+   "tipo": "frase",
+   "la": "Sed plena errorum sunt omnia.",
+   "pt": "Mas tudo está cheio de erros.",
+   "gabarito": "mas [[tudo ~ isso tudo] [está ~ é] [cheio ~ repleto] de [erros ~ enganos] ~ [está ~ é] tudo [cheio ~ repleto] de [erros ~ enganos] ~ [todas as coisas ~ todas] [estão ~ são] [cheias ~ repletas] de [erros ~ enganos]]",
+   "aceitas": [],
+   "distratores": [
+    "Mas tudo estava cheio de erros.",
+    "Mas todos os erros são grandes.",
+    "Mas nem tudo está cheio de erros.",
+    "Mas todos estão cheios do erro."
+   ],
+   "nota": "sunt (estar): quem? omnia, todas as coisas. Estão como? plena, cheias. De quê? errorum, de erros.\nplena: nominativo neutro plural, predicativo de omnia: cheias.\nerrorum: genitivo plural, de que estão cheias: de erros.\nsunt: presente do indicativo, 3ª pessoa do plural, estão.\nomnia: nominativo neutro plural, sujeito de sunt: todas as coisas, tudo.\nPlenus pede o genitivo: errorum, de erros. Omnia, neutro plural, é «tudo», e por isso sunt. Cícero fala do que se crê sobre os mortos.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Tusculanas, I,104",
+   "requerTodas": [
+    "la-p107",
+    "la-p111",
+    "la-p1398",
+    "la-p003",
+    "la-p019",
+    "la-v251",
+    "la-v2673",
+    "la-v013",
+    "la-v076"
+   ],
+   "palavras": [
+    {
+     "w": "Sed",
+     "c": "la-p107"
+    },
+    {
+     "w": "plena",
+     "c": "la-p111",
+     "f": "nominativo neutro plural",
+     "fn": "predicativo de omnia: cheias"
+    },
+    {
+     "w": "errorum",
+     "c": "la-p1398",
+     "f": "genitivo plural",
+     "fn": "de que estão cheias: de erros"
+    },
+    {
+     "w": "sunt",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do plural",
+     "fn": "estão"
+    },
+    {
+     "w": "omnia",
+     "c": "la-p019",
+     "f": "nominativo neutro plural",
+     "fn": "sujeito de sunt: todas as coisas, tudo"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g004",
+    "la-g007",
+    "la-g032"
+   ],
+   "texto": "cicero/plena-errorum",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t938",
+   "tipo": "frase",
+   "la": "Dum loquor, hora fugit.",
+   "pt": "Enquanto falo, a hora foge.",
+   "gabarito": "[[enquanto ~ ao passo que] [eu ~ ] [falo ~ estou falando] ~ enquanto vou falando] [[a hora ~ o tempo] [foge ~ escapa ~ passa ~ vai fugindo] ~ [foge ~ escapa] [a hora ~ o tempo]]",
+   "aceitas": [],
+   "distratores": [
+    "Enquanto falas, a hora foge.",
+    "Enquanto falava, a hora fugia.",
+    "Falo até que a hora fuja.",
+    "Enquanto falo, fujo da hora."
+   ],
+   "nota": "fugit (fugir): quem? hora, a hora. Quando? dum loquor, enquanto falo. · loquor (falar): quem? eu.\nDum: enquanto.\nloquor: presente do indicativo, 1ª pessoa do singular, falo.\nhora: nominativo singular, sujeito de fugit: a hora.\nfugit: presente do indicativo, 3ª pessoa do singular, foge.\nLoquor, depoente: forma passiva, sentido ativo. O poeta manda a criada levar o bilhete sem demora.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Amores, I,11,15",
+   "requerTodas": [
+    "la-p131",
+    "la-p273",
+    "la-p118",
+    "la-p127",
+    "la-v319"
+   ],
+   "palavras": [
+    {
+     "w": "Dum",
+     "c": "la-p131",
+     "fn": "enquanto"
+    },
+    {
+     "w": "loquor",
+     "c": "la-p273",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "falo"
+    },
+    {
+     "w": "hora",
+     "c": "la-p118",
+     "f": "nominativo singular",
+     "fn": "sujeito de fugit: a hora"
+    },
+    {
+     "w": "fugit",
+     "c": "la-p127",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "foge"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007",
+    "la-g016"
+   ],
+   "texto": "ovidio/dum-loquor",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t939",
+   "tipo": "frase",
+   "la": "Non enim vivere bonum est, sed bene vivere.",
+   "pt": "Pois o bem não é viver, mas viver bem.",
+   "gabarito": "[pois ~ porque ~ com efeito] [[o bem não é ~ não é um bem ~ não é bom ~ não é o bem ~ bom não é ~ um bem não é] [viver ~ o viver] ~ [viver ~ o viver] não é [bom ~ um bem ~ o bem]] [mas ~ mas sim] [viver bem ~ o viver bem ~ bem viver]",
+   "aceitas": [],
+   "distratores": [
+    "Pois o bem não é viver bem, mas viver.",
+    "Pois o bem não era viver, mas viver bem.",
+    "Pois não vive bem quem é bom, mas quem vive.",
+    "Pois o homem bom não vive, mas vive bem."
+   ],
+   "nota": "est (ser): o quê? vivere, viver (com non), mas bene vivere, viver bem. É o quê? bonum, um bem.\nenim: pois.\nvivere: infinitivo presente, sujeito de est: viver.\nbonum: nominativo neutro singular, predicativo de vivere: um bem.\nest: presente do indicativo, 3ª pessoa do singular.\nbene: bem.\nvivere: infinitivo presente, sujeito de bonum est, subentendido: viver.\nO infinitivo vale como nome neutro, e por isso o predicativo é bonum. Depois de sed subentende-se bonum est.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 70,4",
+   "requerTodas": [
+    "la-p066",
+    "la-p895",
+    "la-p508",
+    "la-p006",
+    "la-p003",
+    "la-p107",
+    "la-p160",
+    "la-v1044",
+    "la-v047",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Non",
+     "c": "la-p066"
+    },
+    {
+     "w": "enim",
+     "c": "la-p895",
+     "fn": "pois"
+    },
+    {
+     "w": "vivere",
+     "c": "la-p508",
+     "f": "infinitivo presente",
+     "fn": "sujeito de est: viver"
+    },
+    {
+     "w": "bonum",
+     "c": "la-p006",
+     "f": "nominativo neutro singular",
+     "fn": "predicativo de vivere: um bem"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "sed",
+     "c": "la-p107"
+    },
+    {
+     "w": "bene",
+     "c": "la-p160",
+     "fn": "bem"
+    },
+    {
+     "w": "vivere",
+     "c": "la-p508",
+     "f": "infinitivo presente",
+     "fn": "sujeito de bonum est, subentendido: viver"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g013",
+    "la-g007"
+   ],
+   "texto": "seneca/bene-vivere",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t940",
+   "tipo": "frase",
+   "la": "Nusquam est, qui ubique est.",
+   "pt": "Não está em lugar nenhum quem está em toda parte.",
+   "gabarito": "[[não está em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ parte nenhuma ~ lugar algum] ~ em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum] está] [quem ~ aquele que ~ o que] está em [toda parte ~ toda a parte ~ todo lugar ~ todos os lugares ~ todas as partes] ~ [quem ~ aquele que ~ o que] está em [toda parte ~ toda a parte ~ todo lugar ~ todos os lugares ~ todas as partes] não está em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ parte nenhuma ~ lugar algum]]",
+   "aceitas": [],
+   "distratores": [
+    "Está em toda parte quem não está em lugar nenhum.",
+    "Não estava em lugar nenhum quem estava em toda parte.",
+    "Não está em toda parte quem está em algum lugar.",
+    "Em lugar nenhum está o que não está em toda parte."
+   ],
+   "nota": "est (estar): quem? qui ubique est, quem está em toda parte. Onde? nusquam, em lugar nenhum.\nNusquam: em lugar nenhum.\nest: presente do indicativo, 3ª pessoa do singular, está.\nqui: nominativo masculino singular, relativo, sujeito do segundo est: quem.\nubique: em toda parte.\nest: presente do indicativo, 3ª pessoa do singular, está.\nA oração de qui é o sujeito do primeiro est. Sêneca fala de quem lê muitos livros sem se deter em nenhum.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 2,2",
+   "requerTodas": [
+    "la-p1386",
+    "la-p003",
+    "la-p064",
+    "la-p1387",
+    "la-v010",
+    "la-v171"
+   ],
+   "palavras": [
+    {
+     "w": "Nusquam",
+     "c": "la-p1386",
+     "fn": "em lugar nenhum"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    },
+    {
+     "w": "qui",
+     "c": "la-p064",
+     "f": "nominativo masculino singular",
+     "fn": "relativo, sujeito do segundo est: quem"
+    },
+    {
+     "w": "ubique",
+     "c": "la-p1387",
+     "fn": "em toda parte"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ],
+   "texto": "seneca/nusquam-est",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t941",
+   "tipo": "frase",
+   "la": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+   "pt": "Não é por serem difíceis que não ousamos, mas é por não ousarmos que são difíceis.",
+   "gabarito": "[não é por serem difíceis que não ousamos ~ não é por as coisas serem difíceis que não ousamos ~ não é porque [são difíceis ~ as coisas são difíceis] que não ousamos ~ não porque [são difíceis ~ as coisas são difíceis] não ousamos ~ não [ousamos ~ nos atrevemos] não porque [são difíceis ~ as coisas são difíceis]] [mas ~ mas sim] [é por não ousarmos que [são difíceis ~ as coisas são difíceis ~ elas são difíceis] ~ é porque não ousamos que [são difíceis ~ as coisas são difíceis ~ elas são difíceis] ~ porque não ousamos [são difíceis ~ as coisas são difíceis ~ elas são difíceis] ~ são difíceis porque não ousamos]",
+   "aceitas": [],
+   "distratores": [
+    "Não é por não ousarmos que são difíceis, mas é por serem difíceis que não ousamos.",
+    "Não é por serem difíceis que não ousam, mas é por não ousarem que são difíceis.",
+    "Não é por serem difíceis que não ousávamos, mas é por não ousarmos que eram difíceis.",
+    "Não é por serem difíceis que ousamos, mas é por ousarmos que não são difíceis."
+   ],
+   "nota": "audemus (ousar), com non: quem? nós. Por quê? non quia difficilia sunt. · sunt (ser): o quê? difficilia, difíceis. Por quê? quia non audemus.\nquia: porque.\ndifficilia: nominativo neutro plural, substantivado, predicativo: difíceis (as coisas).\nsunt: presente do indicativo, 3ª pessoa do plural.\naudemus: presente do indicativo, 1ª pessoa do plural, ousamos.\nquia: porque.\naudemus: presente do indicativo, 1ª pessoa do plural, ousamos.\ndifficilia: nominativo neutro plural, predicativo: difíceis (as coisas).\nsunt: presente do indicativo, 3ª pessoa do plural.\nO primeiro non nega a causa (quia difficilia sunt), e não o verbo. Difficilia, neutro plural sem nome: as coisas difíceis.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 104,26",
+   "requerTodas": [
+    "la-p066",
+    "la-p174",
+    "la-p914",
+    "la-p003",
+    "la-p139",
+    "la-p107",
+    "la-v2663",
+    "la-v013",
+    "la-v1821"
+   ],
+   "palavras": [
+    {
+     "w": "Non",
+     "c": "la-p066"
+    },
+    {
+     "w": "quia",
+     "c": "la-p174",
+     "fn": "porque"
+    },
+    {
+     "w": "difficilia",
+     "c": "la-p914",
+     "f": "nominativo neutro plural",
+     "fn": "substantivado, predicativo: difíceis (as coisas)"
+    },
+    {
+     "w": "sunt",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do plural"
+    },
+    {
+     "w": "non",
+     "c": "la-p066"
+    },
+    {
+     "w": "audemus",
+     "c": "la-p139",
+     "f": "presente do indicativo, 1ª pessoa do plural",
+     "fn": "ousamos"
+    },
+    {
+     "w": "sed",
+     "c": "la-p107"
+    },
+    {
+     "w": "quia",
+     "c": "la-p174",
+     "fn": "porque"
+    },
+    {
+     "w": "non",
+     "c": "la-p066"
+    },
+    {
+     "w": "audemus",
+     "c": "la-p139",
+     "f": "presente do indicativo, 1ª pessoa do plural",
+     "fn": "ousamos"
+    },
+    {
+     "w": "difficilia",
+     "c": "la-p914",
+     "f": "nominativo neutro plural",
+     "fn": "predicativo: difíceis (as coisas)"
+    },
+    {
+     "w": "sunt",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do plural"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007",
+    "la-g032"
+   ],
+   "texto": "seneca/non-quia-difficilia-sunt",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t942",
+   "tipo": "frase",
+   "la": "Non potest amor cum timore misceri.",
+   "pt": "O amor não pode misturar-se com o temor.",
+   "gabarito": "[o amor não pode ~ não pode o amor] [ser misturado ~ misturar-se ~ se misturar ~ ser mesclado ~ mesclar-se] [com o temor ~ ao temor ~ com o medo ~ ao medo ~ com medo ~ com temor]",
+   "aceitas": [],
+   "distratores": [
+    "O temor não pode misturar o amor.",
+    "O amor não podia misturar-se com o temor.",
+    "O amor não pode temer a mistura.",
+    "Não podes misturar o amor com o temor."
+   ],
+   "nota": "potest (poder), com non: quem? amor, o amor. Pode o quê? misceri, misturar-se. Com quê? cum timore, com o temor.\npotest: presente do indicativo, 3ª pessoa do singular, pode.\namor: nominativo singular, sujeito de potest: o amor.\ncum: preposição com ablativo.\ntimore: ablativo singular, depois de cum: o temor.\nmisceri: infinitivo presente, voz passiva, depois de potest: ser misturado.\nMisceri é o infinitivo passivo de misceo: -eri, e não -ere. Sêneca fala do senhor que quer ser temido pelos escravos.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 47,18",
+   "requerTodas": [
+    "la-p066",
+    "la-p121",
+    "la-p031",
+    "la-p053",
+    "la-p610",
+    "la-p1397",
+    "la-v268",
+    "la-v1183",
+    "la-v2671"
+   ],
+   "palavras": [
+    {
+     "w": "Non",
+     "c": "la-p066"
+    },
+    {
+     "w": "potest",
+     "c": "la-p121",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "pode"
+    },
+    {
+     "w": "amor",
+     "c": "la-p031",
+     "f": "nominativo singular",
+     "fn": "sujeito de potest: o amor"
+    },
+    {
+     "w": "cum",
+     "c": "la-p053",
+     "f": "preposição com ablativo"
+    },
+    {
+     "w": "timore",
+     "c": "la-p610",
+     "f": "ablativo singular",
+     "fn": "depois de cum: o temor"
+    },
+    {
+     "w": "misceri",
+     "c": "la-p1397",
+     "f": "infinitivo presente, voz passiva",
+     "fn": "depois de potest: ser misturado"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g006",
+    "la-g013",
+    "la-g015"
+   ],
+   "texto": "seneca/non-potest-amor",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t943",
+   "tipo": "frase",
+   "la": "Periculosum est credere et non credere.",
+   "pt": "É perigoso acreditar e não acreditar.",
+   "gabarito": "[é [perigoso ~ arriscado ~ coisa perigosa] [acreditar ~ crer ~ confiar] e [também ~ ] não [acreditar ~ crer ~ confiar] ~ [acreditar ~ crer ~ confiar] e não [acreditar ~ crer ~ confiar] é [perigoso ~ arriscado] ~ [tanto ~ ] é perigoso [acreditar ~ crer] [como ~ quanto] não [acreditar ~ crer]]",
+   "aceitas": [],
+   "distratores": [
+    "É perigoso quem acredita e quem não acredita.",
+    "Era perigoso acreditar e não acreditar.",
+    "É perigoso acreditar, e não duvidar.",
+    "O perigoso acredita e não acredita."
+   ],
+   "nota": "est (ser): o quê? credere, acreditar, et non credere, e não acreditar. É o quê? periculosum, perigoso.\nPericulosum: nominativo neutro singular, predicativo de credere: perigoso.\nest: presente do indicativo, 3ª pessoa do singular.\ncredere: infinitivo presente, sujeito de est: crer.\net: e.\ncredere: infinitivo presente, sujeito de est: crer.\nO infinitivo é o sujeito e vale como nome neutro: por isso periculosum. É a moral da história do pai que creu numa calúnia.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Fábulas, III,10,1",
+   "requerTodas": [
+    "la-p1399",
+    "la-p003",
+    "la-p021",
+    "la-p009",
+    "la-p066",
+    "la-v2674",
+    "la-v010",
+    "la-v744"
+   ],
+   "palavras": [
+    {
+     "w": "Periculosum",
+     "c": "la-p1399",
+     "f": "nominativo neutro singular",
+     "fn": "predicativo de credere: perigoso"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "credere",
+     "c": "la-p021",
+     "f": "infinitivo presente",
+     "fn": "sujeito de est: crer"
+    },
+    {
+     "w": "et",
+     "c": "la-p009",
+     "fn": "e"
+    },
+    {
+     "w": "non",
+     "c": "la-p066"
+    },
+    {
+     "w": "credere",
+     "c": "la-p021",
+     "f": "infinitivo presente",
+     "fn": "sujeito de est: crer"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g013",
+    "la-g007"
+   ],
+   "texto": "fedro/periculosum-est-credere",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t944",
+   "tipo": "frase",
+   "la": "Non semper ea sunt quae videntur.",
+   "pt": "Nem sempre as coisas são o que parecem.",
+   "gabarito": "[[nem sempre ~ não sempre] [as coisas são ~ elas são ~ são ~ são as coisas] ~ as coisas [nem sempre são ~ não são sempre]] [o que parecem ~ aquilo que parecem ~ as que parecem ~ como parecem ~ tais como parecem]",
+   "aceitas": [],
+   "distratores": [
+    "As coisas nunca são o que parecem.",
+    "Nem sempre as coisas parecem o que são.",
+    "Nem sempre as coisas eram o que pareciam.",
+    "Sempre são as coisas que não parecem."
+   ],
+   "nota": "sunt (ser), com non semper: o quê? ea, as coisas. São o quê? quae videntur, o que parecem.\nsemper: sempre.\nea: nominativo neutro plural, sujeito de sunt, antecedente de quae: as coisas.\nsunt: presente do indicativo, 3ª pessoa do plural.\nquae: nominativo neutro plural, relativo, retoma ea: o que.\nvidentur: presente do indicativo, 3ª pessoa do plural, voz passiva, parecem.\nVideo na voz passiva, videor, quer dizer «parecer». Non semper: «nem sempre», e não «nunca».",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Fábulas, IV,2,5",
+   "requerTodas": [
+    "la-p066",
+    "la-p087",
+    "la-p171",
+    "la-p003",
+    "la-p064",
+    "la-p039",
+    "la-v380",
+    "la-v013",
+    "la-v172",
+    "la-v129"
+   ],
+   "palavras": [
+    {
+     "w": "Non",
+     "c": "la-p066"
+    },
+    {
+     "w": "semper",
+     "c": "la-p087",
+     "fn": "sempre"
+    },
+    {
+     "w": "ea",
+     "c": "la-p171",
+     "f": "nominativo neutro plural",
+     "fn": "sujeito de sunt, antecedente de quae: as coisas"
+    },
+    {
+     "w": "sunt",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do plural"
+    },
+    {
+     "w": "quae",
+     "c": "la-p064",
+     "f": "nominativo neutro plural",
+     "fn": "relativo, retoma ea: o que"
+    },
+    {
+     "w": "videntur",
+     "c": "la-p039",
+     "f": "presente do indicativo, 3ª pessoa do plural, voz passiva",
+     "fn": "parecem"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007",
+    "la-g015",
+    "la-g032"
+   ],
+   "texto": "fedro/non-semper-ea-sunt",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t945",
+   "tipo": "frase",
+   "la": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+   "pt": "Tudo, Lucílio, é alheio; só o tempo é nosso.",
+   "gabarito": "[tudo Lucílio é ~ Lucílio tudo é ~ tudo é ~ todas as coisas Lucílio são ~ Lucílio todas as coisas são] [alheio ~ alheias ~ dos outros ~ de outros ~ de outrem] [mas ~ e ~ ] [só o tempo é nosso ~ somente o tempo é nosso ~ apenas o tempo é nosso ~ o tempo só é nosso ~ o tempo apenas é nosso ~ nosso é só o tempo ~ nosso só é o tempo]",
+   "aceitas": [],
+   "distratores": [
+    "Tudo, Lucílio, é nosso; só o tempo é alheio.",
+    "Tudo, Lucílio, era alheio; só o tempo era nosso.",
+    "Tudo de Lucílio é alheio; só o tempo é nosso.",
+    "Tudo, Lucílio, é alheio; tanto tempo é nosso."
+   ],
+   "nota": "sunt (ser): o quê? omnia, tudo. São o quê? aliena, coisas alheias. · est (ser): o quê? tempus, o tempo. É o quê? nostrum, nosso.\nOmnia: nominativo neutro plural, substantivado, sujeito de sunt: tudo.\nLucili: vocativo singular, a quem ele escreve: Lucílio.\naliena: nominativo neutro plural, predicativo de omnia: alheias.\nsunt: presente do indicativo, 3ª pessoa do plural.\ntempus: nominativo singular, sujeito de est: o tempo.\ntantum: com tempus: só.\nnostrum: nominativo neutro singular, predicativo de tempus: nosso.\nest: presente do indicativo, 3ª pessoa do singular.\nTantum aqui é advérbio, «só», e não «tanto». Lucili, vocativo de Lucilius.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 1,3",
+   "requerTodas": [
+    "la-p019",
+    "la-p995",
+    "la-p003",
+    "la-p126",
+    "la-p125",
+    "la-p089",
+    "la-v076",
+    "la-v2664",
+    "la-v013",
+    "la-v224",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Omnia",
+     "c": "la-p019",
+     "f": "nominativo neutro plural",
+     "fn": "substantivado, sujeito de sunt: tudo"
+    },
+    {
+     "w": "Lucili",
+     "f": "vocativo singular",
+     "fn": "a quem ele escreve: Lucílio"
+    },
+    {
+     "w": "aliena",
+     "c": "la-p995",
+     "f": "nominativo neutro plural",
+     "fn": "predicativo de omnia: alheias"
+    },
+    {
+     "w": "sunt",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do plural"
+    },
+    {
+     "w": "tempus",
+     "c": "la-p126",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: o tempo"
+    },
+    {
+     "w": "tantum",
+     "c": "la-p125",
+     "fn": "com tempus: só"
+    },
+    {
+     "w": "nostrum",
+     "c": "la-p089",
+     "f": "nominativo neutro singular",
+     "fn": "predicativo de tempus: nosso"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g002",
+    "la-g007",
+    "la-g032"
+   ],
+   "texto": "seneca/omnia-aliena-sunt",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t946",
+   "tipo": "frase",
+   "la": "Prope est a te deus, tecum est, intus est.",
+   "pt": "O deus está perto de ti, está contigo, está dentro.",
+   "gabarito": "[[o deus ~ deus ~ um deus] está [perto ~ próximo] de ti ~ perto de ti está [o deus ~ deus ~ um deus] ~ está perto de ti [o deus ~ deus ~ um deus]] está contigo [e ~ ] está [dentro ~ dentro de ti ~ no interior ~ em teu interior ~ no íntimo]",
+   "aceitas": [],
+   "distratores": [
+    "O deus está perto de mim, está comigo, está dentro.",
+    "Tu estás perto do deus, estás com ele, estás dentro.",
+    "O deus esteve perto de ti, esteve contigo, esteve dentro.",
+    "O deus está longe de ti, está contigo, está fora."
+   ],
+   "nota": "est (estar), três vezes: quem? deus, o deus. Onde? prope a te, perto de ti; tecum, contigo; intus, dentro.\nPrope: com a: perto de.\nest: presente do indicativo, 3ª pessoa do singular, está.\na: preposição com ablativo, com prope: de.\nte: ablativo singular, depois de a: ti.\ndeus: nominativo singular, sujeito de est: o deus.\nte: ablativo singular, depois de cum.\ncum: preposição com ablativo.\nest: presente do indicativo, 3ª pessoa do singular, está.\nintus: dentro.\nest: presente do indicativo, 3ª pessoa do singular, está.\nPrope ab aliquo: «perto de alguém». Tecum é te + cum. Para os estoicos, deus é a razão divina que mora em cada homem.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 41,1",
+   "requerTodas": [
+    "la-p1388",
+    "la-p003",
+    "la-p108",
+    "la-p007",
+    "la-p001",
+    "la-p053",
+    "la-p1389",
+    "la-v010",
+    "la-v248",
+    "la-v050"
+   ],
+   "palavras": [
+    {
+     "w": "Prope",
+     "c": "la-p1388",
+     "fn": "com a: perto de"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    },
+    {
+     "w": "a",
+     "c": "la-p108",
+     "f": "preposição com ablativo",
+     "fn": "com prope: de"
+    },
+    {
+     "w": "te",
+     "c": "la-p007",
+     "f": "ablativo singular",
+     "fn": "depois de a: ti"
+    },
+    {
+     "w": "deus",
+     "c": "la-p001",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: o deus"
+    },
+    {
+     "w": "te",
+     "c": "la-p007",
+     "f": "ablativo singular",
+     "fn": "depois de cum"
+    },
+    {
+     "w": "cum",
+     "c": "la-p053",
+     "f": "preposição com ablativo"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    },
+    {
+     "w": "intus",
+     "c": "la-p1389",
+     "fn": "dentro"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g006",
+    "la-g007"
+   ],
+   "texto": "seneca/prope-est-a-te-deus",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t947",
+   "tipo": "frase",
+   "la": "Video meliora proboque, deteriora sequor.",
+   "pt": "Vejo o melhor e o aprovo; sigo o pior.",
+   "gabarito": "[vejo ~ eu vejo] [o melhor ~ o que é melhor ~ as coisas melhores ~ as melhores coisas] [e aprovo ~ e o aprovo ~ e as aprovo] [mas ~ e ~ ] [sigo ~ eu sigo] [o pior ~ o que é pior ~ as coisas piores ~ as piores coisas]",
+   "aceitas": [],
+   "distratores": [
+    "Vejo o pior e o aprovo; sigo o melhor.",
+    "Vi o melhor e o aprovei; segui o pior.",
+    "Vês o melhor e o aprovas; segues o pior.",
+    "Vejo os melhores e os aprovo; os piores me seguem."
+   ],
+   "nota": "video (ver) e probo (aprovar): quem? eu. O quê? meliora, o melhor. · sequor (seguir): quem? eu. O quê? deteriora, o pior.\nVideo: presente do indicativo, 1ª pessoa do singular, vejo.\nmeliora: acusativo neutro plural, substantivado, objeto de video e de probo: as coisas melhores.\nprobo: presente do indicativo, 1ª pessoa do singular, aprovo.\ndeteriora: acusativo neutro plural, substantivado, objeto de sequor: as coisas piores.\nsequor: presente do indicativo, 1ª pessoa do singular, sigo.\nMeliora e deteriora, neutros plurais sem nome: «o melhor», «o pior». Sequor, depoente, pede acusativo. É Medeia quem fala.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Metamorfoses, VII,20–21",
+   "requerTodas": [
+    "la-p039",
+    "la-p258",
+    "la-p1041",
+    "la-p028",
+    "la-p1394",
+    "la-p065",
+    "la-v2660",
+    "la-v2670"
+   ],
+   "palavras": [
+    {
+     "w": "Video",
+     "c": "la-p039",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "vejo"
+    },
+    {
+     "w": "meliora",
+     "c": "la-p258",
+     "f": "acusativo neutro plural",
+     "fn": "substantivado, objeto de video e de probo: as coisas melhores"
+    },
+    {
+     "w": "probo",
+     "c": "la-p1041",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "aprovo"
+    },
+    {
+     "w": "-que",
+     "c": "la-p028"
+    },
+    {
+     "w": "deteriora",
+     "c": "la-p1394",
+     "f": "acusativo neutro plural",
+     "fn": "substantivado, objeto de sequor: as coisas piores"
+    },
+    {
+     "w": "sequor",
+     "c": "la-p065",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "sigo"
+    }
+   ],
+   "conceitos": [
+    "la-g003",
+    "la-g007",
+    "la-g016",
+    "la-g032"
+   ],
+   "texto": "ovidio/video-meliora",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t948",
+   "tipo": "frase",
+   "la": "Ducunt volentem fata, nolentem trahunt.",
+   "pt": "Os fados conduzem quem quer e arrastam quem não quer.",
+   "gabarito": "[os fados ~ os destinos ~ o destino] [conduzem ~ guiam ~ levam ~ conduz ~ guia ~ leva] [quem quer ~ aquele que quer ~ o que quer ~ quem consente] [e ~ mas ~ ] [arrastam ~ arrasta] [quem não quer ~ aquele que não quer ~ o que não quer ~ quem resiste]",
+   "aceitas": [],
+   "distratores": [
+    "Quem quer conduz os fados, e quem não quer os arrasta.",
+    "Os fados arrastam quem quer e conduzem quem não quer.",
+    "Os fados conduziram quem quis e arrastaram quem não quis.",
+    "Os fados querem conduzir e não querem arrastar."
+   ],
+   "nota": "ducunt (conduzir): quem? fata, os fados. Quem? volentem, quem quer. · trahunt (arrastar): quem? fata. Quem? nolentem, quem não quer.\nDucunt: presente do indicativo, 3ª pessoa do plural, conduzem.\nvolentem: particípio presente, acusativo masculino singular, substantivado, objeto de ducunt: quem quer.\nfata: nominativo plural, sujeito de ducunt e de trahunt: os fados.\nnolentem: particípio presente, acusativo masculino singular, substantivado, objeto de trahunt: quem não quer.\ntrahunt: presente do indicativo, 3ª pessoa do plural, arrastam.\nFata, neutro plural, é o sujeito, embora venha depois do verbo. Volentem e nolentem, acusativos: os conduzidos.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Cartas a Lucílio, 107,11",
+   "requerTodas": [
+    "la-p1390",
+    "la-p155",
+    "la-p211",
+    "la-p034",
+    "la-p1391",
+    "la-v2665",
+    "la-v2659",
+    "la-v479",
+    "la-v2658",
+    "la-v2666"
+   ],
+   "palavras": [
+    {
+     "w": "Ducunt",
+     "c": "la-p1390",
+     "f": "presente do indicativo, 3ª pessoa do plural",
+     "fn": "conduzem"
+    },
+    {
+     "w": "volentem",
+     "c": "la-p155",
+     "f": "particípio presente, acusativo masculino singular",
+     "fn": "substantivado, objeto de ducunt: quem quer"
+    },
+    {
+     "w": "fata",
+     "c": "la-p211",
+     "f": "nominativo plural",
+     "fn": "sujeito de ducunt e de trahunt: os fados"
+    },
+    {
+     "w": "nolentem",
+     "c": "la-p034",
+     "f": "particípio presente, acusativo masculino singular",
+     "fn": "substantivado, objeto de trahunt: quem não quer"
+    },
+    {
+     "w": "trahunt",
+     "c": "la-p1391",
+     "f": "presente do indicativo, 3ª pessoa do plural",
+     "fn": "arrastam"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003",
+    "la-g019",
+    "la-g007"
+   ],
+   "texto": "seneca/ducunt-volentem-fata",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t949",
+   "tipo": "frase",
+   "la": "Est deus in nobis; agitante calescimus illo.",
+   "pt": "Há um deus em nós; quando ele nos agita, ardemos.",
+   "gabarito": "[há um deus em nós ~ existe um deus em nós ~ um deus está em nós ~ há um deus dentro de nós ~ está em nós um deus ~ em nós há um deus] [[quando ele [nos ~ ] agita ~ quando ele se agita ~ agitando-nos ele ~ com ele a agitar-nos ~ com a sua agitação ~ se ele nos agita] [ardemos ~ nos aquecemos ~ nós nos aquecemos ~ ficamos ardentes ~ esquentamos ~ aquecemos ~ nos inflamamos] ~ [ardemos ~ aquecemo-nos ~ nós nos aquecemos ~ esquentamos] [quando ele [nos ~ ] agita ~ quando ele se agita]]",
+   "aceitas": [],
+   "distratores": [
+    "Há um deus em nós; quando nós o agitamos, ele arde.",
+    "Havia um deus em nós; quando ele nos agitava, ardíamos.",
+    "Há deuses em nós; quando eles nos agitam, ardemos.",
+    "Há um deus em nós; quando ele nos agitar, arderemos."
+   ],
+   "nota": "est (haver): quem? deus, um deus. Onde? in nobis, em nós. · calescimus (arder): quem? nós. Quando? agitante illo, quando ele nos agita.\nEst: presente do indicativo, 3ª pessoa do singular, há.\ndeus: nominativo singular, sujeito de est: um deus.\nin: preposição com ablativo.\nnobis: ablativo plural, depois de in: nós.\nagitante: particípio presente, ablativo masculino singular, concorda com illo: ablativo absoluto.\ncalescimus: presente do indicativo, 1ª pessoa do plural, aquecemo-nos, ardemos.\nillo: ablativo masculino singular, retoma deus; com agitante: quando ele nos agita.\nAgitante illo, ablativo absoluto: «agitando ele», «quando ele nos agita». Est sem predicativo: «há». Ovídio fala da inspiração do poeta.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Fastos, VI,5",
+   "requerTodas": [
+    "la-p003",
+    "la-p001",
+    "la-p022",
+    "la-p079",
+    "la-p1392",
+    "la-p1393",
+    "la-p215",
+    "la-v010",
+    "la-v213",
+    "la-v2668",
+    "la-v2669",
+    "la-v452"
+   ],
+   "palavras": [
+    {
+     "w": "Est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "há"
+    },
+    {
+     "w": "deus",
+     "c": "la-p001",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: um deus"
+    },
+    {
+     "w": "in",
+     "c": "la-p022",
+     "f": "preposição com ablativo"
+    },
+    {
+     "w": "nobis",
+     "c": "la-p079",
+     "f": "ablativo plural",
+     "fn": "depois de in: nós"
+    },
+    {
+     "w": "agitante",
+     "c": "la-p1392",
+     "f": "particípio presente, ablativo masculino singular",
+     "fn": "concorda com illo: ablativo absoluto"
+    },
+    {
+     "w": "calescimus",
+     "c": "la-p1393",
+     "f": "presente do indicativo, 1ª pessoa do plural",
+     "fn": "aquecemo-nos, ardemos"
+    },
+    {
+     "w": "illo",
+     "c": "la-p215",
+     "f": "ablativo masculino singular",
+     "fn": "retoma deus; com agitante: quando ele nos agita"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g006",
+    "la-g020",
+    "la-g019",
+    "la-g007"
+   ],
+   "texto": "ovidio/est-deus-in-nobis",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t950",
+   "tipo": "frase",
+   "la": "Est enim is qui est tamquam alter idem.",
+   "pt": "Pois ele é aquele que é como que um outro eu.",
+   "gabarito": "[pois ~ porque ~ com efeito] [ele é ~ é ~ o amigo é ~ o verdadeiro amigo é] [aquele que ~ quem ~ o que] é [como que ~ como ~ por assim dizer] [[um outro ~ outro] [eu ~ eu mesmo ~ de si mesmo ~ o mesmo ~ si mesmo ~ ele mesmo] ~ um segundo eu]",
+   "aceitas": [],
+   "distratores": [
+    "Pois ele é aquele que era como que um outro eu.",
+    "Pois ele não é aquele que é como que um outro eu.",
+    "Pois eu sou aquele que é o mesmo que o outro.",
+    "Pois eles são aqueles que são como que outros eus."
+   ],
+   "nota": "est (ser): quem? o verdadeiro amigo (subentendido). É quem? is, aquele. · est (ser): quem? qui, que. É o quê? alter idem, outro eu.\nEst: presente do indicativo, 3ª pessoa do singular.\nenim: pois.\nis: nominativo masculino singular, antecedente de qui: aquele.\nqui: nominativo masculino singular, relativo, sujeito do segundo est: que.\nest: presente do indicativo, 3ª pessoa do singular.\ntamquam: como que.\nalter: nominativo masculino singular, com idem: um outro.\nidem: nominativo masculino singular, com alter: outro eu, outro igual a si.\nO sujeito é verus amicus, o verdadeiro amigo, da frase de antes. Alter idem, «outro o mesmo»: um segundo eu.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Da amizade, 80",
+   "requerTodas": [
+    "la-p003",
+    "la-p895",
+    "la-p171",
+    "la-p064",
+    "la-p604",
+    "la-p672",
+    "la-p180",
+    "la-v010",
+    "la-v379",
+    "la-v171",
+    "la-v404"
+   ],
+   "palavras": [
+    {
+     "w": "Est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "enim",
+     "c": "la-p895",
+     "fn": "pois"
+    },
+    {
+     "w": "is",
+     "c": "la-p171",
+     "f": "nominativo masculino singular",
+     "fn": "antecedente de qui: aquele"
+    },
+    {
+     "w": "qui",
+     "c": "la-p064",
+     "f": "nominativo masculino singular",
+     "fn": "relativo, sujeito do segundo est: que"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "tamquam",
+     "c": "la-p604",
+     "fn": "como que"
+    },
+    {
+     "w": "alter",
+     "c": "la-p672",
+     "f": "nominativo masculino singular",
+     "fn": "com idem: um outro"
+    },
+    {
+     "w": "idem",
+     "c": "la-p180",
+     "f": "nominativo masculino singular",
+     "fn": "com alter: outro eu, outro igual a si"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ],
+   "texto": "cicero/alter-idem",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-t951",
+   "tipo": "frase",
+   "la": "Numquam est fidelis cum potente societas.",
+   "pt": "Nunca é fiel a aliança com o poderoso.",
+   "gabarito": "[[nunca ~ jamais] é [fiel ~ segura ~ leal ~ confiável] [a ~ uma] [aliança ~ sociedade ~ associação ~ parceria] com [o poderoso ~ um poderoso ~ quem é poderoso ~ os poderosos] ~ [a ~ uma] [aliança ~ sociedade ~ associação ~ parceria] com [o poderoso ~ um poderoso ~ quem é poderoso ~ os poderosos] [nunca ~ jamais] é [fiel ~ segura ~ leal ~ confiável]]",
+   "aceitas": [],
+   "distratores": [
+    "Nunca é poderosa a aliança com o fiel.",
+    "Nunca foi fiel a aliança com o poderoso.",
+    "Nunca é fiel o poderoso com a aliança.",
+    "Sempre é fiel a aliança com o poderoso."
+   ],
+   "nota": "est (ser), com numquam: o quê? societas, a aliança. É o quê? fidelis, fiel. Com quem? cum potente, com o poderoso.\nNumquam: nunca.\nest: presente do indicativo, 3ª pessoa do singular.\nfidelis: nominativo feminino singular, concorda com societas: fiel, segura.\ncum: preposição com ablativo.\npotente: ablativo masculino singular, substantivado, depois de cum: o poderoso.\nsocietas: nominativo singular, sujeito de est: a aliança.\nFidelis concorda de longe com societas. É a moral que abre a fábula do leão que fica com todas as partes da caça.",
+   "nivel": "A1",
+   "tags": [
+    "trecho"
+   ],
+   "fonte": "Fábulas, I,5,1",
+   "requerTodas": [
+    "la-p1377",
+    "la-p003",
+    "la-p416",
+    "la-p053",
+    "la-p315",
+    "la-p1396",
+    "la-v010",
+    "la-v2661"
+   ],
+   "palavras": [
+    {
+     "w": "Numquam",
+     "c": "la-p1377",
+     "fn": "nunca"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "fidelis",
+     "c": "la-p416",
+     "f": "nominativo feminino singular",
+     "fn": "concorda com societas: fiel, segura"
+    },
+    {
+     "w": "cum",
+     "c": "la-p053",
+     "f": "preposição com ablativo"
+    },
+    {
+     "w": "potente",
+     "c": "la-p315",
+     "f": "ablativo masculino singular",
+     "fn": "substantivado, depois de cum: o poderoso"
+    },
+    {
+     "w": "societas",
+     "c": "la-p1396",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: a aliança"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g006",
+    "la-g007"
+   ],
+   "texto": "fedro/numquam-est-fidelis",
+   "linha": 1,
+   "versos": [
+    1,
+    1
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1095",
+   "tipo": "frase",
+   "la": "Nusquam corpus erat",
+   "pt": "em lugar nenhum estava o corpo.",
+   "gabarito": "[em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum] [estava ~ havia ~ se achava ~ existia] [o ~ um ~ ] corpo ~ [o ~ ] corpo não estava em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum] ~ não [estava ~ havia] [o ~ ] corpo em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum]]",
+   "aceitas": [],
+   "distratores": [
+    "em lugar nenhum está o corpo.",
+    "nunca houve um corpo.",
+    "em lugar nenhum estavam os corpos.",
+    "ninguém tinha um corpo."
+   ],
+   "nota": "Nusquam: em lugar nenhum.\ncorpus: nominativo singular, sujeito de erat: o corpo.\nerat: imperfeito do indicativo, 3ª pessoa do singular, estava.\nFala de Narciso, que virou flor. Nusquam é de lugar; numquam, «nunca», é de tempo.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Ovídio, Metamorfoses III,509",
+   "requer": "la-p1386",
+   "requerTodas": [
+    "la-p1386",
+    "la-p063",
+    "la-p003",
+    "la-v016"
+   ],
+   "palavras": [
+    {
+     "w": "Nusquam",
+     "c": "la-p1386",
+     "fn": "em lugar nenhum"
+    },
+    {
+     "w": "corpus",
+     "c": "la-p063",
+     "f": "nominativo singular",
+     "fn": "sujeito de erat: o corpo"
+    },
+    {
+     "w": "erat",
+     "c": "la-p003",
+     "f": "imperfeito do indicativo, 3ª pessoa do singular",
+     "fn": "estava"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g008"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1096",
+   "tipo": "frase",
+   "la": "Ubique mors est",
+   "pt": "a morte está em toda parte.",
+   "gabarito": "[[a ~ ] morte está em [toda parte ~ toda a parte ~ todo lugar ~ todos os lugares ~ todas as partes] ~ em [toda parte ~ toda a parte ~ todo lugar ~ todos os lugares] [está ~ há ~ existe] [a ~ ] morte ~ há morte em [toda parte ~ todo lugar]]",
+   "aceitas": [],
+   "distratores": [
+    "a morte não está em lugar nenhum.",
+    "a morte estava em toda parte.",
+    "os mortos estão em toda parte.",
+    "a morte está onde ela quer."
+   ],
+   "nota": "Ubique: em toda parte.\nmors: nominativo singular, sujeito de est: a morte.\nest: presente do indicativo, 3ª pessoa do singular, está.\nEst com advérbio de lugar é «está».",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Sêneca, Fenícias 151",
+   "requer": "la-p1387",
+   "requerTodas": [
+    "la-p1387",
+    "la-p119",
+    "la-p003",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Ubique",
+     "c": "la-p1387",
+     "fn": "em toda parte"
+    },
+    {
+     "w": "mors",
+     "c": "la-p119",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: a morte"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1097",
+   "tipo": "frase",
+   "la": "Domus illa mea prope tota vacua est",
+   "pt": "aquela minha casa está quase toda vazia.",
+   "gabarito": "[aquela ~ essa ~ a] minha casa [está ~ é] [quase toda vazia ~ quase inteira vazia ~ quase totalmente vazia ~ vazia quase toda ~ praticamente toda vazia ~ quase toda desocupada]",
+   "aceitas": [],
+   "distratores": [
+    "aquela minha casa está perto de todas.",
+    "aquela casa está quase toda vazia para mim.",
+    "aquela minha casa estava quase toda vazia.",
+    "aquela minha casa vazia está bem perto."
+   ],
+   "nota": "Domus: nominativo singular, sujeito de est: a casa.\nilla: nominativo feminino singular, concorda com domus: aquela.\nmea: nominativo feminino singular, concorda com domus: minha.\nprope: com tota: quase.\ntota: nominativo feminino singular, concorda com domus: toda.\nvacua: nominativo feminino singular, predicativo de domus: vazia.\nest: presente do indicativo, 3ª pessoa do singular, está.\nPrope é «perto» e, como em «perto de», também «quase».",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Cícero, Da sua casa 116",
+   "requer": "la-p1388",
+   "requerTodas": [
+    "la-p1232",
+    "la-p215",
+    "la-p013",
+    "la-p1388",
+    "la-p345",
+    "la-p1302",
+    "la-p003",
+    "la-v446",
+    "la-v057",
+    "la-v695",
+    "la-v2536",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Domus",
+     "c": "la-p1232",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: a casa"
+    },
+    {
+     "w": "illa",
+     "c": "la-p215",
+     "f": "nominativo feminino singular",
+     "fn": "concorda com domus: aquela"
+    },
+    {
+     "w": "mea",
+     "c": "la-p013",
+     "f": "nominativo feminino singular",
+     "fn": "concorda com domus: minha"
+    },
+    {
+     "w": "prope",
+     "c": "la-p1388",
+     "fn": "com tota: quase"
+    },
+    {
+     "w": "tota",
+     "c": "la-p345",
+     "f": "nominativo feminino singular",
+     "fn": "concorda com domus: toda"
+    },
+    {
+     "w": "vacua",
+     "c": "la-p1302",
+     "f": "nominativo feminino singular",
+     "fn": "predicativo de domus: vazia"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1098",
+   "tipo": "frase",
+   "la": "Est Simo intus?",
+   "pt": "Simão está lá dentro?",
+   "gabarito": "[[o ~ ] [Simão ~ Simo] está [lá dentro ~ dentro ~ aí dentro ~ em casa] ~ está [o ~ ] [Simão ~ Simo] [lá dentro ~ dentro ~ aí dentro ~ em casa] ~ está [lá dentro ~ dentro ~ aí dentro ~ em casa] [o ~ ] [Simão ~ Simo]]",
+   "aceitas": [],
+   "distratores": [
+    "Simão estava lá dentro?",
+    "Simão está lá fora?",
+    "Simão entrou lá dentro?",
+    "quem está lá dentro, Simão?"
+   ],
+   "nota": "Est: presente do indicativo, 3ª pessoa do singular, está.\nSimo: nominativo singular, nome próprio, sujeito de est: Simão.\nintus: dentro.\nIntus diz onde alguém está; não é o lugar para onde se vai.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Terêncio, Andria IV,4,789",
+   "requer": "la-p1389",
+   "requerTodas": [
+    "la-p003",
+    "la-p1389",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "está"
+    },
+    {
+     "w": "Simo",
+     "f": "nominativo singular",
+     "fn": "nome próprio, sujeito de est: Simão"
+    },
+    {
+     "w": "intus",
+     "c": "la-p1389",
+     "fn": "dentro"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1099",
+   "tipo": "frase",
+   "la": "Ego vos sequor, non duco",
+   "pt": "eu vos sigo, não vos conduzo.",
+   "gabarito": "[eu ~ ] [vos sigo ~ sigo vocês ~ sigo-vos] [não ~ e não ~ mas não] [vos ~ ] [conduzo ~ guio ~ levo] [vocês ~ ]",
+   "aceitas": [],
+   "distratores": [
+    "eu vos conduzo, não vos sigo.",
+    "vós me seguis, não me conduzis.",
+    "eu vos segui, não vos conduzi.",
+    "nós vos seguimos, não vos conduzimos."
+   ],
+   "nota": "Ego: nominativo singular, sujeito: eu.\nvos: acusativo plural, objeto de sequor e de duco: vos.\nsequor: presente do indicativo, 1ª pessoa do singular, sigo.\nduco: presente do indicativo, 1ª pessoa do singular, conduzo.\nTiestes fala aos filhos, a caminho do palácio do irmão. Sequor, depoente, e duco pedem os dois o acusativo.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Sêneca, Tiestes 489",
+   "requer": "la-p1390",
+   "requerTodas": [
+    "la-p004",
+    "la-p049",
+    "la-p065",
+    "la-p066",
+    "la-p1390"
+   ],
+   "palavras": [
+    {
+     "w": "Ego",
+     "c": "la-p004",
+     "f": "nominativo singular",
+     "fn": "sujeito: eu"
+    },
+    {
+     "w": "vos",
+     "c": "la-p049",
+     "f": "acusativo plural",
+     "fn": "objeto de sequor e de duco: vos"
+    },
+    {
+     "w": "sequor",
+     "c": "la-p065",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "sigo"
+    },
+    {
+     "w": "non",
+     "c": "la-p066"
+    },
+    {
+     "w": "duco",
+     "c": "la-p1390",
+     "f": "presente do indicativo, 1ª pessoa do singular",
+     "fn": "conduzo"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003",
+    "la-g007",
+    "la-g016"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1100",
+   "tipo": "frase",
+   "la": "Quae nomen traxit ab illo",
+   "pt": "a qual tirou dele o nome.",
+   "gabarito": "[a qual ~ que ~ e ela ~ a que] [[tirou ~ tomou ~ recebeu ~ trouxe] dele [o ~ ] [seu ~ ] nome ~ [tirou ~ tomou ~ recebeu ~ trouxe] [o ~ ] [seu ~ ] nome dele]",
+   "aceitas": [],
+   "distratores": [
+    "a qual lhe tirou o nome.",
+    "a qual tira dele o nome.",
+    "da qual ele tirou o nome.",
+    "as quais tiraram dele o nome."
+   ],
+   "nota": "Quae: nominativo feminino singular, relativo, sujeito de traxit: a qual (a água).\nnomen: acusativo singular, objeto de traxit: o nome.\ntraxit: perfeito do indicativo, 3ª pessoa do singular, tirou.\nab: preposição com ablativo, a origem: de.\nillo: ablativo masculino singular, depois de ab: dele (Ícaro).\nÉ a água do mar em que caiu Ícaro, chamado depois mar Icário. Traxit é o perfeito de traho: trax-.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Ovídio, Metamorfoses VIII,230",
+   "requer": "la-p1391",
+   "requerTodas": [
+    "la-p064",
+    "la-p092",
+    "la-p1391",
+    "la-p108",
+    "la-p215",
+    "la-v172",
+    "la-v2667",
+    "la-v452"
+   ],
+   "palavras": [
+    {
+     "w": "Quae",
+     "c": "la-p064",
+     "f": "nominativo feminino singular",
+     "fn": "relativo, sujeito de traxit: a qual (a água)"
+    },
+    {
+     "w": "nomen",
+     "c": "la-p092",
+     "f": "acusativo singular",
+     "fn": "objeto de traxit: o nome"
+    },
+    {
+     "w": "traxit",
+     "c": "la-p1391",
+     "f": "perfeito do indicativo, 3ª pessoa do singular",
+     "fn": "tirou"
+    },
+    {
+     "w": "ab",
+     "c": "la-p108",
+     "f": "preposição com ablativo",
+     "fn": "a origem: de"
+    },
+    {
+     "w": "illo",
+     "c": "la-p215",
+     "f": "ablativo masculino singular",
+     "fn": "depois de ab: dele (Ícaro)"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g003",
+    "la-g006",
+    "la-g009"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1101",
+   "tipo": "frase",
+   "la": "Ita erit homine deterior",
+   "pt": "assim será pior que o homem.",
+   "gabarito": "[assim ~ desse modo ~ deste modo] [ele ~ ] será [pior ~ inferior] [que o homem ~ do que o homem ~ ao homem ~ que um homem ~ do que um homem]",
+   "aceitas": [],
+   "distratores": [
+    "assim o homem será pior.",
+    "assim era pior que o homem.",
+    "assim será melhor que o homem.",
+    "assim serão piores que os homens."
+   ],
+   "nota": "Ita: assim.\nerit: futuro do indicativo, 3ª pessoa do singular, será.\nhomine: ablativo singular, segundo termo da comparação: que o homem.\ndeterior: nominativo masculino singular, predicativo: pior.\nO ablativo depois do comparativo dispensa quam: homine deterior, «pior que o homem». O sujeito é o mundo, se não tivesse razão.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Cícero, Da natureza dos deuses II,36",
+   "requer": "la-p1394",
+   "requerTodas": [
+    "la-p1128",
+    "la-p003",
+    "la-p015",
+    "la-p1394",
+    "la-v022",
+    "la-v736"
+   ],
+   "palavras": [
+    {
+     "w": "Ita",
+     "c": "la-p1128",
+     "fn": "assim"
+    },
+    {
+     "w": "erit",
+     "c": "la-p003",
+     "f": "futuro do indicativo, 3ª pessoa do singular",
+     "fn": "será"
+    },
+    {
+     "w": "homine",
+     "c": "la-p015",
+     "f": "ablativo singular",
+     "fn": "segundo termo da comparação: que o homem"
+    },
+    {
+     "w": "deterior",
+     "c": "la-p1394",
+     "f": "nominativo masculino singular",
+     "fn": "predicativo: pior"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g006",
+    "la-g031",
+    "la-g010"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1102",
+   "tipo": "frase",
+   "la": "Non est vestrum ubicumque non estis",
+   "pt": "não é vosso o lugar onde quer que não estejais.",
+   "gabarito": "[não é [vosso ~ de vocês ~ seu] [o lugar ~ ] [onde quer que não [estejais ~ estejam] ~ [onde ~ em que] não [estais ~ estão] ~ qualquer lugar [onde ~ em que] não [estais ~ estejais ~ estão ~ estejam]]]",
+   "aceitas": [],
+   "distratores": [
+    "não é vosso o lugar onde quer que estejais.",
+    "não era vosso o lugar onde não estáveis.",
+    "não é nosso o lugar onde quer que não estejamos.",
+    "não estais em lugar nenhum que seja vosso."
+   ],
+   "nota": "est: presente do indicativo, 3ª pessoa do singular.\nvestrum: nominativo neutro singular, predicativo: vosso.\nubicumque: onde quer que.\nestis: presente do indicativo, 2ª pessoa do plural, estais.\nSêneca fala aos ricos que constroem por toda parte. Ubicumque vai com o indicativo, estis; o português pede o subjuntivo.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Sêneca, Cartas a Lucílio 89,21",
+   "requer": "la-p1395",
+   "requerTodas": [
+    "la-p066",
+    "la-p003",
+    "la-p1170",
+    "la-p1395",
+    "la-v010",
+    "la-v1878",
+    "la-v012"
+   ],
+   "palavras": [
+    {
+     "w": "Non",
+     "c": "la-p066"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular"
+    },
+    {
+     "w": "vestrum",
+     "c": "la-p1170",
+     "f": "nominativo neutro singular",
+     "fn": "predicativo: vosso"
+    },
+    {
+     "w": "ubicumque",
+     "c": "la-p1395",
+     "fn": "onde quer que"
+    },
+    {
+     "w": "non",
+     "c": "la-p066"
+    },
+    {
+     "w": "estis",
+     "c": "la-p003",
+     "f": "presente do indicativo, 2ª pessoa do plural",
+     "fn": "estais"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g007",
+    "la-g032"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1103",
+   "tipo": "frase",
+   "la": "Nulla sancta societas nec fides regni est",
+   "pt": "no reino não há aliança sagrada nem lealdade.",
+   "gabarito": "[[no reino ~ no reinado ~ no poder real ~ no poder] [não há ~ não existe] [[nenhuma ~ ] [aliança ~ sociedade] [sagrada ~ santa]] nem [lealdade ~ fidelidade ~ confiança ~ fé] ~ [não há ~ não existe] [nenhuma ~ ] [aliança ~ sociedade] [sagrada ~ santa] nem [lealdade ~ fidelidade ~ confiança ~ fé] [no reino ~ no reinado ~ no poder real ~ no poder ~ do reino] ~ nenhuma [aliança ~ sociedade] [do ~ no] reino é [sagrada ~ santa] nem [a ~ ] [lealdade ~ fidelidade ~ fé]]",
+   "aceitas": [],
+   "distratores": [
+    "no reino toda aliança é sagrada e leal.",
+    "no reino não havia aliança sagrada nem lealdade.",
+    "a santa aliança não tem fé no reino.",
+    "no reino há aliança sagrada, mas não lealdade."
+   ],
+   "nota": "Nulla: nominativo feminino singular, concorda com societas: nenhuma.\nsancta: nominativo feminino singular, concorda com societas: sagrada.\nsocietas: nominativo singular, sujeito de est: aliança.\nnec: nem.\nfides: nominativo singular, sujeito de est: lealdade.\nregni: genitivo singular, do reino, do poder real.\nest: presente do indicativo, 3ª pessoa do singular, há.\nVerso de Ênio que Cícero cita: quem disputa o poder não guarda aliança.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Cícero, Dos deveres I,26",
+   "requer": "la-p1396",
+   "requerTodas": [
+    "la-p908",
+    "la-p084",
+    "la-p1396",
+    "la-p120",
+    "la-p557",
+    "la-p094",
+    "la-p003",
+    "la-v1492",
+    "la-v214",
+    "la-v795",
+    "la-v010"
+   ],
+   "palavras": [
+    {
+     "w": "Nulla",
+     "c": "la-p908",
+     "f": "nominativo feminino singular",
+     "fn": "concorda com societas: nenhuma"
+    },
+    {
+     "w": "sancta",
+     "c": "la-p084",
+     "f": "nominativo feminino singular",
+     "fn": "concorda com societas: sagrada"
+    },
+    {
+     "w": "societas",
+     "c": "la-p1396",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: aliança"
+    },
+    {
+     "w": "nec",
+     "c": "la-p120",
+     "fn": "nem"
+    },
+    {
+     "w": "fides",
+     "c": "la-p557",
+     "f": "nominativo singular",
+     "fn": "sujeito de est: lealdade"
+    },
+    {
+     "w": "regni",
+     "c": "la-p094",
+     "f": "genitivo singular",
+     "fn": "do reino, do poder real"
+    },
+    {
+     "w": "est",
+     "c": "la-p003",
+     "f": "presente do indicativo, 3ª pessoa do singular",
+     "fn": "há"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g004",
+    "la-g007"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1104",
+   "tipo": "frase",
+   "la": "Plena timoris et erroris omnia",
+   "pt": "tudo cheio de medo e de engano.",
+   "gabarito": "[tudo ~ todas as coisas] [está ~ é ~ estão ~ são ~ ] [cheio ~ cheias ~ repleto ~ repletas] de [medo ~ temor] e [de ~ ] [engano ~ erro ~ confusão]",
+   "aceitas": [],
+   "distratores": [
+    "todos cheios de medo e de engano.",
+    "tudo cheio de medo, e não de engano.",
+    "o medo cheio de todo engano.",
+    "todo medo e todo engano."
+   ],
+   "nota": "Plena: nominativo neutro plural, predicativo de omnia: cheias.\ntimoris: genitivo singular, de que estão cheias: de medo.\nerroris: genitivo singular, de que estão cheias: de engano.\nomnia: nominativo neutro plural, sujeito, sem sunt: todas as coisas, tudo.\nFalta sunt. Plenus pede o genitivo: timoris, erroris. Cícero escreve a Ático no começo da guerra civil.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Cícero, Cartas a Ático VII,12,2",
+   "requer": "la-p1398",
+   "requerTodas": [
+    "la-p111",
+    "la-p610",
+    "la-p009",
+    "la-p1398",
+    "la-p019",
+    "la-v251",
+    "la-v2662",
+    "la-v2672",
+    "la-v076"
+   ],
+   "palavras": [
+    {
+     "w": "Plena",
+     "c": "la-p111",
+     "f": "nominativo neutro plural",
+     "fn": "predicativo de omnia: cheias"
+    },
+    {
+     "w": "timoris",
+     "c": "la-p610",
+     "f": "genitivo singular",
+     "fn": "de que estão cheias: de medo"
+    },
+    {
+     "w": "et",
+     "c": "la-p009"
+    },
+    {
+     "w": "erroris",
+     "c": "la-p1398",
+     "f": "genitivo singular",
+     "fn": "de que estão cheias: de engano"
+    },
+    {
+     "w": "omnia",
+     "c": "la-p019",
+     "f": "nominativo neutro plural",
+     "fn": "sujeito, sem sunt: todas as coisas, tudo"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g004",
+    "la-g032"
+   ]
+  },
+  {
+   "idioma": "la",
+   "id": "la-u1105",
+   "tipo": "frase",
+   "la": "Fuit hoc multis periculosum",
+   "pt": "isso foi perigoso para muitos.",
+   "gabarito": "[[isso ~ isto] [foi ~ tem sido] [perigoso ~ arriscado] [para ~ a] [muitos ~ muita gente] ~ [foi ~ tem sido] [isso ~ isto] [perigoso ~ arriscado] [para ~ a] [muitos ~ muita gente] ~ [para ~ a] [muitos ~ muita gente] [isso ~ isto] foi [perigoso ~ arriscado]]",
+   "aceitas": [],
+   "distratores": [
+    "isso é perigoso para muitos.",
+    "muitos foram perigosos para ele.",
+    "isso foi muito perigoso.",
+    "isso não foi perigoso para muitos."
+   ],
+   "nota": "Fuit: perfeito do indicativo, 3ª pessoa do singular, foi.\nhoc: nominativo neutro singular, sujeito de fuit: isso.\nmultis: dativo masculino plural, substantivado, para quem: para muitos.\npericulosum: nominativo neutro singular, predicativo de hoc: perigoso.\nMultis, dativo: para muitos. Periculosum concorda com hoc, neutro.",
+   "nivel": "A1",
+   "tags": [
+    "frase de uso"
+   ],
+   "fonte": "Sêneca, Cartas a Lucílio 105,4",
+   "requer": "la-p1399",
+   "requerTodas": [
+    "la-p003",
+    "la-p124",
+    "la-p214",
+    "la-p1399",
+    "la-v028",
+    "la-v303",
+    "la-v573",
+    "la-v2674"
+   ],
+   "palavras": [
+    {
+     "w": "Fuit",
+     "c": "la-p003",
+     "f": "perfeito do indicativo, 3ª pessoa do singular",
+     "fn": "foi"
+    },
+    {
+     "w": "hoc",
+     "c": "la-p124",
+     "f": "nominativo neutro singular",
+     "fn": "sujeito de fuit: isso"
+    },
+    {
+     "w": "multis",
+     "c": "la-p214",
+     "f": "dativo masculino plural",
+     "fn": "substantivado, para quem: para muitos"
+    },
+    {
+     "w": "periculosum",
+     "c": "la-p1399",
+     "f": "nominativo neutro singular",
+     "fn": "predicativo de hoc: perigoso"
+    }
+   ],
+   "conceitos": [
+    "la-g001",
+    "la-g005",
+    "la-g032"
    ]
   }
  ]

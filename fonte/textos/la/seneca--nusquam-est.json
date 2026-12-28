@@ -1,0 +1,96 @@
+{
+ "id": "seneca/nusquam-est",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Nusquam est, qui ubique est",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/nusquam-est/",
+ "ordem": 151,
+ "fonte": "Cartas a Lucílio, 2,2",
+ "blocos": [
+  [
+   {
+    "t": "Nusquam est, qui ubique est.",
+    "p": [
+     [
+      "Nusquam",
+      "nusquam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "qui",
+      "qui"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ubique",
+      "ubique"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010",
+     "la-v171"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "nusquam": {
+   "lema": "nusquam",
+   "classe": "advérbio",
+   "funcao": "em lugar nenhum",
+   "card": "la-p1386",
+   "wiki": "https://en.wiktionary.org/wiki/nusquam#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "está",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "qui": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "relativo, sujeito do segundo est: quem",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "ubique": {
+   "lema": "ubique",
+   "classe": "advérbio",
+   "funcao": "em toda parte",
+   "card": "la-p1387",
+   "wiki": "https://en.wiktionary.org/wiki/ubique#Latin"
+  }
+ }
+}

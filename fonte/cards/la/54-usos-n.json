@@ -1,0 +1,703 @@
+[
+ {
+  "id": "la-u1095",
+  "tipo": "frase",
+  "la": "Nusquam corpus erat",
+  "pt": "em lugar nenhum estava o corpo.",
+  "gabarito": "[em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum] [estava ~ havia ~ se achava ~ existia] [o ~ um ~ ] corpo ~ [o ~ ] corpo não estava em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum] ~ não [estava ~ havia] [o ~ ] corpo em [lugar nenhum ~ nenhum lugar ~ parte alguma ~ lugar algum]]",
+  "aceitas": [],
+  "distratores": [
+   "em lugar nenhum está o corpo.",
+   "nunca houve um corpo.",
+   "em lugar nenhum estavam os corpos.",
+   "ninguém tinha um corpo."
+  ],
+  "nota": "Nusquam: em lugar nenhum.\ncorpus: nominativo singular, sujeito de erat: o corpo.\nerat: imperfeito do indicativo, 3ª pessoa do singular, estava.\nFala de Narciso, que virou flor. Nusquam é de lugar; numquam, «nunca», é de tempo.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Ovídio, Metamorfoses III,509",
+  "requer": "la-p1386",
+  "requerTodas": [
+   "la-p1386",
+   "la-p063",
+   "la-p003",
+   "la-v016"
+  ],
+  "palavras": [
+   {
+    "w": "Nusquam",
+    "c": "la-p1386",
+    "fn": "em lugar nenhum"
+   },
+   {
+    "w": "corpus",
+    "c": "la-p063",
+    "f": "nominativo singular",
+    "fn": "sujeito de erat: o corpo"
+   },
+   {
+    "w": "erat",
+    "c": "la-p003",
+    "f": "imperfeito do indicativo, 3ª pessoa do singular",
+    "fn": "estava"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g008"
+  ]
+ },
+ {
+  "id": "la-u1096",
+  "tipo": "frase",
+  "la": "Ubique mors est",
+  "pt": "a morte está em toda parte.",
+  "gabarito": "[[a ~ ] morte está em [toda parte ~ toda a parte ~ todo lugar ~ todos os lugares ~ todas as partes] ~ em [toda parte ~ toda a parte ~ todo lugar ~ todos os lugares] [está ~ há ~ existe] [a ~ ] morte ~ há morte em [toda parte ~ todo lugar]]",
+  "aceitas": [],
+  "distratores": [
+   "a morte não está em lugar nenhum.",
+   "a morte estava em toda parte.",
+   "os mortos estão em toda parte.",
+   "a morte está onde ela quer."
+  ],
+  "nota": "Ubique: em toda parte.\nmors: nominativo singular, sujeito de est: a morte.\nest: presente do indicativo, 3ª pessoa do singular, está.\nEst com advérbio de lugar é «está».",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Sêneca, Fenícias 151",
+  "requer": "la-p1387",
+  "requerTodas": [
+   "la-p1387",
+   "la-p119",
+   "la-p003",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Ubique",
+    "c": "la-p1387",
+    "fn": "em toda parte"
+   },
+   {
+    "w": "mors",
+    "c": "la-p119",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: a morte"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "está"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1097",
+  "tipo": "frase",
+  "la": "Domus illa mea prope tota vacua est",
+  "pt": "aquela minha casa está quase toda vazia.",
+  "gabarito": "[aquela ~ essa ~ a] minha casa [está ~ é] [quase toda vazia ~ quase inteira vazia ~ quase totalmente vazia ~ vazia quase toda ~ praticamente toda vazia ~ quase toda desocupada]",
+  "aceitas": [],
+  "distratores": [
+   "aquela minha casa está perto de todas.",
+   "aquela casa está quase toda vazia para mim.",
+   "aquela minha casa estava quase toda vazia.",
+   "aquela minha casa vazia está bem perto."
+  ],
+  "nota": "Domus: nominativo singular, sujeito de est: a casa.\nilla: nominativo feminino singular, concorda com domus: aquela.\nmea: nominativo feminino singular, concorda com domus: minha.\nprope: com tota: quase.\ntota: nominativo feminino singular, concorda com domus: toda.\nvacua: nominativo feminino singular, predicativo de domus: vazia.\nest: presente do indicativo, 3ª pessoa do singular, está.\nPrope é «perto» e, como em «perto de», também «quase».",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Cícero, Da sua casa 116",
+  "requer": "la-p1388",
+  "requerTodas": [
+   "la-p1232",
+   "la-p215",
+   "la-p013",
+   "la-p1388",
+   "la-p345",
+   "la-p1302",
+   "la-p003",
+   "la-v446",
+   "la-v057",
+   "la-v695",
+   "la-v2536",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Domus",
+    "c": "la-p1232",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: a casa"
+   },
+   {
+    "w": "illa",
+    "c": "la-p215",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com domus: aquela"
+   },
+   {
+    "w": "mea",
+    "c": "la-p013",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com domus: minha"
+   },
+   {
+    "w": "prope",
+    "c": "la-p1388",
+    "fn": "com tota: quase"
+   },
+   {
+    "w": "tota",
+    "c": "la-p345",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com domus: toda"
+   },
+   {
+    "w": "vacua",
+    "c": "la-p1302",
+    "f": "nominativo feminino singular",
+    "fn": "predicativo de domus: vazia"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "está"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1098",
+  "tipo": "frase",
+  "la": "Est Simo intus?",
+  "pt": "Simão está lá dentro?",
+  "gabarito": "[[o ~ ] [Simão ~ Simo] está [lá dentro ~ dentro ~ aí dentro ~ em casa] ~ está [o ~ ] [Simão ~ Simo] [lá dentro ~ dentro ~ aí dentro ~ em casa] ~ está [lá dentro ~ dentro ~ aí dentro ~ em casa] [o ~ ] [Simão ~ Simo]]",
+  "aceitas": [],
+  "distratores": [
+   "Simão estava lá dentro?",
+   "Simão está lá fora?",
+   "Simão entrou lá dentro?",
+   "quem está lá dentro, Simão?"
+  ],
+  "nota": "Est: presente do indicativo, 3ª pessoa do singular, está.\nSimo: nominativo singular, nome próprio, sujeito de est: Simão.\nintus: dentro.\nIntus diz onde alguém está; não é o lugar para onde se vai.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Terêncio, Andria IV,4,789",
+  "requer": "la-p1389",
+  "requerTodas": [
+   "la-p003",
+   "la-p1389",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "está"
+   },
+   {
+    "w": "Simo",
+    "f": "nominativo singular",
+    "fn": "nome próprio, sujeito de est: Simão"
+   },
+   {
+    "w": "intus",
+    "c": "la-p1389",
+    "fn": "dentro"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1099",
+  "tipo": "frase",
+  "la": "Ego vos sequor, non duco",
+  "pt": "eu vos sigo, não vos conduzo.",
+  "gabarito": "[eu ~ ] [vos sigo ~ sigo vocês ~ sigo-vos] [não ~ e não ~ mas não] [vos ~ ] [conduzo ~ guio ~ levo] [vocês ~ ]",
+  "aceitas": [],
+  "distratores": [
+   "eu vos conduzo, não vos sigo.",
+   "vós me seguis, não me conduzis.",
+   "eu vos segui, não vos conduzi.",
+   "nós vos seguimos, não vos conduzimos."
+  ],
+  "nota": "Ego: nominativo singular, sujeito: eu.\nvos: acusativo plural, objeto de sequor e de duco: vos.\nsequor: presente do indicativo, 1ª pessoa do singular, sigo.\nduco: presente do indicativo, 1ª pessoa do singular, conduzo.\nTiestes fala aos filhos, a caminho do palácio do irmão. Sequor, depoente, e duco pedem os dois o acusativo.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Sêneca, Tiestes 489",
+  "requer": "la-p1390",
+  "requerTodas": [
+   "la-p004",
+   "la-p049",
+   "la-p065",
+   "la-p066",
+   "la-p1390"
+  ],
+  "palavras": [
+   {
+    "w": "Ego",
+    "c": "la-p004",
+    "f": "nominativo singular",
+    "fn": "sujeito: eu"
+   },
+   {
+    "w": "vos",
+    "c": "la-p049",
+    "f": "acusativo plural",
+    "fn": "objeto de sequor e de duco: vos"
+   },
+   {
+    "w": "sequor",
+    "c": "la-p065",
+    "f": "presente do indicativo, 1ª pessoa do singular",
+    "fn": "sigo"
+   },
+   {
+    "w": "non",
+    "c": "la-p066"
+   },
+   {
+    "w": "duco",
+    "c": "la-p1390",
+    "f": "presente do indicativo, 1ª pessoa do singular",
+    "fn": "conduzo"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g003",
+   "la-g007",
+   "la-g016"
+  ]
+ },
+ {
+  "id": "la-u1100",
+  "tipo": "frase",
+  "la": "Quae nomen traxit ab illo",
+  "pt": "a qual tirou dele o nome.",
+  "gabarito": "[a qual ~ que ~ e ela ~ a que] [[tirou ~ tomou ~ recebeu ~ trouxe] dele [o ~ ] [seu ~ ] nome ~ [tirou ~ tomou ~ recebeu ~ trouxe] [o ~ ] [seu ~ ] nome dele]",
+  "aceitas": [],
+  "distratores": [
+   "a qual lhe tirou o nome.",
+   "a qual tira dele o nome.",
+   "da qual ele tirou o nome.",
+   "as quais tiraram dele o nome."
+  ],
+  "nota": "Quae: nominativo feminino singular, relativo, sujeito de traxit: a qual (a água).\nnomen: acusativo singular, objeto de traxit: o nome.\ntraxit: perfeito do indicativo, 3ª pessoa do singular, tirou.\nab: preposição com ablativo, a origem: de.\nillo: ablativo masculino singular, depois de ab: dele (Ícaro).\nÉ a água do mar em que caiu Ícaro, chamado depois mar Icário. Traxit é o perfeito de traho: trax-.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Ovídio, Metamorfoses VIII,230",
+  "requer": "la-p1391",
+  "requerTodas": [
+   "la-p064",
+   "la-p092",
+   "la-p1391",
+   "la-p108",
+   "la-p215",
+   "la-v172",
+   "la-v2667",
+   "la-v452"
+  ],
+  "palavras": [
+   {
+    "w": "Quae",
+    "c": "la-p064",
+    "f": "nominativo feminino singular",
+    "fn": "relativo, sujeito de traxit: a qual (a água)"
+   },
+   {
+    "w": "nomen",
+    "c": "la-p092",
+    "f": "acusativo singular",
+    "fn": "objeto de traxit: o nome"
+   },
+   {
+    "w": "traxit",
+    "c": "la-p1391",
+    "f": "perfeito do indicativo, 3ª pessoa do singular",
+    "fn": "tirou"
+   },
+   {
+    "w": "ab",
+    "c": "la-p108",
+    "f": "preposição com ablativo",
+    "fn": "a origem: de"
+   },
+   {
+    "w": "illo",
+    "c": "la-p215",
+    "f": "ablativo masculino singular",
+    "fn": "depois de ab: dele (Ícaro)"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g003",
+   "la-g006",
+   "la-g009"
+  ]
+ },
+ {
+  "id": "la-u1101",
+  "tipo": "frase",
+  "la": "Ita erit homine deterior",
+  "pt": "assim será pior que o homem.",
+  "gabarito": "[assim ~ desse modo ~ deste modo] [ele ~ ] será [pior ~ inferior] [que o homem ~ do que o homem ~ ao homem ~ que um homem ~ do que um homem]",
+  "aceitas": [],
+  "distratores": [
+   "assim o homem será pior.",
+   "assim era pior que o homem.",
+   "assim será melhor que o homem.",
+   "assim serão piores que os homens."
+  ],
+  "nota": "Ita: assim.\nerit: futuro do indicativo, 3ª pessoa do singular, será.\nhomine: ablativo singular, segundo termo da comparação: que o homem.\ndeterior: nominativo masculino singular, predicativo: pior.\nO ablativo depois do comparativo dispensa quam: homine deterior, «pior que o homem». O sujeito é o mundo, se não tivesse razão.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Cícero, Da natureza dos deuses II,36",
+  "requer": "la-p1394",
+  "requerTodas": [
+   "la-p1128",
+   "la-p003",
+   "la-p015",
+   "la-p1394",
+   "la-v022",
+   "la-v736"
+  ],
+  "palavras": [
+   {
+    "w": "Ita",
+    "c": "la-p1128",
+    "fn": "assim"
+   },
+   {
+    "w": "erit",
+    "c": "la-p003",
+    "f": "futuro do indicativo, 3ª pessoa do singular",
+    "fn": "será"
+   },
+   {
+    "w": "homine",
+    "c": "la-p015",
+    "f": "ablativo singular",
+    "fn": "segundo termo da comparação: que o homem"
+   },
+   {
+    "w": "deterior",
+    "c": "la-p1394",
+    "f": "nominativo masculino singular",
+    "fn": "predicativo: pior"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g006",
+   "la-g031",
+   "la-g010"
+  ]
+ },
+ {
+  "id": "la-u1102",
+  "tipo": "frase",
+  "la": "Non est vestrum ubicumque non estis",
+  "pt": "não é vosso o lugar onde quer que não estejais.",
+  "gabarito": "[não é [vosso ~ de vocês ~ seu] [o lugar ~ ] [onde quer que não [estejais ~ estejam] ~ [onde ~ em que] não [estais ~ estão] ~ qualquer lugar [onde ~ em que] não [estais ~ estejais ~ estão ~ estejam]]]",
+  "aceitas": [],
+  "distratores": [
+   "não é vosso o lugar onde quer que estejais.",
+   "não era vosso o lugar onde não estáveis.",
+   "não é nosso o lugar onde quer que não estejamos.",
+   "não estais em lugar nenhum que seja vosso."
+  ],
+  "nota": "est: presente do indicativo, 3ª pessoa do singular.\nvestrum: nominativo neutro singular, predicativo: vosso.\nubicumque: onde quer que.\nestis: presente do indicativo, 2ª pessoa do plural, estais.\nSêneca fala aos ricos que constroem por toda parte. Ubicumque vai com o indicativo, estis; o português pede o subjuntivo.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Sêneca, Cartas a Lucílio 89,21",
+  "requer": "la-p1395",
+  "requerTodas": [
+   "la-p066",
+   "la-p003",
+   "la-p1170",
+   "la-p1395",
+   "la-v010",
+   "la-v1878",
+   "la-v012"
+  ],
+  "palavras": [
+   {
+    "w": "Non",
+    "c": "la-p066"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular"
+   },
+   {
+    "w": "vestrum",
+    "c": "la-p1170",
+    "f": "nominativo neutro singular",
+    "fn": "predicativo: vosso"
+   },
+   {
+    "w": "ubicumque",
+    "c": "la-p1395",
+    "fn": "onde quer que"
+   },
+   {
+    "w": "non",
+    "c": "la-p066"
+   },
+   {
+    "w": "estis",
+    "c": "la-p003",
+    "f": "presente do indicativo, 2ª pessoa do plural",
+    "fn": "estais"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007",
+   "la-g032"
+  ]
+ },
+ {
+  "id": "la-u1103",
+  "tipo": "frase",
+  "la": "Nulla sancta societas nec fides regni est",
+  "pt": "no reino não há aliança sagrada nem lealdade.",
+  "gabarito": "[[no reino ~ no reinado ~ no poder real ~ no poder] [não há ~ não existe] [[nenhuma ~ ] [aliança ~ sociedade] [sagrada ~ santa]] nem [lealdade ~ fidelidade ~ confiança ~ fé] ~ [não há ~ não existe] [nenhuma ~ ] [aliança ~ sociedade] [sagrada ~ santa] nem [lealdade ~ fidelidade ~ confiança ~ fé] [no reino ~ no reinado ~ no poder real ~ no poder ~ do reino] ~ nenhuma [aliança ~ sociedade] [do ~ no] reino é [sagrada ~ santa] nem [a ~ ] [lealdade ~ fidelidade ~ fé]]",
+  "aceitas": [],
+  "distratores": [
+   "no reino toda aliança é sagrada e leal.",
+   "no reino não havia aliança sagrada nem lealdade.",
+   "a santa aliança não tem fé no reino.",
+   "no reino há aliança sagrada, mas não lealdade."
+  ],
+  "nota": "Nulla: nominativo feminino singular, concorda com societas: nenhuma.\nsancta: nominativo feminino singular, concorda com societas: sagrada.\nsocietas: nominativo singular, sujeito de est: aliança.\nnec: nem.\nfides: nominativo singular, sujeito de est: lealdade.\nregni: genitivo singular, do reino, do poder real.\nest: presente do indicativo, 3ª pessoa do singular, há.\nVerso de Ênio que Cícero cita: quem disputa o poder não guarda aliança.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Cícero, Dos deveres I,26",
+  "requer": "la-p1396",
+  "requerTodas": [
+   "la-p908",
+   "la-p084",
+   "la-p1396",
+   "la-p120",
+   "la-p557",
+   "la-p094",
+   "la-p003",
+   "la-v1492",
+   "la-v214",
+   "la-v795",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Nulla",
+    "c": "la-p908",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com societas: nenhuma"
+   },
+   {
+    "w": "sancta",
+    "c": "la-p084",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com societas: sagrada"
+   },
+   {
+    "w": "societas",
+    "c": "la-p1396",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: aliança"
+   },
+   {
+    "w": "nec",
+    "c": "la-p120",
+    "fn": "nem"
+   },
+   {
+    "w": "fides",
+    "c": "la-p557",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: lealdade"
+   },
+   {
+    "w": "regni",
+    "c": "la-p094",
+    "f": "genitivo singular",
+    "fn": "do reino, do poder real"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "há"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g004",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1104",
+  "tipo": "frase",
+  "la": "Plena timoris et erroris omnia",
+  "pt": "tudo cheio de medo e de engano.",
+  "gabarito": "[tudo ~ todas as coisas] [está ~ é ~ estão ~ são ~ ] [cheio ~ cheias ~ repleto ~ repletas] de [medo ~ temor] e [de ~ ] [engano ~ erro ~ confusão]",
+  "aceitas": [],
+  "distratores": [
+   "todos cheios de medo e de engano.",
+   "tudo cheio de medo, e não de engano.",
+   "o medo cheio de todo engano.",
+   "todo medo e todo engano."
+  ],
+  "nota": "Plena: nominativo neutro plural, predicativo de omnia: cheias.\ntimoris: genitivo singular, de que estão cheias: de medo.\nerroris: genitivo singular, de que estão cheias: de engano.\nomnia: nominativo neutro plural, sujeito, sem sunt: todas as coisas, tudo.\nFalta sunt. Plenus pede o genitivo: timoris, erroris. Cícero escreve a Ático no começo da guerra civil.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Cícero, Cartas a Ático VII,12,2",
+  "requer": "la-p1398",
+  "requerTodas": [
+   "la-p111",
+   "la-p610",
+   "la-p009",
+   "la-p1398",
+   "la-p019",
+   "la-v251",
+   "la-v2662",
+   "la-v2672",
+   "la-v076"
+  ],
+  "palavras": [
+   {
+    "w": "Plena",
+    "c": "la-p111",
+    "f": "nominativo neutro plural",
+    "fn": "predicativo de omnia: cheias"
+   },
+   {
+    "w": "timoris",
+    "c": "la-p610",
+    "f": "genitivo singular",
+    "fn": "de que estão cheias: de medo"
+   },
+   {
+    "w": "et",
+    "c": "la-p009"
+   },
+   {
+    "w": "erroris",
+    "c": "la-p1398",
+    "f": "genitivo singular",
+    "fn": "de que estão cheias: de engano"
+   },
+   {
+    "w": "omnia",
+    "c": "la-p019",
+    "f": "nominativo neutro plural",
+    "fn": "sujeito, sem sunt: todas as coisas, tudo"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g004",
+   "la-g032"
+  ]
+ },
+ {
+  "id": "la-u1105",
+  "tipo": "frase",
+  "la": "Fuit hoc multis periculosum",
+  "pt": "isso foi perigoso para muitos.",
+  "gabarito": "[[isso ~ isto] [foi ~ tem sido] [perigoso ~ arriscado] [para ~ a] [muitos ~ muita gente] ~ [foi ~ tem sido] [isso ~ isto] [perigoso ~ arriscado] [para ~ a] [muitos ~ muita gente] ~ [para ~ a] [muitos ~ muita gente] [isso ~ isto] foi [perigoso ~ arriscado]]",
+  "aceitas": [],
+  "distratores": [
+   "isso é perigoso para muitos.",
+   "muitos foram perigosos para ele.",
+   "isso foi muito perigoso.",
+   "isso não foi perigoso para muitos."
+  ],
+  "nota": "Fuit: perfeito do indicativo, 3ª pessoa do singular, foi.\nhoc: nominativo neutro singular, sujeito de fuit: isso.\nmultis: dativo masculino plural, substantivado, para quem: para muitos.\npericulosum: nominativo neutro singular, predicativo de hoc: perigoso.\nMultis, dativo: para muitos. Periculosum concorda com hoc, neutro.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Sêneca, Cartas a Lucílio 105,4",
+  "requer": "la-p1399",
+  "requerTodas": [
+   "la-p003",
+   "la-p124",
+   "la-p214",
+   "la-p1399",
+   "la-v028",
+   "la-v303",
+   "la-v573",
+   "la-v2674"
+  ],
+  "palavras": [
+   {
+    "w": "Fuit",
+    "c": "la-p003",
+    "f": "perfeito do indicativo, 3ª pessoa do singular",
+    "fn": "foi"
+   },
+   {
+    "w": "hoc",
+    "c": "la-p124",
+    "f": "nominativo neutro singular",
+    "fn": "sujeito de fuit: isso"
+   },
+   {
+    "w": "multis",
+    "c": "la-p214",
+    "f": "dativo masculino plural",
+    "fn": "substantivado, para quem: para muitos"
+   },
+   {
+    "w": "periculosum",
+    "c": "la-p1399",
+    "f": "nominativo neutro singular",
+    "fn": "predicativo de hoc: perigoso"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g005",
+   "la-g032"
+  ]
+ }
+]

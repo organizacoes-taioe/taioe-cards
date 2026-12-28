@@ -201,6 +201,27 @@ TEXTOS = {
     'catulo/huc-est-mens-deducta': {"titulo": "Huc est mens deducta", "autor": "Catulo", "tipo": "poema", "ordem": 140, "fonte": "Poemas, 75"},
     'vulgata/caritas-patiens-est': {"titulo": "Caritas patiens est", "autor": "Vulgata", "tipo": "prosa", "ordem": 141, "fonte": "Vulgata Clementina, 1Cor 13,4–8", "biblioteca": None},
     'fedro/vulpes-ad-personam-tragicam': {"titulo": "Vulpes ad personam tragicam", "autor": "Fedro", "tipo": "poema", "ordem": 142, "fonte": "Fábulas, I,7"},
+    # leva de 28/12/2026: frases de autores, só por escolha
+    'cicero/ubi-est-veritas': {"titulo": "Sed ubi est veritas?", "autor": "Cícero", "tipo": "prosa", "ordem": 143, "fonte": "Da natureza dos deuses, I,67"},
+    'ovidio/qui-nimium-multis': {"titulo": "Qui nimium multis", "autor": "Ovídio", "tipo": "poema", "ordem": 144, "fonte": "Remédios do amor, 648"},
+    'cicero/patria-est': {"titulo": "Patria est, ubicumque est bene", "autor": "Cícero", "tipo": "poema", "ordem": 145, "fonte": "Tusculanas, V,108 (verso de um poeta trágico)"},
+    'ovidio/quidquid-id-est': {"titulo": "Quidquid id est, timeo", "autor": "Ovídio", "tipo": "poema", "ordem": 146, "fonte": "Heroides, XIX,203"},
+    'fedro/non-qui-fuerimus': {"titulo": "Non qui fuerimus", "autor": "Fedro", "tipo": "poema", "ordem": 147, "fonte": "Fábulas, apêndice, 29,10"},
+    'cicero/plena-errorum': {"titulo": "Plena errorum omnia", "autor": "Cícero", "tipo": "prosa", "ordem": 148, "fonte": "Tusculanas, I,104"},
+    'ovidio/dum-loquor': {"titulo": "Dum loquor, hora fugit", "autor": "Ovídio", "tipo": "poema", "ordem": 149, "fonte": "Amores, I,11,15"},
+    'seneca/bene-vivere': {"titulo": "Non enim vivere bonum est", "autor": "Sêneca", "tipo": "prosa", "ordem": 150, "fonte": "Cartas a Lucílio, 70,4"},
+    'seneca/nusquam-est': {"titulo": "Nusquam est, qui ubique est", "autor": "Sêneca", "tipo": "prosa", "ordem": 151, "fonte": "Cartas a Lucílio, 2,2"},
+    'seneca/non-quia-difficilia-sunt': {"titulo": "Non quia difficilia sunt", "autor": "Sêneca", "tipo": "prosa", "ordem": 152, "fonte": "Cartas a Lucílio, 104,26"},
+    'seneca/non-potest-amor': {"titulo": "Non potest amor cum timore misceri", "autor": "Sêneca", "tipo": "prosa", "ordem": 153, "fonte": "Cartas a Lucílio, 47,18"},
+    'fedro/periculosum-est-credere': {"titulo": "Periculosum est credere", "autor": "Fedro", "tipo": "poema", "ordem": 154, "fonte": "Fábulas, III,10,1"},
+    'fedro/non-semper-ea-sunt': {"titulo": "Non semper ea sunt", "autor": "Fedro", "tipo": "poema", "ordem": 155, "fonte": "Fábulas, IV,2,5"},
+    'seneca/omnia-aliena-sunt': {"titulo": "Omnia aliena sunt", "autor": "Sêneca", "tipo": "prosa", "ordem": 156, "fonte": "Cartas a Lucílio, 1,3"},
+    'seneca/prope-est-a-te-deus': {"titulo": "Prope est a te deus", "autor": "Sêneca", "tipo": "prosa", "ordem": 157, "fonte": "Cartas a Lucílio, 41,1"},
+    'ovidio/video-meliora': {"titulo": "Video meliora proboque", "autor": "Ovídio", "tipo": "poema", "ordem": 158, "fonte": "Metamorfoses, VII,20–21"},
+    'seneca/ducunt-volentem-fata': {"titulo": "Ducunt volentem fata", "autor": "Sêneca", "tipo": "poema", "ordem": 159, "fonte": "Cartas a Lucílio, 107,11"},
+    'ovidio/est-deus-in-nobis': {"titulo": "Est deus in nobis", "autor": "Ovídio", "tipo": "poema", "ordem": 160, "fonte": "Fastos, VI,5"},
+    'cicero/alter-idem': {"titulo": "Tamquam alter idem", "autor": "Cícero", "tipo": "prosa", "ordem": 161, "fonte": "Da amizade, 80"},
+    'fedro/numquam-est-fidelis': {"titulo": "Numquam est fidelis", "autor": "Fedro", "tipo": "poema", "ordem": 162, "fonte": "Fábulas, I,5,1"},
 }
 
 # o que não tem card: nomes próprios, «amen» e «alleluia»

@@ -1,0 +1,151 @@
+{
+ "id": "fedro/non-qui-fuerimus",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Non qui fuerimus",
+ "autor": "Fedro",
+ "ano": null,
+ "biblioteca": "/biblioteca/fedro/non-qui-fuerimus/",
+ "ordem": 147,
+ "fonte": "Fábulas, apêndice, 29,10",
+ "blocos": [
+  [
+   {
+    "t": "Non qui fuerimus, sed qui nunc simus vide.",
+    "p": [
+     [
+      "Non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "qui",
+      "qui"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fuerimus",
+      "fuerimus"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "qui",
+      "qui#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nunc",
+      "nunc"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "simus",
+      "simus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vide",
+      "vide"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v171",
+     "la-v2657",
+     "la-v035",
+     "la-v546"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "qui": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo masculino plural",
+   "funcao": "interrogativo indireto, predicativo de fuerimus: quem",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "fuerimus": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "perfeito do subjuntivo, 1ª pessoa do plural",
+   "funcao": "tenhamos sido, fomos",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "qui#2": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo masculino plural",
+   "funcao": "interrogativo indireto, predicativo de simus: quem",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "nunc": {
+   "lema": "nunc",
+   "classe": "advérbio",
+   "funcao": "agora",
+   "card": "la-p086",
+   "wiki": "https://en.wiktionary.org/wiki/nunc#Latin"
+  },
+  "simus": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 1ª pessoa do plural",
+   "funcao": "sejamos, somos",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "vide": {
+   "lema": "video",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "vê",
+   "card": "la-p039",
+   "wiki": "https://en.wiktionary.org/wiki/video#Latin"
+  }
+ }
+}

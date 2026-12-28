@@ -1,0 +1,91 @@
+{
+ "id": "ovidio/quidquid-id-est",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Quidquid id est, timeo",
+ "autor": "Ovídio",
+ "ano": null,
+ "biblioteca": "/biblioteca/ovidio/quidquid-id-est/",
+ "ordem": 146,
+ "fonte": "Heroides, XIX,203",
+ "blocos": [
+  [
+   {
+    "t": "Quidquid id est, timeo.",
+    "p": [
+     [
+      "Quidquid",
+      "quidquid"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "id",
+      "id"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "timeo",
+      "timeo"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v592",
+     "la-v381",
+     "la-v010"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "quidquid": {
+   "lema": "quisquis",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "predicativo de est: o que quer que",
+   "card": "la-p259",
+   "wiki": "https://en.wiktionary.org/wiki/quisquis#Latin"
+  },
+  "id": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "sujeito de est: isso",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "seja",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "timeo": {
+   "lema": "timeo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "temo",
+   "card": "la-p203",
+   "wiki": "https://en.wiktionary.org/wiki/timeo#Latin"
+  }
+ }
+}

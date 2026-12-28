@@ -1092,6 +1092,67 @@ CORTES = {
         [(12, 21)],  # Hoc illis dictum est, quibus honorem et gloriam Fortuna tribuit
         [(16, 16), (20, 20), (22, 24)],  # quibus / Fortuna / sensum communem abstulit
     ],
+    # leva de 28/12/2026: frases de autores (Sêneca, Ovídio, Cícero, Fedro)
+    'cicero/ubi-est-veritas': [
+        [(0, 3)],  # Sed ubi est veritas?
+    ],
+    'ovidio/qui-nimium-multis': [
+        [(0, 6)],  # Qui nimium multis «non amo» dicit, amat.
+    ],
+    'cicero/patria-est': [
+        [(0, 4)],  # Patria est, ubicumque est bene.
+    ],
+    'ovidio/quidquid-id-est': [
+        [(0, 3)],  # Quidquid id est, timeo.
+    ],
+    'fedro/non-qui-fuerimus': [
+        [(0, 7)],  # Non qui fuerimus, sed qui nunc simus vide.
+    ],
+    'cicero/plena-errorum': [
+        [(0, 4)],  # Sed plena errorum sunt omnia.
+    ],
+    'ovidio/dum-loquor': [
+        [(0, 3)],  # Dum loquor, hora fugit.
+    ],
+    'seneca/bene-vivere': [
+        [(0, 7)],  # Non enim vivere bonum est, sed bene vivere.
+    ],
+    'seneca/nusquam-est': [
+        [(0, 4)],  # Nusquam est, qui ubique est.
+    ],
+    'seneca/non-quia-difficilia-sunt': [
+        [(0, 11)],  # Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.
+    ],
+    'seneca/non-potest-amor': [
+        [(0, 5)],  # Non potest amor cum timore misceri.
+    ],
+    'fedro/periculosum-est-credere': [
+        [(0, 5)],  # Periculosum est credere et non credere.
+    ],
+    'fedro/non-semper-ea-sunt': [
+        [(0, 5)],  # Non semper ea sunt quae videntur.
+    ],
+    'seneca/omnia-aliena-sunt': [
+        [(0, 7)],  # Omnia, Lucili, aliena sunt, tempus tantum nostrum est.
+    ],
+    'seneca/prope-est-a-te-deus': [
+        [(0, 8)],  # Prope est a te deus, tecum est, intus est.
+    ],
+    'ovidio/video-meliora': [
+        [(0, 4)],  # Video meliora proboque, deteriora sequor.
+    ],
+    'seneca/ducunt-volentem-fata': [
+        [(0, 4)],  # Ducunt volentem fata, nolentem trahunt.
+    ],
+    'ovidio/est-deus-in-nobis': [
+        [(0, 6)],  # Est deus in nobis; agitante calescimus illo.
+    ],
+    'cicero/alter-idem': [
+        [(0, 7)],  # Est enim is qui est tamquam alter idem.
+    ],
+    'fedro/numquam-est-fidelis': [
+        [(0, 5)],  # Numquam est fidelis cum potente societas.
+    ],
 }
 
 FIM = '.;:?!'
@@ -1099,7 +1160,7 @@ FIM = '.;:?!'
 MAIUSCULA = {'la-p001', 'la-p012', 'la-p072', 'la-p043', 'la-p054'}
 
 # o arquivo dos trechos dos textos novos (os que ainda não têm card de trecho)
-ARQUIVO_NOVO = '50-trechos-12.json'
+ARQUIVO_NOVO = '53-trechos-13.json'
 
 
 def ler_baralho():

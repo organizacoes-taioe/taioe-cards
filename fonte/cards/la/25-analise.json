@@ -26046,5 +26046,429 @@
   "requerTodas": [
    "la-p1380"
   ]
+ },
+ {
+  "id": "la-at932-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "Sed ubi est veritas?",
+  "de": "la-t932",
+  "pt": "est",
+  "distratores": [
+   "veritas",
+   "ubi"
+  ],
+  "pergunta": "Qual é o verbo desta frase?",
+  "nota": "est, presente: está. Veritas é nome no nominativo, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Da natureza dos deuses, I,67"
+ },
+ {
+  "id": "la-at933-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "amat",
+  "frase": "Qui nimium multis «non amo» dicit, amat.",
+  "de": "la-t933",
+  "pt": "amat",
+  "distratores": [
+   "dicit",
+   "amo",
+   "multis"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "amat, presente: ama. Dicit é o verbo da oração de qui; amo está dentro da fala.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Remédios do amor, 648"
+ },
+ {
+  "id": "la-at935-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "timeo",
+  "frase": "Quidquid id est, timeo.",
+  "de": "la-t935",
+  "pt": "timeo",
+  "distratores": [
+   "est",
+   "Quidquid",
+   "id"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "timeo, presente: temo. Est é o verbo da oração de quidquid.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Heroides, XIX,203"
+ },
+ {
+  "id": "la-at936-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "vide",
+  "frase": "Non qui fuerimus, sed qui nunc simus vide.",
+  "de": "la-t936",
+  "pt": "vide",
+  "distratores": [
+   "fuerimus",
+   "simus",
+   "nunc"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "vide, imperativo: vê. Fuerimus e simus são os verbos das perguntas indiretas.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Fábulas, apêndice, 29,10"
+ },
+ {
+  "id": "la-at937-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "sunt",
+  "frase": "Sed plena errorum sunt omnia.",
+  "de": "la-t937",
+  "pt": "sunt",
+  "distratores": [
+   "plena",
+   "errorum",
+   "omnia"
+  ],
+  "pergunta": "Qual é o verbo desta frase?",
+  "nota": "sunt, presente: estão. Plena é o predicativo, e omnia o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Tusculanas, I,104"
+ },
+ {
+  "id": "la-at938-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "fugit",
+  "frase": "Dum loquor, hora fugit.",
+  "de": "la-t938",
+  "pt": "fugit",
+  "distratores": [
+   "loquor",
+   "hora"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "fugit, presente: foge. Loquor é o verbo da oração de dum.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Amores, I,11,15"
+ },
+ {
+  "id": "la-at939-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "Non enim vivere bonum est, sed bene vivere.",
+  "de": "la-t939",
+  "pt": "est",
+  "distratores": [
+   "vivere",
+   "bonum"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "est, presente: é. Vivere é infinitivo e faz de sujeito; bonum é o predicativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Cartas a Lucílio, 70,4"
+ },
+ {
+  "id": "la-at942-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "potest",
+  "frase": "Non potest amor cum timore misceri.",
+  "de": "la-t942",
+  "pt": "potest",
+  "distratores": [
+   "misceri",
+   "amor",
+   "timore"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "potest, presente: pode. Misceri é o infinitivo que ele pede.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Cartas a Lucílio, 47,18"
+ },
+ {
+  "id": "la-at943-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "Periculosum est credere et non credere.",
+  "de": "la-t943",
+  "pt": "est",
+  "distratores": [
+   "credere",
+   "Periculosum"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "est, presente: é. Credere é infinitivo e faz de sujeito; periculosum é o predicativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Fábulas, III,10,1"
+ },
+ {
+  "id": "la-at944-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "sunt",
+  "frase": "Non semper ea sunt quae videntur.",
+  "de": "la-t944",
+  "pt": "sunt",
+  "distratores": [
+   "videntur",
+   "ea",
+   "semper"
+  ],
+  "pergunta": "Qual é o verbo principal desta frase?",
+  "nota": "sunt, presente: são. Videntur é o verbo da oração de quae.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Fábulas, IV,2,5"
+ },
+ {
+  "id": "la-at945-c2",
+  "tipo": "analise",
+  "familia": "concordancia",
+  "la": "aliena",
+  "ocorrencia": 1,
+  "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+  "de": "la-t945",
+  "pt": "Omnia",
+  "distratores": [
+   "tempus",
+   "Lucili"
+  ],
+  "pergunta": "Com que palavra concorda a palavra destacada?",
+  "nota": "aliena, nominativo neutro plural, concorda com omnia: tudo é alheio.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Cartas a Lucílio, 1,3"
+ },
+ {
+  "id": "la-at945-c6",
+  "tipo": "analise",
+  "familia": "concordancia",
+  "la": "nostrum",
+  "ocorrencia": 1,
+  "frase": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+  "de": "la-t945",
+  "pt": "tempus",
+  "distratores": [
+   "Omnia",
+   "Lucili"
+  ],
+  "pergunta": "Com que palavra concorda a palavra destacada?",
+  "nota": "nostrum, nominativo neutro singular, concorda com tempus: o tempo é nosso.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Cartas a Lucílio, 1,3"
+ },
+ {
+  "id": "la-at949-c4",
+  "tipo": "analise",
+  "familia": "concordancia",
+  "la": "agitante",
+  "ocorrencia": 1,
+  "frase": "Est deus in nobis; agitante calescimus illo.",
+  "de": "la-t949",
+  "pt": "illo",
+  "distratores": [
+   "deus",
+   "nobis"
+  ],
+  "pergunta": "Com que palavra concorda a palavra destacada?",
+  "nota": "agitante, ablativo masculino singular, concorda com illo: quando ele nos agita (ablativo absoluto).",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Fastos, VI,5"
+ },
+ {
+  "id": "la-at951-v",
+  "tipo": "analise",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "Numquam est fidelis cum potente societas.",
+  "de": "la-t951",
+  "pt": "est",
+  "distratores": [
+   "fidelis",
+   "potente",
+   "societas"
+  ],
+  "pergunta": "Qual é o verbo desta frase?",
+  "nota": "est, presente: é. Fidelis é adjetivo; societas, nome.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "fonte": "Fábulas, I,5,1"
+ },
+ {
+  "id": "la-ap1397-r",
+  "tipo": "analise",
+  "familia": "regencia",
+  "la": "misceo, miscere, miscui, mixtum",
+  "lema": "la-p1397",
+  "pt": "alguém que mistura e algo que é misturado (acusativo)",
+  "distratores": [
+   "alguém que mistura e algo que é misturado (dativo)",
+   "alguém que mistura e algo que é misturado (genitivo)",
+   "alguém que mistura e algo que é misturado (ablativo)",
+   "só alguém que mistura, sem nada que seja misturado"
+  ],
+  "pergunta": "O que este verbo pede?",
+  "nota": "Em Non potest amor misceri, passivo: amor é o que se mistura, e cum timore, aquilo a que se junta.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "requerTodas": [
+   "la-p1397"
+  ]
+ },
+ {
+  "id": "la-ap1390-r",
+  "tipo": "analise",
+  "familia": "regencia",
+  "la": "duco, ducere, duxi, ductum",
+  "lema": "la-p1390",
+  "pt": "alguém que conduz e alguém que é conduzido (acusativo)",
+  "distratores": [
+   "alguém que conduz e alguém que é conduzido (dativo)",
+   "alguém que conduz e alguém que é conduzido (genitivo)",
+   "alguém que conduz e alguém que é conduzido (ablativo)",
+   "só alguém que conduz, sem ninguém que seja conduzido"
+  ],
+  "pergunta": "O que este verbo pede?",
+  "nota": "Em Ducunt volentem fata: fata conduzem, e volentem, acusativo, é o conduzido.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "requerTodas": [
+   "la-p1390"
+  ]
+ },
+ {
+  "id": "la-ap1391-r",
+  "tipo": "analise",
+  "familia": "regencia",
+  "la": "traho, trahere, traxi, tractum",
+  "lema": "la-p1391",
+  "pt": "alguém que arrasta e algo que é arrastado (acusativo)",
+  "distratores": [
+   "alguém que arrasta e algo que é arrastado (dativo)",
+   "alguém que arrasta e algo que é arrastado (genitivo)",
+   "alguém que arrasta e algo que é arrastado (ablativo)",
+   "só alguém que arrasta, sem nada que seja arrastado"
+  ],
+  "pergunta": "O que este verbo pede?",
+  "nota": "Em nolentem trahunt: os fados arrastam, e nolentem, acusativo, é o arrastado.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "requerTodas": [
+   "la-p1391"
+  ]
+ },
+ {
+  "id": "la-ap1392-r",
+  "tipo": "analise",
+  "familia": "regencia",
+  "la": "agito, agitare, agitavi, agitatum",
+  "lema": "la-p1392",
+  "pt": "alguém que agita e algo que é agitado (acusativo)",
+  "distratores": [
+   "alguém que agita e algo que é agitado (dativo)",
+   "alguém que agita e algo que é agitado (genitivo)",
+   "alguém que agita e algo que é agitado (ablativo)",
+   "só alguém que agita, sem nada que seja agitado"
+  ],
+  "pergunta": "O que este verbo pede?",
+  "nota": "Agitare aliquem ou aliquid, com acusativo. Em agitante illo, o objeto, «nos», fica subentendido.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "requerTodas": [
+   "la-p1392"
+  ]
+ },
+ {
+  "id": "la-ap1393-r",
+  "tipo": "analise",
+  "familia": "regencia",
+  "la": "calesco, calescere, calui",
+  "lema": "la-p1393",
+  "pt": "só alguém que se aquece, sem complemento",
+  "distratores": [
+   "alguém que aquece e algo que é aquecido (acusativo)",
+   "alguém que aquece e algo que é aquecido (dativo)",
+   "alguém que aquece e algo que é aquecido (genitivo)",
+   "nenhum sujeito: «esquenta», sem ninguém"
+  ],
+  "pergunta": "O que este verbo pede?",
+  "nota": "Em agitante calescimus illo: o sujeito é «nós», na terminação; não há objeto. Quem aquece outra coisa é calefacio.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "análise"
+  ],
+  "requerTodas": [
+   "la-p1393"
+  ]
  }
 ]

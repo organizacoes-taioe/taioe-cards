@@ -1,0 +1,148 @@
+{
+ "id": "seneca/bene-vivere",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Non enim vivere bonum est",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/bene-vivere/",
+ "ordem": 150,
+ "fonte": "Cartas a Lucílio, 70,4",
+ "blocos": [
+  [
+   {
+    "t": "Non enim vivere bonum est, sed bene vivere.",
+    "p": [
+     [
+      "Non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "enim",
+      "enim"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vivere",
+      "vivere"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bonum",
+      "bonum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bene",
+      "bene"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vivere",
+      "vivere#2"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v1044",
+     "la-v047",
+     "la-v010"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "enim": {
+   "lema": "enim",
+   "classe": "conjunção",
+   "funcao": "pois",
+   "card": "la-p895",
+   "wiki": "https://en.wiktionary.org/wiki/enim#Latin"
+  },
+  "vivere": {
+   "lema": "vivo",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "sujeito de est: viver",
+   "card": "la-p508",
+   "wiki": "https://en.wiktionary.org/wiki/vivo#Latin"
+  },
+  "bonum": {
+   "lema": "bonus",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro singular",
+   "funcao": "predicativo de vivere: um bem",
+   "card": "la-p006",
+   "wiki": "https://en.wiktionary.org/wiki/bonus#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "bene": {
+   "lema": "bene",
+   "classe": "advérbio",
+   "funcao": "bem",
+   "card": "la-p160",
+   "wiki": "https://en.wiktionary.org/wiki/bene#Latin"
+  },
+  "vivere#2": {
+   "lema": "vivo",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "sujeito de bonum est, subentendido: viver",
+   "card": "la-p508",
+   "wiki": "https://en.wiktionary.org/wiki/vivo#Latin"
+  }
+ }
+}

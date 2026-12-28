@@ -1,0 +1,111 @@
+{
+ "id": "fedro/periculosum-est-credere",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Periculosum est credere",
+ "autor": "Fedro",
+ "ano": null,
+ "biblioteca": "/biblioteca/fedro/periculosum-est-credere/",
+ "ordem": 154,
+ "fonte": "Fábulas, III,10,1",
+ "blocos": [
+  [
+   {
+    "t": "Periculosum est credere et non credere.",
+    "p": [
+     [
+      "Periculosum",
+      "periculosum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "credere",
+      "credere"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "credere",
+      "credere"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2674",
+     "la-v010",
+     "la-v744"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "periculosum": {
+   "lema": "periculosus",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro singular",
+   "funcao": "predicativo de credere: perigoso",
+   "card": "la-p1399",
+   "wiki": "https://en.wiktionary.org/wiki/periculosus#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "credere": {
+   "lema": "credo",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "sujeito de est: crer",
+   "card": "la-p021",
+   "wiki": "https://en.wiktionary.org/wiki/credo#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "funcao": "e",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  }
+ }
+}

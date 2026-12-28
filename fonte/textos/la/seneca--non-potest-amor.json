@@ -1,0 +1,120 @@
+{
+ "id": "seneca/non-potest-amor",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Non potest amor cum timore misceri",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/non-potest-amor/",
+ "ordem": 153,
+ "fonte": "Cartas a Lucílio, 47,18",
+ "blocos": [
+  [
+   {
+    "t": "Non potest amor cum timore misceri.",
+    "p": [
+     [
+      "Non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "potest",
+      "potest"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amor",
+      "amor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cum",
+      "cum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "timore",
+      "timore"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "misceri",
+      "misceri"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v268",
+     "la-v1183",
+     "la-v2671"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "potest": {
+   "lema": "possum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "pode",
+   "card": "la-p121",
+   "wiki": "https://en.wiktionary.org/wiki/possum#Latin"
+  },
+  "amor": {
+   "lema": "amor",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de potest: o amor",
+   "card": "la-p031",
+   "wiki": "https://en.wiktionary.org/wiki/amor#Latin"
+  },
+  "cum": {
+   "lema": "cum",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p053",
+   "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+  },
+  "timore": {
+   "lema": "timor",
+   "classe": "substantivo masculino",
+   "forma": "ablativo singular",
+   "funcao": "depois de cum: o temor",
+   "card": "la-p610",
+   "wiki": "https://en.wiktionary.org/wiki/timor#Latin"
+  },
+  "misceri": {
+   "lema": "misceo",
+   "classe": "verbo",
+   "forma": "infinitivo presente, voz passiva",
+   "funcao": "depois de potest: ser misturado",
+   "card": "la-p1397",
+   "wiki": "https://en.wiktionary.org/wiki/misceo#Latin"
+  }
+ }
+}

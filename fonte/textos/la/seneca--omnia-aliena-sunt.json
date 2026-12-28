@@ -1,0 +1,156 @@
+{
+ "id": "seneca/omnia-aliena-sunt",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Omnia aliena sunt",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/omnia-aliena-sunt/",
+ "ordem": 156,
+ "fonte": "Cartas a Lucílio, 1,3",
+ "blocos": [
+  [
+   {
+    "t": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+    "p": [
+     [
+      "Omnia",
+      "omnia"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Lucili",
+      "lucili"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "aliena",
+      "aliena"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sunt",
+      "sunt"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "tempus",
+      "tempus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tantum",
+      "tantum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nostrum",
+      "nostrum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v076",
+     "la-v2664",
+     "la-v013",
+     "la-v224",
+     "la-v010"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "omnia": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro plural",
+   "funcao": "substantivado, sujeito de sunt: tudo",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "lucili": {
+   "lema": "Lucilius",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Lucílio, o amigo a quem Sêneca escreve as cartas."
+   ],
+   "forma": "vocativo singular",
+   "funcao": "Lucílio"
+  },
+  "aliena": {
+   "lema": "alienus",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro plural",
+   "funcao": "predicativo de omnia: alheias",
+   "card": "la-p995",
+   "wiki": "https://en.wiktionary.org/wiki/alienus#Latin"
+  },
+  "sunt": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "tempus": {
+   "lema": "tempus",
+   "classe": "substantivo neutro",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: o tempo",
+   "card": "la-p126",
+   "wiki": "https://en.wiktionary.org/wiki/tempus#Latin"
+  },
+  "tantum": {
+   "lema": "tantum",
+   "classe": "advérbio",
+   "funcao": "com tempus: só",
+   "card": "la-p125",
+   "wiki": "https://en.wiktionary.org/wiki/tantum#Latin"
+  },
+  "nostrum": {
+   "lema": "noster",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro singular",
+   "funcao": "predicativo de tempus: nosso",
+   "card": "la-p089",
+   "wiki": "https://en.wiktionary.org/wiki/noster#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  }
+ }
+}
