@@ -1090,7 +1090,14 @@ marcadas com ✔.
   pula o que a pessoa já lê quase inteiro. O automático só sai quando a pessoa escolhe por
   conta própria. Fim de um automático: entra o próximo da fila. Fim de um escolhido: oferece
   escolher outro. Tudo desmarcado: fica sem texto.
-- ✔ **Até 3 textos** escolhidos, ou nenhum.
+- ✔ **Quantos textos quiser** (Gere, 28/12/2026; até então, no máximo 3), ou nenhum. Em estudo
+  ficam `MAX_TEXTOS` (3), «priorizando sempre os 3 com menos palavras restantes», pelo número da
+  tela Textos; os outros esperam na fila (`Motor.filaDosTextos`). A troca é **na hora** (decisão
+  dele): o texto que passa a ter menos palavras faltando entra, e o que sai não perde nada. No
+  empate, o já começado, e depois a ordem da escolha. Só os em estudo mostram versos e dão peso às
+  palavras. Acabadas as palavras por estrear dos 3, entram as do próximo da fila, um de cada vez; a
+  parte seguinte de uma obra e o texto não escolhido só depois da fila inteira. O servidor aceita
+  até 200 (`MAX_ESCOLHIDOS`; migração `20261228190000_fila_de_textos` do infra).
 - ✔ **Ritmo**: com texto, as palavras dos textos ocupam **1 de cada 3** vagas de card novo,
   na ordem de leitura, em rodízio entre os textos escolhidos. Sem texto, tudo como antes.
   Desde 24/10, **1 de cada 2,5** (duas em cada cinco; pedido do Gere, que achou que o texto não
@@ -1110,7 +1117,7 @@ marcadas com ✔.
 - ✔ **A vitrine do painel fica** (não precisa ser surpresa).
 - ✔ **Botão na Biblioteca**: «Aprender as palavras deste poema» («deste texto» na prosa), só
   no texto todo coberto. Sem login → entra e volta; primeira vez no curso → nivelamento; com
-  3 escolhidos → pergunta qual trocar. Nos poemas portugueses, só para quem está logado com
+  3 em estudo → entra na fila (28/12/2026; antes, perguntava qual trocar). Nos poemas portugueses, só para quem está logado com
   outra língua no perfil.
 - ✔ **Português entra já** (poemas da Biblioteca, para quem fala es ou en).
 - ✔ **Prosa** (próximo passo, a escolher com o Gere): a obra inteira na Biblioteca, cards só
@@ -1180,11 +1187,11 @@ usuário vá escolhendo aprender uma parte por vez.» Vale para todas as língua
   (o rótulo: «I, 1–7»); título, autor e página da Biblioteca são os da obra (o build confere, e
   confere que as partes vão de 1 a n).
 - ✔ **Em sequência**: só a parte da vez, a primeira ainda não lida, pode ser escolhida
-  (`Motor.textoEscolhivel`, `parteDaVez`, `parteSeguinte`); ela ocupa uma das `MAX_TEXTOS` vagas. Na
+  (`Motor.textoEscolhivel`, `parteDaVez`, `parteSeguinte`); na escolha, conta como um texto. Na
   tela Textos a obra aparece uma vez, «Aeneis · Vergílio · parte 1 (I, 1–7)», com «depois, a parte 2
   (I, 8–11)»; em «Os que você já leu», as partes lidas ficam juntas, sob a obra.
 - ✔ **Fim de uma parte**: o aviso mostra a parte inteira e oferece «Aprender a parte 2» (que entra na
-  vaga dela) ou «Escolher outro texto». No automático, a fila (`fila`) já leva à parte seguinte.
+  escolha) ou «Escolher outro texto». No automático, a fila (`fila`) já leva à parte seguinte.
 - ✔ **Sem gargalo entre as partes** (Gere, 29/10): quando todas as palavras da parte ativa já
   estrearam, as palavras da parte seguinte começam a entrar (até duas partes adiante), na mesma vaga
   dos textos; no automático, as do próximo texto da fila (`Motor.textosQueSoltamPalavras`). O verso
