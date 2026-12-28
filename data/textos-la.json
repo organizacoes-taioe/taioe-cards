@@ -1,7 +1,7 @@
 {
  "versao": 3,
  "idioma": "la",
- "total": 142,
+ "total": 162,
  "textos": [
   {
    "id": "oracoes/gloria-patri",
@@ -119629,6 +119629,2768 @@
      "funcao": "tirou",
      "wiki": "https://en.wiktionary.org/wiki/aufero#Latin",
      "card": "la-p687"
+    }
+   }
+  },
+  {
+   "id": "cicero/ubi-est-veritas",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Sed ubi est veritas?",
+   "autor": "Cícero",
+   "ano": null,
+   "biblioteca": "/biblioteca/cicero/ubi-est-veritas/",
+   "blocos": [
+    [
+     {
+      "t": "Sed ubi est veritas?",
+      "p": [
+       [
+        "Sed",
+        "sed"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "ubi",
+        "ubi"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "veritas",
+        "veritas"
+       ],
+       [
+        "?",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p107",
+       "la-p082",
+       "la-p003",
+       "la-v010",
+       "la-p010"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p107",
+    "la-p082",
+    "la-p003",
+    "la-v010",
+    "la-p010"
+   ],
+   "destinos": {
+    "sed": {
+     "lema": "sed",
+     "classe": "conjunção",
+     "wiki": "https://en.wiktionary.org/wiki/sed#Latin",
+     "card": "la-p107"
+    },
+    "ubi": {
+     "lema": "ubi",
+     "classe": "advérbio",
+     "funcao": "onde",
+     "wiki": "https://en.wiktionary.org/wiki/ubi#Latin",
+     "card": "la-p082"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "está",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "veritas": {
+     "lema": "veritas",
+     "classe": "substantivo feminino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de est: a verdade",
+     "wiki": "https://en.wiktionary.org/wiki/veritas#Latin",
+     "card": "la-p010"
+    }
+   }
+  },
+  {
+   "id": "ovidio/qui-nimium-multis",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Qui nimium multis",
+   "autor": "Ovídio",
+   "ano": null,
+   "biblioteca": "/biblioteca/ovidio/qui-nimium-multis/",
+   "blocos": [
+    [
+     {
+      "t": "Qui nimium multis «non amo» dicit, amat.",
+      "p": [
+       [
+        "Qui",
+        "qui"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "nimium",
+        "nimium"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "multis",
+        "multis"
+       ],
+       [
+        " «",
+        null
+       ],
+       [
+        "non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "amo",
+        "amo"
+       ],
+       [
+        "» ",
+        null
+       ],
+       [
+        "dicit",
+        "dicit"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "amat",
+        "amat"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p064",
+       "la-v171",
+       "la-p897",
+       "la-p214",
+       "la-v573",
+       "la-p066",
+       "la-p037",
+       "la-v1360",
+       "la-p122",
+       "la-v299"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p064",
+    "la-v171",
+    "la-p897",
+    "la-p214",
+    "la-v573",
+    "la-p066",
+    "la-p037",
+    "la-v1360",
+    "la-p122",
+    "la-v299"
+   ],
+   "destinos": {
+    "qui": {
+     "lema": "qui",
+     "classe": "pronome",
+     "forma": "nominativo masculino singular",
+     "funcao": "relativo, sujeito de dicit: quem",
+     "wiki": "https://en.wiktionary.org/wiki/qui#Latin",
+     "card": "la-p064"
+    },
+    "nimium": {
+     "lema": "nimium",
+     "classe": "advérbio",
+     "funcao": "com multis: demais",
+     "wiki": "https://en.wiktionary.org/wiki/nimium#Latin",
+     "card": "la-p897"
+    },
+    "multis": {
+     "lema": "multus",
+     "classe": "adjetivo",
+     "forma": "dativo masculino plural",
+     "funcao": "substantivado, a quem: a muitos",
+     "wiki": "https://en.wiktionary.org/wiki/multus#Latin",
+     "card": "la-p214"
+    },
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    },
+    "amo": {
+     "lema": "amo",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "funcao": "a fala: amo",
+     "wiki": "https://en.wiktionary.org/wiki/amo#Latin",
+     "card": "la-p037"
+    },
+    "dicit": {
+     "lema": "dico",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "diz",
+     "wiki": "https://en.wiktionary.org/wiki/dico#Latin",
+     "card": "la-p122"
+    },
+    "amat": {
+     "lema": "amo",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "ama",
+     "wiki": "https://en.wiktionary.org/wiki/amo#Latin",
+     "card": "la-p037"
+    }
+   }
+  },
+  {
+   "id": "cicero/patria-est",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Patria est, ubicumque est bene",
+   "autor": "Cícero",
+   "ano": null,
+   "biblioteca": "/biblioteca/cicero/patria-est/",
+   "blocos": [
+    [
+     {
+      "t": "Patria est, ubicumque est bene.",
+      "p": [
+       [
+        "Patria",
+        "patria"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "ubicumque",
+        "ubicumque"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est#2"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "bene",
+        "bene"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p161",
+       "la-p003",
+       "la-v010",
+       "la-p1395",
+       "la-p160"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p161",
+    "la-p003",
+    "la-v010",
+    "la-p1395",
+    "la-p160"
+   ],
+   "destinos": {
+    "patria": {
+     "lema": "patria",
+     "classe": "substantivo feminino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de est: a pátria",
+     "wiki": "https://en.wiktionary.org/wiki/patria#Latin",
+     "card": "la-p161"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "ubicumque": {
+     "lema": "ubicumque",
+     "classe": "advérbio",
+     "funcao": "onde quer que",
+     "wiki": "https://en.wiktionary.org/wiki/ubicumque#Latin",
+     "card": "la-p1395"
+    },
+    "est#2": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "impessoal, com bene: se está",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "bene": {
+     "lema": "bene",
+     "classe": "advérbio",
+     "funcao": "bem",
+     "wiki": "https://en.wiktionary.org/wiki/bene#Latin",
+     "card": "la-p160"
+    }
+   }
+  },
+  {
+   "id": "ovidio/quidquid-id-est",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Quidquid id est, timeo",
+   "autor": "Ovídio",
+   "ano": null,
+   "biblioteca": "/biblioteca/ovidio/quidquid-id-est/",
+   "blocos": [
+    [
+     {
+      "t": "Quidquid id est, timeo.",
+      "p": [
+       [
+        "Quidquid",
+        "quidquid"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "id",
+        "id"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "timeo",
+        "timeo"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p259",
+       "la-v592",
+       "la-p171",
+       "la-v381",
+       "la-p003",
+       "la-v010",
+       "la-p203"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p259",
+    "la-v592",
+    "la-p171",
+    "la-v381",
+    "la-p003",
+    "la-v010",
+    "la-p203"
+   ],
+   "destinos": {
+    "quidquid": {
+     "lema": "quisquis",
+     "classe": "pronome",
+     "forma": "nominativo neutro singular",
+     "funcao": "predicativo de est: o que quer que",
+     "wiki": "https://en.wiktionary.org/wiki/quisquis#Latin",
+     "card": "la-p259"
+    },
+    "id": {
+     "lema": "is",
+     "classe": "pronome",
+     "forma": "nominativo neutro singular",
+     "funcao": "sujeito de est: isso",
+     "wiki": "https://en.wiktionary.org/wiki/is#Latin",
+     "card": "la-p171"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "seja",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "timeo": {
+     "lema": "timeo",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "funcao": "temo",
+     "wiki": "https://en.wiktionary.org/wiki/timeo#Latin",
+     "card": "la-p203"
+    }
+   }
+  },
+  {
+   "id": "fedro/non-qui-fuerimus",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Non qui fuerimus",
+   "autor": "Fedro",
+   "ano": null,
+   "biblioteca": "/biblioteca/fedro/non-qui-fuerimus/",
+   "blocos": [
+    [
+     {
+      "t": "Non qui fuerimus, sed qui nunc simus vide.",
+      "p": [
+       [
+        "Non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "qui",
+        "qui"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "fuerimus",
+        "fuerimus"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "sed",
+        "sed"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "qui",
+        "qui#2"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "nunc",
+        "nunc"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "simus",
+        "simus"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "vide",
+        "vide"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p066",
+       "la-p064",
+       "la-v171",
+       "la-p003",
+       "la-v2657",
+       "la-v035",
+       "la-p107",
+       "la-p086",
+       "la-p039",
+       "la-v546"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p066",
+    "la-p064",
+    "la-v171",
+    "la-p003",
+    "la-v2657",
+    "la-v035",
+    "la-p107",
+    "la-p086",
+    "la-p039",
+    "la-v546"
+   ],
+   "destinos": {
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    },
+    "qui": {
+     "lema": "qui",
+     "classe": "pronome",
+     "forma": "nominativo masculino plural",
+     "funcao": "interrogativo indireto, predicativo de fuerimus: quem",
+     "wiki": "https://en.wiktionary.org/wiki/qui#Latin",
+     "card": "la-p064"
+    },
+    "fuerimus": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "perfeito do subjuntivo, 1ª pessoa do plural",
+     "funcao": "tenhamos sido, fomos",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "sed": {
+     "lema": "sed",
+     "classe": "conjunção",
+     "wiki": "https://en.wiktionary.org/wiki/sed#Latin",
+     "card": "la-p107"
+    },
+    "qui#2": {
+     "lema": "qui",
+     "classe": "pronome",
+     "forma": "nominativo masculino plural",
+     "funcao": "interrogativo indireto, predicativo de simus: quem",
+     "wiki": "https://en.wiktionary.org/wiki/qui#Latin",
+     "card": "la-p064"
+    },
+    "nunc": {
+     "lema": "nunc",
+     "classe": "advérbio",
+     "funcao": "agora",
+     "wiki": "https://en.wiktionary.org/wiki/nunc#Latin",
+     "card": "la-p086"
+    },
+    "simus": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do subjuntivo, 1ª pessoa do plural",
+     "funcao": "sejamos, somos",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "vide": {
+     "lema": "video",
+     "classe": "verbo",
+     "forma": "imperativo presente, 2ª pessoa do singular",
+     "funcao": "vê",
+     "wiki": "https://en.wiktionary.org/wiki/video#Latin",
+     "card": "la-p039"
+    }
+   }
+  },
+  {
+   "id": "cicero/plena-errorum",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Plena errorum omnia",
+   "autor": "Cícero",
+   "ano": null,
+   "biblioteca": "/biblioteca/cicero/plena-errorum/",
+   "blocos": [
+    [
+     {
+      "t": "Sed plena errorum sunt omnia.",
+      "p": [
+       [
+        "Sed",
+        "sed"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "plena",
+        "plena"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "errorum",
+        "errorum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sunt",
+        "sunt"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "omnia",
+        "omnia"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p107",
+       "la-p111",
+       "la-v251",
+       "la-p1398",
+       "la-v2673",
+       "la-p003",
+       "la-v013",
+       "la-p019",
+       "la-v076"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p107",
+    "la-p111",
+    "la-v251",
+    "la-p1398",
+    "la-v2673",
+    "la-p003",
+    "la-v013",
+    "la-p019",
+    "la-v076"
+   ],
+   "destinos": {
+    "sed": {
+     "lema": "sed",
+     "classe": "conjunção",
+     "wiki": "https://en.wiktionary.org/wiki/sed#Latin",
+     "card": "la-p107"
+    },
+    "plena": {
+     "lema": "plenus",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro plural",
+     "funcao": "predicativo de omnia: cheias",
+     "wiki": "https://en.wiktionary.org/wiki/plenus#Latin",
+     "card": "la-p111"
+    },
+    "errorum": {
+     "lema": "error",
+     "classe": "substantivo masculino",
+     "forma": "genitivo plural",
+     "funcao": "de que estão cheias: de erros",
+     "wiki": "https://en.wiktionary.org/wiki/error#Latin",
+     "card": "la-p1398"
+    },
+    "sunt": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural",
+     "funcao": "estão",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "omnia": {
+     "lema": "omnis",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro plural",
+     "funcao": "sujeito de sunt: todas as coisas, tudo",
+     "wiki": "https://en.wiktionary.org/wiki/omnis#Latin",
+     "card": "la-p019"
+    }
+   }
+  },
+  {
+   "id": "ovidio/dum-loquor",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Dum loquor, hora fugit",
+   "autor": "Ovídio",
+   "ano": null,
+   "biblioteca": "/biblioteca/ovidio/dum-loquor/",
+   "blocos": [
+    [
+     {
+      "t": "Dum loquor, hora fugit.",
+      "p": [
+       [
+        "Dum",
+        "dum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "loquor",
+        "loquor"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "hora",
+        "hora"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "fugit",
+        "fugit"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p131",
+       "la-p273",
+       "la-p118",
+       "la-p127",
+       "la-v319"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p131",
+    "la-p273",
+    "la-p118",
+    "la-p127",
+    "la-v319"
+   ],
+   "destinos": {
+    "dum": {
+     "lema": "dum",
+     "classe": "conjunção",
+     "funcao": "enquanto",
+     "wiki": "https://en.wiktionary.org/wiki/dum#Latin",
+     "card": "la-p131"
+    },
+    "loquor": {
+     "lema": "loquor",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "funcao": "falo",
+     "wiki": "https://en.wiktionary.org/wiki/loquor#Latin",
+     "card": "la-p273"
+    },
+    "hora": {
+     "lema": "hora",
+     "classe": "substantivo feminino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de fugit: a hora",
+     "wiki": "https://en.wiktionary.org/wiki/hora#Latin",
+     "card": "la-p118"
+    },
+    "fugit": {
+     "lema": "fugio",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "foge",
+     "wiki": "https://en.wiktionary.org/wiki/fugio#Latin",
+     "card": "la-p127"
+    }
+   }
+  },
+  {
+   "id": "seneca/bene-vivere",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Non enim vivere bonum est",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/bene-vivere/",
+   "blocos": [
+    [
+     {
+      "t": "Non enim vivere bonum est, sed bene vivere.",
+      "p": [
+       [
+        "Non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "enim",
+        "enim"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "vivere",
+        "vivere"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "bonum",
+        "bonum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "sed",
+        "sed"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "bene",
+        "bene"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "vivere",
+        "vivere#2"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p066",
+       "la-p895",
+       "la-p508",
+       "la-v1044",
+       "la-p006",
+       "la-v047",
+       "la-p003",
+       "la-v010",
+       "la-p107",
+       "la-p160"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p066",
+    "la-p895",
+    "la-p508",
+    "la-v1044",
+    "la-p006",
+    "la-v047",
+    "la-p003",
+    "la-v010",
+    "la-p107",
+    "la-p160"
+   ],
+   "destinos": {
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    },
+    "enim": {
+     "lema": "enim",
+     "classe": "conjunção",
+     "funcao": "pois",
+     "wiki": "https://en.wiktionary.org/wiki/enim#Latin",
+     "card": "la-p895"
+    },
+    "vivere": {
+     "lema": "vivo",
+     "classe": "verbo",
+     "forma": "infinitivo presente",
+     "funcao": "sujeito de est: viver",
+     "wiki": "https://en.wiktionary.org/wiki/vivo#Latin",
+     "card": "la-p508"
+    },
+    "bonum": {
+     "lema": "bonus",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro singular",
+     "funcao": "predicativo de vivere: um bem",
+     "wiki": "https://en.wiktionary.org/wiki/bonus#Latin",
+     "card": "la-p006"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "sed": {
+     "lema": "sed",
+     "classe": "conjunção",
+     "wiki": "https://en.wiktionary.org/wiki/sed#Latin",
+     "card": "la-p107"
+    },
+    "bene": {
+     "lema": "bene",
+     "classe": "advérbio",
+     "funcao": "bem",
+     "wiki": "https://en.wiktionary.org/wiki/bene#Latin",
+     "card": "la-p160"
+    },
+    "vivere#2": {
+     "lema": "vivo",
+     "classe": "verbo",
+     "forma": "infinitivo presente",
+     "funcao": "sujeito de bonum est, subentendido: viver",
+     "wiki": "https://en.wiktionary.org/wiki/vivo#Latin",
+     "card": "la-p508"
+    }
+   }
+  },
+  {
+   "id": "seneca/nusquam-est",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Nusquam est, qui ubique est",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/nusquam-est/",
+   "blocos": [
+    [
+     {
+      "t": "Nusquam est, qui ubique est.",
+      "p": [
+       [
+        "Nusquam",
+        "nusquam"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "qui",
+        "qui"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "ubique",
+        "ubique"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p1386",
+       "la-p003",
+       "la-v010",
+       "la-p064",
+       "la-v171",
+       "la-p1387"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p1386",
+    "la-p003",
+    "la-v010",
+    "la-p064",
+    "la-v171",
+    "la-p1387"
+   ],
+   "destinos": {
+    "nusquam": {
+     "lema": "nusquam",
+     "classe": "advérbio",
+     "funcao": "em lugar nenhum",
+     "wiki": "https://en.wiktionary.org/wiki/nusquam#Latin",
+     "card": "la-p1386"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "está",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "qui": {
+     "lema": "qui",
+     "classe": "pronome",
+     "forma": "nominativo masculino singular",
+     "funcao": "relativo, sujeito do segundo est: quem",
+     "wiki": "https://en.wiktionary.org/wiki/qui#Latin",
+     "card": "la-p064"
+    },
+    "ubique": {
+     "lema": "ubique",
+     "classe": "advérbio",
+     "funcao": "em toda parte",
+     "wiki": "https://en.wiktionary.org/wiki/ubique#Latin",
+     "card": "la-p1387"
+    }
+   }
+  },
+  {
+   "id": "seneca/non-quia-difficilia-sunt",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Non quia difficilia sunt",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/non-quia-difficilia-sunt/",
+   "blocos": [
+    [
+     {
+      "t": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+      "p": [
+       [
+        "Non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "quia",
+        "quia"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "difficilia",
+        "difficilia"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sunt",
+        "sunt"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "audemus",
+        "audemus"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "sed",
+        "sed"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "quia",
+        "quia"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "audemus",
+        "audemus"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "difficilia",
+        "difficilia#2"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sunt",
+        "sunt"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p066",
+       "la-p174",
+       "la-p914",
+       "la-v2663",
+       "la-p003",
+       "la-v013",
+       "la-p139",
+       "la-v1821",
+       "la-p107"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p066",
+    "la-p174",
+    "la-p914",
+    "la-v2663",
+    "la-p003",
+    "la-v013",
+    "la-p139",
+    "la-v1821",
+    "la-p107"
+   ],
+   "destinos": {
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    },
+    "quia": {
+     "lema": "quia",
+     "classe": "conjunção",
+     "funcao": "porque",
+     "wiki": "https://en.wiktionary.org/wiki/quia#Latin",
+     "card": "la-p174"
+    },
+    "difficilia": {
+     "lema": "difficilis",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro plural",
+     "funcao": "substantivado, predicativo: difíceis (as coisas)",
+     "wiki": "https://en.wiktionary.org/wiki/difficilis#Latin",
+     "card": "la-p914"
+    },
+    "sunt": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "audemus": {
+     "lema": "audeo",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do plural",
+     "funcao": "ousamos",
+     "wiki": "https://en.wiktionary.org/wiki/audeo#Latin",
+     "card": "la-p139"
+    },
+    "sed": {
+     "lema": "sed",
+     "classe": "conjunção",
+     "wiki": "https://en.wiktionary.org/wiki/sed#Latin",
+     "card": "la-p107"
+    },
+    "difficilia#2": {
+     "lema": "difficilis",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro plural",
+     "funcao": "predicativo: difíceis (as coisas)",
+     "wiki": "https://en.wiktionary.org/wiki/difficilis#Latin",
+     "card": "la-p914"
+    }
+   }
+  },
+  {
+   "id": "seneca/non-potest-amor",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Non potest amor cum timore misceri",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/non-potest-amor/",
+   "blocos": [
+    [
+     {
+      "t": "Non potest amor cum timore misceri.",
+      "p": [
+       [
+        "Non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "potest",
+        "potest"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "amor",
+        "amor"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "cum",
+        "cum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "timore",
+        "timore"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "misceri",
+        "misceri"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p066",
+       "la-p121",
+       "la-v268",
+       "la-p031",
+       "la-p053",
+       "la-p610",
+       "la-v1183",
+       "la-p1397",
+       "la-v2671"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p066",
+    "la-p121",
+    "la-v268",
+    "la-p031",
+    "la-p053",
+    "la-p610",
+    "la-v1183",
+    "la-p1397",
+    "la-v2671"
+   ],
+   "destinos": {
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    },
+    "potest": {
+     "lema": "possum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "pode",
+     "wiki": "https://en.wiktionary.org/wiki/possum#Latin",
+     "card": "la-p121"
+    },
+    "amor": {
+     "lema": "amor",
+     "classe": "substantivo masculino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de potest: o amor",
+     "wiki": "https://en.wiktionary.org/wiki/amor#Latin",
+     "card": "la-p031"
+    },
+    "cum": {
+     "lema": "cum",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "wiki": "https://en.wiktionary.org/wiki/cum#Latin",
+     "card": "la-p053"
+    },
+    "timore": {
+     "lema": "timor",
+     "classe": "substantivo masculino",
+     "forma": "ablativo singular",
+     "funcao": "depois de cum: o temor",
+     "wiki": "https://en.wiktionary.org/wiki/timor#Latin",
+     "card": "la-p610"
+    },
+    "misceri": {
+     "lema": "misceo",
+     "classe": "verbo",
+     "forma": "infinitivo presente, voz passiva",
+     "funcao": "depois de potest: ser misturado",
+     "wiki": "https://en.wiktionary.org/wiki/misceo#Latin",
+     "card": "la-p1397"
+    }
+   }
+  },
+  {
+   "id": "fedro/periculosum-est-credere",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Periculosum est credere",
+   "autor": "Fedro",
+   "ano": null,
+   "biblioteca": "/biblioteca/fedro/periculosum-est-credere/",
+   "blocos": [
+    [
+     {
+      "t": "Periculosum est credere et non credere.",
+      "p": [
+       [
+        "Periculosum",
+        "periculosum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "credere",
+        "credere"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "et",
+        "et"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "credere",
+        "credere"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p1399",
+       "la-v2674",
+       "la-p003",
+       "la-v010",
+       "la-p021",
+       "la-v744",
+       "la-p009",
+       "la-p066"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p1399",
+    "la-v2674",
+    "la-p003",
+    "la-v010",
+    "la-p021",
+    "la-v744",
+    "la-p009",
+    "la-p066"
+   ],
+   "destinos": {
+    "periculosum": {
+     "lema": "periculosus",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro singular",
+     "funcao": "predicativo de credere: perigoso",
+     "wiki": "https://en.wiktionary.org/wiki/periculosus#Latin",
+     "card": "la-p1399"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "credere": {
+     "lema": "credo",
+     "classe": "verbo",
+     "forma": "infinitivo presente",
+     "funcao": "sujeito de est: crer",
+     "wiki": "https://en.wiktionary.org/wiki/credo#Latin",
+     "card": "la-p021"
+    },
+    "et": {
+     "lema": "et",
+     "classe": "conjunção",
+     "funcao": "e",
+     "wiki": "https://en.wiktionary.org/wiki/et#Latin",
+     "card": "la-p009"
+    },
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    }
+   }
+  },
+  {
+   "id": "fedro/non-semper-ea-sunt",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Non semper ea sunt",
+   "autor": "Fedro",
+   "ano": null,
+   "biblioteca": "/biblioteca/fedro/non-semper-ea-sunt/",
+   "blocos": [
+    [
+     {
+      "t": "Non semper ea sunt quae videntur.",
+      "p": [
+       [
+        "Non",
+        "non"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "semper",
+        "semper"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "ea",
+        "ea"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sunt",
+        "sunt"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "quae",
+        "quae"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "videntur",
+        "videntur"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p066",
+       "la-p087",
+       "la-p171",
+       "la-v380",
+       "la-p003",
+       "la-v013",
+       "la-p064",
+       "la-v172",
+       "la-p039",
+       "la-v129"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p066",
+    "la-p087",
+    "la-p171",
+    "la-v380",
+    "la-p003",
+    "la-v013",
+    "la-p064",
+    "la-v172",
+    "la-p039",
+    "la-v129"
+   ],
+   "destinos": {
+    "non": {
+     "lema": "non",
+     "classe": "advérbio",
+     "wiki": "https://en.wiktionary.org/wiki/non#Latin",
+     "card": "la-p066"
+    },
+    "semper": {
+     "lema": "semper",
+     "classe": "advérbio",
+     "funcao": "sempre",
+     "wiki": "https://en.wiktionary.org/wiki/semper#Latin",
+     "card": "la-p087"
+    },
+    "ea": {
+     "lema": "is",
+     "classe": "pronome",
+     "forma": "nominativo neutro plural",
+     "funcao": "sujeito de sunt, antecedente de quae: as coisas",
+     "wiki": "https://en.wiktionary.org/wiki/is#Latin",
+     "card": "la-p171"
+    },
+    "sunt": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "quae": {
+     "lema": "qui",
+     "classe": "pronome",
+     "forma": "nominativo neutro plural",
+     "funcao": "relativo, retoma ea: o que",
+     "wiki": "https://en.wiktionary.org/wiki/qui#Latin",
+     "card": "la-p064"
+    },
+    "videntur": {
+     "lema": "video",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural, voz passiva",
+     "funcao": "parecem",
+     "wiki": "https://en.wiktionary.org/wiki/video#Latin",
+     "card": "la-p039"
+    }
+   }
+  },
+  {
+   "id": "seneca/omnia-aliena-sunt",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Omnia aliena sunt",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/omnia-aliena-sunt/",
+   "blocos": [
+    [
+     {
+      "t": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+      "p": [
+       [
+        "Omnia",
+        "omnia"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "Lucili",
+        "lucili"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "aliena",
+        "aliena"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sunt",
+        "sunt"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "tempus",
+        "tempus"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "tantum",
+        "tantum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "nostrum",
+        "nostrum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p019",
+       "la-v076",
+       "la-p995",
+       "la-v2664",
+       "la-p003",
+       "la-v013",
+       "la-v010",
+       "la-p126",
+       "la-p125",
+       "la-p089",
+       "la-v224"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p019",
+    "la-v076",
+    "la-p995",
+    "la-v2664",
+    "la-p003",
+    "la-v013",
+    "la-v010",
+    "la-p126",
+    "la-p125",
+    "la-p089",
+    "la-v224"
+   ],
+   "destinos": {
+    "omnia": {
+     "lema": "omnis",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro plural",
+     "funcao": "substantivado, sujeito de sunt: tudo",
+     "wiki": "https://en.wiktionary.org/wiki/omnis#Latin",
+     "card": "la-p019"
+    },
+    "lucili": {
+     "lema": "Lucilius",
+     "classe": "nome próprio",
+     "forma": "vocativo singular",
+     "funcao": "Lucílio",
+     "def": [
+      "Lucílio, o amigo a quem Sêneca escreve as cartas."
+     ],
+     "g": "nome"
+    },
+    "aliena": {
+     "lema": "alienus",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro plural",
+     "funcao": "predicativo de omnia: alheias",
+     "wiki": "https://en.wiktionary.org/wiki/alienus#Latin",
+     "card": "la-p995"
+    },
+    "sunt": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "tempus": {
+     "lema": "tempus",
+     "classe": "substantivo neutro",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de est: o tempo",
+     "wiki": "https://en.wiktionary.org/wiki/tempus#Latin",
+     "card": "la-p126"
+    },
+    "tantum": {
+     "lema": "tantum",
+     "classe": "advérbio",
+     "funcao": "com tempus: só",
+     "wiki": "https://en.wiktionary.org/wiki/tantum#Latin",
+     "card": "la-p125"
+    },
+    "nostrum": {
+     "lema": "noster",
+     "classe": "adjetivo",
+     "forma": "nominativo neutro singular",
+     "funcao": "predicativo de tempus: nosso",
+     "wiki": "https://en.wiktionary.org/wiki/noster#Latin",
+     "card": "la-p089"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    }
+   }
+  },
+  {
+   "id": "seneca/prope-est-a-te-deus",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Prope est a te deus",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/prope-est-a-te-deus/",
+   "blocos": [
+    [
+     {
+      "t": "Prope est a te deus, tecum est, intus est.",
+      "p": [
+       [
+        "Prope",
+        "prope"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "a",
+        "a"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "te",
+        "te"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "deus",
+        "deus"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "tecum",
+        "tecum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "intus",
+        "intus"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p1388",
+       "la-p003",
+       "la-v010",
+       "la-p108",
+       "la-v248",
+       "la-p007",
+       "la-v050",
+       "la-p001",
+       "la-p053",
+       "la-p1389"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p1388",
+    "la-p003",
+    "la-v010",
+    "la-p108",
+    "la-v248",
+    "la-p007",
+    "la-v050",
+    "la-p001",
+    "la-p053",
+    "la-p1389"
+   ],
+   "destinos": {
+    "prope": {
+     "lema": "prope",
+     "classe": "preposição",
+     "funcao": "com a: perto de",
+     "wiki": "https://en.wiktionary.org/wiki/prope#Latin",
+     "card": "la-p1388"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "está",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "a": {
+     "lema": "ab",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "funcao": "com prope: de",
+     "wiki": "https://en.wiktionary.org/wiki/ab#Latin",
+     "card": "la-p108"
+    },
+    "te": {
+     "lema": "tu",
+     "classe": "pronome",
+     "forma": "ablativo singular",
+     "funcao": "depois de a: ti",
+     "wiki": "https://en.wiktionary.org/wiki/tu#Latin",
+     "card": "la-p007"
+    },
+    "deus": {
+     "lema": "deus",
+     "classe": "substantivo masculino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de est: o deus",
+     "wiki": "https://en.wiktionary.org/wiki/deus#Latin",
+     "card": "la-p001"
+    },
+    "tecum": {
+     "partes": [
+      {
+       "lema": "tu",
+       "classe": "pronome",
+       "forma": "ablativo singular",
+       "funcao": "depois de cum",
+       "wiki": "https://en.wiktionary.org/wiki/tu#Latin",
+       "card": "la-p007"
+      },
+      {
+       "lema": "cum",
+       "classe": "preposição",
+       "forma": "preposição com ablativo",
+       "wiki": "https://en.wiktionary.org/wiki/cum#Latin",
+       "card": "la-p053"
+      }
+     ]
+    },
+    "intus": {
+     "lema": "intus",
+     "classe": "advérbio",
+     "funcao": "dentro",
+     "wiki": "https://en.wiktionary.org/wiki/intus#Latin",
+     "card": "la-p1389"
+    }
+   }
+  },
+  {
+   "id": "ovidio/video-meliora",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Video meliora proboque",
+   "autor": "Ovídio",
+   "ano": null,
+   "biblioteca": "/biblioteca/ovidio/video-meliora/",
+   "blocos": [
+    [
+     {
+      "t": "Video meliora proboque, deteriora sequor.",
+      "p": [
+       [
+        "Video",
+        "video"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "meliora",
+        "meliora"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "proboque",
+        "proboque"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "deteriora",
+        "deteriora"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sequor",
+        "sequor"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p039",
+       "la-p258",
+       "la-v2660",
+       "la-p1041",
+       "la-p028",
+       "la-p1394",
+       "la-v2670",
+       "la-p065"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p039",
+    "la-p258",
+    "la-v2660",
+    "la-p1041",
+    "la-p028",
+    "la-p1394",
+    "la-v2670",
+    "la-p065"
+   ],
+   "destinos": {
+    "video": {
+     "lema": "video",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "funcao": "vejo",
+     "wiki": "https://en.wiktionary.org/wiki/video#Latin",
+     "card": "la-p039"
+    },
+    "meliora": {
+     "lema": "melior",
+     "classe": "adjetivo",
+     "forma": "acusativo neutro plural",
+     "funcao": "substantivado, objeto de video e de probo: as coisas melhores",
+     "wiki": "https://en.wiktionary.org/wiki/melior#Latin",
+     "card": "la-p258"
+    },
+    "proboque": {
+     "partes": [
+      {
+       "lema": "probo",
+       "classe": "verbo",
+       "forma": "presente do indicativo, 1ª pessoa do singular",
+       "funcao": "aprovo",
+       "wiki": "https://en.wiktionary.org/wiki/probo#Latin",
+       "card": "la-p1041"
+      },
+      {
+       "lema": "-que",
+       "classe": "conjunção",
+       "wiki": "https://en.wiktionary.org/wiki/-que#Latin",
+       "card": "la-p028"
+      }
+     ]
+    },
+    "deteriora": {
+     "lema": "deterior",
+     "classe": "adjetivo",
+     "forma": "acusativo neutro plural",
+     "funcao": "substantivado, objeto de sequor: as coisas piores",
+     "wiki": "https://en.wiktionary.org/wiki/deterior#Latin",
+     "card": "la-p1394"
+    },
+    "sequor": {
+     "lema": "sequor",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "funcao": "sigo",
+     "wiki": "https://en.wiktionary.org/wiki/sequor#Latin",
+     "card": "la-p065"
+    }
+   }
+  },
+  {
+   "id": "seneca/ducunt-volentem-fata",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Ducunt volentem fata",
+   "autor": "Sêneca",
+   "ano": null,
+   "biblioteca": "/biblioteca/seneca/ducunt-volentem-fata/",
+   "blocos": [
+    [
+     {
+      "t": "Ducunt volentem fata, nolentem trahunt.",
+      "p": [
+       [
+        "Ducunt",
+        "ducunt"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "volentem",
+        "volentem"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "fata",
+        "fata"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "nolentem",
+        "nolentem"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "trahunt",
+        "trahunt"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p1390",
+       "la-v2665",
+       "la-p155",
+       "la-v2659",
+       "la-p211",
+       "la-v479",
+       "la-p034",
+       "la-v2658",
+       "la-p1391",
+       "la-v2666"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p1390",
+    "la-v2665",
+    "la-p155",
+    "la-v2659",
+    "la-p211",
+    "la-v479",
+    "la-p034",
+    "la-v2658",
+    "la-p1391",
+    "la-v2666"
+   ],
+   "destinos": {
+    "ducunt": {
+     "lema": "duco",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural",
+     "funcao": "conduzem",
+     "wiki": "https://en.wiktionary.org/wiki/duco#Latin",
+     "card": "la-p1390"
+    },
+    "volentem": {
+     "lema": "volo",
+     "classe": "verbo",
+     "forma": "particípio presente, acusativo masculino singular",
+     "funcao": "substantivado, objeto de ducunt: quem quer",
+     "wiki": "https://en.wiktionary.org/wiki/volo#Latin",
+     "card": "la-p155"
+    },
+    "fata": {
+     "lema": "fatum",
+     "classe": "substantivo neutro",
+     "forma": "nominativo plural",
+     "funcao": "sujeito de ducunt e de trahunt: os fados",
+     "wiki": "https://en.wiktionary.org/wiki/fatum#Latin",
+     "card": "la-p211"
+    },
+    "nolentem": {
+     "lema": "nolo",
+     "classe": "verbo",
+     "forma": "particípio presente, acusativo masculino singular",
+     "funcao": "substantivado, objeto de trahunt: quem não quer",
+     "wiki": "https://en.wiktionary.org/wiki/nolo#Latin",
+     "card": "la-p034"
+    },
+    "trahunt": {
+     "lema": "traho",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do plural",
+     "funcao": "arrastam",
+     "wiki": "https://en.wiktionary.org/wiki/traho#Latin",
+     "card": "la-p1391"
+    }
+   }
+  },
+  {
+   "id": "ovidio/est-deus-in-nobis",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Est deus in nobis",
+   "autor": "Ovídio",
+   "ano": null,
+   "biblioteca": "/biblioteca/ovidio/est-deus-in-nobis/",
+   "blocos": [
+    [
+     {
+      "t": "Est deus in nobis; agitante calescimus illo.",
+      "p": [
+       [
+        "Est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "deus",
+        "deus"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "in",
+        "in"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "nobis",
+        "nobis"
+       ],
+       [
+        "; ",
+        null
+       ],
+       [
+        "agitante",
+        "agitante"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "calescimus",
+        "calescimus"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "illo",
+        "illo"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p003",
+       "la-v010",
+       "la-p001",
+       "la-p022",
+       "la-p079",
+       "la-v213",
+       "la-p1392",
+       "la-v2668",
+       "la-p1393",
+       "la-v2669",
+       "la-p215",
+       "la-v452"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p003",
+    "la-v010",
+    "la-p001",
+    "la-p022",
+    "la-p079",
+    "la-v213",
+    "la-p1392",
+    "la-v2668",
+    "la-p1393",
+    "la-v2669",
+    "la-p215",
+    "la-v452"
+   ],
+   "destinos": {
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "funcao": "há",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "deus": {
+     "lema": "deus",
+     "classe": "substantivo masculino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de est: um deus",
+     "wiki": "https://en.wiktionary.org/wiki/deus#Latin",
+     "card": "la-p001"
+    },
+    "in": {
+     "lema": "in",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "wiki": "https://en.wiktionary.org/wiki/in#Latin",
+     "card": "la-p022"
+    },
+    "nobis": {
+     "lema": "nos",
+     "classe": "pronome",
+     "forma": "ablativo plural",
+     "funcao": "depois de in: nós",
+     "wiki": "https://en.wiktionary.org/wiki/nos#Latin",
+     "card": "la-p079"
+    },
+    "agitante": {
+     "lema": "agito",
+     "classe": "verbo",
+     "forma": "particípio presente, ablativo masculino singular",
+     "funcao": "concorda com illo: ablativo absoluto",
+     "wiki": "https://en.wiktionary.org/wiki/agito#Latin",
+     "card": "la-p1392"
+    },
+    "calescimus": {
+     "lema": "calesco",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do plural",
+     "funcao": "aquecemo-nos, ardemos",
+     "wiki": "https://en.wiktionary.org/wiki/calesco#Latin",
+     "card": "la-p1393"
+    },
+    "illo": {
+     "lema": "ille",
+     "classe": "pronome",
+     "forma": "ablativo masculino singular",
+     "funcao": "retoma deus; com agitante: quando ele nos agita",
+     "wiki": "https://en.wiktionary.org/wiki/ille#Latin",
+     "card": "la-p215"
+    }
+   }
+  },
+  {
+   "id": "cicero/alter-idem",
+   "idioma": "la",
+   "tipo": "prosa",
+   "titulo": "Tamquam alter idem",
+   "autor": "Cícero",
+   "ano": null,
+   "biblioteca": "/biblioteca/cicero/alter-idem/",
+   "blocos": [
+    [
+     {
+      "t": "Est enim is qui est tamquam alter idem.",
+      "p": [
+       [
+        "Est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "enim",
+        "enim"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "is",
+        "is"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "qui",
+        "qui"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "tamquam",
+        "tamquam"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "alter",
+        "alter"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "idem",
+        "idem"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p003",
+       "la-v010",
+       "la-p895",
+       "la-p171",
+       "la-v379",
+       "la-p064",
+       "la-v171",
+       "la-p604",
+       "la-p672",
+       "la-p180",
+       "la-v404"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p003",
+    "la-v010",
+    "la-p895",
+    "la-p171",
+    "la-v379",
+    "la-p064",
+    "la-v171",
+    "la-p604",
+    "la-p672",
+    "la-p180",
+    "la-v404"
+   ],
+   "destinos": {
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "enim": {
+     "lema": "enim",
+     "classe": "conjunção",
+     "funcao": "pois",
+     "wiki": "https://en.wiktionary.org/wiki/enim#Latin",
+     "card": "la-p895"
+    },
+    "is": {
+     "lema": "is",
+     "classe": "pronome",
+     "forma": "nominativo masculino singular",
+     "funcao": "antecedente de qui: aquele",
+     "wiki": "https://en.wiktionary.org/wiki/is#Latin",
+     "card": "la-p171"
+    },
+    "qui": {
+     "lema": "qui",
+     "classe": "pronome",
+     "forma": "nominativo masculino singular",
+     "funcao": "relativo, sujeito do segundo est: que",
+     "wiki": "https://en.wiktionary.org/wiki/qui#Latin",
+     "card": "la-p064"
+    },
+    "tamquam": {
+     "lema": "tamquam",
+     "classe": "advérbio",
+     "funcao": "como que",
+     "wiki": "https://en.wiktionary.org/wiki/tamquam#Latin",
+     "card": "la-p604"
+    },
+    "alter": {
+     "lema": "alter",
+     "classe": "adjetivo",
+     "forma": "nominativo masculino singular",
+     "funcao": "com idem: um outro",
+     "wiki": "https://en.wiktionary.org/wiki/alter#Latin",
+     "card": "la-p672"
+    },
+    "idem": {
+     "lema": "idem",
+     "classe": "pronome",
+     "forma": "nominativo masculino singular",
+     "funcao": "com alter: outro eu, outro igual a si",
+     "wiki": "https://en.wiktionary.org/wiki/idem#Latin",
+     "card": "la-p180"
+    }
+   }
+  },
+  {
+   "id": "fedro/numquam-est-fidelis",
+   "idioma": "la",
+   "tipo": "poema",
+   "titulo": "Numquam est fidelis",
+   "autor": "Fedro",
+   "ano": null,
+   "biblioteca": "/biblioteca/fedro/numquam-est-fidelis/",
+   "blocos": [
+    [
+     {
+      "t": "Numquam est fidelis cum potente societas.",
+      "p": [
+       [
+        "Numquam",
+        "numquam"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "est",
+        "est"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "fidelis",
+        "fidelis"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "cum",
+        "cum"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "potente",
+        "potente"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "societas",
+        "societas"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "la-p1377",
+       "la-p003",
+       "la-v010",
+       "la-p416",
+       "la-p053",
+       "la-p315",
+       "la-v2661",
+       "la-p1396"
+      ]
+     }
+    ]
+   ],
+   "requerTodas": [
+    "la-p1377",
+    "la-p003",
+    "la-v010",
+    "la-p416",
+    "la-p053",
+    "la-p315",
+    "la-v2661",
+    "la-p1396"
+   ],
+   "destinos": {
+    "numquam": {
+     "lema": "numquam",
+     "classe": "advérbio",
+     "funcao": "nunca",
+     "wiki": "https://en.wiktionary.org/wiki/numquam#Latin",
+     "card": "la-p1377"
+    },
+    "est": {
+     "lema": "sum",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 3ª pessoa do singular",
+     "wiki": "https://en.wiktionary.org/wiki/sum#Latin",
+     "card": "la-p003"
+    },
+    "fidelis": {
+     "lema": "fidelis",
+     "classe": "adjetivo",
+     "forma": "nominativo feminino singular",
+     "funcao": "concorda com societas: fiel, segura",
+     "wiki": "https://en.wiktionary.org/wiki/fidelis#Latin",
+     "card": "la-p416"
+    },
+    "cum": {
+     "lema": "cum",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "wiki": "https://en.wiktionary.org/wiki/cum#Latin",
+     "card": "la-p053"
+    },
+    "potente": {
+     "lema": "potens",
+     "classe": "adjetivo",
+     "forma": "ablativo masculino singular",
+     "funcao": "substantivado, depois de cum: o poderoso",
+     "wiki": "https://en.wiktionary.org/wiki/potens#Latin",
+     "card": "la-p315"
+    },
+    "societas": {
+     "lema": "societas",
+     "classe": "substantivo feminino",
+     "forma": "nominativo singular",
+     "funcao": "sujeito de est: a aliança",
+     "wiki": "https://en.wiktionary.org/wiki/societas#Latin",
+     "card": "la-p1396"
     }
    }
   }

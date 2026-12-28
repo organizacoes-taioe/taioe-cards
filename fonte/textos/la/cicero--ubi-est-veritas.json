@@ -1,0 +1,86 @@
+{
+ "id": "cicero/ubi-est-veritas",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Sed ubi est veritas?",
+ "autor": "Cícero",
+ "ano": null,
+ "biblioteca": "/biblioteca/cicero/ubi-est-veritas/",
+ "ordem": 143,
+ "fonte": "Da natureza dos deuses, I,67",
+ "blocos": [
+  [
+   {
+    "t": "Sed ubi est veritas?",
+    "p": [
+     [
+      "Sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ubi",
+      "ubi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "veritas",
+      "veritas"
+     ],
+     [
+      "?",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "ubi": {
+   "lema": "ubi",
+   "classe": "advérbio",
+   "funcao": "onde",
+   "card": "la-p082",
+   "wiki": "https://en.wiktionary.org/wiki/ubi#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "está",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "veritas": {
+   "lema": "veritas",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: a verdade",
+   "card": "la-p010",
+   "wiki": "https://en.wiktionary.org/wiki/veritas#Latin"
+  }
+ }
+}

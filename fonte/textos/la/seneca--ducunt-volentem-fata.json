@@ -1,0 +1,109 @@
+{
+ "id": "seneca/ducunt-volentem-fata",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Ducunt volentem fata",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/ducunt-volentem-fata/",
+ "ordem": 159,
+ "fonte": "Cartas a Lucílio, 107,11",
+ "blocos": [
+  [
+   {
+    "t": "Ducunt volentem fata, nolentem trahunt.",
+    "p": [
+     [
+      "Ducunt",
+      "ducunt"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "volentem",
+      "volentem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fata",
+      "fata"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "nolentem",
+      "nolentem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "trahunt",
+      "trahunt"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2665",
+     "la-v2659",
+     "la-v479",
+     "la-v2658",
+     "la-v2666"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "ducunt": {
+   "lema": "duco",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "funcao": "conduzem",
+   "card": "la-p1390",
+   "wiki": "https://en.wiktionary.org/wiki/duco#Latin"
+  },
+  "volentem": {
+   "lema": "volo",
+   "classe": "verbo",
+   "forma": "particípio presente, acusativo masculino singular",
+   "funcao": "substantivado, objeto de ducunt: quem quer",
+   "card": "la-p155",
+   "wiki": "https://en.wiktionary.org/wiki/volo#Latin"
+  },
+  "fata": {
+   "lema": "fatum",
+   "classe": "substantivo neutro",
+   "forma": "nominativo plural",
+   "funcao": "sujeito de ducunt e de trahunt: os fados",
+   "card": "la-p211",
+   "wiki": "https://en.wiktionary.org/wiki/fatum#Latin"
+  },
+  "nolentem": {
+   "lema": "nolo",
+   "classe": "verbo",
+   "forma": "particípio presente, acusativo masculino singular",
+   "funcao": "substantivado, objeto de trahunt: quem não quer",
+   "card": "la-p034",
+   "wiki": "https://en.wiktionary.org/wiki/nolo#Latin"
+  },
+  "trahunt": {
+   "lema": "traho",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "funcao": "arrastam",
+   "card": "la-p1391",
+   "wiki": "https://en.wiktionary.org/wiki/traho#Latin"
+  }
+ }
+}

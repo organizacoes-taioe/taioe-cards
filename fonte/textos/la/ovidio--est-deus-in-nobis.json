@@ -1,0 +1,140 @@
+{
+ "id": "ovidio/est-deus-in-nobis",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Est deus in nobis",
+ "autor": "Ovídio",
+ "ano": null,
+ "biblioteca": "/biblioteca/ovidio/est-deus-in-nobis/",
+ "ordem": 160,
+ "fonte": "Fastos, VI,5",
+ "blocos": [
+  [
+   {
+    "t": "Est deus in nobis; agitante calescimus illo.",
+    "p": [
+     [
+      "Est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "deus",
+      "deus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "in",
+      "in"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nobis",
+      "nobis"
+     ],
+     [
+      "; ",
+      null
+     ],
+     [
+      "agitante",
+      "agitante"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "calescimus",
+      "calescimus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "illo",
+      "illo"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010",
+     "la-v213",
+     "la-v2668",
+     "la-v2669",
+     "la-v452"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "há",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "deus": {
+   "lema": "deus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: um deus",
+   "card": "la-p001",
+   "wiki": "https://en.wiktionary.org/wiki/deus#Latin"
+  },
+  "in": {
+   "lema": "in",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p022",
+   "wiki": "https://en.wiktionary.org/wiki/in#Latin"
+  },
+  "nobis": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "ablativo plural",
+   "funcao": "depois de in: nós",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  },
+  "agitante": {
+   "lema": "agito",
+   "classe": "verbo",
+   "forma": "particípio presente, ablativo masculino singular",
+   "funcao": "concorda com illo: ablativo absoluto",
+   "card": "la-p1392",
+   "wiki": "https://en.wiktionary.org/wiki/agito#Latin"
+  },
+  "calescimus": {
+   "lema": "calesco",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do plural",
+   "funcao": "aquecemo-nos, ardemos",
+   "card": "la-p1393",
+   "wiki": "https://en.wiktionary.org/wiki/calesco#Latin"
+  },
+  "illo": {
+   "lema": "ille",
+   "classe": "pronome",
+   "forma": "ablativo masculino singular",
+   "funcao": "retoma deus; com agitante: quando ele nos agita",
+   "card": "la-p215",
+   "wiki": "https://en.wiktionary.org/wiki/ille#Latin"
+  }
+ }
+}

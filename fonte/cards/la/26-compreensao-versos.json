@@ -22197,5 +22197,291 @@
    "la-v597"
   ],
   "conjunto": "q-t930"
+ },
+ {
+  "id": "la-qt933a",
+  "tipo": "compreensao",
+  "la": "Qui nimium multis «non amo» dicit, amat.",
+  "pergunta": "Quem ama, segundo a frase?",
+  "pt": "quem repete que não ama",
+  "aceitas": [
+   "quem repete que não ama."
+  ],
+  "distratores": [
+   "quem ouve que não é amado",
+   "quem ama muita gente",
+   "quem diz a todos que ama",
+   "quem não diz nada"
+  ],
+  "nota": "Qui, nominativo, é o sujeito de dicit, e a oração inteira é o sujeito de amat.\nMultis, dativo: são os que ouvem.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Remédios do amor, 648",
+  "de": "la-t933",
+  "requerTodas": [
+   "la-p064",
+   "la-p897",
+   "la-p214",
+   "la-p066",
+   "la-p037",
+   "la-p122",
+   "la-v171",
+   "la-v573",
+   "la-v299",
+   "la-v1360"
+  ],
+  "conjunto": "q-t933"
+ },
+ {
+  "id": "la-qt939a",
+  "tipo": "compreensao",
+  "la": "Non enim vivere bonum est, sed bene vivere.",
+  "pergunta": "O que é um bem, segundo a frase?",
+  "pt": "viver bem",
+  "aceitas": [
+   "viver bem."
+  ],
+  "distratores": [
+   "viver muito",
+   "só viver",
+   "não viver",
+   "ser bom"
+  ],
+  "nota": "Sed bene vivere: depois de sed subentende-se bonum est.\nNon vai com vivere: só viver ainda não é o bem.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Cartas a Lucílio, 70,4",
+  "de": "la-t939",
+  "requerTodas": [
+   "la-p066",
+   "la-p895",
+   "la-p508",
+   "la-p006",
+   "la-p003",
+   "la-p107",
+   "la-p160",
+   "la-v1044",
+   "la-v047",
+   "la-v010"
+  ],
+  "conjunto": "q-t939"
+ },
+ {
+  "id": "la-qt941a",
+  "tipo": "compreensao",
+  "la": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+  "pergunta": "Qual é a causa, segundo Sêneca?",
+  "pt": "a nossa falta de ousadia",
+  "aceitas": [
+   "a nossa falta de ousadia."
+  ],
+  "distratores": [
+   "a dificuldade das coisas",
+   "a ousadia dos outros",
+   "a nossa falta de força",
+   "o tamanho das coisas"
+  ],
+  "nota": "Sed quia non audemus: a causa verdadeira vem depois de sed.\nNon quia difficilia sunt: a causa negada.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Cartas a Lucílio, 104,26",
+  "de": "la-t941",
+  "requerTodas": [
+   "la-p066",
+   "la-p174",
+   "la-p914",
+   "la-p003",
+   "la-p139",
+   "la-p107",
+   "la-v2663",
+   "la-v013",
+   "la-v1821"
+  ],
+  "conjunto": "q-t941"
+ },
+ {
+  "id": "la-qt945a",
+  "tipo": "compreensao",
+  "la": "Omnia, Lucili, aliena sunt, tempus tantum nostrum est.",
+  "pergunta": "O que é nosso?",
+  "pt": "só o tempo",
+  "aceitas": [
+   "só o tempo."
+  ],
+  "distratores": [
+   "tudo",
+   "o que é dos outros",
+   "só Lucílio",
+   "nem o tempo"
+  ],
+  "nota": "Nostrum, neutro singular, é o predicativo de tempus.\nO predicativo de omnia é aliena.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Cartas a Lucílio, 1,3",
+  "de": "la-t945",
+  "requerTodas": [
+   "la-p019",
+   "la-p995",
+   "la-p003",
+   "la-p126",
+   "la-p125",
+   "la-p089",
+   "la-v076",
+   "la-v2664",
+   "la-v013",
+   "la-v224",
+   "la-v010"
+  ],
+  "conjunto": "q-t945"
+ },
+ {
+  "id": "la-qt947a",
+  "tipo": "compreensao",
+  "la": "Video meliora proboque, deteriora sequor.",
+  "pergunta": "O que Medeia faz com o melhor?",
+  "pt": "vê e aprova",
+  "aceitas": [
+   "vê e aprova."
+  ],
+  "distratores": [
+   "vê e segue",
+   "aprova e segue",
+   "vê e despreza",
+   "segue sem ver"
+  ],
+  "nota": "Meliora, acusativo, é o objeto de video e de probo.\nO objeto de sequor é deteriora, o pior.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Metamorfoses, VII,20–21",
+  "de": "la-t947",
+  "requerTodas": [
+   "la-p039",
+   "la-p258",
+   "la-p1041",
+   "la-p028",
+   "la-p1394",
+   "la-p065",
+   "la-v2660",
+   "la-v2670"
+  ],
+  "conjunto": "q-t947"
+ },
+ {
+  "id": "la-qt948a",
+  "tipo": "compreensao",
+  "la": "Ducunt volentem fata, nolentem trahunt.",
+  "pergunta": "Quem os fados arrastam?",
+  "pt": "quem não quer ir",
+  "aceitas": [
+   "quem não quer ir."
+  ],
+  "distratores": [
+   "quem quer ir",
+   "quem os conduz",
+   "todos os homens",
+   "quem vai depressa"
+  ],
+  "nota": "Nolentem, acusativo, é o objeto de trahunt.\nVolentem é o objeto de ducunt: esse os fados conduzem.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Cartas a Lucílio, 107,11",
+  "de": "la-t948",
+  "requerTodas": [
+   "la-p1390",
+   "la-p155",
+   "la-p211",
+   "la-p034",
+   "la-p1391",
+   "la-v2665",
+   "la-v2659",
+   "la-v479",
+   "la-v2658",
+   "la-v2666"
+  ],
+  "conjunto": "q-t948"
+ },
+ {
+  "id": "la-qt949a",
+  "tipo": "compreensao",
+  "la": "Est deus in nobis; agitante calescimus illo.",
+  "pergunta": "Quem agita?",
+  "pt": "o deus",
+  "aceitas": [
+   "o deus."
+  ],
+  "distratores": [
+   "nós",
+   "o poeta",
+   "o calor",
+   "ninguém"
+  ],
+  "nota": "Illo retoma deus e, no ablativo com agitante, é quem agita.\nCalescimus, 1ª pessoa do plural: nós somos os que ardem.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Fastos, VI,5",
+  "de": "la-t949",
+  "requerTodas": [
+   "la-p003",
+   "la-p001",
+   "la-p022",
+   "la-p079",
+   "la-p1392",
+   "la-p1393",
+   "la-p215",
+   "la-v010",
+   "la-v213",
+   "la-v2668",
+   "la-v2669",
+   "la-v452"
+  ],
+  "conjunto": "q-t949"
+ },
+ {
+  "id": "la-qt951a",
+  "tipo": "compreensao",
+  "la": "Numquam est fidelis cum potente societas.",
+  "pergunta": "O que nunca é fiel?",
+  "pt": "a aliança",
+  "aceitas": [
+   "a aliança."
+  ],
+  "distratores": [
+   "o poderoso",
+   "o amigo",
+   "o fraco",
+   "a promessa"
+  ],
+  "nota": "Fidelis, nominativo, é o predicativo de societas.\nPotente, ablativo com cum: com quem se faz a aliança.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "fonte": "Fábulas, I,5,1",
+  "de": "la-t951",
+  "requerTodas": [
+   "la-p1377",
+   "la-p003",
+   "la-p416",
+   "la-p053",
+   "la-p315",
+   "la-p1396",
+   "la-v010",
+   "la-v2661"
+  ],
+  "conjunto": "q-t951"
  }
 ]

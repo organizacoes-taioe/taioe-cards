@@ -1,0 +1,116 @@
+{
+ "id": "ovidio/video-meliora",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Video meliora proboque",
+ "autor": "Ovídio",
+ "ano": null,
+ "biblioteca": "/biblioteca/ovidio/video-meliora/",
+ "ordem": 158,
+ "fonte": "Metamorfoses, VII,20–21",
+ "blocos": [
+  [
+   {
+    "t": "Video meliora proboque, deteriora sequor.",
+    "p": [
+     [
+      "Video",
+      "video"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "meliora",
+      "meliora"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "proboque",
+      "proboque"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "deteriora",
+      "deteriora"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sequor",
+      "sequor"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2660",
+     "la-v2670"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "video": {
+   "lema": "video",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "vejo",
+   "card": "la-p039",
+   "wiki": "https://en.wiktionary.org/wiki/video#Latin"
+  },
+  "meliora": {
+   "lema": "melior",
+   "classe": "adjetivo",
+   "forma": "acusativo neutro plural",
+   "funcao": "substantivado, objeto de video e de probo: as coisas melhores",
+   "card": "la-p258",
+   "wiki": "https://en.wiktionary.org/wiki/melior#Latin"
+  },
+  "proboque": {
+   "partes": [
+    {
+     "lema": "probo",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "funcao": "aprovo",
+     "card": "la-p1041",
+     "wiki": "https://en.wiktionary.org/wiki/probo#Latin"
+    },
+    {
+     "lema": "-que",
+     "classe": "conjunção",
+     "card": "la-p028",
+     "wiki": "https://en.wiktionary.org/wiki/-que#Latin"
+    }
+   ]
+  },
+  "deteriora": {
+   "lema": "deterior",
+   "classe": "adjetivo",
+   "forma": "acusativo neutro plural",
+   "funcao": "substantivado, objeto de sequor: as coisas piores",
+   "card": "la-p1394",
+   "wiki": "https://en.wiktionary.org/wiki/deterior#Latin"
+  },
+  "sequor": {
+   "lema": "sequor",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "sigo",
+   "card": "la-p065",
+   "wiki": "https://en.wiktionary.org/wiki/sequor#Latin"
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "fedro/non-semper-ea-sunt",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Non semper ea sunt",
+ "autor": "Fedro",
+ "ano": null,
+ "biblioteca": "/biblioteca/fedro/non-semper-ea-sunt/",
+ "ordem": 155,
+ "fonte": "Fábulas, IV,2,5",
+ "blocos": [
+  [
+   {
+    "t": "Non semper ea sunt quae videntur.",
+    "p": [
+     [
+      "Non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "semper",
+      "semper"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ea",
+      "ea"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sunt",
+      "sunt"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quae",
+      "quae"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "videntur",
+      "videntur"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v380",
+     "la-v013",
+     "la-v172",
+     "la-v129"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "semper": {
+   "lema": "semper",
+   "classe": "advérbio",
+   "funcao": "sempre",
+   "card": "la-p087",
+   "wiki": "https://en.wiktionary.org/wiki/semper#Latin"
+  },
+  "ea": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "nominativo neutro plural",
+   "funcao": "sujeito de sunt, antecedente de quae: as coisas",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "sunt": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "quae": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo neutro plural",
+   "funcao": "relativo, retoma ea: o que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "videntur": {
+   "lema": "video",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural, voz passiva",
+   "funcao": "parecem",
+   "card": "la-p039",
+   "wiki": "https://en.wiktionary.org/wiki/video#Latin"
+  }
+ }
+}

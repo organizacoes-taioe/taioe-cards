@@ -1,0 +1,173 @@
+{
+ "id": "seneca/non-quia-difficilia-sunt",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Non quia difficilia sunt",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/non-quia-difficilia-sunt/",
+ "ordem": 152,
+ "fonte": "Cartas a Lucílio, 104,26",
+ "blocos": [
+  [
+   {
+    "t": "Non quia difficilia sunt, non audemus, sed quia non audemus, difficilia sunt.",
+    "p": [
+     [
+      "Non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quia",
+      "quia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "difficilia",
+      "difficilia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sunt",
+      "sunt"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "audemus",
+      "audemus"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quia",
+      "quia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "audemus",
+      "audemus"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "difficilia",
+      "difficilia#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sunt",
+      "sunt"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2663",
+     "la-v013",
+     "la-v1821"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "quia": {
+   "lema": "quia",
+   "classe": "conjunção",
+   "funcao": "porque",
+   "card": "la-p174",
+   "wiki": "https://en.wiktionary.org/wiki/quia#Latin"
+  },
+  "difficilia": {
+   "lema": "difficilis",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro plural",
+   "funcao": "substantivado, predicativo: difíceis (as coisas)",
+   "card": "la-p914",
+   "wiki": "https://en.wiktionary.org/wiki/difficilis#Latin"
+  },
+  "sunt": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "audemus": {
+   "lema": "audeo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do plural",
+   "funcao": "ousamos",
+   "card": "la-p139",
+   "wiki": "https://en.wiktionary.org/wiki/audeo#Latin"
+  },
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "difficilia#2": {
+   "lema": "difficilis",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro plural",
+   "funcao": "predicativo: difíceis (as coisas)",
+   "card": "la-p914",
+   "wiki": "https://en.wiktionary.org/wiki/difficilis#Latin"
+  }
+ }
+}

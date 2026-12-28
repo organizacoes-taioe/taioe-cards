@@ -1,0 +1,164 @@
+{
+ "id": "seneca/prope-est-a-te-deus",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Prope est a te deus",
+ "autor": "Sêneca",
+ "ano": null,
+ "biblioteca": "/biblioteca/seneca/prope-est-a-te-deus/",
+ "ordem": 157,
+ "fonte": "Cartas a Lucílio, 41,1",
+ "blocos": [
+  [
+   {
+    "t": "Prope est a te deus, tecum est, intus est.",
+    "p": [
+     [
+      "Prope",
+      "prope"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "deus",
+      "deus"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "tecum",
+      "tecum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "intus",
+      "intus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010",
+     "la-v248",
+     "la-v050"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "prope": {
+   "lema": "prope",
+   "classe": "preposição",
+   "funcao": "com a: perto de",
+   "card": "la-p1388",
+   "wiki": "https://en.wiktionary.org/wiki/prope#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "está",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "a": {
+   "lema": "ab",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "funcao": "com prope: de",
+   "card": "la-p108",
+   "wiki": "https://en.wiktionary.org/wiki/ab#Latin"
+  },
+  "te": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "ablativo singular",
+   "funcao": "depois de a: ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "deus": {
+   "lema": "deus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: o deus",
+   "card": "la-p001",
+   "wiki": "https://en.wiktionary.org/wiki/deus#Latin"
+  },
+  "tecum": {
+   "partes": [
+    {
+     "lema": "tu",
+     "classe": "pronome",
+     "forma": "ablativo singular",
+     "funcao": "depois de cum",
+     "card": "la-p007",
+     "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+    },
+    {
+     "lema": "cum",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "card": "la-p053",
+     "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+    }
+   ]
+  },
+  "intus": {
+   "lema": "intus",
+   "classe": "advérbio",
+   "funcao": "dentro",
+   "card": "la-p1389",
+   "wiki": "https://en.wiktionary.org/wiki/intus#Latin"
+  }
+ }
+}

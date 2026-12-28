@@ -1,0 +1,145 @@
+{
+ "id": "cicero/alter-idem",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Tamquam alter idem",
+ "autor": "Cícero",
+ "ano": null,
+ "biblioteca": "/biblioteca/cicero/alter-idem/",
+ "ordem": 161,
+ "fonte": "Da amizade, 80",
+ "blocos": [
+  [
+   {
+    "t": "Est enim is qui est tamquam alter idem.",
+    "p": [
+     [
+      "Est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "enim",
+      "enim"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "is",
+      "is"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "qui",
+      "qui"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tamquam",
+      "tamquam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "alter",
+      "alter"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "idem",
+      "idem"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v010",
+     "la-v379",
+     "la-v171",
+     "la-v404"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "enim": {
+   "lema": "enim",
+   "classe": "conjunção",
+   "funcao": "pois",
+   "card": "la-p895",
+   "wiki": "https://en.wiktionary.org/wiki/enim#Latin"
+  },
+  "is": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "antecedente de qui: aquele",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "qui": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "relativo, sujeito do segundo est: que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "tamquam": {
+   "lema": "tamquam",
+   "classe": "advérbio",
+   "funcao": "como que",
+   "card": "la-p604",
+   "wiki": "https://en.wiktionary.org/wiki/tamquam#Latin"
+  },
+  "alter": {
+   "lema": "alter",
+   "classe": "adjetivo",
+   "forma": "nominativo masculino singular",
+   "funcao": "com idem: um outro",
+   "card": "la-p672",
+   "wiki": "https://en.wiktionary.org/wiki/alter#Latin"
+  },
+  "idem": {
+   "lema": "idem",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "com alter: outro eu, outro igual a si",
+   "card": "la-p180",
+   "wiki": "https://en.wiktionary.org/wiki/idem#Latin"
+  }
+ }
+}

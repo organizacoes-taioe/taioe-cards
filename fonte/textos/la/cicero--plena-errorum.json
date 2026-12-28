@@ -1,0 +1,106 @@
+{
+ "id": "cicero/plena-errorum",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Plena errorum omnia",
+ "autor": "Cícero",
+ "ano": null,
+ "biblioteca": "/biblioteca/cicero/plena-errorum/",
+ "ordem": 148,
+ "fonte": "Tusculanas, I,104",
+ "blocos": [
+  [
+   {
+    "t": "Sed plena errorum sunt omnia.",
+    "p": [
+     [
+      "Sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "plena",
+      "plena"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "errorum",
+      "errorum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sunt",
+      "sunt"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "omnia",
+      "omnia"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v251",
+     "la-v2673",
+     "la-v013",
+     "la-v076"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "plena": {
+   "lema": "plenus",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro plural",
+   "funcao": "predicativo de omnia: cheias",
+   "card": "la-p111",
+   "wiki": "https://en.wiktionary.org/wiki/plenus#Latin"
+  },
+  "errorum": {
+   "lema": "error",
+   "classe": "substantivo masculino",
+   "forma": "genitivo plural",
+   "funcao": "de que estão cheias: de erros",
+   "card": "la-p1398",
+   "wiki": "https://en.wiktionary.org/wiki/error#Latin"
+  },
+  "sunt": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "funcao": "estão",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "omnia": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro plural",
+   "funcao": "sujeito de sunt: todas as coisas, tudo",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  }
+ }
+}
