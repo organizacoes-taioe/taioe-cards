@@ -8,7 +8,7 @@
    são palavra de texto (Motor.vezDoTexto), em rodízio entre os textos; o verso é lido assim que
    as palavras dele fecham a ida. O aluno é de mentira (as chances de simular-fila.js) e começa
    com uma volta parecida com a do Gere em 19/12 e parte das palavras dos textos já sabida.
-   Ficam ativos um poema e uma prosa; terminou um, entra o seguinte do mesmo tipo.
+   Ficam em estudo os 3 com menos palavras faltando, como no app (até 28/12/2026, um poema e uma prosa).
 
    Uso: node fonte/simular-textos.js [--regra=peso|atual|semfuro|varia] [--peso=2] [--fim=3] [--poucas=6] [--latim]
                                      [--dias=120] [--semente=11] [--sabe=50] [--lingua=es] [--todos]
@@ -70,23 +70,22 @@ JUNTA.forEach((l, i) => l.forEach((q, j) => { for (let k = 0; k < q; k++) sabido
 const DOS_TEXTOS = new Set(TEXTOS.flatMap(requerDe));
 for (const id of DOS_TEXTOS) if (Math.random() < SABE) sabido(id, 3 + Math.floor(Math.random() * 2), 2 + Math.floor(Math.random() * 3));
 
-/* a escolha: um poema e uma prosa; terminou, entra o seguinte do mesmo tipo */
-const escolha = { textos: [], propria: true, em: ha(0) };
+/* em estudo, os 3 com menos palavras faltando (Motor.filaDosTextos, desde 28/12/2026); a marca é o
+   dia em que o texto entrou em estudo pela primeira vez */
 const MARCA = {};   // id → { tipo, desde, faltavam, versos }
-function proximoDe(tipo) {
-  return TEXTOS.find(t => t.tipo === tipo && !MARCA[t.id] && M.textoEscolhivel(t, TEXTOS, p.lidos) &&
-    M.faltamNoTexto(t, p.cards, p.arquivados, 0).length >= 4) || null;
+let trocas = 0;
+const ativos = () => M.textosAtivos(null, TEXTOS, p.cards, p.arquivados, p.lidos);
+function marcar() {
+  for (const t of ativos()) {
+    if (MARCA[t.id]) continue;
+    trocas++;
+    MARCA[t.id] = { tipo: t.tipo, desde: AGORA, faltavam: M.faltamNoTexto(t, p.cards, p.arquivados, 0).length, versos: M.versosDoTexto(t).length };
+  }
 }
-function ativar(tipo) {
-  const t = proximoDe(tipo);
-  if (!t) return;
-  escolha.textos.push(t.id);
-  MARCA[t.id] = { tipo, desde: AGORA, faltavam: M.faltamNoTexto(t, p.cards, p.arquivados, 0).length, versos: M.versosDoTexto(t).length };
-}
-const ativos = () => M.textosAtivos(escolha, TEXTOS, p.cards, p.arquivados, p.lidos);
 const FEITOS = [], VERSOS = { poema: 0, prosa: 0 };
 let furos = { poema: 0, prosa: 0 };
 function lerVersos() {
+  marcar();
   for (const t of ativos()) {
     const vistos = M.versosVistos(t, p.lidos), total = M.versosDoTexto(t).length;
     const prontos = M.versosProntos(t, p.cards, p.arquivados, vistos);
@@ -97,8 +96,6 @@ function lerVersos() {
       p.lidos[t.id] = 1;
       const m = MARCA[t.id];
       FEITOS.push({ id: t.id, tipo: t.tipo, dias: (AGORA - m.desde) / 864e5, faltavam: m.faltavam, versos: m.versos, fim: (AGORA - inicio) / 864e5 });
-      escolha.textos.splice(escolha.textos.indexOf(t.id), 1);
-      ativar(t.tipo);
     }
   }
 }
@@ -117,7 +114,7 @@ function pesosDosTextos() {
 let inedito = 1, ultimos = [], ultimaChance = 0;
 const esperaDe = id => p.esperas[id] || 0;
 function proximoNovo() {
-  const soltam = M.textosQueSoltamPalavras(escolha, TEXTOS, p.cards, p.arquivados, p.lidos);
+  const soltam = M.textosQueSoltamPalavras(null, TEXTOS, p.cards, p.arquivados, p.lidos);
   const doTexto = M.palavrasDosTextos(soltam, p.cards, p.arquivados);
   if (doTexto.length) {
     const dos = new Set(soltam.flatMap(requerDe));
@@ -173,7 +170,8 @@ function responder(id) {
   return estreia;
 }
 
-ativar('poema'); ativar('prosa');
+lerVersos();
+const PRONTOS = FEITOS.length;   // já dava para ler no primeiro dia
 const SESSOES = [[8, 30], [12, 30], [18, 30], [21, 30]];
 const pad = (x, n) => String(x).padStart(n);
 const DIARIO = [];
@@ -215,5 +213,6 @@ for (const tipo of ['poema', 'prosa']) {
   console.log('  ' + tipo + ': ' + r.textos + ' lidos · ' + r.dias.toFixed(1) + ' dias por texto (' + r.faltavam.toFixed(0) + ' palavras faltando, ' + r.porPalavra.toFixed(2) +
     ' dia por palavra) · ' + r.versosDia.toFixed(2) + ' versos/dia · furos ' + r.furos);
 }
+console.log('  prontos no primeiro dia: ' + PRONTOS + ' · textos que entraram em estudo: ' + trocas + ' · dia do último lido: ' + Math.round(FEITOS.length ? FEITOS[FEITOS.length - 1].fim : 0));
 console.log('  cards novos por dia: ' + resumo.geral.novosDia.toFixed(1) + ' · ida média: ' + resumo.geral.ida.toFixed(0) +
   ' · da estreia ao fim da ida (mediana): palavra de texto ' + resumo.geral.idaTexto.toFixed(1) + ' d, outras ' + resumo.geral.idaOutras.toFixed(1) + ' d');

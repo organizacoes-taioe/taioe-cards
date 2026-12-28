@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /* ────────────────────────────────────────────────────────────────
    fonte/testar-textos.js — confere no motor os textos da Biblioteca
-   (PLANO.md, seção 9): o card de leitura, a escolha dos textos (o automático
-   e a da pessoa), os versos prontos e o rodízio das palavras. Node puro; sai
+   (PLANO.md, seção 9): o card de leitura, a fila dos textos (os 3 com menos palavras
+   faltando e o pedido na Biblioteca), os versos prontos e o rodízio das palavras. Node puro; sai
    com 1 se alguma conferência falhar.
 
    Uso:  node fonte/testar-textos.js
@@ -91,34 +91,45 @@ ok(M.versosProntos(P1, { a: naIda('a'), b: dominado('b') }, {}, 1) === 1, 'e esp
 const and1 = M.andamentoDoTexto(P1, { a: naIda('a'), b: dominado('b') }, {}, 1);
 ok(and1.faltam === 2 && and1.quais.join() === 'c,d', 'o andamento com os lidos conta só os versos não lidos, e diz quais');
 
-/* ═══════════ 3. a escolha ═══════════ */
-secao('escolha dos textos');
+/* ═══════════ 3. a fila: os 3 com menos palavras faltando (28/12/2026) ═══════════ */
+secao('a fila dos textos');
 const P2 = poema('p2', 2, [['e'], ['f']]);
 const P3 = poema('p3', 3, [['g'], ['h']]);
 const SEM_FILA = Object.assign(poema('livre', undefined, [['i']]), { fila: undefined });
 const TEXTOS = [P3, SEM_FILA, P2, P1];
-const AGORA = Date.parse('2026-10-20T12:00:00Z');
+const ids = l => l.map(t => t.id).join();
+const fila = (textos, estados, lidos, escolha) => ids(M.filaDosTextos(escolha || null, textos, estados || {}, {}, lidos || {}));
+const emEstudo = (textos, estados, lidos, escolha) => ids(M.textosAtivos(escolha || null, textos, estados || {}, {}, lidos || {}));
+const soltam = (textos, estados, lidos, escolha) => ids(M.textosQueSoltamPalavras(escolha || null, textos, estados || {}, {}, lidos || {}));
+const todas = (...ts) => Object.fromEntries(ts.flatMap(x => x.requerTodas).map(id => [id, visto(id)]));
+ok(fila(TEXTOS) === 'livre,p2,p3,p1', 'do que falta menos ao que falta mais; no empate, o campo «fila»');
+ok(emEstudo(TEXTOS) === 'livre,p2,p3', 'em estudo, os 3 primeiros, sem ninguém escolher');
+ok(emEstudo(TEXTOS, {}, { livre: 'x' }) === 'p2,p3,p1', 'terminou um, entra o seguinte');
+ok(emEstudo(TEXTOS, {}, { livre: 'x', p1: 'x', p2: 'x', p3: 'x' }) === '', 'todos lidos: nenhum');
+ok(fila(TEXTOS, { a: dominado('a'), b: dominado('b'), c: dominado('c'), d: dominado('d') }) === 'p1,livre,p2,p3', 'a troca é na hora: o que passou a faltar menos vai para a frente');
+ok(fila(TEXTOS, {}, { 'p3#1': 'x' }) === 'p3,livre,p2,p1', 'no empate, o que já começou a ser lido');
+ok(fila(TEXTOS, {}, {}, { textos: ['p1'], em: 'z', propria: true }) === 'livre,p2,p3,p1', 'a escolha que a pessoa fazia até 28/12/2026 não vale mais');
+ok(fila(TEXTOS, {}, {}, { textos: [], em: 'z', propria: true }) === 'livre,p2,p3,p1', 'nem o «nenhum texto»');
 
-let e = M.escolhaDosTextos(null, TEXTOS, {}, {}, {}, AGORA);
-ok(e.textos.length === 1 && e.textos[0] === 'p1' && e.propria === false, 'sem escolha, o primeiro da fila');
-ok(M.escolhaDosTextos(e, TEXTOS, {}, {}, {}, AGORA + 1000) === e, 'nada mudou: o mesmo objeto (nada a gravar)');
-const sabeP1 = { a: dominado('a'), b: dominado('b'), c: dominado('c') };
-ok(M.escolhaDosTextos(null, TEXTOS, sabeP1, {}, {}, AGORA).textos[0] === 'p2', 'pula o automático que já lê pela metade');
-ok(M.escolhaDosTextos(e, TEXTOS, sabeP1, {}, {}, AGORA) === e, 'o automático em andamento não troca por saber muito');
-const terminouP1 = { p1: '2026-10-19T00:00:00Z' };
-const e2 = M.escolhaDosTextos(e, TEXTOS, sabeP1, {}, terminouP1, AGORA);
-ok(e2.textos[0] === 'p2' && !e2.propria && e2 !== e, 'terminado o automático, entra o próximo da fila');
-const tudo = { p1: 'x', p2: 'x', p3: 'x' };
-ok(M.escolhaDosTextos(e2, TEXTOS, {}, {}, tudo, AGORA).textos.length === 0, 'fila acabada: sem texto');
+{ /* a conta rápida da fila é a mesma da tela: palavra repetida em dois versos, verso lido, palavra sem card */
+  const R = poema('r', undefined, [['a', 'b'], ['a', 'c'], ['+w', 'd']]);
+  const S = n => poema('s' + n, undefined, [Array.from({ length: n }, (_, i) => 's' + n + i)]);
+  const T7 = [S(1), S(2), S(3), S(4), S(5), S(6), R];
+  for (const [est, lid] of [[{}, {}], [{}, { 'r#1': 'x' }], [{ a: dominado('a') }, { 'r#1': 'x' }], [{ d: dominado('d') }, { 'r#2': 'x' }]]) {
+    const n = M.faltamNoTexto(R, est, {}, M.versosVistos(R, lid)).length;
+    const f = M.filaDosTextos(null, T7, est, {}, lid).map(t => M.faltamNoTexto(t, est, {}, M.versosVistos(t, lid)).length);
+    ok(f.every((x, i) => !i || f[i - 1] <= x), 'a fila sai em ordem com ' + n + ' faltando no texto conferido: ' + f.join());
+  }
+}
 
-const minha = { textos: ['livre', 'p3'], em: '2026-10-20T10:00:00Z', propria: true };
-ok(M.escolhaDosTextos(minha, TEXTOS, {}, {}, {}, AGORA) === minha, 'a escolha da pessoa manda');
-const nenhuma = { textos: [], em: '2026-10-20T10:00:00Z', propria: true };
-ok(M.escolhaDosTextos(nenhuma, TEXTOS, {}, {}, {}, AGORA) === nenhuma, 'tudo desmarcado fica sem texto');
-const sumiu = M.escolhaDosTextos({ textos: ['p3', 'velho'], em: 'z', propria: true }, TEXTOS, {}, {}, {}, AGORA);
-ok(sumiu.textos.join() === 'p3' && sumiu.propria, 'texto que saiu do baralho sai da escolha');
-ok(M.textosAtivos({ textos: ['p1', 'p3'], propria: true }, TEXTOS, {}, {}, { p1: 'x' }).map(t => t.id).join() === 'p3',
-  'o texto terminado não está ativo');
+/* ═══════════ 3b. o texto pedido na Biblioteca ═══════════ */
+secao('o texto pedido na Biblioteca');
+const pedir = (...ts) => M.escolhaDosPedidos(ts, 0);
+ok(JSON.stringify(pedir(P1)) === '{"textos":["pedido:p1"],"em":"1970-01-01T00:00:00.000Z","propria":true}', 'o formato que o servidor guarda');
+ok(emEstudo(TEXTOS, {}, {}, pedir(P1)) === 'p1,livre,p2', 'o pedido passa na frente');
+ok(fila(TEXTOS, {}, {}, pedir(P1, P3)) === 'p1,p3,livre,p2', 'dois pedidos, na ordem');
+ok(fila(TEXTOS, {}, { p1: 'x' }, pedir(P1)) === 'livre,p2,p3', 'terminado, o pedido acaba');
+ok(fila(TEXTOS, {}, {}, { textos: ['pedido:velho', 'pedido:p1', 'pedido:p1'], em: 'z', propria: true }) === 'p1,livre,p2,p3', 'o que saiu do baralho e o repetido não contam');
 
 /* ═══════════ 4. o rodízio das palavras ═══════════ */
 secao('palavras dos textos');
@@ -143,77 +154,23 @@ ok(M.textoEscolhivel(PT1, COM_PARTES, {}) && !M.textoEscolhivel(PT2, COM_PARTES,
 ok(M.textoEscolhivel(PT2, COM_PARTES, { 'obra-1': 'x' }) && !M.textoEscolhivel(PT1, COM_PARTES, { 'obra-1': 'x' }),
   'terminada a 1, a 2 passa a ser escolhível, e a 1 não');
 ok(M.textoEscolhivel(P1, COM_PARTES, {}), 'o texto comum continua escolhível');
-const AUTO = [parte(1, 1), parte(2, 2)];
-ok(M.escolhaDosTextos(null, AUTO, {}, {}, {}, AGORA).textos.join() === 'obra-1', 'no automático, a parte 1 primeiro');
-ok(M.escolhaDosTextos(null, AUTO, { q1: dominado('q1') }, {}, {}, AGORA).textos.join() === 'obra-1',
-  'o automático não pula para a parte 2 enquanto a 1 não terminou');
-ok(M.escolhaDosTextos(null, AUTO, {}, {}, { 'obra-1': 'x' }, AGORA).textos.join() === 'obra-2', 'terminada a 1, vem a 2');
+ok(fila(COM_PARTES) === 'obra-1,p1', 'na fila, só a parte da vez');
+ok(fila(COM_PARTES, {}, { 'obra-1': 'x' }) === 'obra-2,p1', 'terminada a 1, a 2 entra sozinha');
+ok(fila(COM_PARTES, { a: dominado('a'), b: dominado('b'), c: dominado('c'), d: dominado('d') }, { 'obra-1': 'x' }, pedir(PT1)) === 'obra-2,p1', 'o pedido vale até a obra terminar');
+ok(fila(COM_PARTES, {}, { 'obra-1': 'x', 'obra-2': 'x', 'obra-3': 'x' }, pedir(PT1)) === 'p1', 'terminada a obra, o pedido acaba');
 
-/* ═══════════ 6. sem gargalo entre um texto e o outro (pedido de 29/10/2026) ═══════════ */
+/* ═══════════ 6. sempre palavra de texto em jogo (29/10, 29/11 e 28/12/2026) ═══════════ */
 secao('as palavras do texto que vem adiante');
-const ids = l => l.map(t => t.id).join();
-const soltam = (escolha, textos, estados, lidos) => M.textosQueSoltamPalavras(escolha, textos, estados, {}, lidos || {});
-const minhaObra = { textos: ['obra-1'], em: 'z', propria: true };
-ok(ids(soltam(minhaObra, COM_PARTES, {})) === 'obra-1', 'com palavra por estrear, só a parte ativa');
-ok(ids(soltam(minhaObra, COM_PARTES, { q1: visto('q1') })) === 'obra-1,obra-2', 'todas as da parte 1 em jogo: solta a 2');
-ok(ids(soltam(minhaObra, COM_PARTES, { q1: visto('q1'), q2: visto('q2') })) === 'obra-1,obra-2,obra-3',
-  'a 3 vem quando a 2 também já soltou todas');
-const PA = Object.assign(poema('oa-1', undefined, [['u1']]), { obra: 'oa', parte: 1 });
-const PB = Object.assign(poema('oa-2', undefined, [['u2']]), { obra: 'oa', parte: 2 });
-const PC = Object.assign(poema('oa-3', undefined, [['u3']]), { obra: 'oa', parte: 3 });
-const obraA = { textos: ['oa-1'], em: 'z', propria: true };
-ok(ids(soltam(obraA, [PA, PB, PC], { u1: visto('u1') })) === 'oa-1,oa-2', 'adiante, só até a primeira parte com palavra por estrear');
-const autoP1 = { textos: ['p1'], em: 'z', propria: false };
-const p1Visto = { a: visto('a'), b: visto('b'), c: visto('c'), d: visto('d') };
-ok(ids(soltam(autoP1, TEXTOS, p1Visto)) === 'p1,p2', 'no automático, o próximo da fila');
-/* pedido de 29/11/2026: sempre palavra de texto em jogo */
-const meuP1 = { textos: ['p1'], em: 'z', propria: true };
-ok(ids(soltam(meuP1, TEXTOS, p1Visto)) === 'p1,livre',
-  'texto escolhido sem seguinte, todas em jogo: empresta o não escolhido com menos palavras por estrear');
-ok(ids(soltam(meuP1, TEXTOS, Object.assign({ i: visto('i') }, p1Visto))) === 'p1,p2',
-  'acabou o que emprestava: vem o seguinte, e no empate a ordem da fila (p2 antes de p3)');
-ok(ids(soltam(meuP1, TEXTOS, Object.assign({ i: visto('i'), e: visto('e') }, p1Visto))) === 'p1,p2',
-  'o que já emprestou uma continua: é o que tem menos por estrear');
-ok(ids(soltam(meuP1, TEXTOS, {})) === 'p1', 'com palavra por estrear no escolhido, nada emprestado');
-ok(ids(soltam(meuP1, TEXTOS, p1Visto, { livre: 'x', p2: 'x', p3: 'x' })) === 'p1', 'lidos não emprestam');
-ok(ids(soltam({ textos: [], em: 'z', propria: true }, TEXTOS, p1Visto)) === '', 'com «nenhum texto», nada');
-ok(ids(soltam(meuP1, [P1, PA, PB, PC], p1Visto)) === 'p1,oa-1', 'de obra em partes, só a parte da vez empresta');
-ok(ids(soltam(meuP1, [P1, PA, PB, PC], p1Visto, { 'oa-1': 'x' })) === 'p1,oa-2', 'terminada a 1, empresta a 2');
-const tudoVisto = Object.assign({ e: visto('e'), f: visto('f'), g: visto('g'), h: visto('h'), i: visto('i') }, p1Visto);
-ok(ids(soltam(autoP1, TEXTOS, Object.assign({}, tudoVisto, { i: undefined }))) === 'p1,p2,p3,livre',
-  'no automático, depois dos 2 adiante, empresta o que não está na fila');
-ok(ids(soltam(meuP1, TEXTOS, tudoVisto)) === 'p1', 'nada mais por estrear em lugar nenhum: nada emprestado');
-ok(ids(M.textosAtivos(meuP1, TEXTOS, {}, {}, {})) === 'p1', 'o emprestado não vira ativo: o verso espera a escolha');
-ok(M.palavrasDosTextos(soltam(autoP1, TEXTOS, p1Visto), p1Visto, {}).join() === 'e,f', 'as palavras de adiante entram na fila');
-ok(ids(M.textosAtivos(autoP1, TEXTOS, {}, {}, {})) === 'p1', 'mas o texto ativo, que mostra os versos, continua o mesmo');
-
-/* ═══════════ a fila: mais de 3 textos escolhidos (28/12/2026) ═══════════ */
-secao('a fila dos textos escolhidos');
-{
-  const F = (n, k) => poema(n, undefined, Array.from({ length: k }, (_, i) => [n + i]));
-  const F5 = F('f5', 5), F2 = F('f2', 2), F4 = F('f4', 4), F1 = F('f1', 1), F3 = F('f3', 3), FORA = F('g1', 1);
-  const TS = [F5, F2, F4, F1, F3, FORA];
-  const cinco = { textos: ['f5', 'f2', 'f4', 'f1', 'f3'], em: 'z', propria: true };
-  const fila = (est, lidos) => ids(M.filaDosTextos(cinco, TS, est || {}, {}, lidos || {}));
-  const todas = (...ts) => Object.fromEntries(ts.flatMap(x => x.requerTodas).map(id => [id, visto(id)]));
-  ok(M.escolhaDosTextos(cinco, TS, {}, {}, {}, AGORA) === cinco, 'a escolha com mais de 3 fica inteira');
-  ok(fila() === 'f1,f2,f3,f4,f5', 'a fila vai do que falta menos ao que falta mais');
-  ok(ids(M.textosAtivos(cinco, TS, {}, {}, {})) === 'f1,f2,f3', 'em estudo, só os 3 primeiros');
-  ok(ids(M.textosAtivos({ textos: ['f5', 'f1', 'f3'], propria: true }, TS, {}, {}, {})) === 'f5,f1,f3', 'até 3, a ordem da escolha');
-  ok(ids(M.textosAtivos(cinco, TS, {}, {}, { f1: 'x' })) === 'f2,f3,f4', 'terminou um, entra o seguinte');
-  const quase5 = Object.fromEntries(['f50', 'f51', 'f52', 'f53'].map(id => [id, dominado(id)]));
-  ok(fila(quase5) === 'f5,f1,f2,f3,f4', 'a troca é na hora: o que passou a faltar menos entra em estudo');
-  const f1Antes = { textos: ['f1', 'f2', 'f3', 'f4', 'f5'], em: 'z', propria: true };
-  ok(ids(M.filaDosTextos(f1Antes, TS, quase5, {}, {})) === 'f1,f5,f2,f3,f4', 'no empate, a ordem da escolha');
-  ok(ids(M.filaDosTextos(f1Antes, TS, quase5, {}, { 'f5#4': 'x' })) === 'f5,f1,f2,f3,f4', 'e, antes dela, o que já começou a ser lido');
-  ok(ids(soltam(cinco, TS, {})) === 'f1,f2,f3', 'com palavra por estrear nos 3, a fila espera');
-  ok(ids(soltam(cinco, TS, todas(F1))) === 'f1,f2,f3', 'mesmo que um dos 3 já tenha soltado as dele');
-  ok(ids(soltam(cinco, TS, todas(F1, F2, F3))) === 'f1,f2,f3,f4', 'acabadas as dos 3, adianta as do próximo da fila');
-  ok(ids(soltam(cinco, TS, todas(F1, F2, F3, F4))) === 'f1,f2,f3,f5', 'e depois as do seguinte');
-  ok(ids(soltam(cinco, TS, todas(F1, F2, F3, F4, F5))) === 'f1,f2,f3,g1', 'o não escolhido só empresta com a fila inteira em jogo');
-  const comObra = { textos: ['oa-1', 'f1', 'f2', 'f3', 'f4'], em: 'z', propria: true };
-  ok(ids(soltam(comObra, [PA, PB, F1, F2, F3, F4], todas(PA, F1, F2))) === 'oa-1,f1,f2,f3', 'a parte seguinte da obra também espera a fila');
-}
+ok(soltam(TEXTOS, {}) === 'livre,p2,p3', 'com palavra por estrear nos 3, só eles');
+ok(soltam(TEXTOS, todas(SEM_FILA, P2)) === 'livre,p2,p3', 'mesmo que dois já tenham soltado as deles');
+ok(soltam(TEXTOS, todas(SEM_FILA, P2, P3)) === 'livre,p2,p3,p1', 'acabadas as dos 3, adianta as do próximo da fila');
+ok(soltam(TEXTOS, todas(SEM_FILA, P1, P2, P3)) === 'livre,p2,p3', 'nada mais por estrear em lugar nenhum');
+ok(emEstudo(TEXTOS, todas(SEM_FILA, P2, P3)) === 'livre,p2,p3', 'o que adianta palavras não entra em estudo: o verso dele espera');
+const Q = poema('q', 4, [['z1', 'z2', 'z3', 'z4', 'z5']]);
+ok(soltam([P3, SEM_FILA, P2, P1, Q], todas(SEM_FILA, P1, P2, P3)) === 'livre,p2,p3,q', 'um de cada vez, na ordem da fila');
+ok(soltam(COM_PARTES, todas(PT1, P1)) === 'obra-1,p1,obra-2', 'com a fila inteira em jogo, a parte seguinte da obra');
+ok(soltam(COM_PARTES, todas(PT1, PT2, P1)) === 'obra-1,p1,obra-3', 'e a de depois');
+ok(M.palavrasDosTextos(M.textosQueSoltamPalavras(null, TEXTOS, todas(SEM_FILA, P2, P3), {}, {}), todas(SEM_FILA, P2, P3), {}).join() === 'a,b,c,d', 'as palavras de adiante entram na ordem de leitura');
 
 /* ═══════════ a palavra que segura o verso (27/11/2026) ═══════════ */
 secao('a palavra que segura o verso');

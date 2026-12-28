@@ -191,7 +191,7 @@ também são na ida.
 ### 3.4 Primeiras frases (`la-f…`): o «texto zero»
 - Umas 40, de 2 a 6 palavras, todas de texto real, com a referência. Livres desde o primeiro card
   (`requerTodas: []`, como os primeiros passos das outras línguas). Todos as têm, e não contam entre
-  os 1 a 3 textos escolhidos.
+  os 3 textos em estudo (desde 28/12/2026, sempre os que têm menos palavras faltando).
 - Em ordem de gramática, cada uma trazendo uma coisa: *Deus caritas est* (1Jo 4,16) e *Ego sum lux
   mundi* (Jo 8,12) para o nominativo e o *est*; *Laudate Dominum* (Sl 117 (116),1), *Carpe diem*
   (Horácio) e *Omnia vincit Amor* (Vergílio: a ordem não diz quem é o sujeito) para o acusativo;
@@ -600,7 +600,7 @@ conceitos). [NV] = depende da D1. Os trechos são curtos de propósito: o começ
   catálogo pelo workflow Catálogo, nomes em `/admin/estatisticas/`.
 - Motor, num modo de curso, `modo: 'trilhas'`, em vez de chaves soltas:
   - todo card só com a ida (o que o card de leitura já faz, levado ao curso);
-  - sem nivelamento, sem avulsas, sem desafio; escolha de 1 a 3 textos na entrada; o texto zero;
+  - sem nivelamento, sem avulsas, sem desafio; os 3 textos com menos palavras faltando em estudo (até 28/12/2026, escolha de 1 a 3 na entrada); o texto zero;
   - o card de conceito (exemplo sorteado, alternativas da família, nome escrito);
   - o trecho do texto como card, destravado pelas palavras;
   - o conceito antes da frase;

@@ -1938,14 +1938,13 @@ window.Motor = (function () {
 
   /* ── os textos ──
      Desde 20/10/2026 (PLANO.md, seção 9; decisões do Gere) o texto vem da
-     Biblioteca e não espera mais 400 dominados: todo mundo começa com um poema
-     automático, a pessoa pode escolher quantos quiser (ou nenhum; até 28/12/2026,
-     no máximo 3), estuda MAX_TEXTOS de cada vez (ver filaDosTextos), e as
-     palavras desses textos ocupam 1 de cada TEXTO_A_CADA vagas de card
+     Biblioteca e não espera mais 400 dominados. Desde 28/12/2026 ninguém escolhe:
+     ficam em estudo os MAX_TEXTOS com menos palavras faltando (ver filaDosTextos),
+     e as palavras desses textos ocupam 1 de cada TEXTO_A_CADA vagas de card
      novo, na ordem de leitura, em rodízio entre os textos. O verso aparece na
      hora em que a última palavra dele fica reconhecida (não é card: não espera
-     a meia-noite). A escolha mora em textos.emVista.escolha = { textos: [ids],
-     em: ISO, propria: bool }.
+     a meia-noite). O que a pessoa pediu pela Biblioteca mora em
+     textos.emVista.escolha (ver pedidosDosTextos).
 
      Até 24/10/2026 eram 1 de cada 3 vagas, e o verso esperava as palavras
      dominadas nas duas direções, uns sete dias depois da estreia da última
@@ -1954,7 +1953,7 @@ window.Motor = (function () {
      ida fechada, uns três dias e meio: ler é reconhecer, e a volta segue
      depois, como a de qualquer card (ver idaFechada). */
   const MAX_TEXTOS = 3;          // em estudo ao mesmo tempo
-  const MAX_ESCOLHIDOS = 200;    // na escolha inteira; o servidor recusa mais que isso (gravar_extras)
+  const MAX_PEDIDOS = 200;       // pedidos da Biblioteca em aberto; o servidor recusa mais que isso (gravar_extras)
   const TEXTO_A_CADA = 2.5;
 
   /* Quantas estreias de outros cards vêm antes da próxima palavra de texto.
@@ -1977,10 +1976,6 @@ window.Motor = (function () {
       : Math.min(Math.ceil(vao), Math.max(Math.floor(vao), Math.round(2 * vao - anterior)));
     return { vez: Math.max(0, alvo - desde), cada: Math.round(vao) };
   }
-  /* o poema automático que a pessoa já lê pela metade (o nivelamento deu as
-     palavras dele) é pulado: começar por ele não ensinaria nada */
-  const QUASE_LIDO = 0.5;
-
   /* Conta também a palavra transparente total do curso e a presumida pelo
      nivelamento que ainda não foi respondida (PLANO.md, 7.1 e 7.2): as duas
      são dominadas para o motor. Fica para o painel. */
@@ -2118,8 +2113,8 @@ window.Motor = (function () {
   /* ── as partes de um texto longo ──
      Pedido do Gere (24/10/2026, PLANO.md §9.6): texto longo se divide em partes pequenas, e a
      pessoa aprende uma por vez, em sequência. Cada parte é um texto do baralho, com «obra» (o id
-     da obra, igual em todas as partes) e «parte» (1, 2…); na escolha, ela conta como um texto.
-     Só a parte da vez — a primeira da obra que ainda não terminou — pode ser escolhida. */
+     da obra, igual em todas as partes) e «parte» (1, 2…).
+     Só a parte da vez — a primeira da obra que ainda não terminou — entra na fila. */
   function partesDaObra(obra, textos) {
     return (textos || []).filter(t => t && t.obra && t.obra === obra).sort((a, b) => a.parte - b.parte);
   }
@@ -2134,7 +2129,7 @@ window.Motor = (function () {
     return partesDaObra(texto.obra, textos).find(t => t.parte > texto.parte) || null;
   }
 
-  /* O texto pode ser escolhido agora? Não terminou e, se é parte, é a da vez. */
+  /* O texto pode entrar na fila agora? Não terminou e, se é parte, é a da vez. */
   function textoEscolhivel(texto, textos, lidos) {
     if (!texto || textoTerminado(texto, lidos)) return false;
     return !texto.obra || parteDaVez(texto.obra, textos, lidos) === texto;
@@ -2153,54 +2148,72 @@ window.Motor = (function () {
     return { palavras: req.length, sabidas: req.length - faltam, faltam: faltam, quais: quais, versos: versos, prontos: prontos };
   }
 
-  /* A fila dos poemas automáticos do curso (o campo «fila», do mais fácil ao
-     mais difícil). */
-  function textosAutomaticos(textos) {
-    return (textos || []).filter(t => t && typeof t.fila === 'number').sort((a, b) => a.fila - b.fila);
-  }
+  /* ── o texto pedido na Biblioteca ──
+     O botão «Aprender as palavras deste poema» põe o texto na frente da fila até ele terminar (de
+     obra em partes, até a obra terminar). Mora em textos.emVista.escolha = { textos: ['pedido:<id>'],
+     em: ISO, propria: true }, o formato que o servidor já guarda. O prefixo separa o pedido da
+     escolha que a pessoa fazia até 28/12/2026, com o id puro: aquela não vale mais. */
+  const PEDIDO = 'pedido:';
 
-  /* A escolha em vigor. A da pessoa («propria») manda como está, só sem os
-     textos que saíram do baralho. Sem escolha própria vale o automático: o que
-     já estava, enquanto não termina; terminado (ou na primeira vez), o
-     próximo da fila que a pessoa ainda não lê pela metade. Devolve o MESMO
-     objeto quando nada muda, para o app saber que não há o que gravar. */
-  function escolhaDosTextos(escolha, textos, estados, arquivados, lidos, agora) {
-    const porId = {};
-    (textos || []).forEach(t => { porId[t.id] = t; });
-    if (escolha && escolha.propria) {
-      const ids = (Array.isArray(escolha.textos) ? escolha.textos : []).filter(id => porId[id]).slice(0, MAX_ESCOLHIDOS);
-      if (ids.length === (escolha.textos || []).length) return escolha;
-      return { textos: ids, em: escolha.em, propria: true };
+  function pedidosDosTextos(escolha, textos, lidos) {
+    const saida = [];
+    for (const chave of (escolha && Array.isArray(escolha.textos) && escolha.textos) || []) {
+      if (String(chave).indexOf(PEDIDO) !== 0) continue;
+      let t = (textos || []).find(x => x.id === String(chave).slice(PEDIDO.length));
+      if (t && t.obra) t = parteDaVez(t.obra, textos, lidos);
+      if (t && !textoTerminado(t, lidos) && saida.indexOf(t) < 0) saida.push(t);
     }
-    const atual = escolha && Array.isArray(escolha.textos) ? escolha.textos[0] : null;
-    if (atual && porId[atual] && !textoTerminado(porId[atual], lidos)) return escolha;
-    const fila = textosAutomaticos(textos).filter(t => textoEscolhivel(t, textos, lidos));
-    const novo = fila.find(t => {
-      const a = andamentoDoTexto(t, estados, arquivados);
-      return !a.versos || a.prontos / a.versos < QUASE_LIDO;
-    }) || fila[0] || null;
-    const ids = novo ? [novo.id] : [];
-    if (escolha && !escolha.propria && Array.isArray(escolha.textos) &&
-        escolha.textos.length === ids.length && escolha.textos.every((x, i) => x === ids[i])) return escolha;
-    return { textos: ids, em: new Date(agora || Date.now()).toISOString(), propria: false };
+    return saida;
   }
 
-  /* ── a fila dos textos escolhidos ──
-     Pedido do Gere (28/12/2026): escolher mais de 3 textos de uma vez, e o app cuida da ordem,
-     «priorizando sempre os 3 com menos palavras restantes». Aqui vêm todos os da escolha que
-     ainda não terminaram; os MAX_TEXTOS primeiros estão em estudo, e os outros esperam. Com mais
-     de MAX_TEXTOS, a ordem é a do que falta (o mesmo número da tela Textos), refeita a cada
-     chamada: a troca é na hora (decisão dele), e o texto que sai não perde nada. No empate, o que
-     a pessoa já começou a ler, e depois a ordem da escolha. */
+  /* A escolha a gravar para estes textos pedidos. */
+  function escolhaDosPedidos(pedidos, agora) {
+    return { textos: pedidos.slice(0, MAX_PEDIDOS).map(t => PEDIDO + t.id), em: new Date(agora === undefined ? Date.now() : agora).toISOString(), propria: true };
+  }
+
+  /* ── a fila dos textos ──
+     Pedido do Gere (28/12/2026): «não quero mais escolher quais textos, apenas selecione os 3 com
+     menos palavras faltando e pronto». Todos os textos por ler (de obra em partes, só a parte da
+     vez): os pedidos na Biblioteca e depois os outros, do que falta menos ao que falta mais (o
+     mesmo número da tela Textos). A ordem se refaz a cada chamada: a troca é na hora, e o texto
+     que sai de estudo não perde nada. No empate, o que a pessoa já começou a ler, depois o campo
+     «fila» (do mais fácil ao mais difícil) e a ordem do baralho. */
+  /* Cada palavra do texto com o último verso que a pede, para contar o que falta sem percorrer os
+     versos: a fila refaz essa conta para todos os textos a cada card. */
+  const ULTIMO_VERSO = new WeakMap();
+  function ultimoVersoDe(texto) {
+    let m = ULTIMO_VERSO.get(texto);
+    if (!m) {
+      const onde = new Map();
+      versosDoTexto(texto).forEach((l, k) => ((l && l.requer) || []).forEach(id => onde.set(id, k)));
+      ULTIMO_VERSO.set(texto, m = [...onde]);
+    }
+    return m;
+  }
+
   function filaDosTextos(escolha, textos, estados, arquivados, lidos) {
-    const porId = {};
-    (textos || []).forEach(t => { porId[t.id] = t; });
-    const abertos = ((escolha && escolha.textos) || []).map(id => porId[id]).filter(t => t && !textoTerminado(t, lidos));
-    if (abertos.length <= MAX_TEXTOS) return abertos;
-    return abertos.map((t, i) => {
-      const vistos = versosVistos(t, lidos);
-      return { t: t, i: i, faltam: faltamNoTexto(t, estados, arquivados, vistos).length, comecado: vistos > 0 };
-    }).sort((a, b) => (a.faltam - b.faltam) || (b.comecado - a.comecado) || (a.i - b.i)).map(x => x.t);
+    const pedidos = pedidosDosTextos(escolha, textos, lidos);
+    const memo = new Map();   // a mesma palavra está em muitos textos
+    const fechada = id => {
+      if (!memo.has(id)) memo.set(id, String(id)[0] !== '+' && idaFechada(id, estados || {}, arquivados));
+      return memo.get(id);
+    };
+    /* a fila se refaz várias vezes a cada card: os textos com algum verso lido e a parte da vez de
+       cada obra se acham uma vez só */
+    const comecados = new Set(Object.keys(lidos || {}).map(k => k.split('#')[0]));
+    const daVez = new Map();
+    const entra = t => {
+      if (textoTerminado(t, lidos) || pedidos.indexOf(t) >= 0) return false;
+      if (!t.obra) return true;
+      if (!daVez.has(t.obra)) daVez.set(t.obra, parteDaVez(t.obra, textos, lidos));
+      return daVez.get(t.obra) === t;
+    };
+    const outros = (textos || []).filter(entra).map((t, i) => {
+      const vistos = comecados.has(t.id) ? versosVistos(t, lidos) : 0;
+      return { t: t, i: i, faltam: ultimoVersoDe(t).reduce((n, x) => n + (x[1] >= vistos && !fechada(x[0]) ? 1 : 0), 0), comecado: vistos > 0,
+        fila: typeof t.fila === 'number' ? t.fila : 1e9 };
+    }).sort((a, b) => (a.faltam - b.faltam) || (b.comecado - a.comecado) || (a.fila - b.fila) || (a.i - b.i));
+    return pedidos.concat(outros.map(x => x.t));
   }
 
   /* Os textos em estudo: os primeiros da fila. Só eles mostram versos e dão peso às palavras. */
@@ -2208,74 +2221,19 @@ window.Motor = (function () {
     return filaDosTextos(escolha, textos, estados, arquivados, lidos).slice(0, MAX_TEXTOS);
   }
 
-  /* Os textos que soltam palavras: os ativos e, quando todas as palavras de um
-     deles já estrearam, o que vem depois dele — a parte seguinte da obra ou,
-     no automático, o próximo da fila —, até SEGUINTES_NO_MAXIMO adiante.
-     Pedido do Gere (29/10/2026): sem isso, as palavras novas paravam entre um
-     texto e o outro, à espera de a pessoa dominar o último verso. O verso e
-     o trecho continuam a esperar o texto ficar ativo (textosAtivos). */
-  const SEGUINTES_NO_MAXIMO = 2;
-
-  function textoSeguinte(texto, escolha, textos, estados, arquivados, lidos) {
-    if (texto.obra) {
-      const s = parteSeguinte(texto, textos);
-      return s && !textoTerminado(s, lidos) ? s : null;
-    }
-    if (escolha && escolha.propria) return null;
-    const e = escolhaDosTextos({ textos: [texto.id], propria: false }, textos, estados, arquivados, lidos);
-    const id = e && e.textos && e.textos[0];
-    return (id && id !== texto.id && (textos || []).find(t => t.id === id)) || null;
-  }
-
+  /* Os textos que soltam palavras: os que estão em estudo e, quando todas as palavras deles já
+     estrearam, mais um: o próximo da fila que ainda tenha palavra por estrear ou, com a fila
+     inteira em jogo, a parte seguinte de uma obra. Sempre há palavra de texto em jogo (pedidos do
+     Gere, 29/10, 29/11 e 28/12/2026). Só as palavras: o verso e o trecho esperam o texto entrar em
+     estudo (textosAtivos). */
   function textosQueSoltamPalavras(escolha, textos, estados, arquivados, lidos) {
     const fila = filaDosTextos(escolha, textos, estados, arquivados, lidos);
     const ativos = fila.slice(0, MAX_TEXTOS);
     const temNovas = t => situacaoDaFrase(t, estados || {}, arquivados).naoVistas.length > 0;
-    /* Com textos à espera na fila (28/12/2026), são eles que adiantam palavras, e só quando
-       acabaram as dos que estão em estudo: um de cada vez, na ordem da fila. A parte seguinte de
-       uma obra e o texto não escolhido vêm depois que a fila inteira soltou as dela. */
-    const espera = fila.slice(MAX_TEXTOS).find(temNovas);
-    if (espera) return ativos.some(temNovas) ? ativos : ativos.concat([espera]);
-    const saida = ativos.slice(), ja = new Set(ativos.map(t => t.id));
-    for (const t of ativos) {
-      /* o texto adiante se procura como se o de agora já tivesse terminado */
-      const ate = Object.assign({}, lidos);
-      let atual = t;
-      for (let n = 0; n < SEGUINTES_NO_MAXIMO; n++) {
-        if (situacaoDaFrase(atual, estados || {}, arquivados).naoVistas.length) break;
-        ate[atual.id] = ate[atual.id] || 'adiante';
-        const seg = textoSeguinte(atual, escolha, textos, estados, arquivados, ate);
-        if (!seg || ja.has(seg.id)) break;
-        ja.add(seg.id);
-        saida.push(seg);
-        atual = seg;
-      }
-    }
-    /* Sempre palavra de texto em jogo (pedido do Gere, 29/11/2026: «garanta que sempre tenha
-       palavras dos textos em jogo»): quando nenhum dos de cima tem mais palavra por estrear, um
-       texto não escolhido empresta as dele — o que pode ser escolhido agora e tem menos palavras
-       por estrear; no empate, a ordem da fila automática e a do baralho. Um de cada vez: ele
-       empresta até acabar, e então vem o seguinte. Só as palavras: o verso dele espera a pessoa
-       escolhê-lo (textosAtivos). Vale com algum texto escolhido ou com o automático; com
-       «nenhum texto», nada. */
-    const comTexto = escolha && (!escolha.propria || (Array.isArray(escolha.textos) && escolha.textos.length));
-    if (comTexto && !saida.some(t => situacaoDaFrase(t, estados || {}, arquivados).naoVistas.length)) {
-      const emp = textoQueEmpresta(textos, estados, arquivados, lidos, new Set([...ja, ...(escolha.textos || [])]));
-      if (emp) saida.push(emp);
-    }
-    return saida;
-  }
-
-  function textoQueEmpresta(textos, estados, arquivados, lidos, fora) {
-    let melhor = null, menos = Infinity, filaDoMelhor = Infinity;
-    for (const t of textos || []) {
-      if (!t || fora.has(t.id) || !textoEscolhivel(t, textos, lidos)) continue;
-      const n = situacaoDaFrase(t, estados || {}, arquivados).naoVistas.length;
-      if (!n) continue;
-      const f = typeof t.fila === 'number' ? t.fila : Infinity;
-      if (n < menos || (n === menos && f < filaDoMelhor)) { melhor = t; menos = n; filaDoMelhor = f; }
-    }
-    return melhor;
+    if (ativos.some(temNovas)) return ativos;
+    const proximo = fila.slice(MAX_TEXTOS).find(temNovas) ||
+      fila.reduce((a, t) => a || (t.obra && partesDaObra(t.obra, textos).find(x => x.parte > t.parte && temNovas(x))), null);
+    return proximo ? ativos.concat([proximo]) : ativos;
   }
 
   /* As palavras que os textos ativos ainda não mostraram, cada texto na ordem
@@ -5256,8 +5214,8 @@ window.Motor = (function () {
     CHANCE_NA_META, CHANCE_POR_CARD, CHANCE_MINIMA, CHANCE_MAXIMA,
     urgencia, cumpriu, escolherNaFila, podeVoltar, INTERVALO_MINIMO, vezDoDominado, ESPACO_DOMINADO,
     ALVO_IDA_MIN, ALVO_IDA_MAX, alvoDaFila, acertoRecente, atrasadoQueFura,
-    MAX_TEXTOS, MAX_ESCOLHIDOS, TEXTO_A_CADA, vezDoTexto, idaFechada, dominadosNoTotal, versosDoTexto, versosProntos, faltamNoTexto, versosVistos, textoTerminado,
-    andamentoDoTexto, palavraQueSeguraVerso, pesosDosTextos, PESO_DO_TEXTO, PESO_DO_TEXTO_NA_VOLTA, acordada, textosAutomaticos, escolhaDosTextos, filaDosTextos, textosAtivos, textosQueSoltamPalavras, palavrasDosTextos, ehLeitura,
+    MAX_TEXTOS, TEXTO_A_CADA, vezDoTexto, idaFechada, dominadosNoTotal, versosDoTexto, versosProntos, faltamNoTexto, versosVistos, textoTerminado,
+    andamentoDoTexto, palavraQueSeguraVerso, pesosDosTextos, PESO_DO_TEXTO, PESO_DO_TEXTO_NA_VOLTA, acordada, pedidosDosTextos, escolhaDosPedidos, filaDosTextos, textosAtivos, textosQueSoltamPalavras, palavrasDosTextos, ehLeitura,
     partesDaObra, parteDaVez, parteSeguinte, textoEscolhivel,
     liberado, liberadaEm, venceuEm, requeridas, arquivado, sabidaEm,
     situacaoDaFrase, atualizarEmVista, palavrasEmVista, FRASES_EM_VISTA,
