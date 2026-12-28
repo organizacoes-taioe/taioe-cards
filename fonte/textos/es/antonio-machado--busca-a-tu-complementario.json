@@ -1,0 +1,260 @@
+{
+ "id": "antonio-machado/busca-a-tu-complementario",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Busca a tu complementario",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/busca-a-tu-complementario/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "Busca a tu complementario,",
+    "p": [
+     [
+      "Busca",
+      "busca"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tu",
+      "tu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "complementario",
+      "complementario"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "que marcha siempre contigo,",
+    "p": [
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "marcha",
+      "marcha"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "siempre",
+      "siempre"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "contigo",
+      "contigo"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "y suele ser tu contrario.",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "suele",
+      "suele"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ser",
+      "ser"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tu",
+      "tu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "contrario",
+      "contrario"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "busca": {
+   "lema": "buscar",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do singular",
+   "def": [
+    "Esforçar-se por encontrar ou achar algo ou alguém."
+   ],
+   "card": "p479",
+   "wiki": "https://es.wiktionary.org/wiki/buscar"
+  },
+  "a": {
+   "lema": "a",
+   "classe": "preposição",
+   "def": [
+    "Indica o complemento que regem certos verbos e alguns adjetivos."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/a",
+   "defEn": "Preposition required by certain verbs and adjectives.",
+   "manual": true
+  },
+  "tu": {
+   "lema": "tu",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Variante de «tuyo» (teu), usada antes do substantivo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/tu",
+   "defEn": "Possessive: your.",
+   "manual": true
+  },
+  "complementario": {
+   "lema": "complementario",
+   "classe": "adjetivo",
+   "def": [
+    "Que complementa."
+   ],
+   "card": "p1641",
+   "wiki": "https://es.wiktionary.org/wiki/complementario",
+   "manual": true
+  },
+  "que": {
+   "lema": "que",
+   "classe": "pronome relativo",
+   "def": [
+    "Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Relative pronoun: that, which, who.",
+   "manual": true
+  },
+  "marcha": {
+   "lema": "marchar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ir a pé de um lado para outro."
+   ],
+   "card": "p1649",
+   "wiki": "https://es.wiktionary.org/wiki/marchar",
+   "manual": true
+  },
+  "siempre": {
+   "lema": "siempre",
+   "classe": "advérbio",
+   "def": [
+    "Em todo tempo; sempre."
+   ],
+   "card": "p407",
+   "wiki": "https://es.wiktionary.org/wiki/siempre"
+  },
+  "contigo": {
+   "lema": "contigo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Forma da preposição «con» com o pronome da segunda pessoa do singular «ti»: contigo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/contigo",
+   "defEn": "Pronoun: with you.",
+   "manual": true
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "suele": {
+   "lema": "soler",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Acostumar, ser frequente."
+   ],
+   "card": "p082",
+   "wiki": "https://es.wiktionary.org/wiki/soler"
+  },
+  "ser": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Ter algo determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "contrario": {
+   "lema": "contrario",
+   "classe": "adjetivo",
+   "forma": "masculino singular",
+   "def": [
+    "Oposto a uma coisa; pessoa que tem inimizade com outra."
+   ],
+   "card": "p1617",
+   "wiki": "https://es.wiktionary.org/wiki/contrario"
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "id": "antonio-machado/en-mi-soledad",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "En mi soledad",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/en-mi-soledad/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "En mi soledad",
+    "p": [
+     [
+      "En",
+      "en"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mi",
+      "mi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soledad",
+      "soledad"
+     ]
+    ]
+   },
+   {
+    "t": "he visto cosas muy claras,",
+    "p": [
+     [
+      "he",
+      "he"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "visto",
+      "visto"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cosas",
+      "cosas"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "muy",
+      "muy"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "claras",
+      "claras"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "que no son verdad.",
+    "p": [
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "no",
+      "no"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "son",
+      "son"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "verdad",
+      "verdad"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "en": {
+   "lema": "en",
+   "classe": "preposição",
+   "def": [
+    "Com respeito a um entorno temporal, cronológico ou conceitual: circunstância sob a qual algo se realiza."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/en",
+   "defEn": "Preposition: in, under (a circumstance).",
+   "manual": true
+  },
+  "mi": {
+   "lema": "mi",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Adjetivo possessivo da primeira pessoa do singular; de mim."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/mi",
+   "defEn": "Possessive: my.",
+   "manual": true
+  },
+  "soledad": {
+   "lema": "soledad",
+   "classe": "substantivo feminino",
+   "def": [
+    "Falta de companhia; tristeza ou melancolia que se sente pela ausência de alguma pessoa ou coisa."
+   ],
+   "card": "p1631",
+   "wiki": "https://es.wiktionary.org/wiki/soledad"
+  },
+  "he": {
+   "lema": "haber",
+   "classe": "verbo auxiliar",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Combina-se com o particípio de outros verbos para conjugá-los nos tempos compostos."
+   ],
+   "card": "p352",
+   "wiki": "https://es.wiktionary.org/wiki/haber"
+  },
+  "visto": {
+   "lema": "ver",
+   "classe": "verbo",
+   "forma": "particípio passado",
+   "def": [
+    "Perceber com os olhos."
+   ],
+   "card": "p368",
+   "wiki": "https://es.wiktionary.org/wiki/ver"
+  },
+  "cosas": {
+   "lema": "cosa",
+   "classe": "substantivo feminino",
+   "forma": "plural",
+   "def": [
+    "Tudo o que existe, real ou imaginário; coisa."
+   ],
+   "card": "p1168",
+   "wiki": "https://es.wiktionary.org/wiki/cosa"
+  },
+  "muy": {
+   "lema": "muy",
+   "classe": "advérbio",
+   "def": [
+    "Em grau elevado, em grande quantidade."
+   ],
+   "card": "p360",
+   "wiki": "https://es.wiktionary.org/wiki/muy"
+  },
+  "claras": {
+   "lema": "claro",
+   "classe": "adjetivo",
+   "forma": "feminino plural",
+   "def": [
+    "Com muita luz; nítido, preciso."
+   ],
+   "card": "p1569",
+   "wiki": "https://es.wiktionary.org/wiki/claro"
+  },
+  "que": {
+   "lema": "que",
+   "classe": "pronome relativo",
+   "def": [
+    "Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Relative pronoun: that, which, who.",
+   "manual": true
+  },
+  "no": {
+   "lema": "no",
+   "classe": "advérbio",
+   "def": [
+    "Advérbio de negação, que nega a frase ou a expressão que segue."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/no",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Adverb: no, not."
+  },
+  "son": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "def": [
+    "Ter algo uma determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "verdad": {
+   "lema": "verdad",
+   "classe": "substantivo feminino",
+   "def": [
+    "Conformidade das coisas com o conceito que a mente forma delas."
+   ],
+   "card": "p826",
+   "wiki": "https://es.wiktionary.org/wiki/verdad"
+  }
+ }
+}

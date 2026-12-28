@@ -1,0 +1,352 @@
+{
+ "id": "antonio-machado/ni-vale-nada-el-fruto",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Ni vale nada el fruto",
+ "autor": "Antonio Machado",
+ "ano": 1912,
+ "biblioteca": "/biblioteca/antonio-machado/ni-vale-nada-el-fruto/",
+ "fonte": "https://www.gutenberg.org/ebooks/68525",
+ "blocos": [
+  [
+   {
+    "t": "Ni vale nada el fruto",
+    "p": [
+     [
+      "Ni",
+      "ni"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vale",
+      "vale"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nada",
+      "nada"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fruto",
+      "fruto"
+     ]
+    ]
+   },
+   {
+    "t": "cogido sin sazón...",
+    "p": [
+     [
+      "cogido",
+      "cogido"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sin",
+      "sin"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sazón",
+      "sazón"
+     ],
+     [
+      "...",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "ni aunque te elogie un bruto",
+    "p": [
+     [
+      "ni",
+      "ni"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "aunque",
+      "aunque"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "elogie",
+      "elogie"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bruto",
+      "bruto"
+     ]
+    ]
+   },
+   {
+    "t": "ha de tener razón.",
+    "p": [
+     [
+      "ha",
+      "ha"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "de",
+      "de"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tener",
+      "tener"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "razón",
+      "razón"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "ni": {
+   "lema": "ni",
+   "classe": "conjunção",
+   "def": [
+    "Liga palavras ou orações exprimindo uma negação."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/ni",
+   "defEn": "Conjunction: nor, not even.",
+   "manual": true
+  },
+  "vale": {
+   "lema": "valer",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ter valor, ser digno de apreço ou estima."
+   ],
+   "card": "p434",
+   "wiki": "https://es.wiktionary.org/wiki/valer"
+  },
+  "nada": {
+   "lema": "nada",
+   "classe": "pronome indefinido",
+   "def": [
+    "Nenhuma coisa."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/nada",
+   "defEn": "Pronoun: nothing.",
+   "manual": true
+  },
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "fruto": {
+   "lema": "fruto",
+   "classe": "substantivo masculino",
+   "def": [
+    "Parte de uma planta, geralmente comestível e colorida, produzida depois da floração e que contém uma ou mais sementes.",
+    "Resultado, recompensa."
+   ],
+   "card": "p1151",
+   "wiki": "https://es.wiktionary.org/wiki/fruto"
+  },
+  "cogido": {
+   "lema": "coger",
+   "classe": "verbo",
+   "forma": "particípio passado",
+   "def": [
+    "Aproximar as mãos de algo para retê-lo."
+   ],
+   "card": "p1194",
+   "wiki": "https://es.wiktionary.org/wiki/coger",
+   "manual": true
+  },
+  "sin": {
+   "lema": "sin",
+   "classe": "preposição",
+   "def": [
+    "Indica a ausência, carência ou falta de algo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/sin",
+   "defEn": "Preposition: without.",
+   "manual": true
+  },
+  "sazón": {
+   "lema": "sazón",
+   "classe": "substantivo feminino",
+   "def": [
+    "Maturidade, perfeição de uma coisa que se desenvolve, especialmente da fruta.",
+    "Momento oportuno ou adequado."
+   ],
+   "card": "p1652",
+   "wiki": "https://es.wiktionary.org/wiki/saz%C3%B3n",
+   "manual": true
+  },
+  "aunque": {
+   "lema": "aunque",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção concessiva: introduz um obstáculo que não impede o que se afirma; «ainda que», «embora»."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/aunque",
+   "defEn": "Conjunction: although, even if.",
+   "manual": true
+  },
+  "te": {
+   "lema": "te",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/te",
+   "defEn": "Pronoun: you, (to) you.",
+   "manual": true
+  },
+  "elogie": {
+   "lema": "elogiar",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "def": [
+    "Fazer elogios."
+   ],
+   "card": "p1645",
+   "wiki": "https://es.wiktionary.org/wiki/elogiar",
+   "manual": true
+  },
+  "un": {
+   "lema": "un",
+   "classe": "artigo indefinido",
+   "forma": "masculino singular",
+   "def": [
+    "Artigo indefinido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/un",
+   "defEn": "Indefinite article: a, an.",
+   "manual": true
+  },
+  "bruto": {
+   "lema": "bruto",
+   "classe": "substantivo masculino",
+   "def": [
+    "Que carece de racionalidade, de cultura ou de instrução."
+   ],
+   "card": "p1613",
+   "wiki": "https://es.wiktionary.org/wiki/bruto"
+  },
+  "ha": {
+   "lema": "haber",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Usa-se com o infinitivo para expressar uma ação futura ou a necessidade, obrigação ou conveniência de fazer algo."
+   ],
+   "card": "p352",
+   "wiki": "https://es.wiktionary.org/wiki/haber"
+  },
+  "de": {
+   "lema": "de",
+   "classe": "preposição",
+   "def": [
+    "Indica a forma de fazer."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/de",
+   "defEn": "Preposition showing the way something is done.",
+   "manual": true
+  },
+  "tener": {
+   "lema": "tener",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Possuir, ser dono de algo."
+   ],
+   "card": "p354",
+   "wiki": "https://es.wiktionary.org/wiki/tener"
+  },
+  "razón": {
+   "lema": "razón",
+   "classe": "substantivo feminino",
+   "def": [
+    "Aquilo que se oferece ou se aceita como explicação."
+   ],
+   "card": "p534",
+   "wiki": "https://es.wiktionary.org/wiki/raz%C3%B3n"
+  }
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "id": "antonio-machado/todo-pasa-y-todo-queda",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Todo pasa y todo queda",
+ "autor": "Antonio Machado",
+ "ano": 1917,
+ "biblioteca": "/biblioteca/antonio-machado/todo-pasa-y-todo-queda/",
+ "fonte": "https://www.gutenberg.org/ebooks/68525",
+ "blocos": [
+  [
+   {
+    "t": "Todo pasa y todo queda;",
+    "p": [
+     [
+      "Todo",
+      "todo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pasa",
+      "pasa"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "todo",
+      "todo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "queda",
+      "queda"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "pero lo nuestro es pasar,",
+    "p": [
+     [
+      "pero",
+      "pero"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lo",
+      "lo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nuestro",
+      "nuestro"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "es",
+      "es"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pasar",
+      "pasar"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "pasar haciendo caminos,",
+    "p": [
+     [
+      "pasar",
+      "pasar"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "haciendo",
+      "haciendo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "caminos",
+      "caminos"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "caminos sobre la mar.",
+    "p": [
+     [
+      "caminos",
+      "caminos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sobre",
+      "sobre"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mar",
+      "mar"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "todo": {
+   "lema": "todo",
+   "classe": "pronome indefinido",
+   "def": [
+    "Todas as coisas."
+   ],
+   "card": "p385",
+   "wiki": "https://es.wiktionary.org/wiki/todo"
+  },
+  "pasa": {
+   "lema": "pasar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Passar de um lugar a outro; transcorrer, no caso do tempo."
+   ],
+   "card": "p376",
+   "wiki": "https://es.wiktionary.org/wiki/pasar"
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "queda": {
+   "lema": "quedar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Situar-se ou deter-se num lugar."
+   ],
+   "card": "p366",
+   "wiki": "https://es.wiktionary.org/wiki/quedar"
+  },
+  "pero": {
+   "lema": "pero",
+   "classe": "conjunção",
+   "def": [
+    "Usa-se para introduzir uma proposição que contradiz ou se contrapõe à anterior."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/pero",
+   "defEn": "Conjunction: but.",
+   "manual": true
+  },
+  "lo": {
+   "lema": "lo",
+   "classe": "artigo definido",
+   "forma": "neutro",
+   "def": [
+    "Artigo determinado de gênero neutro que se usa para substantivar adjetivos ou frases."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/lo",
+   "defEn": "Neuter article: what is…, the … thing.",
+   "manual": true
+  },
+  "nuestro": {
+   "lema": "nuestro",
+   "classe": "pronome possessivo",
+   "def": [
+    "Relativo à primeira pessoa do plural; o que nos pertence."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/nuestro",
+   "defEn": "Possessive: our.",
+   "manual": true
+  },
+  "es": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ter algo uma determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "pasar": {
+   "lema": "pasar",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Transcorrer, acabar-se, deixar de ser."
+   ],
+   "card": "p376",
+   "wiki": "https://es.wiktionary.org/wiki/pasar"
+  },
+  "haciendo": {
+   "lema": "hacer",
+   "classe": "verbo",
+   "forma": "gerúndio",
+   "def": [
+    "Produzir ou criar algo."
+   ],
+   "card": "p353",
+   "wiki": "https://es.wiktionary.org/wiki/hacer"
+  },
+  "caminos": {
+   "lema": "camino",
+   "classe": "substantivo masculino",
+   "forma": "plural",
+   "def": [
+    "Terreno por onde se passa para ir de um lugar a outro; caminho, estrada."
+   ],
+   "card": "p491",
+   "wiki": "https://es.wiktionary.org/wiki/camino"
+  },
+  "sobre": {
+   "lema": "sobre",
+   "classe": "preposição",
+   "def": [
+    "Por cima de."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/sobre",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Preposition: on, over."
+  },
+  "la": {
+   "lema": "la",
+   "classe": "artigo definido",
+   "forma": "feminino singular",
+   "def": [
+    "Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/la",
+   "defEn": "Definite article: the (feminine).",
+   "manual": true
+  },
+  "mar": {
+   "lema": "mar",
+   "classe": "substantivo ambíguo",
+   "def": [
+    "Corpo de água salgada que rodeia os continentes da Terra."
+   ],
+   "card": "p915",
+   "wiki": "https://es.wiktionary.org/wiki/mar"
+  }
+ }
+}

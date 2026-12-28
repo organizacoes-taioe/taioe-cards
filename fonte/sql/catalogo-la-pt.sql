@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso la-pt, leva 0b63c830, 11800 cards.
+-- Catálogo do curso la-pt, leva 10641441, 11800 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('la-pt', '0b63c830', '11800 cards')
+values ('la-pt', '10641441', '11800 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -11690,7 +11690,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-t879', 'frase', 'A1', array['trecho']::text[], null, '619e4949', array['E, quando eu fui e vos preparei um lugar, vim outra vez', 'E, se eles forem e vos prepararem um lugar, vêm outra vez', 'E, se eu for e vos preparar um lugar, venho outra vez', 'E, se eu for e vos preparar um lugar, vim outra vez', 'E, se tu fores e nos preparares um lugar, vens outra vez']::text[]),
   ('la-pt', 'la-t880', 'frase', 'A1', array['trecho']::text[], null, 'bbbcd1dd', array['e me recebereis junto a vós mesmos', 'e os receberei junto a mim mesmo', 'e vos receberei junto a mim mesmo', 'e vos receberá junto a si mesmo', 'e vos recebo junto a mim mesmo']::text[]),
   ('la-pt', 'la-t881', 'frase', 'A1', array['trecho']::text[], null, 'd94ca99b', array['para que onde eu estava, estivésseis também vós.', 'para que onde eu estou, estais também vós.', 'para que onde eu estou, estejais também vós.', 'para que onde eu estou, estejam também eles.', 'para que onde vós estais, esteja também eu.']::text[]),
-  ('la-pt', 'la-t882', 'frase', 'A1', array['trecho']::text[], null, '24f42539', array['E sabeis de onde eu venho, e sabeis o caminho.', 'E sabeis para onde eu vou, e sabeis o caminho.', 'E sabeis para onde eu vou, e sabeis os caminhos.', 'E sabemos para onde vais, e sabemos o caminho.', 'E sabíeis para onde eu ia, e sabíeis o caminho.']::text[]),
+  ('la-pt', 'la-t882', 'frase', 'A1', array['trecho']::text[], null, '04111b70', array['E sabeis de onde eu venho, e sabeis o caminho.', 'E sabeis para onde eu vou, e sabeis o caminho.', 'E sabeis para onde eu vou, e sabeis os caminhos.', 'E sabemos para onde vais, e sabemos o caminho.', 'E sabíeis para onde eu ia, e sabíeis o caminho.']::text[]),
   ('la-pt', 'la-t883', 'frase', 'A1', array['trecho']::text[], null, '2d399b30', array['Diz-lhe Tomé: Senhor, não sabemos para onde vais', 'Diz-lhe Tomé: Senhor, não sabemos para onde vamos', 'Diz-lhe Tomé: Senhor, não sei para onde vais', 'Diz-lhes Tomé: Senhor, não sabemos para onde vais', 'Dizem-lhe: Senhor, Tomé não sabe para onde vais']::text[]),
   ('la-pt', 'la-t884', 'frase', 'A1', array['trecho']::text[], null, '6ea60b33', array['e como o caminho nos pode conhecer?', 'e como podemos saber o caminho?', 'e como podemos saber os caminhos?', 'e como posso saber o caminho?', 'e como pudemos saber o caminho?']::text[]),
   ('la-pt', 'la-t885', 'frase', 'A1', array['trecho']::text[], null, '0338d9df', array['Diz-lhe Jesus: Eu era o caminho, e a verdade, e a vida.', 'Diz-lhe Jesus: Eu sou o caminho da verdade e da vida.', 'Diz-lhe Jesus: Eu sou o caminho, e a verdade, e a vida.', 'Diz-lhes Jesus: Eu sou o caminho, e a verdade, e a vida.', 'Dizem-lhe: Jesus é o caminho, e a verdade, e a vida.']::text[]),

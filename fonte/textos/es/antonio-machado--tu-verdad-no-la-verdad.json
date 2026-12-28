@@ -1,0 +1,257 @@
+{
+ "id": "antonio-machado/tu-verdad-no-la-verdad",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "¿Tu verdad? No, la Verdad",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/tu-verdad-no-la-verdad/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "¿Tu verdad? No, la Verdad;",
+    "p": [
+     [
+      "¿",
+      null
+     ],
+     [
+      "Tu",
+      "tu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "verdad",
+      "verdad"
+     ],
+     [
+      "? ",
+      null
+     ],
+     [
+      "No",
+      "no"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Verdad",
+      "verdad"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "y ven conmigo a buscarla.",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ven",
+      "ven"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "conmigo",
+      "conmigo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "buscarla",
+      "buscarla"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "La tuya, guárdatela.",
+    "p": [
+     [
+      "La",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tuya",
+      "tuya"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "guárdatela",
+      "guárdatela"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "tu": {
+   "lema": "tu",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Variante de «tuyo» (teu), usada antes do substantivo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/tu",
+   "defEn": "Possessive: your.",
+   "manual": true
+  },
+  "verdad": {
+   "lema": "verdad",
+   "classe": "substantivo feminino",
+   "def": [
+    "Conformidade das coisas com o conceito que a mente forma delas."
+   ],
+   "card": "p826",
+   "wiki": "https://es.wiktionary.org/wiki/verdad"
+  },
+  "no": {
+   "lema": "no",
+   "classe": "advérbio",
+   "def": [
+    "Advérbio de negação, que nega a frase ou a expressão que segue."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/no",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Adverb: no, not."
+  },
+  "la": {
+   "lema": "la",
+   "classe": "artigo definido",
+   "forma": "feminino singular",
+   "def": [
+    "Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/la",
+   "defEn": "Definite article: the (feminine).",
+   "manual": true
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "ven": {
+   "lema": "venir",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do singular",
+   "def": [
+    "Deslocar-se para cá."
+   ],
+   "card": "p362",
+   "wiki": "https://es.wiktionary.org/wiki/venir"
+  },
+  "conmigo": {
+   "lema": "conmigo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Forma da preposição «con» com o pronome da primeira pessoa do singular «mí»: comigo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/conmigo",
+   "defEn": "Pronoun: with me.",
+   "manual": true
+  },
+  "a": {
+   "lema": "a",
+   "classe": "preposição",
+   "def": [
+    "Indica complemento indireto."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/a",
+   "defEn": "Preposition: to (indirect object).",
+   "manual": true
+  },
+  "buscarla": {
+   "lema": "buscar",
+   "classe": "verbo",
+   "forma": "infinitivo, com o pronome «la»",
+   "def": [
+    "Esforçar-se por encontrar ou achar algo ou alguém."
+   ],
+   "card": "p479",
+   "wiki": "https://es.wiktionary.org/wiki/buscar"
+  },
+  "tuya": {
+   "lema": "tuyo",
+   "classe": "pronome possessivo",
+   "forma": "feminino singular",
+   "def": [
+    "Pronome possessivo da segunda pessoa, que significa o que lhe pertence ou lhe é próprio."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/tuyo",
+   "defEn": "Possessive: yours.",
+   "manual": true
+  },
+  "guárdatela": {
+   "lema": "guardar",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do singular, com os pronomes «te» e «la»",
+   "def": [
+    "Preservar algo para seu uso ou desfrute futuro."
+   ],
+   "card": "p459",
+   "wiki": "https://es.wiktionary.org/wiki/guardar"
+  }
+ }
+}
