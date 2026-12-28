@@ -1085,19 +1085,18 @@ marcadas com ✔.
   conjunção, pronome: aprende-se nas frases e não trava o verso); nome próprio.
 - ✔ **Card de leitura** = a palavra fora da lista de frequência do curso (regra fixa; se
   ficar rara demais coisa simples, aumenta-se a lista). Ver 9.2.
-- ✔ **Todo mundo começa com um poema**, e os 400 dominados acabam de vez. Cada curso tem uma
-  fila de poemas automáticos, do mais fácil ao mais difícil; depois do nivelamento, o app
-  pula o que a pessoa já lê quase inteiro. O automático só sai quando a pessoa escolhe por
-  conta própria. Fim de um automático: entra o próximo da fila. Fim de um escolhido: oferece
-  escolher outro. Tudo desmarcado: fica sem texto.
-- ✔ **Quantos textos quiser** (Gere, 28/12/2026; até então, no máximo 3), ou nenhum. Em estudo
-  ficam `MAX_TEXTOS` (3), «priorizando sempre os 3 com menos palavras restantes», pelo número da
-  tela Textos; os outros esperam na fila (`Motor.filaDosTextos`). A troca é **na hora** (decisão
-  dele): o texto que passa a ter menos palavras faltando entra, e o que sai não perde nada. No
-  empate, o já começado, e depois a ordem da escolha. Só os em estudo mostram versos e dão peso às
-  palavras. Acabadas as palavras por estrear dos 3, entram as do próximo da fila, um de cada vez; a
-  parte seguinte de uma obra e o texto não escolhido só depois da fila inteira. O servidor aceita
-  até 200 (`MAX_ESCOLHIDOS`; migração `20261228190000_fila_de_textos` do infra).
+- ✔ **Ninguém escolhe os textos** (Gere, 28/12/2026: «não quero mais escolher quais textos, apenas
+  selecione os 3 com menos palavras faltando e pronto»; antes, um poema automático ou a escolha da
+  pessoa). Em estudo ficam sempre os `MAX_TEXTOS` (3) com menos palavras faltando, pelo número da
+  tela Textos (`Motor.filaDosTextos`), com **troca na hora**: o que sai não perde nada. No empate, o
+  já começado, depois o campo `fila` e a ordem do baralho. De obra em partes, só a parte da vez; a
+  seguinte entra sozinha. O texto a que não falta nenhuma palavra aparece logo, **todos em seguida**
+  (decisão dele). Só os em estudo mostram versos e dão peso às palavras. Acabadas as palavras por
+  estrear dos 3, entram as do próximo da fila, um de cada vez. A escolha antiga gravada na conta não
+  vale mais. Não há mais «só cards soltos». Depois do nivelamento (ou da primeira resposta).
+- ✔ **O pedido da Biblioteca** passa na frente da fila até o texto terminar (de obra, até a obra
+  terminar); a tela Textos oferece «tirar da frente». Mora em `emVista.escolha`, com o id
+  prefixado: `pedido:<id>` (`Motor.pedidosDosTextos`; o servidor aceita até 200).
 - ✔ **Ritmo**: com texto, as palavras dos textos ocupam **1 de cada 3** vagas de card novo,
   na ordem de leitura, em rodízio entre os textos escolhidos. Sem texto, tudo como antes.
   Desde 24/10, **1 de cada 2,5** (duas em cada cinco; pedido do Gere, que achou que o texto não
@@ -1111,13 +1110,12 @@ marcadas com ✔.
 - ✔ **Sem tradução**, com as palavras clicáveis: o clique mostra o lema, a classe/forma e a
   tradução do próprio card no público de quem estuda; a palavra sem card mostra a definição
   do glossário (pt) ou uma nota curta em es/en para os outros públicos.
-- ✔ **Primeiro aviso**, três botões: «Continuar com este poema», «Escolher outro poema» e
-  «Prefiro só cards soltos» (desmarca todos).
+- ✔ **O aviso** tem um botão só, «Continuar estudando» (28/12/2026; antes, três).
 - ✔ No fim do poema: ele inteiro, com o link para a Biblioteca.
 - ✔ **A vitrine do painel fica** (não precisa ser surpresa).
 - ✔ **Botão na Biblioteca**: «Aprender as palavras deste poema» («deste texto» na prosa), só
   no texto todo coberto. Sem login → entra e volta; primeira vez no curso → nivelamento; com
-  3 em estudo → entra na fila (28/12/2026; antes, perguntava qual trocar). Nos poemas portugueses, só para quem está logado com
+  3 em estudo → passa na frente (28/12/2026; antes, perguntava qual trocar). Nos poemas portugueses, só para quem está logado com
   outra língua no perfil.
 - ✔ **Português entra já** (poemas da Biblioteca, para quem fala es ou en).
 - ✔ **Prosa** (próximo passo, a escolher com o Gere): a obra inteira na Biblioteca, cards só
@@ -1190,19 +1188,13 @@ usuário vá escolhendo aprender uma parte por vez.» Vale para todas as língua
   (`Motor.textoEscolhivel`, `parteDaVez`, `parteSeguinte`); na escolha, conta como um texto. Na
   tela Textos a obra aparece uma vez, «Aeneis · Vergílio · parte 1 (I, 1–7)», com «depois, a parte 2
   (I, 8–11)»; em «Os que você já leu», as partes lidas ficam juntas, sob a obra.
-- ✔ **Fim de uma parte**: o aviso mostra a parte inteira e oferece «Aprender a parte 2» (que entra na
-  escolha) ou «Escolher outro texto». No automático, a fila (`fila`) já leva à parte seguinte.
-- ✔ **Sem gargalo entre as partes** (Gere, 29/10): quando todas as palavras da parte ativa já
-  estrearam, as palavras da parte seguinte começam a entrar (até duas partes adiante), na mesma vaga
-  dos textos; no automático, as do próximo texto da fila (`Motor.textosQueSoltamPalavras`). O verso
-  da parte seguinte só aparece quando ela fica ativa. Dentro de um texto isso já era assim: as
-  palavras vêm na ordem de leitura, sem esperar o verso de antes.
-- ✔ **Sempre palavra de texto em jogo** (Gere, 29/11: «garanta que sempre tenha palavras dos textos
-  em jogo»): quando nem os escolhidos nem os de adiante têm palavra por estrear, um texto não
-  escolhido empresta as dele: o que pode ser escolhido agora (de obra, só a parte da vez) e tem menos
-  palavras por estrear; no empate, a ordem da `fila`. Um de cada vez, até acabar. Só as palavras
-  (também as de leitura): o verso dele espera a escolha. Vale com texto escolhido ou com o
-  automático; com «nenhum texto», nada (`textoQueEmpresta` em `Motor.textosQueSoltamPalavras`).
+- ✔ **Fim de uma parte**: o aviso mostra a parte inteira, e a seguinte entra na fila sozinha
+  (28/12/2026; antes, pelo botão «Aprender a parte 2»).
+- ✔ **Sempre palavra de texto em jogo** (Gere, 29/10, 29/11 e 28/12): acabadas as palavras por estrear
+  dos 3 em estudo, vêm as do próximo da fila; com a fila inteira em jogo, as da parte seguinte de uma
+  obra (`Motor.textosQueSoltamPalavras`). Só as palavras: o verso espera o texto entrar em estudo.
+- ✔ **Latim**: os trechos, as formas e as perguntas de um texto podem estrear com ele em estudo ou já
+  começado a ler (`textosComTrechoDe` no app), porque agora ele entra e sai de estudo sozinho.
 - O pedido da Biblioteca (`/cards/?texto=<id de uma parte>`) vale pela parte da vez da obra.
 - Nada muda no banco: a escolha guarda ids de texto, e cada parte tem o seu.
 - Na prosa (9.1, «Quero aprender o resto»), o resto vira as partes seguintes.

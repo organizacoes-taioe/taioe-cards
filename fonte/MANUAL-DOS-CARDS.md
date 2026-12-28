@@ -1102,9 +1102,9 @@ poemas na língua original, com o glossário de cada palavra, e, no curso de
 português, os poemas portugueses dela. Não há mais tradução nem a espera de 400
 dominados.
 
-- **Todo mundo começa com um poema** automático (o campo `fila` do texto, do mais
-  fácil ao mais difícil), e pode escolher até três, ou nenhum, na tela Textos ou
-  pelo botão «Aprender as palavras deste poema», na Biblioteca.
+- **Ninguém escolhe os textos** (28/12/2026): ficam em estudo os 3 com menos palavras faltando, e os
+  outros entram sozinhos (`PLANO.md` §9.1). O campo `fila` só desempata. O botão «Aprender as palavras
+  deste poema», na Biblioteca, põe o texto na frente.
 - **As palavras dos textos ficam com 1 de cada 2,5 vagas de card novo** (duas em
   cada cinco, desde 24/10/2026; antes, 1 de cada 3), na ordem de leitura e em
   rodízio entre os textos em estudo (3 de cada vez; `PLANO.md` §9.1).
@@ -1178,7 +1178,7 @@ começa por elas** (seção 18, passo 0).
 A palavra rara de um texto (fora da lista de frequência do curso) entra como card
 com `"leitura": true`:
 
-- só estreia para quem escolheu um texto que a pede;
+- só estreia para quem tem em estudo um texto que a pede;
 - só tem a ida (a palavra na língua ensinada, a resposta na língua de quem
   estuda) e fica dominada ao fim dela; a revisão também é na ida;
 - traz os quartetos de resposta dos públicos, sem distratores na língua ensinada,
