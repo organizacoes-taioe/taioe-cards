@@ -1,0 +1,265 @@
+{
+ "id": "marcial/ne-laudet-dignos",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Ne laudet dignos",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/ne-laudet-dignos/",
+ "ordem": 134,
+ "fonte": "Epigramas, XII,80",
+ "blocos": [
+  [
+   {
+    "t": "Ne laudet dignos, laudat Callistratus omnes.",
+    "p": [
+     [
+      "Ne",
+      "ne"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "laudet",
+      "laudet"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dignos",
+      "dignos"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "laudat",
+      "laudat"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Callistratus",
+      "callistratus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "omnes",
+      "omnes"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v073",
+     "la-v2444",
+     "la-v1948",
+     "la-v074"
+    ]
+   },
+   {
+    "t": "Cui malus est nemo, quis bonus esse potest?",
+    "p": [
+     [
+      "Cui",
+      "cui"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "malus",
+      "malus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nemo",
+      "nemo"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quis",
+      "quis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bonus",
+      "bonus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "esse",
+      "esse"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "potest",
+      "potest"
+     ],
+     [
+      "?",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v175",
+     "la-v010",
+     "la-v516",
+     "la-v038",
+     "la-v268"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "ne": {
+   "lema": "ne",
+   "classe": "advérbio",
+   "funcao": "com subjuntivo, finalidade: para que não",
+   "card": "la-p104",
+   "wiki": "https://en.wiktionary.org/wiki/ne#Latin"
+  },
+  "laudet": {
+   "lema": "laudo",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "depois de ne, finalidade: louve",
+   "card": "la-p018",
+   "wiki": "https://en.wiktionary.org/wiki/laudo#Latin"
+  },
+  "dignos": {
+   "lema": "dignus",
+   "classe": "adjetivo",
+   "forma": "acusativo masculino plural",
+   "funcao": "substantivado, objeto de laudet: os que merecem",
+   "card": "la-p331",
+   "wiki": "https://en.wiktionary.org/wiki/dignus#Latin"
+  },
+  "laudat": {
+   "lema": "laudo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "louva",
+   "card": "la-p018",
+   "wiki": "https://en.wiktionary.org/wiki/laudo#Latin"
+  },
+  "callistratus": {
+   "lema": "Callistratus",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Calístrato, o que elogia todo o mundo, no epigrama."
+   ],
+   "forma": "nominativo singular",
+   "funcao": "sujeito de laudat"
+  },
+  "omnes": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "acusativo masculino plural",
+   "funcao": "substantivado, objeto de laudat: todos",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "cui": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "dativo masculino singular",
+   "funcao": "relativo, para quem: (aquele) para quem",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "malus": {
+   "lema": "malus",
+   "classe": "adjetivo",
+   "forma": "nominativo masculino singular",
+   "funcao": "predicativo de nemo: mau",
+   "card": "la-p675",
+   "wiki": "https://en.wiktionary.org/wiki/malus#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "é",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "nemo": {
+   "lema": "nemo",
+   "classe": "pronome",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: ninguém",
+   "card": "la-p901",
+   "wiki": "https://en.wiktionary.org/wiki/nemo#Latin"
+  },
+  "quis": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "interrogativo, sujeito de potest: quem?",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "bonus": {
+   "lema": "bonus",
+   "classe": "adjetivo",
+   "forma": "nominativo masculino singular",
+   "funcao": "predicativo de quis: bom",
+   "card": "la-p006",
+   "wiki": "https://en.wiktionary.org/wiki/bonus#Latin"
+  },
+  "esse": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "depende de potest: ser",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "potest": {
+   "lema": "possum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "pode",
+   "card": "la-p121",
+   "wiki": "https://en.wiktionary.org/wiki/possum#Latin"
+  }
+ }
+}

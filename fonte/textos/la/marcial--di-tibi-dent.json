@@ -1,0 +1,280 @@
+{
+ "id": "marcial/di-tibi-dent",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Di tibi dent",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/di-tibi-dent/",
+ "ordem": 123,
+ "fonte": "Epigramas, VI,87",
+ "blocos": [
+  [
+   {
+    "t": "Di tibi dent et tu, Caesar, quaecumque mereris:",
+    "p": [
+     [
+      "Di",
+      "di"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dent",
+      "dent"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tu",
+      "tu"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Caesar",
+      "caesar"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quaecumque",
+      "quaecumque"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mereris",
+      "mereris"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v005",
+     "la-v049",
+     "la-v238",
+     "la-v2352",
+     "la-v2431"
+    ]
+   },
+   {
+    "t": "di mihi dent et tu, quae volo, si merui.",
+    "p": [
+     [
+      "di",
+      "di"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mihi",
+      "mihi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dent",
+      "dent"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tu",
+      "tu"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quae",
+      "quae"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "volo",
+      "volo"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "merui",
+      "merui"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v005",
+     "la-v042",
+     "la-v238",
+     "la-v172",
+     "la-v396"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "di": {
+   "lema": "deus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo plural",
+   "funcao": "sujeito de dent: os deuses",
+   "card": "la-p001",
+   "wiki": "https://en.wiktionary.org/wiki/deus#Latin"
+  },
+  "tibi": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "a quem: a ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "dent": {
+   "lema": "do",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do plural",
+   "funcao": "desejo: deem",
+   "card": "la-p099",
+   "wiki": "https://en.wiktionary.org/wiki/do#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "funcao": "também, e",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "tu": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de (des), com dent: tu",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "caesar": {
+   "lema": "Caesar",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "César, o imperador (no epigrama, Domiciano)."
+   ],
+   "forma": "vocativo singular",
+   "funcao": "a quem se fala"
+  },
+  "quaecumque": {
+   "lema": "quicumque",
+   "classe": "pronome",
+   "forma": "acusativo neutro plural",
+   "funcao": "objeto de mereris: tudo o que",
+   "card": "la-p831",
+   "wiki": "https://en.wiktionary.org/wiki/quicumque#Latin"
+  },
+  "mereris": {
+   "lema": "mereo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular, voz passiva",
+   "funcao": "mereces (mereor, depoente)",
+   "card": "la-p175",
+   "wiki": "https://en.wiktionary.org/wiki/mereo#Latin"
+  },
+  "mihi": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "a quem: a mim",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "quae": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "acusativo neutro plural",
+   "funcao": "relativo, objeto de volo: as coisas que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "volo": {
+   "lema": "volo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "quero",
+   "card": "la-p155",
+   "wiki": "https://en.wiktionary.org/wiki/volo#Latin"
+  },
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "card": "la-p154",
+   "wiki": "https://en.wiktionary.org/wiki/si#Latin"
+  },
+  "merui": {
+   "lema": "mereo",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 1ª pessoa do singular",
+   "funcao": "mereci",
+   "card": "la-p175",
+   "wiki": "https://en.wiktionary.org/wiki/mereo#Latin"
+  }
+ }
+}

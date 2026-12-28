@@ -862,6 +862,236 @@ CORTES = {
         [(47, 50)],  # Haec est fides catholica
         [(51, 60)],  # quam nisi quisque fideliter firmiterque crediderit, salvus esse non poterit.
     ],
+    # leva de 27/12/2026: textos curtos (Vulgata, Marcial, Catulo, Fedro)
+    'vulgata/sic-deus-dilexit': [
+        [(0, 9)],  # Sic enim Deus dilexit mundum, ut Filium suum unigenitum daret
+        [(10, 21)],  # ut omnis qui credit in eum, non pereat, sed habeat vitam aeternam
+        [(22, 32)],  # Non enim misit Deus Filium suum in mundum, ut iudicet mundum
+        [(33, 38)],  # sed ut salvetur mundus per ipsum
+    ],
+    'vulgata/benedicat-tibi-dominus': [
+        [(0, 5)],  # Benedicat tibi Dominus, et custodiat te
+        [(6, 13)],  # Ostendat Dominus faciem suam tibi, et misereatur tui
+        [(14, 23)],  # Convertat Dominus vultum suum ad te, et det tibi pacem
+    ],
+    'marcial/cum-te-non-nossem': [
+        [(0, 6)],  # Cum te non nossem, dominum regemque vocabam
+        [(7, 14)],  # nunc bene te novi: iam mihi Priscus eris
+    ],
+    'vulgata/ego-sum-resurrectio': [
+        [(0, 7)],  # Dixit ei Iesus: Ego sum resurrectio et vita
+        [(8, 16)],  # qui credit in me, etiam si mortuus fuerit, vivet
+        [(17, 28)],  # et omnis qui vivit et credit in me, non morietur in aeternum
+        [(29, 34)],  # Credis hoc? Ait illi: Utique Domine
+        [(35, 43)],  # ego credidi quia tu es Christus, Filius Dei vivi
+        [(41, 48)],  # Filius Dei vivi, qui in hunc mundum venisti
+    ],
+    'vulgata/in-principio-erat-verbum': [
+        [(0, 8)],  # In principio erat Verbum, et Verbum erat apud Deum
+        [(9, 12)],  # et Deus erat Verbum
+        [(13, 18)],  # Hoc erat in principio apud Deum
+        [(19, 23)],  # Omnia per ipsum facta sunt
+        [(24, 32)],  # et sine ipso factum est nihil, quod factum est
+        [(33, 41)],  # In ipso vita erat, et vita erat lux hominum
+        [(42, 46)],  # et lux in tenebris lucet
+        [(47, 51)],  # et tenebrae eam non comprehenderunt
+    ],
+    'marcial/esse-nihil-dicis': [
+        [(0, 6)],  # Esse nihil dicis quidquid petis, inprobe Cinna
+        [(7, 14)],  # si nil, Cinna, petis, nil tibi, Cinna, nego
+    ],
+    'vulgata/laudate-dominum': [
+        [(0, 7)],  # Laudate Dominum, omnes gentes; laudate eum, omnes populi
+        [(8, 14)],  # Quoniam confirmata est super nos misericordia eius
+        [(15, 20)],  # et veritas Domini manet in aeternum
+    ],
+    'vulgata/ecce-nunc-benedicite': [
+        [(0, 6)],  # Ecce nunc benedicite Dominum, omnes servi Domini
+        [(7, 16)],  # qui statis in domo Domini, in atriis domus Dei nostri
+        [(17, 26)],  # In noctibus extollite manus vestras in sancta, et benedicite Dominum
+        [(27, 36)],  # Benedicat te Dominus ex Sion, qui fecit caelum et terram
+    ],
+    'marcial/cum-voco-te-dominum': [
+        [(0, 7)],  # Cum voco te dominum, noli tibi, Cinna, placere
+        [(8, 13)],  # saepe etiam servum sic resaluto tuum
+    ],
+    'vulgata/fiat-lux': [
+        [(0, 6)],  # In principio creavit Deus caelum et terram
+        [(7, 12)],  # Terra autem erat inanis et vacua
+        [(13, 18)],  # et tenebrae erant super faciem abyssi
+        [(19, 24)],  # et spiritus Dei ferebatur super aquas
+        [(25, 32)],  # Dixitque Deus: Fiat lux. Et facta est lux
+        [(33, 39)],  # Et vidit Deus lucem quod esset bona
+        [(40, 44)],  # et divisit lucem a tenebris
+        [(45, 50)],  # Appellavitque lucem Diem, et tenebras Noctem
+        [(51, 57)],  # factumque est vespere et mane, dies unus
+    ],
+    'vulgata/sicut-cervus': [
+        [(0, 5)],  # Quemadmodum desiderat cervus ad fontes aquarum
+        [(6, 12)],  # ita desiderat anima mea ad te, Deus
+        [(13, 19)],  # Sitivit anima mea ad Deum fortem, vivum
+        [(20, 26)],  # quando veniam, et apparebo ante faciem Dei
+        [(27, 34)],  # Fuerunt mihi lacrimae meae panes die ac nocte
+        [(35, 42)],  # dum dicitur mihi quotidie: Ubi est Deus tuus
+    ],
+    'marcial/di-tibi-dent': [
+        [(0, 7)],  # Di tibi dent et tu, Caesar, quaecumque mereris
+        [(8, 10), (13, 16)],  # di mihi dent / quae volo, si merui
+    ],
+    'vulgata/deus-caritas-est': [
+        [(0, 8)],  # Carissimi, diligamus nos invicem: quia caritas ex Deo est
+        [(9, 19)],  # Et omnis qui diligit, ex Deo natus est, et cognoscit Deum
+        [(20, 29)],  # Qui non diligit, non novit Deum: quoniam Deus caritas est
+        [(30, 36)],  # In hoc apparuit caritas Dei in nobis
+        [(37, 44)],  # quoniam Filium suum unigenitum misit Deus in mundum
+        [(45, 48)],  # ut vivamus per eum
+        [(49, 57)],  # In hoc est caritas: non quasi nos dilexerimus Deum
+        [(58, 63)],  # sed quoniam ipse prior dilexit nos
+        [(64, 71)],  # et misit Filium suum propitiationem pro peccatis nostris
+    ],
+    'vulgata/audi-israel': [
+        [(0, 7)],  # Audi, Israel: Dominus Deus noster, Dominus unus est
+        [(8, 15)],  # Diliges Dominum Deum tuum ex toto corde tuo
+        [(8, 8), (17, 25)],  # Diliges / ex tota anima tua, et ex tota fortitudine tua
+        [(26, 36)],  # Eruntque verba haec, quae ego praecipio tibi hodie, in corde tuo
+        [(37, 41)],  # et narrabis ea filiis tuis
+        [(42, 49)],  # et meditaberis in eis sedens in domo tua
+        [(50, 56)],  # et ambulans in itinere, dormiens atque consurgens
+    ],
+    'marcial/oplomachus-nunc-es': [
+        [(0, 5)],  # Oplomachus nunc es, fueras opthalmicus ante
+        [(3, 10)],  # fueras opthalmicus ante. Fecisti medicus quod facis oplomachus
+    ],
+    'vulgata/miserere': [
+        [(0, 6)],  # Miserere mei, Deus, secundum magnam misericordiam tuam
+        [(7, 14)],  # et secundum multitudinem miserationum tuarum, dele iniquitatem meam
+        [(15, 20)],  # Amplius lava me ab iniquitate mea
+        [(21, 26)],  # et a peccato meo munda me
+        [(27, 31)],  # Quoniam iniquitatem meam ego cognosco
+        [(32, 38)],  # et peccatum meum contra me est semper
+        [(39, 46)],  # Tibi soli peccavi, et malum coram te feci
+        [(47, 55)],  # ut iustificeris in sermonibus tuis, et vincas cum iudicaris
+    ],
+    'vulgata/parvulus-natus-est': [
+        [(0, 9)],  # Parvulus enim natus est nobis, et filius datus est nobis
+        [(10, 16)],  # et factus est principatus super humerum eius
+        [(17, 24)],  # et vocabitur nomen eius, Admirabilis, Consiliarius, Deus, Fortis
+        [(17, 20), (25, 29)],  # et vocabitur nomen eius / Pater futuri saeculi, Princeps pacis
+    ],
+    'marcial/nescio-tam-multis': [
+        [(0, 6)],  # Nescio tam multis quid scribas, Fauste, puellis
+        [(7, 13)],  # hoc scio, quod scribit nulla puella tibi
+    ],
+    'vulgata/de-profundis': [
+        [(0, 9)],  # De profundis clamavi ad te, Domine; Domine, exaudi vocem meam
+        [(10, 17)],  # Fiant aures tuae intendentes in vocem deprecationis meae
+        [(18, 24)],  # Si iniquitates observaveris, Domine, Domine, quis sustinebit
+        [(25, 29)],  # Quia apud te propitiatio est
+        [(30, 36)],  # et propter legem tuam sustinui te, Domine
+        [(37, 42)],  # Sustinuit anima mea in verbo eius
+        [(43, 47)],  # speravit anima mea in Domino
+        [(48, 57)],  # A custodia matutina usque ad noctem, speret Israel in Domino
+        [(58, 66)],  # Quia apud Dominum misericordia, et copiosa apud eum redemptio
+        [(67, 74)],  # Et ipse redimet Israel ex omnibus iniquitatibus eius
+    ],
+    'vulgata/speret-israel': [
+        [(0, 10)],  # Domine, non est exaltatum cor meum, neque elati sunt oculi mei
+        [(11, 19)],  # neque ambulavi in magnis, neque in mirabilibus super me
+        [(20, 27)],  # Si non humiliter sentiebam, sed exaltavi animam meam
+        [(28, 38)],  # sicut ablactatus est super matre sua, ita retributio in anima mea
+        [(39, 49)],  # Speret Israel in Domino, ex hoc nunc et usque in saeculum
+    ],
+    'marcial/omnia-promittis': [
+        [(0, 5)],  # Omnia promittis, cum tota nocte bibisti
+        [(6, 11)],  # mane nihil praestas. Pollio, mane bibe
+    ],
+    'vulgata/beatitudines': [
+        [(0, 7)],  # Beati pauperes spiritu: quoniam ipsorum est regnum caelorum
+        [(8, 13)],  # Beati mites: quoniam ipsi possidebunt terram
+        [(14, 19)],  # Beati qui lugent: quoniam ipsi consolabuntur
+        [(20, 28)],  # Beati qui esuriunt et sitiunt iustitiam: quoniam ipsi saturabuntur
+        [(29, 34)],  # Beati misericordes: quoniam ipsi misericordiam consequentur
+        [(35, 41)],  # Beati mundo corde: quoniam ipsi Deum videbunt
+        [(42, 47)],  # Beati pacifici: quoniam filii Dei vocabuntur
+        [(48, 58)],  # Beati qui persecutionem patiuntur propter iustitiam: quoniam ipsorum est regnum caelorum
+    ],
+    'marcial/ne-laudet-dignos': [
+        [(0, 5)],  # Ne laudet dignos, laudat Callistratus omnes
+        [(6, 13)],  # Cui malus est nemo, quis bonus esse potest
+    ],
+    'vulgata/ego-sum-via': [
+        [(0, 3)],  # Non turbetur cor vestrum
+        [(4, 10)],  # Creditis in Deum, et in me credite
+        [(11, 17)],  # In domo Patris mei mansiones multae sunt
+        [(18, 26)],  # si quominus dixissem vobis: quia vado parare vobis locum
+        [(27, 35)],  # Et si abiero, et praeparavero vobis locum, iterum venio
+        [(36, 40)],  # et accipiam vos ad meipsum
+        [(41, 47)],  # ut ubi sum ego, et vos sitis
+        [(48, 55)],  # Et quo ego vado scitis, et viam scitis
+        [(56, 62)],  # Dicit ei Thomas: Domine, nescimus quo vadis
+        [(63, 67)],  # et quomodo possumus viam scire
+        [(68, 77)],  # Dicit ei Iesus: Ego sum via, et veritas, et vita
+        [(78, 84)],  # Nemo venit ad Patrem, nisi per me
+    ],
+    'catulo/iucundum-mea-vita': [
+        [(0, 11)],  # Iucundum, mea vita, mihi proponis amorem hunc nostrum inter nos perpetuumque fore
+        [(12, 18)],  # Di magni, facite ut vere promittere possit
+        [(19, 25)],  # atque id sincere dicat et ex animo
+        [(26, 36)],  # ut liceat nobis tota perducere vita aeternum hoc sanctae foedus amicitiae
+    ],
+    'vulgata/ecce-ancilla-domini': [
+        [(0, 7)],  # Dixit autem Maria ad angelum: Quomodo fiet istud
+        [(5, 11)],  # Quomodo fiet istud, quoniam virum non cognosco
+        [(12, 16)],  # Et respondens angelus dixit ei
+        [(17, 21)],  # Spiritus Sanctus superveniet in te
+        [(22, 26)],  # et virtus Altissimi obumbrabit tibi
+        [(27, 36)],  # Ideoque et quod nascetur ex te sanctum, vocabitur Filius Dei
+        [(37, 45)],  # Et ecce Elisabeth cognata tua, et ipsa concepit filium
+        [(43, 48)],  # ipsa concepit filium in senectute sua
+        [(49, 57)],  # et hic mensis sextus est illi, quae vocatur sterilis
+        [(58, 65)],  # quia non erit impossibile apud Deum omne verbum
+        [(66, 71)],  # Dixit autem Maria: Ecce ancilla Domini
+        [(72, 76)],  # fiat mihi secundum verbum tuum
+        [(77, 81)],  # Et discessit ab illa angelus
+    ],
+    'catulo/quinti-si-tibi-vis': [
+        [(0, 6)],  # Quinti, si tibi vis oculos debere Catullum
+        [(7, 13)],  # aut aliud si quid carius est oculis
+        [(14, 22)],  # eripere ei noli multo quod carius illi est oculis
+        [(17, 27)],  # multo quod carius illi est oculis seu quid carius est oculis
+    ],
+    'vulgata/si-linguis-hominum': [
+        [(0, 9)],  # Si linguis hominum loquar, et angelorum, caritatem autem non habeam
+        [(10, 17)],  # factus sum velut aes sonans, aut cymbalum tinniens
+        [(18, 28)],  # Et si habuero prophetiam, et noverim mysteria omnia, et omnem scientiam
+        [(29, 37)],  # et si habuero omnem fidem ita ut montes transferam
+        [(38, 43)],  # caritatem autem non habuero, nihil sum
+        [(44, 52)],  # Et si distribuero in cibos pauperum omnes facultates meas
+        [(53, 60)],  # et si tradidero corpus meum ita ut ardeam
+        [(61, 67)],  # caritatem autem non habuero, nihil mihi prodest
+    ],
+    'catulo/huc-est-mens-deducta': [
+        [(0, 7)],  # Huc est mens deducta tua, mea Lesbia, culpa
+        [(8, 14)],  # atque ita se officio perdidit ipsa suo
+        [(15, 24)],  # ut iam nec bene velle queat tibi, si optuma fias
+        [(25, 30)],  # nec desistere amare, omnia si facias
+    ],
+    'vulgata/caritas-patiens-est': [
+        [(0, 7)],  # Caritas patiens est, benigna est. Caritas non aemulatur
+        [(0, 0), (8, 12)],  # Caritas / non agit perperam, non inflatur
+        [(13, 20)],  # non est ambitiosa, non quaerit quae sua sunt
+        [(21, 25)],  # non irritatur, non cogitat malum
+        [(26, 32)],  # non gaudet super iniquitate, congaudet autem veritati
+        [(33, 40)],  # omnia suffert, omnia credit, omnia sperat, omnia sustinet
+        [(41, 43)],  # Caritas numquam excidit
+        [(44, 52)],  # sive prophetiae evacuabuntur, sive linguae cessabunt, sive scientia destruetur
+    ],
+    'fedro/vulpes-ad-personam-tragicam': [
+        [(0, 4)],  # Personam tragicam forte vulpes viderat
+        [(5, 11)],  # O quanta species», inquit, «cerebrum non habet
+        [(12, 21)],  # Hoc illis dictum est, quibus honorem et gloriam Fortuna tribuit
+        [(16, 16), (20, 20), (22, 24)],  # quibus / Fortuna / sensum communem abstulit
+    ],
 }
 
 FIM = '.;:?!'
@@ -869,7 +1099,7 @@ FIM = '.;:?!'
 MAIUSCULA = {'la-p001', 'la-p012', 'la-p072', 'la-p043', 'la-p054'}
 
 # o arquivo dos trechos dos textos novos (os que ainda não têm card de trecho)
-ARQUIVO_NOVO = '35-trechos-7.json'
+ARQUIVO_NOVO = '50-trechos-12.json'
 
 
 def ler_baralho():

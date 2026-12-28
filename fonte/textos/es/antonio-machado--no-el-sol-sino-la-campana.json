@@ -1,0 +1,291 @@
+{
+ "id": "antonio-machado/no-el-sol-sino-la-campana",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "No el sol, sino la campana",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/no-el-sol-sino-la-campana/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "No el sol, sino la campana,",
+    "p": [
+     [
+      "No",
+      "no"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sol",
+      "sol"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sino",
+      "sino"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "campana",
+      "campana"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "cuando te despierta, es",
+    "p": [
+     [
+      "cuando",
+      "cuando"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "despierta",
+      "despierta"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "es",
+      "es"
+     ]
+    ]
+   },
+   {
+    "t": "lo mejor de la mañana.",
+    "p": [
+     [
+      "lo",
+      "lo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mejor",
+      "mejor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "de",
+      "de"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mañana",
+      "mañana"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "no": {
+   "lema": "no",
+   "classe": "advérbio",
+   "def": [
+    "Advérbio de negação, que nega a frase ou a expressão que segue."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/no",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Adverb: no, not."
+  },
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "sol": {
+   "lema": "sol",
+   "classe": "substantivo masculino",
+   "def": [
+    "Estrela em torno da qual gira a Terra; sol."
+   ],
+   "card": "p1062",
+   "wiki": "https://es.wiktionary.org/wiki/sol"
+  },
+  "sino": {
+   "lema": "sino",
+   "classe": "conjunção",
+   "def": [
+    "Depois de uma expressão negativa, introduz uma positiva."
+   ],
+   "card": "p349",
+   "wiki": "https://es.wiktionary.org/wiki/sino"
+  },
+  "la": {
+   "lema": "la",
+   "classe": "artigo definido",
+   "forma": "feminino singular",
+   "def": [
+    "Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/la",
+   "defEn": "Definite article: the (feminine).",
+   "manual": true
+  },
+  "campana": {
+   "lema": "campana",
+   "classe": "substantivo feminino",
+   "def": [
+    "Instrumento metálico, geralmente de bronze, oco e aberto por baixo, que soa quando se bate nele com um badalo ou, às vezes, com um martelo exterior."
+   ],
+   "card": "p1614",
+   "wiki": "https://es.wiktionary.org/wiki/campana"
+  },
+  "cuando": {
+   "lema": "cuando",
+   "classe": "conjunção",
+   "def": [
+    "Introduz uma oração que indica o momento em que ocorre algo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/cuando",
+   "defEn": "Conjunction: when.",
+   "manual": true
+  },
+  "te": {
+   "lema": "te",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/te",
+   "defEn": "Pronoun: you, (to) you.",
+   "manual": true
+  },
+  "despierta": {
+   "lema": "despertar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Interromper o sono de quem dorme."
+   ],
+   "card": "p1157",
+   "wiki": "https://es.wiktionary.org/wiki/despertar"
+  },
+  "es": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ter algo uma determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "lo": {
+   "lema": "lo",
+   "classe": "artigo definido",
+   "forma": "neutro",
+   "def": [
+    "Artigo determinado de gênero neutro que se usa para substantivar adjetivos ou frases."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/lo",
+   "defEn": "Neuter article: what is…, the … thing.",
+   "manual": true
+  },
+  "mejor": {
+   "lema": "mejor",
+   "classe": "adjetivo",
+   "def": [
+    "Comparativo de «bueno»: melhor."
+   ],
+   "card": "p542",
+   "wiki": "https://es.wiktionary.org/wiki/mejor"
+  },
+  "de": {
+   "lema": "de",
+   "classe": "preposição",
+   "def": [
+    "Indica pertença."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/de",
+   "defEn": "Preposition: of (belonging).",
+   "manual": true
+  },
+  "mañana": {
+   "lema": "mañana",
+   "classe": "substantivo feminino",
+   "def": [
+    "Parte do dia que vai do amanhecer ao meio-dia."
+   ],
+   "card": "p372",
+   "wiki": "https://es.wiktionary.org/wiki/ma%C3%B1ana"
+  }
+ }
+}

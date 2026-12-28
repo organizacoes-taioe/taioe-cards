@@ -1,0 +1,255 @@
+{
+ "id": "marcial/esse-nihil-dicis",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Esse nihil dicis",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/esse-nihil-dicis/",
+ "ordem": 117,
+ "fonte": "Epigramas, III,61",
+ "blocos": [
+  [
+   {
+    "t": "Esse nihil dicis quidquid petis, inprobe Cinna:",
+    "p": [
+     [
+      "Esse",
+      "esse"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nihil",
+      "nihil"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dicis",
+      "dicis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quidquid",
+      "quidquid"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "petis",
+      "petis"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "inprobe",
+      "inprobe"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Cinna",
+      "cinna"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v038",
+     "la-v1262",
+     "la-v2421",
+     "la-v592",
+     "la-v2447",
+     "la-v2433"
+    ]
+   },
+   {
+    "t": "si nil, Cinna, petis, nil tibi, Cinna, nego.",
+    "p": [
+     [
+      "si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nil",
+      "nil"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Cinna",
+      "cinna"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "petis",
+      "petis"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "nil",
+      "nil#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Cinna",
+      "cinna"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "nego",
+      "nego"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2447",
+     "la-v049"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "esse": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "na oração infinitiva: que é",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "nihil": {
+   "lema": "nil",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "predicativo de esse, na oração infinitiva: nada",
+   "card": "la-p494",
+   "wiki": "https://en.wiktionary.org/wiki/nil#Latin"
+  },
+  "dicis": {
+   "lema": "dico",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "dizes",
+   "card": "la-p122",
+   "wiki": "https://en.wiktionary.org/wiki/dico#Latin"
+  },
+  "quidquid": {
+   "lema": "quisquis",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "objeto de petis: tudo o que",
+   "card": "la-p259",
+   "wiki": "https://en.wiktionary.org/wiki/quisquis#Latin"
+  },
+  "petis": {
+   "lema": "peto",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "pedes",
+   "card": "la-p373",
+   "wiki": "https://en.wiktionary.org/wiki/peto#Latin"
+  },
+  "inprobe": {
+   "lema": "improbus",
+   "classe": "adjetivo",
+   "forma": "vocativo masculino singular",
+   "funcao": "concorda com Cinna: descarado",
+   "card": "la-p190",
+   "wiki": "https://en.wiktionary.org/wiki/improbus#Latin"
+  },
+  "cinna": {
+   "lema": "Cinna",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Cina, um dos alvos dos epigramas de Marcial."
+   ],
+   "forma": "vocativo singular",
+   "funcao": "a quem se fala"
+  },
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "card": "la-p154",
+   "wiki": "https://en.wiktionary.org/wiki/si#Latin"
+  },
+  "nil": {
+   "lema": "nil",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de petis: nada",
+   "card": "la-p494",
+   "wiki": "https://en.wiktionary.org/wiki/nil#Latin"
+  },
+  "nil#2": {
+   "lema": "nil",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de nego: nada",
+   "card": "la-p494",
+   "wiki": "https://en.wiktionary.org/wiki/nil#Latin"
+  },
+  "tibi": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "com nego, a quem: a ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "nego": {
+   "lema": "nego",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "nego, recuso",
+   "card": "la-p896",
+   "wiki": "https://en.wiktionary.org/wiki/nego#Latin"
+  }
+ }
+}

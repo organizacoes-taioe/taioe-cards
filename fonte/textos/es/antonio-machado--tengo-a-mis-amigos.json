@@ -1,0 +1,292 @@
+{
+ "id": "antonio-machado/tengo-a-mis-amigos",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Tengo a mis amigos",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/tengo-a-mis-amigos/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "Tengo a mis amigos",
+    "p": [
+     [
+      "Tengo",
+      "tengo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mis",
+      "mis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amigos",
+      "amigos"
+     ]
+    ]
+   },
+   {
+    "t": "en mi soledad;",
+    "p": [
+     [
+      "en",
+      "en"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mi",
+      "mi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soledad",
+      "soledad"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "cuando estoy con ellos",
+    "p": [
+     [
+      "cuando",
+      "cuando"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "estoy",
+      "estoy"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "con",
+      "con"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ellos",
+      "ellos"
+     ]
+    ]
+   },
+   {
+    "t": "¡qué lejos están!",
+    "p": [
+     [
+      "¡",
+      null
+     ],
+     [
+      "qué",
+      "qué"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lejos",
+      "lejos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "están",
+      "están"
+     ],
+     [
+      "!",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "tengo": {
+   "lema": "tener",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Possuir, ser dono de algo."
+   ],
+   "card": "p354",
+   "wiki": "https://es.wiktionary.org/wiki/tener"
+  },
+  "a": {
+   "lema": "a",
+   "classe": "preposição",
+   "def": [
+    "Indica o complemento que regem certos verbos e alguns adjetivos."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/a",
+   "defEn": "Preposition required by certain verbs and adjectives.",
+   "manual": true
+  },
+  "mis": {
+   "lema": "mi",
+   "classe": "adjetivo possessivo",
+   "forma": "plural",
+   "def": [
+    "Adjetivo possessivo da primeira pessoa do singular; de mim."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/mi",
+   "defEn": "Possessive: my.",
+   "manual": true
+  },
+  "amigos": {
+   "lema": "amigo",
+   "classe": "substantivo masculino",
+   "forma": "plural",
+   "def": [
+    "Pessoa com quem se tem uma relação de amizade."
+   ],
+   "card": "p609",
+   "wiki": "https://es.wiktionary.org/wiki/amigo"
+  },
+  "en": {
+   "lema": "en",
+   "classe": "preposição",
+   "def": [
+    "Com respeito a um entorno temporal, cronológico ou conceitual: circunstância sob a qual algo se realiza."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/en",
+   "defEn": "Preposition: in, under (a circumstance).",
+   "manual": true
+  },
+  "mi": {
+   "lema": "mi",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Adjetivo possessivo da primeira pessoa do singular; de mim."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/mi",
+   "defEn": "Possessive: my.",
+   "manual": true
+  },
+  "soledad": {
+   "lema": "soledad",
+   "classe": "substantivo feminino",
+   "def": [
+    "Falta de companhia; tristeza ou melancolia que se sente pela ausência de alguma pessoa ou coisa."
+   ],
+   "card": "p1631",
+   "wiki": "https://es.wiktionary.org/wiki/soledad"
+  },
+  "cuando": {
+   "lema": "cuando",
+   "classe": "conjunção",
+   "def": [
+    "Introduz uma oração que indica o momento em que ocorre algo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/cuando",
+   "defEn": "Conjunction: when.",
+   "manual": true
+  },
+  "estoy": {
+   "lema": "estar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Encontrar-se em determinado lugar, estado ou situação."
+   ],
+   "card": "p358",
+   "wiki": "https://es.wiktionary.org/wiki/estar"
+  },
+  "con": {
+   "lema": "con",
+   "classe": "preposição",
+   "def": [
+    "Em companhia de."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/con",
+   "defEn": "Preposition: with.",
+   "manual": true
+  },
+  "ellos": {
+   "lema": "ellos",
+   "classe": "pronome pessoal",
+   "forma": "masculino plural",
+   "def": [
+    "Forma do pronome pessoal de terceira pessoa do plural, masculino."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/ellos",
+   "defEn": "Pronoun: they, them.",
+   "manual": true
+  },
+  "qué": {
+   "lema": "qué",
+   "classe": "pronome interrogativo",
+   "def": [
+    "Em exclamações, indica a intensidade ou a qualidade de algo: que, como."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/qu%C3%A9",
+   "defEn": "Exclamative: how, what a.",
+   "manual": true
+  },
+  "lejos": {
+   "lema": "lejos",
+   "classe": "advérbio de lugar",
+   "def": [
+    "A grande distância."
+   ],
+   "card": "p1270",
+   "wiki": "https://es.wiktionary.org/wiki/lejos"
+  },
+  "están": {
+   "lema": "estar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "def": [
+    "Encontrar-se em determinado lugar, estado ou situação."
+   ],
+   "card": "p358",
+   "wiki": "https://es.wiktionary.org/wiki/estar"
+  }
+ }
+}

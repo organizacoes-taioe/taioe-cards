@@ -1,0 +1,331 @@
+{
+ "id": "antonio-machado/todo-hombre-tiene-dos",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Todo hombre tiene dos",
+ "autor": "Antonio Machado",
+ "ano": 1917,
+ "biblioteca": "/biblioteca/antonio-machado/todo-hombre-tiene-dos/",
+ "fonte": "https://www.gutenberg.org/ebooks/68525",
+ "blocos": [
+  [
+   {
+    "t": "Todo hombre tiene dos",
+    "p": [
+     [
+      "Todo",
+      "todo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "hombre",
+      "hombre"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tiene",
+      "tiene"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dos",
+      "dos"
+     ]
+    ]
+   },
+   {
+    "t": "batallas que pelear.",
+    "p": [
+     [
+      "batallas",
+      "batallas"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pelear",
+      "pelear"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "En sueños lucha con Dios;",
+    "p": [
+     [
+      "En",
+      "en"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sueños",
+      "sueños"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lucha",
+      "lucha"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "con",
+      "con"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dios",
+      "dios"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "y despierto, con el mar.",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "despierto",
+      "despierto"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "con",
+      "con"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mar",
+      "mar"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "todo": {
+   "lema": "todo",
+   "classe": "adjetivo indefinido",
+   "def": [
+    "Que se considera completo tanto em seus atributos como em número."
+   ],
+   "card": "p385",
+   "wiki": "https://es.wiktionary.org/wiki/todo"
+  },
+  "hombre": {
+   "lema": "hombre",
+   "classe": "substantivo masculino",
+   "def": [
+    "Ser humano; homem."
+   ],
+   "card": "p925",
+   "wiki": "https://es.wiktionary.org/wiki/hombre"
+  },
+  "tiene": {
+   "lema": "tener",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Possuir, ser dono de algo."
+   ],
+   "card": "p354",
+   "wiki": "https://es.wiktionary.org/wiki/tener"
+  },
+  "dos": {
+   "lema": "dos",
+   "classe": "numeral",
+   "def": [
+    "Que consta de um mais que a unidade (1+1)."
+   ],
+   "card": "p375",
+   "wiki": "https://es.wiktionary.org/wiki/dos"
+  },
+  "batallas": {
+   "lema": "batalla",
+   "classe": "substantivo feminino",
+   "forma": "plural",
+   "def": [
+    "Combate em uma guerra."
+   ],
+   "card": "p1577",
+   "wiki": "https://es.wiktionary.org/wiki/batalla"
+  },
+  "que": {
+   "lema": "que",
+   "classe": "pronome relativo",
+   "def": [
+    "Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Relative pronoun: that, which, who.",
+   "manual": true
+  },
+  "pelear": {
+   "lema": "pelear",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Sustentar uma luta de dois ou mais participantes, especialmente se há agressão física."
+   ],
+   "card": "p1294",
+   "wiki": "https://es.wiktionary.org/wiki/pelear"
+  },
+  "en": {
+   "lema": "en",
+   "classe": "preposição",
+   "def": [
+    "Com respeito a um entorno temporal, cronológico ou conceitual: circunstância sob a qual algo se realiza."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/en",
+   "defEn": "Preposition: in, under (a circumstance).",
+   "manual": true
+  },
+  "sueños": {
+   "lema": "sueño",
+   "classe": "substantivo masculino",
+   "forma": "plural",
+   "def": [
+    "Atividade mental produzida ao dormir, que consiste em imagens e vivências irreais e misturadas, baseadas nas experiências da pessoa."
+   ],
+   "card": "p1246",
+   "wiki": "https://es.wiktionary.org/wiki/sue%C3%B1o"
+  },
+  "lucha": {
+   "lema": "luchar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Esforçar-se com denodo em busca de um objetivo.",
+    "Competir fisicamente, buscando a morte ou a submissão do adversário."
+   ],
+   "card": "p1626",
+   "wiki": "https://es.wiktionary.org/wiki/luchar"
+  },
+  "con": {
+   "lema": "con",
+   "classe": "preposição",
+   "def": [
+    "Em companhia de."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/con",
+   "defEn": "Preposition: with.",
+   "manual": true
+  },
+  "dios": {
+   "lema": "Dios",
+   "classe": "nome próprio",
+   "def": [
+    "O ser supremo das religiões monoteístas; Deus."
+   ],
+   "g": "nome",
+   "wiki": "https://en.wiktionary.org/wiki/Dios#Spanish",
+   "defEn": "Proper noun: God.",
+   "manual": true
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "despierto": {
+   "lema": "despierto",
+   "classe": "adjetivo",
+   "forma": "masculino singular",
+   "def": [
+    "Em estado de vigília, não dormindo."
+   ],
+   "card": "p1620",
+   "wiki": "https://es.wiktionary.org/wiki/despierto"
+  },
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "mar": {
+   "lema": "mar",
+   "classe": "substantivo ambíguo",
+   "def": [
+    "Corpo de água salgada que rodeia os continentes da Terra."
+   ],
+   "card": "p915",
+   "wiki": "https://es.wiktionary.org/wiki/mar"
+  }
+ }
+}

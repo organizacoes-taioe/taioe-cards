@@ -1,0 +1,262 @@
+{
+ "id": "marcial/nescio-tam-multis",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Nescio tam multis",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/nescio-tam-multis/",
+ "ordem": 129,
+ "fonte": "Epigramas, XI,64",
+ "blocos": [
+  [
+   {
+    "t": "Nescio tam multis quid scribas, Fauste, puellis:",
+    "p": [
+     [
+      "Nescio",
+      "nescio"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tam",
+      "tam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "multis",
+      "multis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quid",
+      "quid"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "scribas",
+      "scribas"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "Fauste",
+      "fauste"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "puellis",
+      "puellis"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v573",
+     "la-v514",
+     "la-v2487",
+     "la-v2485"
+    ]
+   },
+   {
+    "t": "hoc scio, quod scribit nulla puella tibi.",
+    "p": [
+     [
+      "hoc",
+      "hoc"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "scio",
+      "scio"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quod",
+      "quod"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "scribit",
+      "scribit"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nulla",
+      "nulla"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "puella",
+      "puella"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v303",
+     "la-v1404",
+     "la-v1492",
+     "la-v049"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "nescio": {
+   "lema": "nescio",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "não sei",
+   "card": "la-p168",
+   "wiki": "https://en.wiktionary.org/wiki/nescio#Latin"
+  },
+  "tam": {
+   "lema": "tam",
+   "classe": "advérbio",
+   "card": "la-p519",
+   "wiki": "https://en.wiktionary.org/wiki/tam#Latin"
+  },
+  "multis": {
+   "lema": "multus",
+   "classe": "adjetivo",
+   "forma": "dativo feminino plural",
+   "funcao": "concorda com puellis: tantas (com tam)",
+   "card": "la-p214",
+   "wiki": "https://en.wiktionary.org/wiki/multus#Latin"
+  },
+  "quid": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "interrogativo, objeto de scribas: o que",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "scribas": {
+   "lema": "scribo",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 2ª pessoa do singular",
+   "funcao": "pergunta indireta: escreves",
+   "card": "la-p900",
+   "wiki": "https://en.wiktionary.org/wiki/scribo#Latin"
+  },
+  "fauste": {
+   "lema": "Faustus",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Fausto, o homem que se gaba das cartas às moças, no epigrama."
+   ],
+   "forma": "vocativo singular",
+   "funcao": "a quem se fala"
+  },
+  "puellis": {
+   "lema": "puella",
+   "classe": "substantivo feminino",
+   "forma": "dativo plural",
+   "funcao": "a quem: às moças",
+   "card": "la-p893",
+   "wiki": "https://en.wiktionary.org/wiki/puella#Latin"
+  },
+  "hoc": {
+   "lema": "hic",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "objeto de scio: isto",
+   "card": "la-p124",
+   "wiki": "https://en.wiktionary.org/wiki/hic#Latin"
+  },
+  "scio": {
+   "lema": "scio",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "sei",
+   "card": "la-p252",
+   "wiki": "https://en.wiktionary.org/wiki/scio#Latin"
+  },
+  "quod": {
+   "lema": "quod",
+   "classe": "conjunção",
+   "funcao": "conjunção: que",
+   "card": "la-p1112",
+   "wiki": "https://en.wiktionary.org/wiki/quod#Latin"
+  },
+  "scribit": {
+   "lema": "scribo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "escreve",
+   "card": "la-p900",
+   "wiki": "https://en.wiktionary.org/wiki/scribo#Latin"
+  },
+  "nulla": {
+   "lema": "nullus",
+   "classe": "adjetivo",
+   "forma": "nominativo feminino singular",
+   "funcao": "concorda com puella: nenhuma",
+   "card": "la-p908",
+   "wiki": "https://en.wiktionary.org/wiki/nullus#Latin"
+  },
+  "puella": {
+   "lema": "puella",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de scribit: a moça",
+   "card": "la-p893",
+   "wiki": "https://en.wiktionary.org/wiki/puella#Latin"
+  },
+  "tibi": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "a quem: a ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  }
+ }
+}

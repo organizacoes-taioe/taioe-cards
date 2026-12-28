@@ -1,0 +1,352 @@
+{
+ "id": "gustavo-adolfo-becquer/rima-xxiii",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Rima XXIII",
+ "autor": "Gustavo Adolfo Bécquer",
+ "ano": 1871,
+ "biblioteca": "/biblioteca/gustavo-adolfo-becquer/rima-xxiii/",
+ "fonte": "https://archive.org/details/gustavoadolfobecquerrimas",
+ "blocos": [
+  [
+   {
+    "t": "Por una mirada, un mundo;",
+    "p": [
+     [
+      "Por",
+      "por"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "una",
+      "una"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mirada",
+      "mirada"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mundo",
+      "mundo"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "por una sonrisa, un cielo;",
+    "p": [
+     [
+      "por",
+      "por"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "una",
+      "una"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sonrisa",
+      "sonrisa"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cielo",
+      "cielo"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "por un beso... ¡yo no sé",
+    "p": [
+     [
+      "por",
+      "por"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "beso",
+      "beso"
+     ],
+     [
+      "... ¡",
+      null
+     ],
+     [
+      "yo",
+      "yo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "no",
+      "no"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sé",
+      "sé"
+     ]
+    ]
+   },
+   {
+    "t": "qué te diera por un beso!",
+    "p": [
+     [
+      "qué",
+      "qué"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "diera",
+      "diera"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "por",
+      "por"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "beso",
+      "beso"
+     ],
+     [
+      "!",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "por": {
+   "lema": "por",
+   "classe": "preposição",
+   "def": [
+    "Indica um preço ou valor econômico."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/por",
+   "defEn": "Preposition: for (in exchange for).",
+   "manual": true
+  },
+  "una": {
+   "lema": "una",
+   "classe": "artigo indefinido",
+   "forma": "feminino singular",
+   "def": [
+    "Artigo indefinido feminino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/una",
+   "defEn": "Indefinite article: a, an (feminine).",
+   "manual": true
+  },
+  "mirada": {
+   "lema": "mirada",
+   "classe": "substantivo feminino",
+   "def": [
+    "Ato de olhar; olhar."
+   ],
+   "card": "p1299",
+   "wiki": "https://es.wiktionary.org/wiki/mirada"
+  },
+  "un": {
+   "lema": "un",
+   "classe": "artigo indefinido",
+   "forma": "masculino singular",
+   "def": [
+    "Artigo indefinido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/un",
+   "defEn": "Indefinite article: a, an.",
+   "manual": true
+  },
+  "mundo": {
+   "lema": "mundo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Conjunto de tudo o que existe."
+   ],
+   "card": "p985",
+   "wiki": "https://es.wiktionary.org/wiki/mundo"
+  },
+  "sonrisa": {
+   "lema": "sonrisa",
+   "classe": "substantivo feminino",
+   "def": [
+    "Contração espontânea dos músculos do rosto que expressa prazer ou ansiedade."
+   ],
+   "card": "p1634",
+   "wiki": "https://es.wiktionary.org/wiki/sonrisa"
+  },
+  "cielo": {
+   "lema": "cielo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Estado ou lugar em que moram as divindades e os humanos justos depois da morte, segundo diversas doutrinas."
+   ],
+   "card": "p1001",
+   "wiki": "https://es.wiktionary.org/wiki/cielo"
+  },
+  "beso": {
+   "lema": "beso",
+   "classe": "substantivo masculino",
+   "def": [
+    "Carícia que se faz com os lábios ou outras partes da boca para saudar ou como sinal de afeto ou paixão."
+   ],
+   "card": "p1275",
+   "wiki": "https://es.wiktionary.org/wiki/beso"
+  },
+  "yo": {
+   "lema": "yo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Usa-se para designar o falante como sujeito da frase."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/yo",
+   "defEn": "Pronoun: I.",
+   "manual": true
+  },
+  "no": {
+   "lema": "no",
+   "classe": "advérbio",
+   "def": [
+    "Advérbio de negação, que nega a frase ou a expressão que segue."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/no",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Adverb: no, not."
+  },
+  "sé": {
+   "lema": "saber",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Ter conhecimento de algo."
+   ],
+   "card": "p392",
+   "wiki": "https://es.wiktionary.org/wiki/saber"
+  },
+  "qué": {
+   "lema": "qué",
+   "classe": "pronome interrogativo",
+   "def": [
+    "Supre o sujeito ou o objeto direto numa interrogação, ou o complemento de uma preposição."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/qu%C3%A9",
+   "defEn": "Interrogative: what.",
+   "manual": true
+  },
+  "te": {
+   "lema": "te",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/te",
+   "defEn": "Pronoun: you, (to) you.",
+   "manual": true
+  },
+  "diera": {
+   "lema": "dar",
+   "classe": "verbo",
+   "forma": "pretérito imperfeito do subjuntivo, 1ª pessoa do singular",
+   "def": [
+    "Entregar algo a alguém de forma gratuita; oferecer."
+   ],
+   "card": "p356",
+   "wiki": "https://es.wiktionary.org/wiki/dar"
+  }
+ }
+}

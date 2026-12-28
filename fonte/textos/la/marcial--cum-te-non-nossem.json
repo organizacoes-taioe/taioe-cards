@@ -1,0 +1,283 @@
+{
+ "id": "marcial/cum-te-non-nossem",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Cum te non nossem",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/cum-te-non-nossem/",
+ "ordem": 114,
+ "fonte": "Epigramas, I,112",
+ "blocos": [
+  [
+   {
+    "t": "Cum te non nossem, dominum regemque vocabam:",
+    "p": [
+     [
+      "Cum",
+      "cum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nossem",
+      "nossem"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "dominum",
+      "dominum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "regemque",
+      "regemque"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vocabam",
+      "vocabam"
+     ],
+     [
+      ":",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v050",
+     "la-v2481",
+     "la-v056",
+     "la-v1076",
+     "la-v2517"
+    ]
+   },
+   {
+    "t": "nunc bene te novi: iam mihi Priscus eris.",
+    "p": [
+     [
+      "nunc",
+      "nunc"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bene",
+      "bene"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "novi",
+      "novi"
+     ],
+     [
+      ": ",
+      null
+     ],
+     [
+      "iam",
+      "iam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mihi",
+      "mihi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Priscus",
+      "priscus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eris",
+      "eris"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v050",
+     "la-v2483",
+     "la-v042",
+     "la-v021"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "cum": {
+   "lema": "cum",
+   "classe": "conjunção",
+   "funcao": "com subjuntivo: quando, como",
+   "card": "la-p618",
+   "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+  },
+  "te": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de nossem: te",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "nossem": {
+   "lema": "nosco",
+   "classe": "verbo",
+   "forma": "mais-que-perfeito do subjuntivo, 1ª pessoa do singular",
+   "funcao": "depois de cum, com sentido de imperfeito: conhecia",
+   "card": "la-p892",
+   "wiki": "https://en.wiktionary.org/wiki/nosco#Latin"
+  },
+  "dominum": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "predicativo de te: senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "regemque": {
+   "partes": [
+    {
+     "lema": "rex",
+     "classe": "substantivo masculino",
+     "forma": "acusativo singular",
+     "funcao": "predicativo de te: rei",
+     "card": "la-p530",
+     "wiki": "https://en.wiktionary.org/wiki/rex#Latin"
+    },
+    {
+     "lema": "-que",
+     "classe": "conjunção",
+     "card": "la-p028",
+     "wiki": "https://en.wiktionary.org/wiki/-que#Latin"
+    }
+   ]
+  },
+  "vocabam": {
+   "lema": "voco",
+   "classe": "verbo",
+   "forma": "imperfeito do indicativo, 1ª pessoa do singular",
+   "funcao": "chamava",
+   "card": "la-p1199",
+   "wiki": "https://en.wiktionary.org/wiki/voco#Latin"
+  },
+  "nunc": {
+   "lema": "nunc",
+   "classe": "advérbio",
+   "card": "la-p086",
+   "wiki": "https://en.wiktionary.org/wiki/nunc#Latin"
+  },
+  "bene": {
+   "lema": "bene",
+   "classe": "advérbio",
+   "card": "la-p160",
+   "wiki": "https://en.wiktionary.org/wiki/bene#Latin"
+  },
+  "te#2": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de novi: te",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "novi": {
+   "lema": "nosco",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 1ª pessoa do singular",
+   "funcao": "perfeito com sentido de presente: conheço",
+   "card": "la-p892",
+   "wiki": "https://en.wiktionary.org/wiki/nosco#Latin"
+  },
+  "iam": {
+   "lema": "iam",
+   "classe": "advérbio",
+   "card": "la-p332",
+   "wiki": "https://en.wiktionary.org/wiki/iam#Latin"
+  },
+  "mihi": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "para quem: para mim",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "priscus": {
+   "lema": "Priscus",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Prisco, o homem que perde o título de senhor no epigrama; o nome quer dizer «antigo», e o verso joga com isso: agora és só Prisco, como antes."
+   ],
+   "forma": "nominativo singular",
+   "funcao": "predicativo de eris"
+  },
+  "eris": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 2ª pessoa do singular",
+   "funcao": "serás",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  }
+ }
+}

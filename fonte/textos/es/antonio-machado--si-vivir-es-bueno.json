@@ -1,0 +1,250 @@
+{
+ "id": "antonio-machado/si-vivir-es-bueno",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Si vivir es bueno",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/si-vivir-es-bueno/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "Si vivir es bueno,",
+    "p": [
+     [
+      "Si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vivir",
+      "vivir"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "es",
+      "es"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bueno",
+      "bueno"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "es mejor soñar,",
+    "p": [
+     [
+      "es",
+      "es"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mejor",
+      "mejor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soñar",
+      "soñar"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "y mejor que todo,",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mejor",
+      "mejor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "todo",
+      "todo"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "madre, despertar.",
+    "p": [
+     [
+      "madre",
+      "madre"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "despertar",
+      "despertar"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "def": [
+    "Introduz uma condição ou uma hipótese."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/si",
+   "defEn": "Conjunction: if.",
+   "manual": true
+  },
+  "vivir": {
+   "lema": "vivir",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Ter vida; existir."
+   ],
+   "card": "p394",
+   "wiki": "https://es.wiktionary.org/wiki/vivir"
+  },
+  "es": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ter algo uma determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "bueno": {
+   "lema": "bueno",
+   "classe": "adjetivo",
+   "forma": "masculino singular",
+   "def": [
+    "Que tem bondade; útil e a propósito para algo."
+   ],
+   "card": "p412",
+   "wiki": "https://es.wiktionary.org/wiki/bueno"
+  },
+  "mejor": {
+   "lema": "mejor",
+   "classe": "adjetivo",
+   "def": [
+    "Comparativo de «bueno»: melhor."
+   ],
+   "card": "p542",
+   "wiki": "https://es.wiktionary.org/wiki/mejor"
+  },
+  "soñar": {
+   "lema": "soñar",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Ver ou experimentar acontecimentos imaginários, na mente e durante o sono."
+   ],
+   "card": "p1586",
+   "wiki": "https://es.wiktionary.org/wiki/so%C3%B1ar"
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "que": {
+   "lema": "que",
+   "classe": "conjunção",
+   "def": [
+    "Introduz o segundo termo de uma comparação."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Conjunction: than.",
+   "manual": true
+  },
+  "todo": {
+   "lema": "todo",
+   "classe": "pronome indefinido",
+   "def": [
+    "Todas as coisas."
+   ],
+   "card": "p385",
+   "wiki": "https://es.wiktionary.org/wiki/todo"
+  },
+  "madre": {
+   "lema": "madre",
+   "classe": "substantivo feminino",
+   "def": [
+    "Genitora de sexo feminino."
+   ],
+   "card": "p1056",
+   "wiki": "https://es.wiktionary.org/wiki/madre"
+  },
+  "despertar": {
+   "lema": "despertar",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Deixar de dormir, sair do sono."
+   ],
+   "card": "p1157",
+   "wiki": "https://es.wiktionary.org/wiki/despertar"
+  }
+ }
+}

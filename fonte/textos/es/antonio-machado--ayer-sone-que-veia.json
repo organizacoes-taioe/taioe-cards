@@ -1,0 +1,324 @@
+{
+ "id": "antonio-machado/ayer-sone-que-veia",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Ayer soñé que veía",
+ "autor": "Antonio Machado",
+ "ano": 1912,
+ "biblioteca": "/biblioteca/antonio-machado/ayer-sone-que-veia/",
+ "fonte": "https://www.gutenberg.org/ebooks/68525",
+ "blocos": [
+  [
+   {
+    "t": "Ayer soñé que veía",
+    "p": [
+     [
+      "Ayer",
+      "ayer"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soñé",
+      "soñé"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "veía",
+      "veía"
+     ]
+    ]
+   },
+   {
+    "t": "a Dios y que a Dios hablaba;",
+    "p": [
+     [
+      "a",
+      "a"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dios",
+      "dios"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "a",
+      "a"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dios",
+      "dios"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "hablaba",
+      "hablaba"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "y soñé que Dios me oía...",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soñé",
+      "soñé"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dios",
+      "dios"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "me",
+      "me"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "oía",
+      "oía"
+     ],
+     [
+      "...",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "Después soñé que soñaba.",
+    "p": [
+     [
+      "Después",
+      "después"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soñé",
+      "soñé"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "soñaba",
+      "soñaba"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "ayer": {
+   "lema": "ayer",
+   "classe": "advérbio",
+   "def": [
+    "Dia imediatamente anterior ao de hoje; por extensão, época recentemente passada."
+   ],
+   "card": "p386",
+   "wiki": "https://es.wiktionary.org/wiki/ayer"
+  },
+  "soñé": {
+   "lema": "soñar",
+   "classe": "verbo",
+   "forma": "pretérito perfeito do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Ver ou experimentar acontecimentos imaginários, na mente e durante o sono."
+   ],
+   "card": "p1586",
+   "wiki": "https://es.wiktionary.org/wiki/so%C3%B1ar"
+  },
+  "que": {
+   "lema": "que",
+   "classe": "conjunção",
+   "def": [
+    "Enlaça o verbo com outras partes da oração."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Conjunction: that.",
+   "manual": true
+  },
+  "veía": {
+   "lema": "ver",
+   "classe": "verbo",
+   "forma": "pretérito imperfeito do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Perceber algo com os olhos, através da luz refletida nos objetos."
+   ],
+   "card": "p368",
+   "wiki": "https://es.wiktionary.org/wiki/ver"
+  },
+  "a": {
+   "lema": "a",
+   "classe": "preposição",
+   "def": [
+    "Indica complemento indireto."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/a",
+   "defEn": "Preposition: to (indirect object).",
+   "manual": true
+  },
+  "dios": {
+   "lema": "Dios",
+   "classe": "nome próprio",
+   "def": [
+    "O ser supremo das religiões monoteístas; Deus."
+   ],
+   "g": "nome",
+   "wiki": "https://en.wiktionary.org/wiki/Dios#Spanish",
+   "defEn": "Proper noun: God.",
+   "manual": true
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "hablaba": {
+   "lema": "hablar",
+   "classe": "verbo",
+   "forma": "pretérito imperfeito do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Expressar algo usando palavras de viva voz."
+   ],
+   "card": "p425",
+   "wiki": "https://es.wiktionary.org/wiki/hablar"
+  },
+  "me": {
+   "lema": "me",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome pessoal da primeira pessoa do singular, para os objetos direto e indireto."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/me",
+   "defEn": "Pronoun: me, (to) me.",
+   "manual": true
+  },
+  "oía": {
+   "lema": "oír",
+   "classe": "verbo",
+   "forma": "pretérito imperfeito do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Perceber sons com o ouvido.",
+    "Escutar os pedidos ou avisos de outra pessoa."
+   ],
+   "card": "p549",
+   "wiki": "https://es.wiktionary.org/wiki/o%C3%ADr"
+  },
+  "después": {
+   "lema": "después",
+   "classe": "advérbio",
+   "def": [
+    "Indica que ocorre posteriormente, mais tarde."
+   ],
+   "card": "p1059",
+   "wiki": "https://es.wiktionary.org/wiki/despu%C3%A9s"
+  },
+  "soñaba": {
+   "lema": "soñar",
+   "classe": "verbo",
+   "forma": "pretérito imperfeito do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Ver ou experimentar acontecimentos imaginários, na mente e durante o sono."
+   ],
+   "card": "p1586",
+   "wiki": "https://es.wiktionary.org/wiki/so%C3%B1ar"
+  }
+ }
+}

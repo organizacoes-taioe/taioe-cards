@@ -1,0 +1,170 @@
+{
+ "id": "antonio-machado/poned-atencion",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Poned atención",
+ "autor": "Antonio Machado",
+ "ano": 1924,
+ "biblioteca": "/biblioteca/antonio-machado/poned-atencion/",
+ "fonte": "https://archive.org/details/machadonuevascanciones",
+ "blocos": [
+  [
+   {
+    "t": "Poned atención:",
+    "p": [
+     [
+      "Poned",
+      "poned"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "atención",
+      "atención"
+     ],
+     [
+      ":",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "un corazón solitario",
+    "p": [
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "corazón",
+      "corazón"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "solitario",
+      "solitario"
+     ]
+    ]
+   },
+   {
+    "t": "no es un corazón.",
+    "p": [
+     [
+      "no",
+      "no"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "es",
+      "es"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "corazón",
+      "corazón"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "poned": {
+   "lema": "poner",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do plural",
+   "def": [
+    "Situar algo em um lugar."
+   ],
+   "card": "p357",
+   "wiki": "https://es.wiktionary.org/wiki/poner"
+  },
+  "atención": {
+   "lema": "atención",
+   "classe": "substantivo feminino",
+   "def": [
+    "A ação de concentrar a mente em um objeto ou pensamento."
+   ],
+   "card": "p1066",
+   "wiki": "https://es.wiktionary.org/wiki/atenci%C3%B3n"
+  },
+  "un": {
+   "lema": "un",
+   "classe": "artigo indefinido",
+   "forma": "masculino singular",
+   "def": [
+    "Artigo indefinido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/un",
+   "defEn": "Indefinite article: a, an.",
+   "manual": true
+  },
+  "corazón": {
+   "lema": "corazón",
+   "classe": "substantivo masculino",
+   "def": [
+    "Lugar onde residem os sentimentos."
+   ],
+   "card": "p494",
+   "wiki": "https://es.wiktionary.org/wiki/coraz%C3%B3n"
+  },
+  "solitario": {
+   "lema": "solitario",
+   "classe": "adjetivo",
+   "forma": "masculino singular",
+   "def": [
+    "Só, sem companhia."
+   ],
+   "card": "p1632",
+   "wiki": "https://es.wiktionary.org/wiki/solitario"
+  },
+  "no": {
+   "lema": "no",
+   "classe": "advérbio",
+   "def": [
+    "Advérbio de negação, que nega a frase ou a expressão que segue."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/no",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Adverb: no, not."
+  },
+  "es": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ter algo uma determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  }
+ }
+}

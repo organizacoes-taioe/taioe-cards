@@ -1,0 +1,412 @@
+{
+ "id": "vulgata/benedicat-tibi-dominus",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Benedicat tibi Dominus",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 113,
+ "fonte": "Vulgata Clementina, Nm 6,24–26",
+ "blocos": [
+  [
+   {
+    "t": "Benedicat tibi Dominus, et custodiat te.",
+    "p": [
+     [
+      "Benedicat",
+      "benedicat"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dominus",
+      "dominus"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "custodiat",
+      "custodiat"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v252",
+     "la-v049",
+     "la-v2527",
+     "la-v050"
+    ]
+   },
+   {
+    "t": "Ostendat Dominus faciem suam tibi, et misereatur tui.",
+    "p": [
+     [
+      "Ostendat",
+      "ostendat"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dominus",
+      "dominus#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "faciem",
+      "faciem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "suam",
+      "suam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi#2"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "misereatur",
+      "misereatur"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tui",
+      "tui"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2502",
+     "la-v929",
+     "la-v1086",
+     "la-v049",
+     "la-v1831",
+     "la-v048"
+    ]
+   },
+   {
+    "t": "Convertat Dominus vultum suum ad te, et det tibi pacem.",
+    "p": [
+     [
+      "Convertat",
+      "convertat"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Dominus",
+      "dominus#3"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vultum",
+      "vultum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "suum",
+      "suum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ad",
+      "ad"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te#2"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "det",
+      "det"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tibi",
+      "tibi#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pacem",
+      "pacem"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2531",
+     "la-v2501",
+     "la-v1566",
+     "la-v050",
+     "la-v2418",
+     "la-v049",
+     "la-v145"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "benedicat": {
+   "lema": "benedico",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "desejo: abençoe",
+   "card": "la-p112",
+   "wiki": "https://en.wiktionary.org/wiki/benedico#Latin"
+  },
+  "tibi": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "com benedicat, a quem: a ti, te",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "dominus": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de benedicat: o Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "custodiat": {
+   "lema": "custodio",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "desejo: guarde",
+   "card": "la-p1254",
+   "wiki": "https://en.wiktionary.org/wiki/custodio#Latin"
+  },
+  "te": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de custodiat: te",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "ostendat": {
+   "lema": "ostendo",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "desejo: mostre",
+   "card": "la-p1034",
+   "wiki": "https://en.wiktionary.org/wiki/ostendo#Latin"
+  },
+  "dominus#2": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de ostendat: o Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "faciem": {
+   "lema": "facies",
+   "classe": "substantivo feminino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de ostendat: a face",
+   "card": "la-p422",
+   "wiki": "https://en.wiktionary.org/wiki/facies#Latin"
+  },
+  "suam": {
+   "lema": "suus",
+   "classe": "adjetivo",
+   "forma": "acusativo feminino singular",
+   "funcao": "concorda com faciem: sua",
+   "card": "la-p536",
+   "wiki": "https://en.wiktionary.org/wiki/suus#Latin"
+  },
+  "tibi#2": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "a quem: a ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "misereatur": {
+   "lema": "misereor",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "depoente, desejo: tenha piedade",
+   "card": "la-p400",
+   "wiki": "https://en.wiktionary.org/wiki/misereor#Latin"
+  },
+  "tui": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "genitivo singular",
+   "funcao": "com misereatur, de quem: de ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "convertat": {
+   "lema": "converto",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "desejo: volte",
+   "card": "la-p1271",
+   "wiki": "https://en.wiktionary.org/wiki/converto#Latin"
+  },
+  "dominus#3": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de convertat: o Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "vultum": {
+   "lema": "vultus",
+   "classe": "substantivo masculino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de convertat: o rosto",
+   "card": "la-p1029",
+   "wiki": "https://en.wiktionary.org/wiki/vultus#Latin"
+  },
+  "suum": {
+   "lema": "suus",
+   "classe": "adjetivo",
+   "forma": "acusativo masculino singular",
+   "funcao": "concorda com vultum: seu",
+   "card": "la-p536",
+   "wiki": "https://en.wiktionary.org/wiki/suus#Latin"
+  },
+  "ad": {
+   "lema": "ad",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p178",
+   "wiki": "https://en.wiktionary.org/wiki/ad#Latin"
+  },
+  "te#2": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "depois de ad: para ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "det": {
+   "lema": "do",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "desejo: dê",
+   "card": "la-p099",
+   "wiki": "https://en.wiktionary.org/wiki/do#Latin"
+  },
+  "pacem": {
+   "lema": "pax",
+   "classe": "substantivo feminino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de det: a paz",
+   "card": "la-p048",
+   "wiki": "https://en.wiktionary.org/wiki/pax#Latin"
+  }
+ }
+}

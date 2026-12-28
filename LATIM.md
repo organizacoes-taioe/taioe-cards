@@ -1127,3 +1127,23 @@ aprovada no mesmo dia, com as cinco recomendações:
   trechos, frases de uso, flexões) e os nomes de arquivo; os geradores refazem `25-analise`,
   `26-compreensao` e `07-formas` pelas levas que existem neste PC, e apagam o que veio de outro:
   depois de rodá-los, `~/.cache/taioe-oracoes/proteger.py <arquivos>` devolve do `HEAD` todo card antigo.
+
+## 22. Textos curtos de 27/12/2026
+Pedido: ter sempre textos com poucas palavras faltando para escolher. 31 textos, só por escolha (fora da
+fila): 19 trechos da Vulgata Clementina (só nos Cards) e 12 clássicos (Marcial ×8, Catulo 75, 82 e 109,
+Fedro I,7), que estão também na Biblioteca.
+- **Ids**: palavras p1296–1385 (`49-palavras-12`), trechos t766–931 (`50-trechos-12`), frases de uso
+  u1028–1094 (`51-usos-m`), flexões v2399–2656; mais 728 cards de forma, 153 análises e 90 perguntas.
+- **Estoque se mede no motor**: `fonte/estoque-de-textos.js`. Contar por lema engana: cada forma conta como
+  uma palavra que falta (*nosco*, *nossem* e *novi* são três). Um dístico de Marcial que por lema pedia
+  3 ou 4 pede 7 ou 8. Para ficar em até 5, o texto precisa ter uma frase só, quase toda de formas sabidas.
+- Erradas de imperativo: não trocar «tu» por «vós» quando se fala a Deus («Tende piedade» é tradução
+  legítima); trocar pessoa, tempo ou objeto.
+- `buscar.py` casa *in* com *invicem*, e *quo* ou *minus* com *quominus* e *quomodo*: procurar essas à mão. A
+  candidata a frase de uso pode ser verso da própria leva: comparar com os trechos novos.
+- `simular-latim.js`: comparar com a versão anterior nas mesmas 10 sementes (616 antes, 612 agora), e não
+  com um número fixo.
+- Depois de `flexoes.py`, `radicais.py`, `analise.py`, `cortes.py perguntas` e `cards_de_forma.py`, devolver
+  do `HEAD` os cards antigos que eles mexeram, antes do commit.
+- **CI**: `testar-latim.js --parte=K/N`; o workflow «Cópias» roda 4 partes lado a lado. Sem o parâmetro, o
+  teste inteiro.

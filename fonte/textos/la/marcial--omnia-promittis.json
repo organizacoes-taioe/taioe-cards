@@ -1,0 +1,224 @@
+{
+ "id": "marcial/omnia-promittis",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Omnia promittis",
+ "autor": "Marcial",
+ "ano": null,
+ "biblioteca": "/biblioteca/marcial/omnia-promittis/",
+ "ordem": 132,
+ "fonte": "Epigramas, XII,12",
+ "blocos": [
+  [
+   {
+    "t": "Omnia promittis, cum tota nocte bibisti;",
+    "p": [
+     [
+      "Omnia",
+      "omnia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "promittis",
+      "promittis"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "cum",
+      "cum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tota",
+      "tota"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nocte",
+      "nocte"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bibisti",
+      "bibisti"
+     ],
+     [
+      ";",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v076",
+     "la-v2559",
+     "la-v695",
+     "la-v1096",
+     "la-v2436"
+    ]
+   },
+   {
+    "t": "mane nihil praestas. Pollio, mane bibe.",
+    "p": [
+     [
+      "mane",
+      "mane"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nihil",
+      "nihil"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "praestas",
+      "praestas"
+     ],
+     [
+      ". ",
+      null
+     ],
+     [
+      "Pollio",
+      "pollio"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "mane",
+      "mane"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "bibe",
+      "bibe"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v1262",
+     "la-v2465",
+     "la-v437"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "omnia": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "acusativo neutro plural",
+   "funcao": "substantivado, objeto de promittis: tudo",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "promittis": {
+   "lema": "promitto",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "prometes",
+   "card": "la-p1335",
+   "wiki": "https://en.wiktionary.org/wiki/promitto#Latin"
+  },
+  "cum": {
+   "lema": "cum",
+   "classe": "conjunção",
+   "funcao": "conjunção: quando, depois que",
+   "card": "la-p618",
+   "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+  },
+  "tota": {
+   "lema": "totus",
+   "classe": "adjetivo",
+   "forma": "ablativo feminino singular",
+   "funcao": "concorda com nocte: toda",
+   "card": "la-p345",
+   "wiki": "https://en.wiktionary.org/wiki/totus#Latin"
+  },
+  "nocte": {
+   "lema": "nox",
+   "classe": "substantivo feminino",
+   "forma": "ablativo singular",
+   "funcao": "tempo: a noite inteira",
+   "card": "la-p542",
+   "wiki": "https://en.wiktionary.org/wiki/nox#Latin"
+  },
+  "bibisti": {
+   "lema": "bibo",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 2ª pessoa do singular",
+   "funcao": "bebeste",
+   "card": "la-p200",
+   "wiki": "https://en.wiktionary.org/wiki/bibo#Latin"
+  },
+  "mane": {
+   "lema": "mane",
+   "classe": "advérbio",
+   "funcao": "de manhã",
+   "card": "la-p1305",
+   "wiki": "https://en.wiktionary.org/wiki/mane#Latin"
+  },
+  "nihil": {
+   "lema": "nil",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de praestas: nada",
+   "card": "la-p494",
+   "wiki": "https://en.wiktionary.org/wiki/nil#Latin"
+  },
+  "praestas": {
+   "lema": "praesto",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "cumpres, dás",
+   "card": "la-p507",
+   "wiki": "https://en.wiktionary.org/wiki/praesto#Latin"
+  },
+  "pollio": {
+   "lema": "Pollio",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Polião: na écloga de Vergílio, Caio Asínio Polião, cônsul em 40 a.C.; no epigrama de Marcial, um homem que promete tudo depois de beber."
+   ],
+   "wiki": "https://en.wiktionary.org/wiki/Pollio#Latin",
+   "forma": "vocativo singular",
+   "funcao": "a quem se fala"
+  },
+  "bibe": {
+   "lema": "bibo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "bebe",
+   "card": "la-p200",
+   "wiki": "https://en.wiktionary.org/wiki/bibo#Latin"
+  }
+ }
+}

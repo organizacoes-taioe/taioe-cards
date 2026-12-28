@@ -1,0 +1,473 @@
+{
+ "id": "gustavo-adolfo-becquer/rima-lx",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Rima LX",
+ "autor": "Gustavo Adolfo Bécquer",
+ "ano": 1871,
+ "biblioteca": "/biblioteca/gustavo-adolfo-becquer/rima-lx/",
+ "fonte": "https://archive.org/details/gustavoadolfobecquerrimas",
+ "blocos": [
+  [
+   {
+    "t": "Mi vida es un erial,",
+    "p": [
+     [
+      "Mi",
+      "mi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vida",
+      "vida"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "es",
+      "es"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "un",
+      "un"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "erial",
+      "erial"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "flor que toco se deshoja;",
+    "p": [
+     [
+      "flor",
+      "flor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "toco",
+      "toco"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "se",
+      "se"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "deshoja",
+      "deshoja"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "que en mi camino fatal",
+    "p": [
+     [
+      "que",
+      "que#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "en",
+      "en"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mi",
+      "mi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "camino",
+      "camino"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fatal",
+      "fatal"
+     ]
+    ]
+   },
+   {
+    "t": "alguien va sembrando el mal",
+    "p": [
+     [
+      "alguien",
+      "alguien"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "va",
+      "va"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sembrando",
+      "sembrando"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mal",
+      "mal"
+     ]
+    ]
+   },
+   {
+    "t": "para que yo lo recoja.",
+    "p": [
+     [
+      "para",
+      "para"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "yo",
+      "yo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lo",
+      "lo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "recoja",
+      "recoja"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "mi": {
+   "lema": "mi",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Adjetivo possessivo da primeira pessoa do singular; de mim."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/mi",
+   "defEn": "Possessive: my.",
+   "manual": true
+  },
+  "vida": {
+   "lema": "vida",
+   "classe": "substantivo feminino",
+   "def": [
+    "Existência de uma pessoa."
+   ],
+   "card": "p1158",
+   "wiki": "https://es.wiktionary.org/wiki/vida"
+  },
+  "es": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ter algo uma determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "un": {
+   "lema": "un",
+   "classe": "artigo indefinido",
+   "forma": "masculino singular",
+   "def": [
+    "Artigo indefinido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/un",
+   "defEn": "Indefinite article: a, an.",
+   "manual": true
+  },
+  "erial": {
+   "lema": "erial",
+   "classe": "substantivo masculino",
+   "def": [
+    "Terreno, terra ou campo sem cultivar nem lavrar."
+   ],
+   "card": "p1647",
+   "wiki": "https://es.wiktionary.org/wiki/erial",
+   "manual": true
+  },
+  "flor": {
+   "lema": "flor",
+   "classe": "substantivo feminino",
+   "def": [
+    "Órgão reprodutivo das angiospermas, caracterizado geralmente por ter cores vivas."
+   ],
+   "card": "p767",
+   "wiki": "https://es.wiktionary.org/wiki/flor"
+  },
+  "que": {
+   "lema": "que",
+   "classe": "pronome relativo",
+   "def": [
+    "Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Relative pronoun: that, which, who.",
+   "manual": true
+  },
+  "toco": {
+   "lema": "tocar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Perceber as qualidades de um objeto pelo sentido do tato."
+   ],
+   "card": "p896",
+   "wiki": "https://es.wiktionary.org/wiki/tocar"
+  },
+  "se": {
+   "lema": "se",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome reflexivo anafórico que estabelece correferência com o sujeito da oração em terceira pessoa."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/se",
+   "defEn": "Reflexive pronoun: himself, herself, itself, themselves.",
+   "manual": true
+  },
+  "deshoja": {
+   "lema": "deshojar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Remover as folhas de uma planta ou as pétalas de uma flor."
+   ],
+   "card": "p1642",
+   "wiki": "https://es.wiktionary.org/wiki/deshojar",
+   "manual": true
+  },
+  "que#2": {
+   "lema": "que",
+   "classe": "conjunção",
+   "def": [
+    "Enlaça o verbo com outras partes da oração."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Conjunction: that.",
+   "manual": true
+  },
+  "en": {
+   "lema": "en",
+   "classe": "preposição",
+   "def": [
+    "Indica o lugar onde ocorre o fato ou a ação."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/en",
+   "defEn": "Preposition: in, on (place).",
+   "manual": true
+  },
+  "camino": {
+   "lema": "camino",
+   "classe": "substantivo masculino",
+   "def": [
+    "Série de ações ou decisões que alguém realiza ao longo do tempo."
+   ],
+   "card": "p491",
+   "wiki": "https://es.wiktionary.org/wiki/camino"
+  },
+  "fatal": {
+   "lema": "fatal",
+   "classe": "adjetivo",
+   "def": [
+    "Que não se pode evitar; que depende do destino."
+   ],
+   "card": "p1621",
+   "wiki": "https://es.wiktionary.org/wiki/fatal"
+  },
+  "alguien": {
+   "lema": "alguien",
+   "classe": "pronome indefinido",
+   "def": [
+    "Pessoa que se menciona sem especificar a identidade, por ser desconhecida ou irrelevante."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/alguien",
+   "defEn": "Pronoun: someone, somebody.",
+   "manual": true
+  },
+  "va": {
+   "lema": "ir",
+   "classe": "verbo auxiliar",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Usa-se com o gerúndio para exprimir uma ação que se desenvolve de modo continuado."
+   ],
+   "card": "p355",
+   "wiki": "https://es.wiktionary.org/wiki/ir"
+  },
+  "sembrando": {
+   "lema": "sembrar",
+   "classe": "verbo",
+   "forma": "gerúndio",
+   "def": [
+    "Espalhar ou enterrar sementes na terra para que se desenvolvam e se reproduzam.",
+    "Espalhar algo."
+   ],
+   "card": "p1653",
+   "wiki": "https://es.wiktionary.org/wiki/sembrar",
+   "manual": true
+  },
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "mal": {
+   "lema": "mal",
+   "classe": "substantivo masculino",
+   "def": [
+    "Aquilo que é contrário ao bem; dano, desgraça."
+   ],
+   "card": "p541",
+   "wiki": "https://es.wiktionary.org/wiki/mal"
+  },
+  "para": {
+   "lema": "para",
+   "classe": "preposição",
+   "def": [
+    "Indica o objetivo ou finalidade da ação."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/para",
+   "defEn": "Preposition: for, in order to.",
+   "manual": true
+  },
+  "yo": {
+   "lema": "yo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Usa-se para designar o falante como sujeito da frase."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/yo",
+   "defEn": "Pronoun: I.",
+   "manual": true
+  },
+  "lo": {
+   "lema": "lo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/lo",
+   "defEn": "Pronoun: him, it, them (direct object).",
+   "manual": true
+  },
+  "recoja": {
+   "lema": "recoger",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 1ª pessoa do singular",
+   "def": [
+    "Apanhar uma coisa caída ou algo do chão."
+   ],
+   "card": "p1627",
+   "wiki": "https://es.wiktionary.org/wiki/recoger"
+  }
+ }
+}
