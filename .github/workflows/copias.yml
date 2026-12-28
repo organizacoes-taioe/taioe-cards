@@ -36,8 +36,6 @@ jobs:
         run: node fonte/testar-comeco.js
       - name: "Os textos da Biblioteca: card de leitura, escolha, versos"
         run: node fonte/testar-textos.js
-      - name: "O latim: funil estrito, gabaritos, fases só de ida, conceitos, trechos"
-        run: node fonte/testar-latim.js
       - name: "A pergunta lida como espanhol: o aviso dispara, também com artigo"
         run: node fonte/testar-leitura.js
       - name: "O «deu quase»: um erro, ou até 20% das letras"
@@ -48,3 +46,16 @@ jobs:
         run: node fonte/testar-ciclo.js
       - name: O fim dos degraus (a volta como sorteio)
         run: node fonte/testar-volta.js
+
+  # O latim em quatro partes, lado a lado: inteiro já levava 37 dos 45 minutos (28/12/2026)
+  latim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - name: "O latim: funil estrito, gabaritos, fases só de ida, conceitos, trechos"
+        run: node fonte/testar-latim.js --parte=${{ matrix.parte }}/4

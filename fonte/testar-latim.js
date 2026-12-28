@@ -5,7 +5,10 @@
    distratores, as fases só de ida, o card de conceito e os textos.
    Node puro; sai com 1 se alguma conferência falhar.
 
-   Uso:  node fonte/testar-latim.js
+   Uso:  node fonte/testar-latim.js [--parte=K/N]
+   Com --parte, a conferência card a card (quase todo o tempo) pega só os cards de índice K-1,
+   K-1+N…; as outras seções rodam só na parte 1. As N partes juntas = o teste inteiro (o CI as
+   roda lado a lado desde 28/12/2026, porque uma só já levava 37 dos 45 minutos).
    ──────────────────────────────────────────────────────────────── */
 const fs = require('fs');
 const path = require('path');
@@ -14,6 +17,9 @@ const RAIZ = path.join(__dirname, '..');
 const janela = {};
 new Function('window', fs.readFileSync(path.join(RAIZ, 'js', 'motor.js'), 'utf8'))(janela);
 const M = janela.Motor;
+
+const [PARTE, PARTES] = ((process.argv.find(a => a.startsWith('--parte=')) || '--parte=1/1').slice(8).split('/').map(Number));
+if (!(PARTES >= 1 && PARTE >= 1 && PARTE <= PARTES)) { console.log('  ✗ --parte=K/N inválida'); process.exit(1); }
 
 let falhas = 0, feitas = 0;
 function ok(cond, msg) {
@@ -57,7 +63,7 @@ ok(M.expandirGabarito('a ] b').erro, '«]» solto é erro');
 secao('cada card: a resposta, o gabarito e os distratores');
 const conf = (c, t) => M.conferir(c, t, IDA);
 let respostas = 0;
-for (const c of CARDS) {
+for (const c of CARDS.filter((x, i) => i % PARTES === PARTE - 1)) {
   ok(conf(c, c.pt) === 'certo', c.id + ': a resposta do card («' + c.pt + '») tem de valer');
   for (const a of c.aceitas || []) { respostas++; ok(conf(c, a) === 'certo', c.id + ': aceita «' + a + '»'); }
   if (c.gabarito) {
@@ -74,7 +80,11 @@ for (const c of CARDS) {
     if (c.tipo === 'frase') ok(conf(c, d) !== 'certo', c.id + ': o distrator da frase nunca é acerto («' + d + '»)');
   }
 }
-console.log('    ' + CARDS.length + ' cards, ' + respostas + ' respostas aceitas conferidas');
+console.log('    ' + CARDS.length + ' cards' + (PARTES > 1 ? ' (parte ' + PARTE + ' de ' + PARTES + ')' : '') + ', ' + respostas + ' respostas aceitas conferidas');
+if (PARTE > 1) {
+  console.log('\n  ' + feitas + ' conferências, ' + (falhas ? falhas + ' falharam' : 'todas passaram'));
+  process.exit(falhas ? 1 : 0);
+}
 
 /* ═══════════ 4. o funil estrito ═══════════ */
 secao('o funil estrito do português');
