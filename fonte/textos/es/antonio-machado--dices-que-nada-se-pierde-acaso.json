@@ -1,0 +1,312 @@
+{
+ "id": "antonio-machado/dices-que-nada-se-pierde-acaso",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Dices que nada se pierde",
+ "autor": "Antonio Machado",
+ "ano": 1917,
+ "biblioteca": "/biblioteca/antonio-machado/dices-que-nada-se-pierde-acaso/",
+ "fonte": "https://www.gutenberg.org/ebooks/68525",
+ "blocos": [
+  [
+   {
+    "t": "Dices que nada se pierde,",
+    "p": [
+     [
+      "Dices",
+      "dices"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nada",
+      "nada"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "se",
+      "se"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pierde",
+      "pierde"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "y acaso dices verdad;",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "acaso",
+      "acaso"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dices",
+      "dices"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "verdad",
+      "verdad"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "pero todo lo perdemos",
+    "p": [
+     [
+      "pero",
+      "pero"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "todo",
+      "todo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lo",
+      "lo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "perdemos",
+      "perdemos"
+     ]
+    ]
+   },
+   {
+    "t": "y todo nos perderá.",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "todo",
+      "todo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nos",
+      "nos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "perderá",
+      "perderá"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "dices": {
+   "lema": "decir",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "def": [
+    "Manifestar com palavras o pensamento."
+   ],
+   "card": "p371",
+   "wiki": "https://es.wiktionary.org/wiki/decir"
+  },
+  "que": {
+   "lema": "que",
+   "classe": "conjunção",
+   "def": [
+    "Enlaça o verbo com outras partes da oração."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Conjunction: that.",
+   "manual": true
+  },
+  "nada": {
+   "lema": "nada",
+   "classe": "pronome indefinido",
+   "def": [
+    "Nenhuma coisa."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/nada",
+   "defEn": "Pronoun: nothing.",
+   "manual": true
+  },
+  "se": {
+   "lema": "se",
+   "classe": "pronome pessoal",
+   "def": [
+    "Usado para formar a voz passiva."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/se",
+   "defEn": "Pronoun «se» of passive sentences.",
+   "manual": true
+  },
+  "pierde": {
+   "lema": "perder",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Deixar de ter algo que se possuía."
+   ],
+   "card": "p404",
+   "wiki": "https://es.wiktionary.org/wiki/perder"
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "acaso": {
+   "lema": "acaso",
+   "classe": "advérbio",
+   "def": [
+    "Talvez, quem sabe."
+   ],
+   "card": "p1606",
+   "wiki": "https://es.wiktionary.org/wiki/acaso"
+  },
+  "verdad": {
+   "lema": "verdad",
+   "classe": "substantivo feminino",
+   "def": [
+    "Conformidade das coisas com o conceito que a mente forma delas."
+   ],
+   "card": "p826",
+   "wiki": "https://es.wiktionary.org/wiki/verdad"
+  },
+  "pero": {
+   "lema": "pero",
+   "classe": "conjunção",
+   "def": [
+    "Usa-se para introduzir uma proposição que contradiz ou se contrapõe à anterior."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/pero",
+   "defEn": "Conjunction: but.",
+   "manual": true
+  },
+  "todo": {
+   "lema": "todo",
+   "classe": "pronome indefinido",
+   "def": [
+    "Todas as coisas."
+   ],
+   "card": "p385",
+   "wiki": "https://es.wiktionary.org/wiki/todo"
+  },
+  "lo": {
+   "lema": "lo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome pessoal de terceira pessoa, masculino ou neutro, no acusativo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/lo",
+   "defEn": "Pronoun: him, it, them (direct object).",
+   "manual": true
+  },
+  "perdemos": {
+   "lema": "perder",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do plural",
+   "def": [
+    "Deixar de ter algo que se possuía."
+   ],
+   "card": "p404",
+   "wiki": "https://es.wiktionary.org/wiki/perder"
+  },
+  "nos": {
+   "lema": "nos",
+   "classe": "pronome pessoal",
+   "def": [
+    "Pronome átono de primeira pessoa do plural; «nos»."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/nos",
+   "defEn": "Pronoun: us, (to) us.",
+   "manual": true
+  },
+  "perderá": {
+   "lema": "perder",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Deixar de ter algo que se possuía."
+   ],
+   "card": "p404",
+   "wiki": "https://es.wiktionary.org/wiki/perder"
+  }
+ }
+}
