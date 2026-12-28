@@ -550,7 +550,7 @@ window.TaioeCardsApp = function (ctx) {
       const e = Motor.escolhaDosTextos(tx.emVista.escolha, TEXTOS, p.cards, p.arquivados || {}, tx.lidos, Date.now());
       if (e !== tx.emVista.escolha) tx.emVista.escolha = e;
     }
-    return Motor.textosAtivos(tx.emVista.escolha, TEXTOS, tx.lidos);
+    return Motor.textosAtivos(tx.emVista.escolha, TEXTOS, p.cards, p.arquivados || {}, tx.lidos);
   }
   /* Os ativos e, quando todas as palavras de um já estrearam, o texto que vem depois dele: as
      palavras não param entre um texto e o outro (Motor.textosQueSoltamPalavras). Só para as
@@ -2775,6 +2775,7 @@ window.TaioeCardsApp = function (ctx) {
      virar (ver Motor.liberado), e quem as recolhe é esta função, chamada a
      cada card — o app pode ficar aberto de um dia para o outro. */
   function recolherFrasesLiberadas() {
+    conferirTrocaDeTextos();
     const agora = Date.now();
     const jaEsta = new Set(progresso.ineditos);
     /* no modo trilhas, o trecho só entra se o texto dele estiver escolhido */
@@ -4302,15 +4303,31 @@ window.TaioeCardsApp = function (ctx) {
   function gravarEscolha(ids) {
     textosDaAbertura = false;
     const tx = progresso.textos;
-    tx.emVista.escolha = { textos: ids.slice(0, Motor.MAX_TEXTOS), em: new Date().toISOString(), propria: true };
+    tx.emVista.escolha = { textos: ids.slice(0, Motor.MAX_ESCOLHIDOS), em: new Date().toISOString(), propria: true };
     conciliarFila(progresso);
     salvarProgresso();
     if (Sinc) Sinc.agendar(3000);
   }
 
-  function textosAtivosAgora() {
+  /* Todos os escolhidos que ainda não terminaram, na ordem da fila (28/12/2026); os
+     Motor.MAX_TEXTOS primeiros são os que estão em estudo. */
+  function filaDosTextosAgora() {
     const tx = progresso.textos || textosVazio();
-    return Motor.textosAtivos(escolhaDosTextos(), TEXTOS, tx.lidos || {});
+    return Motor.filaDosTextos(escolhaDosTextos(), TEXTOS, progresso.cards, progresso.arquivados || {}, tx.lidos || {});
+  }
+
+  function textosAtivosAgora() {
+    return filaDosTextosAgora().slice(0, Motor.MAX_TEXTOS);
+  }
+
+  /* A troca na fila dos textos é na hora: quando muda quem está em estudo, os inéditos se refazem
+     (a palavra de leitura e o trecho do latim só estreiam com o texto deles em estudo). */
+  let emEstudoAntes = null;
+  function conferirTrocaDeTextos() {
+    if (!TEXTOS.length) return;
+    const agora = textosAtivosAgora().map(x => x.id).sort().join(' ');
+    if (emEstudoAntes !== null && agora !== emEstudoAntes) conciliarFila(progresso);
+    emEstudoAntes = agora;
   }
 
   /* Quando faltam poucas palavras (até 3), quais são: «falta 1 palavra: «deus»» (pedido do Gere,
@@ -4356,6 +4373,7 @@ window.TaioeCardsApp = function (ctx) {
     const nomeDe = (x, semParte) => '«' + escapar(x.titulo) + '», ' +
       (x.parte && !semParte ? t('texto.parteN', { n: x.parte }) + ', ' : '') + t('texto.de', { a: escapar(x.autor) });
     if (inteiro) {
+      const antes = new Set(textosAtivosAgora().map(x => x.id));
       lidos[txt.id] = agora;
       /* o texto terminado sai da escolha da pessoa; o automático dá lugar ao
          próximo da fila na conciliação */
@@ -4369,6 +4387,9 @@ window.TaioeCardsApp = function (ctx) {
       aviso = txt.parte ? t('texto.parteInteira', { n: txt.parte, t: nomeDe(txt, true) }) : t('texto.inteiro', { t: nomeDe(txt) });
       const prox = !propria && textosAtivosAgora()[0];
       if (prox) aviso += ' ' + t('texto.proximoAutomatico', { t: nomeDe(prox) });
+      /* o que estava na fila e tomou o lugar deste (28/12/2026) */
+      const entrou = propria && textosAtivosAgora().find(x => !antes.has(x.id));
+      if (entrou) aviso += ' ' + t('texto.entrouDaFila', { t: nomeDe(entrou) });
       botoes = (seguinte
         ? '<button class="primario" data-acao="parte" data-parte="' + escapar(seguinte.id) + '">' + t('texto.aprenderParte', { n: seguinte.parte }) + '</button>'
         : '<button class="primario" data-acao="seguir">' + t('texto.continuar') + '</button>') +
@@ -4394,7 +4415,7 @@ window.TaioeCardsApp = function (ctx) {
     alvo.querySelectorAll('[data-acao]').forEach(b => b.addEventListener('click', () => {
       const acao = b.dataset.acao;
       if (acao === 'soltos') gravarEscolha([]);
-      if (acao === 'parte') gravarEscolha(textosAtivosAgora().map(x => x.id).concat([b.dataset.parte]));
+      if (acao === 'parte') gravarEscolha(filaDosTextosAgora().map(x => x.id).concat([b.dataset.parte]));
       if (acao === 'escolher') { abrirTexto(); return; }
       mostrar('tela-card');
       proximoCard();
@@ -4541,12 +4562,11 @@ window.TaioeCardsApp = function (ctx) {
     });
   }
 
-  /* A tela Textos: os textos do curso, cada um com a caixa de escolher (até
-     MAX_TEXTOS, ou nenhum), os versos já lidos e quantas palavras faltam; e,
-     embaixo, os que a pessoa já leu inteiros. */
-  /* «novo»: o texto pedido pela Biblioteca quando já há MAX_TEXTOS escolhidos;
-     a tela diz que é preciso desmarcar um e põe o pedido em primeiro. */
-  function renderizarTexto(novo) {
+  /* A tela Textos: os textos do curso, cada um com a caixa de escolher (quantos
+     a pessoa quiser, ou nenhum), os versos já lidos e quantas palavras faltam; e,
+     embaixo, os que a pessoa já leu inteiros. Desde 28/12/2026, em grupos: em
+     estudo, na fila e os outros. */
+  function renderizarTexto() {
     const alvo = el['texto-conteudo'];
     if (!TEXTOS.length) {
       alvo.innerHTML = '<p class="ajuda">' + t('texto.nenhum') + '</p>';
@@ -4555,26 +4575,23 @@ window.TaioeCardsApp = function (ctx) {
     conciliarFila(progresso);
     const tx = progresso.textos;
     const escolha = escolhaDosTextos();
-    const ativos = new Set(textosAtivosAgora().map(x => x.id));
+    const escolhidos = filaDosTextosAgora();
+    const lugar = new Map(escolhidos.map((x, i) => [x.id, i]));
     const arq = progresso.arquivados || {};
     const partes = ['<p class="ajuda">' + t(TRILHAS ? 'texto.explicaTrilhas' : 'texto.explica', { n: Motor.MAX_TEXTOS }) + '</p>'];
-    if (novo && TEXTO_POR_ID[novo]) {
-      partes.push('<p class="recompensa">' + t('texto.trocar', { n: Motor.MAX_TEXTOS, t: escapar(TEXTO_POR_ID[novo].titulo) }) + '</p>');
-    }
     /* da obra em partes, só a parte da vez (Motor.textoEscolhivel). A ordem (pedido do Gere,
-       29/10): o pedido da Biblioteca, os escolhidos, e depois os outros pelo que falta, do que
-       está mais perto de completar ao mais longe; os lidos inteiros vão para o grupo de baixo. */
+       29/10): os escolhidos, na ordem da fila, e depois os outros pelo que falta, do que está
+       mais perto de completar ao mais longe; os lidos inteiros vão para o grupo de baixo. */
     const andamento = new Map();
     const abertos = TEXTOS.filter(x => Motor.textoEscolhivel(x, TEXTOS, tx.lidos));
     abertos.forEach(x => andamento.set(x.id, Motor.andamentoDoTexto(x, progresso.cards, arq, Motor.versosVistos(x, tx.lidos))));
     const fila = x => x.fila === undefined ? 1e9 : x.fila;
-    abertos.sort((a, b) => ((b.id === novo) - (a.id === novo)) || (ativos.has(b.id) - ativos.has(a.id)) ||
-      (andamento.get(a.id).faltam - andamento.get(b.id).faltam) || (fila(a) - fila(b)));
-    partes.push('<div class="grupo lista-textos">');
-    abertos.forEach(x => {
+    const outros = abertos.filter(x => !lugar.has(x.id));
+    outros.sort((a, b) => (andamento.get(a.id).faltam - andamento.get(b.id).faltam) || (fila(a) - fila(b)));
+    const linha = x => {
       const a = andamento.get(x.id);
       const vistos = Motor.versosVistos(x, tx.lidos);
-      const marcado = ativos.has(x.id);
+      const marcado = lugar.has(x.id);
       const seguinte = Motor.parteSeguinte(x, TEXTOS);
       partes.push('<div class="item-texto"><label><input type="checkbox" data-texto="' + escapar(x.id) + '"' +
         (marcado ? ' checked' : '') + '> <b lang="' + L + '">' + escapar(x.titulo) + '</b> · ' + escapar(x.autor) +
@@ -4585,9 +4602,15 @@ window.TaioeCardsApp = function (ctx) {
         (seguinte ? ' · ' + t('texto.aSeguir', { n: seguinte.parte, r: escapar(seguinte.trecho || '') }) : '') + '</p>' +
         (vistos ? '<details class="texto-lido"><summary>' + t(x.tipo === 'prosa' ? 'texto.descobertosProsa' : 'texto.descobertos') + '</summary>' + cartaDoTexto(x, vistos) + '</details>' : '') +
         '</div>');
+    };
+    [['texto.emEstudo', escolhidos.slice(0, Motor.MAX_TEXTOS)], ['texto.naFila', escolhidos.slice(Motor.MAX_TEXTOS)],
+      [escolhidos.length ? 'texto.outros' : '', outros]].forEach(([titulo, lista]) => {
+      if (!lista.length) return;
+      partes.push('<div class="grupo lista-textos">' + (titulo ? '<h3>' + t(titulo) + '</h3>' : ''));
+      lista.forEach(linha);
+      partes.push('</div>');
     });
-    partes.push('<p class="ajuda" id="aviso-maximo" hidden>' + t('texto.maximo', { n: Motor.MAX_TEXTOS }) + '</p></div>');
-    /* no modo trilhas a escolha é obrigatória (de 1 a 3), e daqui se começa */
+    /* no modo trilhas a escolha é obrigatória (pelo menos um), e daqui se começa */
     if (TRILHAS) {
       partes.push('<p class="ajuda" id="aviso-escolha" hidden>' + t('texto.escolhaUm') + '</p>' +
         '<div class="botoes-texto"><button class="primario" id="btn-comecar-trilha">' + t('texto.comecarTrilha') + '</button></div>');
@@ -4614,21 +4637,28 @@ window.TaioeCardsApp = function (ctx) {
     alvo.innerHTML = partes.join('');
     ligarCarta(alvo);
     const caixas = [...alvo.querySelectorAll('input[data-texto]')];
-    const limitar = () => {
+    /* Nenhuma caixa se desativa (cinza, ela parece pular de cor a cada clique, 21/10): sem nenhum
+       texto no modo trilhas, quem segura é o «Começar». */
+    if (TRILHAS) {
       const n = caixas.filter(c => c.checked).length;
-      /* No modo trilhas a caixa marcada nunca se desativa (desativada, ela fica cinza e parece
-         pular de cor a cada clique, 21/10): sem nenhum texto, quem segura é o «Começar». */
-      caixas.forEach(c => { c.disabled = !c.checked && n >= Motor.MAX_TEXTOS; });
-      document.getElementById('aviso-maximo').hidden = n < Motor.MAX_TEXTOS;
-      if (TRILHAS) {
-        document.getElementById('aviso-escolha').hidden = n > 0;
-        document.getElementById('btn-comecar-trilha').disabled = !n;
-      }
-    };
-    limitar();
-    caixas.forEach(c => c.addEventListener('change', () => {
-      gravarEscolha(caixas.filter(x => x.checked).map(x => x.dataset.texto));
-      limitar();
+      document.getElementById('aviso-escolha').hidden = n > 0;
+      document.getElementById('btn-comecar-trilha').disabled = !n;
+    }
+    /* A linha marcada muda de grupo na hora; a tela acompanha a linha vizinha, para o que está
+       debaixo do dedo não sair do lugar. A escolha guarda a ordem em que os textos foram marcados
+       (é o desempate da fila). */
+    caixas.forEach((c, i) => c.addEventListener('change', () => {
+      const id = c.dataset.texto;
+      const ids = filaDosTextosAgora().map(x => x.id).filter(x => x !== id);
+      const vizinha = caixas[i + 1] || caixas[i - 1];
+      const topo = vizinha && vizinha.getBoundingClientRect().top;
+      gravarEscolha(c.checked ? ids.concat([id]) : ids);
+      renderizarTexto();
+      const achar = x => [...alvo.querySelectorAll('input[data-texto]')].find(y => y.dataset.texto === x);
+      const nova = vizinha && achar(vizinha.dataset.texto);
+      if (nova) window.scrollBy(0, nova.getBoundingClientRect().top - topo);
+      const mesma = achar(id);
+      if (mesma) mesma.focus({ preventScroll: true });
     }));
     const comecar = document.getElementById('btn-comecar-trilha');
     if (comecar) comecar.addEventListener('click', () => { mostrar('tela-card'); proximoCard(); });
@@ -5404,22 +5434,17 @@ window.TaioeCardsApp = function (ctx) {
   ajustarTextosDaLingua();
 
   /* O texto pedido pela Biblioteca (PLANO.md, 9.1): entra na escolha da
-     pessoa e tira o automático; com MAX_TEXTOS já escolhidos, a tela Textos
-     pergunta qual trocar. O endereço perde o «?texto=», para recarregar não
+     pessoa e tira o automático; com MAX_TEXTOS em estudo, vai para a fila.
+     O endereço perde o «?texto=», para recarregar não
      repetir o pedido. */
-  let textoParaTrocar = null;
   /* a obra em partes: vale a parte da vez (terminadas todas, nada a fazer) */
   let pedido = ctx.textoPedido && TEXTO_POR_ID[ctx.textoPedido];
   if (pedido && pedido.obra) pedido = Motor.parteDaVez(pedido.obra, TEXTOS, (progresso.textos || {}).lidos || {});
   if (pedido) {
     const id = pedido.id;
     const e = escolhaDosTextos();
-    const ativos = textosAtivosAgora().map(x => x.id);
-    if (ativos.indexOf(id) < 0) {
-      if (!e || !e.propria) gravarEscolha([id]);
-      else if (ativos.length < Motor.MAX_TEXTOS) gravarEscolha(ativos.concat([id]));
-      else textoParaTrocar = id;
-    }
+    const ids = filaDosTextosAgora().map(x => x.id);
+    if (ids.indexOf(id) < 0) gravarEscolha(!e || !e.propria ? [id] : ids.concat([id]));
   }
   if (ctx.textoPedido) {
     try { history.replaceState(null, '', location.pathname); } catch (e) { /* sem history, fica */ }
@@ -5438,8 +5463,7 @@ window.TaioeCardsApp = function (ctx) {
   if (seguirNoFluxo) pulosDoFluxo = seguirNoFluxo.pulos || 0;
   const emComeco = retomarComeco();
   if (!emComeco) {
-    if (textoParaTrocar) { renderizarTexto(textoParaTrocar); mostrar('tela-texto'); }
-    else if (seguirNoFluxo || abaDoFluxo) mostrar('tela-inicio');
+    if (seguirNoFluxo || abaDoFluxo) mostrar('tela-inicio');
     /* no modo trilhas, quem ainda não escolheu texto começa pela escolha */
     else if (COM_TEXTOS && !textosAtivosAgora().length) { abrirTexto(); textosDaAbertura = true; }
     else mostrar('tela-inicio');
@@ -5493,7 +5517,7 @@ window.TaioeCardsApp = function (ctx) {
     t: t, local: LOCAL
   });
   Sinc.iniciar();
-  if (!emComeco && !textoParaTrocar) {
+  if (!emComeco) {
     if (abaDoFluxo === 'tela-painel') abrirPainel();
     else if (abaDoFluxo === 'tela-cards') abrirCards();
     else if (abaDoFluxo === 'tela-texto') abrirTexto();

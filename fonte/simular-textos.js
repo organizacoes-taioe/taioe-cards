@@ -83,7 +83,7 @@ function ativar(tipo) {
   escolha.textos.push(t.id);
   MARCA[t.id] = { tipo, desde: AGORA, faltavam: M.faltamNoTexto(t, p.cards, p.arquivados, 0).length, versos: M.versosDoTexto(t).length };
 }
-const ativos = () => M.textosAtivos(escolha, TEXTOS, p.lidos);
+const ativos = () => M.textosAtivos(escolha, TEXTOS, p.cards, p.arquivados, p.lidos);
 const FEITOS = [], VERSOS = { poema: 0, prosa: 0 };
 let furos = { poema: 0, prosa: 0 };
 function lerVersos() {

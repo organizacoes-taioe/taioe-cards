@@ -1107,7 +1107,7 @@ dominados.
   pelo botão «Aprender as palavras deste poema», na Biblioteca.
 - **As palavras dos textos ficam com 1 de cada 2,5 vagas de card novo** (duas em
   cada cinco, desde 24/10/2026; antes, 1 de cada 3), na ordem de leitura e em
-  rodízio entre os textos escolhidos.
+  rodízio entre os textos em estudo (3 de cada vez; `PLANO.md` §9.1).
 - **O verso aparece na hora** em que a última palavra dele fica reconhecida (a ida
   fechada, desde 24/10/2026; antes, dominada nas duas direções), sem
   tradução, com as palavras clicáveis (o lema, a classe e a tradução do card).

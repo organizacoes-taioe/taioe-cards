@@ -1939,8 +1939,9 @@ window.Motor = (function () {
   /* ── os textos ──
      Desde 20/10/2026 (PLANO.md, seção 9; decisões do Gere) o texto vem da
      Biblioteca e não espera mais 400 dominados: todo mundo começa com um poema
-     automático, a pessoa pode escolher até MAX_TEXTOS (ou nenhum), e as
-     palavras dos textos escolhidos ocupam 1 de cada TEXTO_A_CADA vagas de card
+     automático, a pessoa pode escolher quantos quiser (ou nenhum; até 28/12/2026,
+     no máximo 3), estuda MAX_TEXTOS de cada vez (ver filaDosTextos), e as
+     palavras desses textos ocupam 1 de cada TEXTO_A_CADA vagas de card
      novo, na ordem de leitura, em rodízio entre os textos. O verso aparece na
      hora em que a última palavra dele fica reconhecida (não é card: não espera
      a meia-noite). A escolha mora em textos.emVista.escolha = { textos: [ids],
@@ -1952,7 +1953,8 @@ window.Motor = (function () {
      pediu 1 de cada 2,5 (duas em cada cinco); e o verso passou a esperar só a
      ida fechada, uns três dias e meio: ler é reconhecer, e a volta segue
      depois, como a de qualquer card (ver idaFechada). */
-  const MAX_TEXTOS = 3;
+  const MAX_TEXTOS = 3;          // em estudo ao mesmo tempo
+  const MAX_ESCOLHIDOS = 200;    // na escolha inteira; o servidor recusa mais que isso (gravar_extras)
   const TEXTO_A_CADA = 2.5;
 
   /* Quantas estreias de outros cards vêm antes da próxima palavra de texto.
@@ -2116,7 +2118,7 @@ window.Motor = (function () {
   /* ── as partes de um texto longo ──
      Pedido do Gere (24/10/2026, PLANO.md §9.6): texto longo se divide em partes pequenas, e a
      pessoa aprende uma por vez, em sequência. Cada parte é um texto do baralho, com «obra» (o id
-     da obra, igual em todas as partes) e «parte» (1, 2…); ela ocupa uma das MAX_TEXTOS vagas.
+     da obra, igual em todas as partes) e «parte» (1, 2…); na escolha, ela conta como um texto.
      Só a parte da vez — a primeira da obra que ainda não terminou — pode ser escolhida. */
   function partesDaObra(obra, textos) {
     return (textos || []).filter(t => t && t.obra && t.obra === obra).sort((a, b) => a.parte - b.parte);
@@ -2166,7 +2168,7 @@ window.Motor = (function () {
     const porId = {};
     (textos || []).forEach(t => { porId[t.id] = t; });
     if (escolha && escolha.propria) {
-      const ids = (Array.isArray(escolha.textos) ? escolha.textos : []).filter(id => porId[id]).slice(0, MAX_TEXTOS);
+      const ids = (Array.isArray(escolha.textos) ? escolha.textos : []).filter(id => porId[id]).slice(0, MAX_ESCOLHIDOS);
       if (ids.length === (escolha.textos || []).length) return escolha;
       return { textos: ids, em: escolha.em, propria: true };
     }
@@ -2183,12 +2185,27 @@ window.Motor = (function () {
     return { textos: ids, em: new Date(agora || Date.now()).toISOString(), propria: false };
   }
 
-  /* Os textos que estão soltando palavras: os da escolha que ainda não
-     terminaram. */
-  function textosAtivos(escolha, textos, lidos) {
+  /* ── a fila dos textos escolhidos ──
+     Pedido do Gere (28/12/2026): escolher mais de 3 textos de uma vez, e o app cuida da ordem,
+     «priorizando sempre os 3 com menos palavras restantes». Aqui vêm todos os da escolha que
+     ainda não terminaram; os MAX_TEXTOS primeiros estão em estudo, e os outros esperam. Com mais
+     de MAX_TEXTOS, a ordem é a do que falta (o mesmo número da tela Textos), refeita a cada
+     chamada: a troca é na hora (decisão dele), e o texto que sai não perde nada. No empate, o que
+     a pessoa já começou a ler, e depois a ordem da escolha. */
+  function filaDosTextos(escolha, textos, estados, arquivados, lidos) {
     const porId = {};
     (textos || []).forEach(t => { porId[t.id] = t; });
-    return ((escolha && escolha.textos) || []).map(id => porId[id]).filter(t => t && !textoTerminado(t, lidos));
+    const abertos = ((escolha && escolha.textos) || []).map(id => porId[id]).filter(t => t && !textoTerminado(t, lidos));
+    if (abertos.length <= MAX_TEXTOS) return abertos;
+    return abertos.map((t, i) => {
+      const vistos = versosVistos(t, lidos);
+      return { t: t, i: i, faltam: faltamNoTexto(t, estados, arquivados, vistos).length, comecado: vistos > 0 };
+    }).sort((a, b) => (a.faltam - b.faltam) || (b.comecado - a.comecado) || (a.i - b.i)).map(x => x.t);
+  }
+
+  /* Os textos em estudo: os primeiros da fila. Só eles mostram versos e dão peso às palavras. */
+  function textosAtivos(escolha, textos, estados, arquivados, lidos) {
+    return filaDosTextos(escolha, textos, estados, arquivados, lidos).slice(0, MAX_TEXTOS);
   }
 
   /* Os textos que soltam palavras: os ativos e, quando todas as palavras de um
@@ -2211,7 +2228,14 @@ window.Motor = (function () {
   }
 
   function textosQueSoltamPalavras(escolha, textos, estados, arquivados, lidos) {
-    const ativos = textosAtivos(escolha, textos, lidos);
+    const fila = filaDosTextos(escolha, textos, estados, arquivados, lidos);
+    const ativos = fila.slice(0, MAX_TEXTOS);
+    const temNovas = t => situacaoDaFrase(t, estados || {}, arquivados).naoVistas.length > 0;
+    /* Com textos à espera na fila (28/12/2026), são eles que adiantam palavras, e só quando
+       acabaram as dos que estão em estudo: um de cada vez, na ordem da fila. A parte seguinte de
+       uma obra e o texto não escolhido vêm depois que a fila inteira soltou as dela. */
+    const espera = fila.slice(MAX_TEXTOS).find(temNovas);
+    if (espera) return ativos.some(temNovas) ? ativos : ativos.concat([espera]);
     const saida = ativos.slice(), ja = new Set(ativos.map(t => t.id));
     for (const t of ativos) {
       /* o texto adiante se procura como se o de agora já tivesse terminado */
@@ -5232,8 +5256,8 @@ window.Motor = (function () {
     CHANCE_NA_META, CHANCE_POR_CARD, CHANCE_MINIMA, CHANCE_MAXIMA,
     urgencia, cumpriu, escolherNaFila, podeVoltar, INTERVALO_MINIMO, vezDoDominado, ESPACO_DOMINADO,
     ALVO_IDA_MIN, ALVO_IDA_MAX, alvoDaFila, acertoRecente, atrasadoQueFura,
-    MAX_TEXTOS, TEXTO_A_CADA, vezDoTexto, idaFechada, dominadosNoTotal, versosDoTexto, versosProntos, faltamNoTexto, versosVistos, textoTerminado,
-    andamentoDoTexto, palavraQueSeguraVerso, pesosDosTextos, PESO_DO_TEXTO, PESO_DO_TEXTO_NA_VOLTA, acordada, textosAutomaticos, escolhaDosTextos, textosAtivos, textosQueSoltamPalavras, palavrasDosTextos, ehLeitura,
+    MAX_TEXTOS, MAX_ESCOLHIDOS, TEXTO_A_CADA, vezDoTexto, idaFechada, dominadosNoTotal, versosDoTexto, versosProntos, faltamNoTexto, versosVistos, textoTerminado,
+    andamentoDoTexto, palavraQueSeguraVerso, pesosDosTextos, PESO_DO_TEXTO, PESO_DO_TEXTO_NA_VOLTA, acordada, textosAutomaticos, escolhaDosTextos, filaDosTextos, textosAtivos, textosQueSoltamPalavras, palavrasDosTextos, ehLeitura,
     partesDaObra, parteDaVez, parteSeguinte, textoEscolhivel,
     liberado, liberadaEm, venceuEm, requeridas, arquivado, sabidaEm,
     situacaoDaFrase, atualizarEmVista, palavrasEmVista, FRASES_EM_VISTA,
