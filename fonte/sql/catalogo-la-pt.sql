@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso la-pt, leva 79c3201c, 11967 cards.
+-- Catálogo do curso la-pt, leva c1a8d31c, 11967 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('la-pt', '79c3201c', '11967 cards')
+values ('la-pt', 'c1a8d31c', '11967 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -7366,7 +7366,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-q003', 'compreensao', 'A1', array['compreensão']::text[], null, '31ff676d', array['com o cão', 'com o homem', 'com o pai', 'com o pastor', 'com o senhor']::text[]),
   ('la-pt', 'la-q004', 'compreensao', 'A1', array['compreensão']::text[], null, '6b2edfae', array['a mãe', 'o filho', 'o homem', 'o pai', 'o pastor']::text[]),
   ('la-pt', 'la-q005', 'compreensao', 'A1', array['compreensão']::text[], null, '98dd93e6', array['a mãe', 'o filho', 'o homem', 'o pai', 'o pastor']::text[]),
-  ('la-pt', 'la-q006', 'compreensao', 'A1', array['compreensão']::text[], null, '56adfaeb', array['do filho', 'do homem', 'do pai', 'do pastor', 'do senhor']::text[]),
+  ('la-pt', 'la-q006', 'compreensao', 'A1', array['compreensão']::text[], null, '1007197c', array['do filho', 'do homem', 'do pai', 'do pastor', 'do senhor']::text[]),
   ('la-pt', 'la-q007', 'compreensao', 'A1', array['compreensão']::text[], null, '210eb873', array['o cordeiro', 'o cão', 'o homem', 'o lobo', 'o pastor']::text[]),
   ('la-pt', 'la-q008', 'compreensao', 'A1', array['compreensão']::text[], null, 'c7b9fbc2', array['do cordeiro', 'do cão', 'do homem', 'do lobo', 'do pastor']::text[]),
   ('la-pt', 'la-q009', 'compreensao', 'A1', array['compreensão']::text[], null, '45ddb60f', array['a mãe', 'o filho', 'o homem', 'o pai', 'o pastor']::text[]),
