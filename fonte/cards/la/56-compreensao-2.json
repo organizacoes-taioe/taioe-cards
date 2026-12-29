@@ -1,0 +1,1113 @@
+[
+ {
+  "id": "la-q041",
+  "tipo": "compreensao",
+  "la": "Reginam puer laudat.",
+  "pergunta": "Quem louva?",
+  "pt": "o menino",
+  "aceitas": [
+   "menino"
+  ],
+  "distratores": [
+   "a rainha",
+   "o pai",
+   "a mãe",
+   "o senhor"
+  ],
+  "nota": "puer: nominativo, o sujeito: quem louva.\nreginam: acusativo, o objeto: quem recebe o louvor.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p172",
+   "la-p341",
+   "la-p018",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k11"
+ },
+ {
+  "id": "la-q042",
+  "tipo": "compreensao",
+  "la": "Reginam puer laudat.",
+  "pergunta": "Quem recebe o louvor?",
+  "pt": "a rainha",
+  "aceitas": [
+   "rainha"
+  ],
+  "distratores": [
+   "o menino",
+   "a mãe",
+   "o pai",
+   "o senhor"
+  ],
+  "nota": "reginam: acusativo (o -am da 1ª declinação), o objeto.\npuer: nominativo, o sujeito: o menino louva.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p172",
+   "la-p341",
+   "la-p018",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k11"
+ },
+ {
+  "id": "la-q043",
+  "tipo": "compreensao",
+  "la": "Reginae puerum laudat.",
+  "pergunta": "De quem é o menino?",
+  "pt": "da rainha",
+  "aceitas": [
+   "rainha"
+  ],
+  "distratores": [
+   "do pai",
+   "da mãe",
+   "do senhor",
+   "do pastor"
+  ],
+  "nota": "reginae: genitivo, de quem é: o menino da rainha.\npuerum: acusativo, o objeto; o sujeito está no verbo: (ele ou ela) louva o menino da rainha.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p172",
+   "la-p341",
+   "la-p018",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k11"
+ },
+ {
+  "id": "la-q044",
+  "tipo": "compreensao",
+  "la": "Puero aquam dominus portat.",
+  "pergunta": "Quem leva a água?",
+  "pt": "o senhor",
+  "aceitas": [
+   "senhor"
+  ],
+  "distratores": [
+   "o menino",
+   "a mãe",
+   "o pai",
+   "o pastor"
+  ],
+  "nota": "dominus: nominativo, o sujeito: quem leva.\npuero: dativo, para quem.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p199",
+   "la-p012",
+   "la-p176",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k12"
+ },
+ {
+  "id": "la-q045",
+  "tipo": "compreensao",
+  "la": "Puer aquam domino portat.",
+  "pergunta": "Para quem é a água?",
+  "pt": "para o senhor",
+  "aceitas": [
+   "o senhor"
+  ],
+  "distratores": [
+   "para o menino",
+   "para o pai",
+   "para a mãe",
+   "para o pastor"
+  ],
+  "nota": "domino: dativo, para quem se leva.\npuer: nominativo, o sujeito: o menino leva.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p199",
+   "la-p012",
+   "la-p176",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k12"
+ },
+ {
+  "id": "la-q046",
+  "tipo": "compreensao",
+  "la": "Pueri aquam dominus portat.",
+  "pergunta": "De quem é a água?",
+  "pt": "do menino",
+  "aceitas": [
+   "menino"
+  ],
+  "distratores": [
+   "do senhor",
+   "do pai",
+   "da mãe",
+   "do pastor"
+  ],
+  "nota": "pueri: genitivo, de quem é: a água do menino.\ndominus: nominativo, o sujeito: o senhor leva.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p199",
+   "la-p012",
+   "la-p176",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k12"
+ },
+ {
+  "id": "la-q047",
+  "tipo": "compreensao",
+  "la": "Puer in silvam currit.",
+  "pergunta": "O que a frase diz do menino?",
+  "pt": "corre para a floresta",
+  "aceitas": [
+   "corre para a floresta"
+  ],
+  "distratores": [
+   "corre dentro da floresta",
+   "foge da floresta",
+   "corre para o riacho",
+   "corre dentro de casa"
+  ],
+  "nota": "in + acusativo (silvam): para dentro de, a direção.\nin + ablativo (silva) seria dentro da floresta, o lugar.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p022",
+   "la-p329",
+   "la-p369",
+   "la-g001",
+   "la-g003",
+   "la-g006"
+  ],
+  "conjunto": "k13"
+ },
+ {
+  "id": "la-q048",
+  "tipo": "compreensao",
+  "la": "Puer in silva currit.",
+  "pergunta": "O que a frase diz do menino?",
+  "pt": "corre dentro da floresta",
+  "aceitas": [
+   "corre dentro da floresta"
+  ],
+  "distratores": [
+   "corre para a floresta",
+   "foge da floresta",
+   "corre para o riacho",
+   "corre dentro de casa"
+  ],
+  "nota": "in + ablativo (silva): o lugar onde se corre.\nin + acusativo (silvam) seria para a floresta, a direção.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p022",
+   "la-p329",
+   "la-p369",
+   "la-g001",
+   "la-g003",
+   "la-g006"
+  ],
+  "conjunto": "k13"
+ },
+ {
+  "id": "la-q049",
+  "tipo": "compreensao",
+  "la": "Pueri in silva currunt.",
+  "pergunta": "Quem corre na floresta?",
+  "pt": "os meninos",
+  "aceitas": [
+   "meninos"
+  ],
+  "distratores": [
+   "o menino",
+   "os lobos",
+   "os cães",
+   "o pastor"
+  ],
+  "nota": "pueri: nominativo plural, com o verbo no plural (currunt): os meninos.\nsilva: ablativo, com in: o lugar.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p022",
+   "la-p329",
+   "la-p369",
+   "la-g001",
+   "la-g003",
+   "la-g006"
+  ],
+  "conjunto": "k13"
+ },
+ {
+  "id": "la-q050",
+  "tipo": "compreensao",
+  "la": "Pueros lupi timent.",
+  "pergunta": "Quem tem medo?",
+  "pt": "os lobos",
+  "aceitas": [
+   "lobos"
+  ],
+  "distratores": [
+   "os meninos",
+   "os cães",
+   "os pastores",
+   "os cordeiros"
+  ],
+  "nota": "lupi: nominativo plural, o sujeito: quem teme.\npueros: acusativo plural, o objeto: quem é temido.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p153",
+   "la-p203",
+   "la-g001",
+   "la-g003"
+  ],
+  "conjunto": "k14"
+ },
+ {
+  "id": "la-q051",
+  "tipo": "compreensao",
+  "la": "Pueri lupum timent.",
+  "pergunta": "De quem os meninos têm medo?",
+  "pt": "do lobo",
+  "aceitas": [
+   "lobo"
+  ],
+  "distratores": [
+   "dos lobos",
+   "do cão",
+   "dos cães",
+   "do pastor"
+  ],
+  "nota": "lupum: acusativo singular, um lobo só; lupos seria «os lobos».\npueri: nominativo plural, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p153",
+   "la-p203",
+   "la-g001",
+   "la-g003"
+  ],
+  "conjunto": "k14"
+ },
+ {
+  "id": "la-q052",
+  "tipo": "compreensao",
+  "la": "Puerum lupi timent.",
+  "pergunta": "De quem se tem medo?",
+  "pt": "do menino",
+  "aceitas": [
+   "menino"
+  ],
+  "distratores": [
+   "do lobo",
+   "dos lobos",
+   "dos meninos",
+   "do pastor"
+  ],
+  "nota": "puerum: acusativo singular, o objeto: quem é temido.\nlupi: nominativo plural, o sujeito: os lobos temem.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p153",
+   "la-p203",
+   "la-g001",
+   "la-g003"
+  ],
+  "conjunto": "k14"
+ },
+ {
+  "id": "la-q053",
+  "tipo": "compreensao",
+  "la": "Fili, pater te audit.",
+  "pergunta": "Quem ouve?",
+  "pt": "o pai",
+  "aceitas": [
+   "pai"
+  ],
+  "distratores": [
+   "o filho",
+   "a mãe",
+   "o senhor",
+   "o pastor"
+  ],
+  "nota": "pater: nominativo, o sujeito: quem ouve.\nfili: vocativo, a quem se fala.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p043",
+   "la-p072",
+   "la-p007",
+   "la-p367",
+   "la-g001",
+   "la-g002",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k15"
+ },
+ {
+  "id": "la-q054",
+  "tipo": "compreensao",
+  "la": "Fili, pater te audit.",
+  "pergunta": "Com quem se fala?",
+  "pt": "com o filho",
+  "aceitas": [
+   "o filho"
+  ],
+  "distratores": [
+   "com o pai",
+   "com a mãe",
+   "com o senhor",
+   "com o pastor"
+  ],
+  "nota": "Fili: vocativo de filius, a quem se fala (com -i, e não -e).\npater: nominativo, o sujeito: o pai te ouve.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p043",
+   "la-p072",
+   "la-p007",
+   "la-p367",
+   "la-g001",
+   "la-g002",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k15"
+ },
+ {
+  "id": "la-q055",
+  "tipo": "compreensao",
+  "la": "Reginae populus favet.",
+  "pergunta": "Quem favorece?",
+  "pt": "o povo",
+  "aceitas": [
+   "povo"
+  ],
+  "distratores": [
+   "a rainha",
+   "o senhor",
+   "os deuses",
+   "o pai"
+  ],
+  "nota": "populus: nominativo, o sujeito: quem favorece.\nreginae: dativo; faveo pede o dativo de quem se favorece.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p172",
+   "la-p312",
+   "la-p349",
+   "la-g001",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k16"
+ },
+ {
+  "id": "la-q056",
+  "tipo": "compreensao",
+  "la": "Reginae populus favet.",
+  "pergunta": "Quem recebe o favor?",
+  "pt": "a rainha",
+  "aceitas": [
+   "rainha"
+  ],
+  "distratores": [
+   "o povo",
+   "o senhor",
+   "a mãe",
+   "o pai"
+  ],
+  "nota": "reginae: dativo; com faveo, é quem se favorece.\npopulus: nominativo, o sujeito: o povo favorece.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p172",
+   "la-p312",
+   "la-p349",
+   "la-g001",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k16"
+ },
+ {
+  "id": "la-q057",
+  "tipo": "compreensao",
+  "la": "Regina populo favet.",
+  "pergunta": "Quem recebe o favor?",
+  "pt": "o povo",
+  "aceitas": [
+   "povo"
+  ],
+  "distratores": [
+   "a rainha",
+   "o senhor",
+   "a mãe",
+   "o pai"
+  ],
+  "nota": "populo: dativo; com faveo, é quem se favorece.\nregina: nominativo, o sujeito: a rainha favorece.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p172",
+   "la-p312",
+   "la-p349",
+   "la-g001",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k16"
+ },
+ {
+  "id": "la-q058",
+  "tipo": "compreensao",
+  "la": "Homini mulier panem dat.",
+  "pergunta": "Quem dá o pão?",
+  "pt": "a mulher",
+  "aceitas": [
+   "mulher"
+  ],
+  "distratores": [
+   "o homem",
+   "o pai",
+   "a rainha",
+   "o pastor"
+  ],
+  "nota": "mulier: nominativo, o sujeito: quem dá.\nhomini: dativo, a quem se dá.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p015",
+   "la-p113",
+   "la-p097",
+   "la-p099",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k17"
+ },
+ {
+  "id": "la-q059",
+  "tipo": "compreensao",
+  "la": "Homini mulier panem dat.",
+  "pergunta": "Quem recebe o pão?",
+  "pt": "o homem",
+  "aceitas": [
+   "homem"
+  ],
+  "distratores": [
+   "a mulher",
+   "o pai",
+   "a rainha",
+   "o pastor"
+  ],
+  "nota": "homini: dativo, a quem se dá.\nmulier: nominativo, o sujeito: a mulher dá.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p015",
+   "la-p113",
+   "la-p097",
+   "la-p099",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k17"
+ },
+ {
+  "id": "la-q060",
+  "tipo": "compreensao",
+  "la": "Homo mulieris panem dat.",
+  "pergunta": "De quem é o pão?",
+  "pt": "da mulher",
+  "aceitas": [
+   "mulher"
+  ],
+  "distratores": [
+   "do homem",
+   "do pai",
+   "da rainha",
+   "do pastor"
+  ],
+  "nota": "mulieris: genitivo, de quem é: o pão da mulher.\nhomo: nominativo, o sujeito: o homem dá.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p015",
+   "la-p113",
+   "la-p097",
+   "la-p099",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k17"
+ },
+ {
+  "id": "la-q061",
+  "tipo": "compreensao",
+  "la": "Puer verba audit.",
+  "pergunta": "O que o menino ouve?",
+  "pt": "as palavras",
+  "aceitas": [
+   "palavras"
+  ],
+  "distratores": [
+   "a palavra",
+   "o canto",
+   "os cantos",
+   "o nome"
+  ],
+  "nota": "verba: acusativo plural neutro (o -a do neutro plural): as palavras.\nverbum seria «a palavra», uma só.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p057",
+   "la-p367",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k18"
+ },
+ {
+  "id": "la-q062",
+  "tipo": "compreensao",
+  "la": "Pueri verbum audit.",
+  "pergunta": "O que a pessoa ouve?",
+  "pt": "a palavra do menino",
+  "aceitas": [
+   "palavra do menino"
+  ],
+  "distratores": [
+   "as palavras do menino",
+   "a palavra do pai",
+   "as palavras do pai",
+   "o nome do menino"
+  ],
+  "nota": "verbum: acusativo singular, uma palavra só; pueri: genitivo, do menino.\nO sujeito está no verbo: (ele ou ela) ouve.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p057",
+   "la-p367",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k18"
+ },
+ {
+  "id": "la-q063",
+  "tipo": "compreensao",
+  "la": "Mater cum pueris ambulat.",
+  "pergunta": "Com quem a mãe anda?",
+  "pt": "com os meninos",
+  "aceitas": [
+   "os meninos"
+  ],
+  "distratores": [
+   "com o menino",
+   "com o pai",
+   "com os pais",
+   "com os homens"
+  ],
+  "nota": "pueris: ablativo plural, com cum: com os meninos.\npuero seria «com o menino», um só.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p116",
+   "la-p053",
+   "la-p341",
+   "la-p067",
+   "la-g001",
+   "la-g006"
+  ],
+  "conjunto": "k19"
+ },
+ {
+  "id": "la-q064",
+  "tipo": "compreensao",
+  "la": "Matres cum pueris ambulant.",
+  "pergunta": "Quem anda com os meninos?",
+  "pt": "as mães",
+  "aceitas": [
+   "mães"
+  ],
+  "distratores": [
+   "a mãe",
+   "o pai",
+   "os pais",
+   "a rainha"
+  ],
+  "nota": "matres: nominativo plural, com o verbo no plural (ambulant): as mães.\npueris: ablativo plural, com cum.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p116",
+   "la-p053",
+   "la-p341",
+   "la-p067",
+   "la-g001",
+   "la-g006"
+  ],
+  "conjunto": "k19"
+ },
+ {
+  "id": "la-q065",
+  "tipo": "compreensao",
+  "la": "Mater panem puerorum parat.",
+  "pergunta": "De quem é o pão?",
+  "pt": "dos meninos",
+  "aceitas": [
+   "meninos"
+  ],
+  "distratores": [
+   "do menino",
+   "da mãe",
+   "do pai",
+   "dos pastores"
+  ],
+  "nota": "puerorum: genitivo plural (-orum), de quem é: dos meninos.\npueri seria «do menino», um só.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p116",
+   "la-p097",
+   "la-p341",
+   "la-p156",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k20"
+ },
+ {
+  "id": "la-q066",
+  "tipo": "compreensao",
+  "la": "Mater panem pueris parat.",
+  "pergunta": "Para quem é o pão?",
+  "pt": "para os meninos",
+  "aceitas": [
+   "os meninos"
+  ],
+  "distratores": [
+   "para o menino",
+   "para a mãe",
+   "para o pai",
+   "para os pastores"
+  ],
+  "nota": "pueris: dativo plural (-is), para quem: para os meninos.\npuero seria «para o menino», um só.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p116",
+   "la-p097",
+   "la-p341",
+   "la-p156",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k20"
+ },
+ {
+  "id": "la-q067",
+  "tipo": "compreensao",
+  "la": "Mater panem pueri parat.",
+  "pergunta": "De quem é o pão?",
+  "pt": "do menino",
+  "aceitas": [
+   "menino"
+  ],
+  "distratores": [
+   "dos meninos",
+   "da mãe",
+   "do pai",
+   "dos pastores"
+  ],
+  "nota": "pueri: genitivo singular, de quem é: do menino.\npuerorum seria «dos meninos».",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p116",
+   "la-p097",
+   "la-p341",
+   "la-p156",
+   "la-g001",
+   "la-g003",
+   "la-g004",
+   "la-g005"
+  ],
+  "conjunto": "k20"
+ },
+ {
+  "id": "la-q068",
+  "tipo": "compreensao",
+  "la": "Pueri manum mater tangit.",
+  "pergunta": "Quem toca?",
+  "pt": "a mãe",
+  "aceitas": [
+   "mãe"
+  ],
+  "distratores": [
+   "o menino",
+   "o pai",
+   "a rainha",
+   "o filho"
+  ],
+  "nota": "mater: nominativo, o sujeito: quem toca.\npueri: genitivo, de quem é a mão.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p073",
+   "la-p116",
+   "la-p035",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k21"
+ },
+ {
+  "id": "la-q069",
+  "tipo": "compreensao",
+  "la": "Puer manum matris tangit.",
+  "pergunta": "De quem é a mão?",
+  "pt": "da mãe",
+  "aceitas": [
+   "mãe"
+  ],
+  "distratores": [
+   "do menino",
+   "do pai",
+   "da rainha",
+   "do filho"
+  ],
+  "nota": "matris: genitivo, de quem é: a mão da mãe.\npuer: nominativo, o sujeito: o menino toca.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p073",
+   "la-p116",
+   "la-p035",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k21"
+ },
+ {
+  "id": "la-q070",
+  "tipo": "compreensao",
+  "la": "Puer manus matris tangit.",
+  "pergunta": "O que o menino toca?",
+  "pt": "as mãos da mãe",
+  "aceitas": [
+   "mãos da mãe"
+  ],
+  "distratores": [
+   "a mão da mãe",
+   "as mãos do pai",
+   "a mão do pai",
+   "as próprias mãos"
+  ],
+  "nota": "manus: aqui acusativo plural da 4ª declinação, as mãos; a mão, uma só, seria manum.\nmatris: genitivo, da mãe.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p341",
+   "la-p073",
+   "la-p116",
+   "la-p035",
+   "la-g001",
+   "la-g003",
+   "la-g004"
+  ],
+  "conjunto": "k21"
+ },
+ {
+  "id": "la-q071",
+  "tipo": "compreensao",
+  "la": "Bonum pastor canem videt.",
+  "pergunta": "Quem é bom?",
+  "pt": "o cão",
+  "aceitas": [
+   "cão"
+  ],
+  "distratores": [
+   "o pastor",
+   "o lobo",
+   "o cordeiro",
+   "o homem"
+  ],
+  "nota": "bonum: acusativo, concorda com canem: o bom cão.\npastor está no nominativo; «o bom pastor» seria bonus pastor.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p006",
+   "la-p005",
+   "la-p137",
+   "la-p039",
+   "la-g001",
+   "la-g003"
+  ],
+  "conjunto": "k22"
+ },
+ {
+  "id": "la-q072",
+  "tipo": "compreensao",
+  "la": "Bonum pastorem canis videt.",
+  "pergunta": "Quem é bom?",
+  "pt": "o pastor",
+  "aceitas": [
+   "pastor"
+  ],
+  "distratores": [
+   "o cão",
+   "o lobo",
+   "o cordeiro",
+   "o homem"
+  ],
+  "nota": "bonum: acusativo, concorda com pastorem: o bom pastor.\ncanis está no nominativo; «o bom cão» seria bonus canis.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p006",
+   "la-p005",
+   "la-p137",
+   "la-p039",
+   "la-g001",
+   "la-g003"
+  ],
+  "conjunto": "k22"
+ },
+ {
+  "id": "la-q073",
+  "tipo": "compreensao",
+  "la": "Bonus pastorem canis videt.",
+  "pergunta": "Quem vê?",
+  "pt": "o cão",
+  "aceitas": [
+   "cão"
+  ],
+  "distratores": [
+   "o pastor",
+   "o lobo",
+   "o cordeiro",
+   "o homem"
+  ],
+  "nota": "canis: nominativo, o sujeito, com bonus: o bom cão vê.\npastorem: acusativo, o objeto: quem é visto.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p006",
+   "la-p005",
+   "la-p137",
+   "la-p039",
+   "la-g001",
+   "la-g003"
+  ],
+  "conjunto": "k22"
+ },
+ {
+  "id": "la-q074",
+  "tipo": "compreensao",
+  "la": "Pastorem agnus a lupo liberat.",
+  "pergunta": "Quem é que livra?",
+  "pt": "o cordeiro",
+  "aceitas": [
+   "cordeiro"
+  ],
+  "distratores": [
+   "o pastor",
+   "o lobo",
+   "o cão",
+   "o homem"
+  ],
+  "nota": "agnus: nominativo, o sujeito: quem livra.\npastorem: acusativo, o objeto: quem é livrado.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p005",
+   "la-p181",
+   "la-p108",
+   "la-p153",
+   "la-p070",
+   "la-g001",
+   "la-g003",
+   "la-g006"
+  ],
+  "conjunto": "k23"
+ },
+ {
+  "id": "la-q075",
+  "tipo": "compreensao",
+  "la": "Pastor agnos a lupo liberat.",
+  "pergunta": "Quem é livrado?",
+  "pt": "os cordeiros",
+  "aceitas": [
+   "cordeiros"
+  ],
+  "distratores": [
+   "o cordeiro",
+   "o pastor",
+   "os pastores",
+   "o lobo"
+  ],
+  "nota": "agnos: acusativo plural, o objeto: os cordeiros.\npastor: nominativo, o sujeito: o pastor livra.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p005",
+   "la-p181",
+   "la-p108",
+   "la-p153",
+   "la-p070",
+   "la-g001",
+   "la-g003",
+   "la-g006"
+  ],
+  "conjunto": "k23"
+ },
+ {
+  "id": "la-q076",
+  "tipo": "compreensao",
+  "la": "Pastor agnos a lupis liberat.",
+  "pergunta": "De quem os cordeiros são livrados?",
+  "pt": "dos lobos",
+  "aceitas": [
+   "lobos"
+  ],
+  "distratores": [
+   "do lobo",
+   "do ladrão",
+   "dos ladrões",
+   "dos cães"
+  ],
+  "nota": "lupis: ablativo plural, com a: dos lobos.\nlupo seria «do lobo», um só.",
+  "nivel": "A1",
+  "tags": [
+   "compreensão"
+  ],
+  "requerTodas": [
+   "la-p005",
+   "la-p181",
+   "la-p108",
+   "la-p153",
+   "la-p070",
+   "la-g001",
+   "la-g003",
+   "la-g006"
+  ],
+  "conjunto": "k23"
+ }
+]
