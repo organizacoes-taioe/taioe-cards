@@ -1,6 +1,7 @@
 // Worker só com arquivos estáticos. Publica só /cards (README do hub:
 // contrato da origem). Os arquivos ficam em public/cards/, porque o
 // caminho completo chega ao Worker.
+// Fora do ar desde 29/12/2026: ./fora só redireciona ao início; public/ é a fonte do app do celular.
 {
   "name": "taioe-cards",
   "compatibility_date": "2026-09-25",
@@ -8,5 +9,5 @@
   "preview_urls": true,
   "previews": {},                 // exigido pelo "npx wrangler preview" das branches
   "routes": [ { "pattern": "taioe.com.br/cards*", "zone_name": "taioe.com.br" } ],
-  "assets": { "directory": "./public", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" }
+  "assets": { "directory": "./fora", "not_found_handling": "none", "html_handling": "auto-trailing-slash" }
 }
