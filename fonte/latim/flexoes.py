@@ -48,7 +48,7 @@ CONCEITOS = [
     ('imperativo', 'la-g011'), ('presente do subjuntivo', 'la-g012'), ('infinitivo', 'la-g013'),
     ('particípio perfeito', 'la-g014'), ('passiv', 'la-g015'),
     ('imperfeito do subjuntivo', 'la-g017'), ('perfeito do subjuntivo', 'la-g018'),
-    ('particípio presente', 'la-g019'),
+    ('particípio presente', 'la-g019'), ('gerundivo', 'la-g036'),
 ]
 
 # ── as tabelas ──

@@ -1160,3 +1160,15 @@ também na Biblioteca.
 - **Ids**: palavras p1386–1399 (`52-palavras-13`), trechos t932–951 (`53-trechos-13`), frases de uso u1095–1105
   (`54-usos-n`), flexões v2657–2674. Textos de `ordem` 143 a 162. Um trecho por texto: a frase inteira.
 - Sem frase de uso (nada curto no corpus com o vocabulário do baralho): agito, calesco, misceo.
+
+## 24. O gerundivo e mais «quem fez o quê?» (retorno de 29/12/2026)
+- **`la-g036` gerundivo** (`57-conceito-gerundivo`), pedido do Gere no la-v1136 («Temos um card para
+  gerundivo? Se não, crie»): 8 exemplos; as flexões cuja primeira leitura é o gerundivo o pedem
+  (`CONCEITOS` em `flexoes.py`). «Gerúndio» não entra nas erradas: em -ndum as duas formas são iguais.
+- **Segunda leva da compreensão**, pedido dele no la-q013 («para acostumar com as diferentes declinações,
+  excelente. Pode fazer mais»): conjuntos k11–k23, com 26 contrastes (`la-k028`–`k053`, `55-contrastes-2`) e
+  36 perguntas (`la-q041`–`q076`, `56-compreensao-2`). De novo: a 1ª e a 4ª declinação, os
+  plurais (-i × -os, -orum × -is), o neutro plural, *cum* e *ab* com ablativo, *faveo* com dativo, o vocativo
+  *fili* e o adjetivo longe do nome (*Bonum pastor canem videt*).
+- `contrastes.py` agora recebe a leva, o arquivo de saída e o 1º número, e gera junto as perguntas da leva
+  («perguntas»). O `11-contrastes` e o `17-compreensao` foram corrigidos à mão: não gerar de novo.

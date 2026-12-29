@@ -1,11 +1,14 @@
 """Monta os cards de contraste do latim (cards/LATIM.md §3.7, pedido do Gere de 22/10).
 
-    python -I fonte/latim/contrastes.py fonte/latim/cache/levas/contrastes-1.json
+    python -I fonte/latim/contrastes.py fonte/latim/cache/levas/<leva>.json <arquivo> <nº>
 
 A leva traz os conjuntos: quatro alternativas latinas («opcoes»: o texto, o sentido e a anotação
 palavra por palavra, no formato do montar.py), as mesmas palavras na mesma ordem e só os casos
 mudando, e os cards que as usam («cards»: a frase portuguesa e o índice da certa). Grava
-fonte/cards/la/11-contrastes.json, um card por frase portuguesa, com ids la-k001 em diante.
+um card por frase portuguesa. Cada leva tem o seu arquivo, o 1º número dos ids e, se trouxer
+«perguntas» (a compreensão sobre uma das quatro frases, LATIM.md §24), o arquivo e o número delas:
+    … contrastes-2.json 55-contrastes-2.json 28 56-compreensao-2.json 41
+O 11-contrastes.json foi corrigido à mão depois da 1ª leva: não gerar de novo.
 - Antes de gravar, a anotação das QUATRO alternativas passa pelo conferir.py (a alternativa que
   não é resposta de card nenhum também tem de ser latim certo).
 - O card espera («requerTodas») as palavras do conjunto e os conceitos dos casos que aparecem
@@ -23,8 +26,8 @@ from montar import nota_de  # noqa: E402
 
 AQUI = Path(__file__).resolve().parent
 BARALHO = AQUI.parent / 'cards' / 'la'
-SAIDA = BARALHO / '11-contrastes.json'
 CASOS = ['nominativo', 'vocativo', 'acusativo', 'genitivo', 'dativo', 'ablativo']
+ARTIGOS = {'o', 'a', 'os', 'as', 'do', 'da', 'dos', 'das', 'com', 'para'}
 
 
 def palavras_de(lista):
@@ -41,9 +44,11 @@ def palavras_de(lista):
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     leva = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'))
+    saida, primeiro = BARALHO / sys.argv[2], int(sys.argv[3])
+    perguntas = BARALHO / sys.argv[4] if len(sys.argv) > 5 else None
     baralho = []
     for arq in sorted(BARALHO.glob('*.json')):
-        if arq != SAIDA:
+        if arq not in (saida, perguntas):
             baralho.extend(json.loads(arq.read_text(encoding='utf-8')))
     conceito = {c['la']: c['id'] for c in baralho if c['tipo'] == 'conceito'}
 
@@ -56,7 +61,7 @@ def main():
     if conferir.conferir(baralho + falsas, 'conf-'):
         raise SystemExit('a anotação de alguma alternativa não bate com o Wiktionary')
 
-    cards, n = [], 0
+    cards, n, quais = [], primeiro - 1, []
     for k in leva['conjuntos']:
         ops = k['opcoes']
         if len(ops) != 4:
@@ -81,8 +86,18 @@ def main():
                 'nivel': k.get('nivel', 'A1'), 'tags': ['contraste'],
                 'requerTodas': ids + conceitos, 'palavras': palavras_de(o['palavras']),
                 'conceitos': conceitos})
-    SAIDA.write_text(json.dumps(cards, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
-    print(f"{len(cards)} cards de contraste em {len(leva['conjuntos'])} conjuntos → {SAIDA.name}")
+        for q in k.get('perguntas', []):
+            aceita = q['pt'].split(' ', 1)[1] if q['pt'].split(' ')[0] in ARTIGOS else q['pt']
+            quais.append({
+                'id': f'la-q{int(sys.argv[5]) + len(quais):03d}', 'tipo': 'compreensao', 'la': ops[q['op']]['la'],
+                'pergunta': q['pergunta'], 'pt': q['pt'], 'aceitas': [aceita], 'distratores': q['distratores'],
+                'nota': q['nota'], 'nivel': k.get('nivel', 'A1'), 'tags': ['compreensão'],
+                'requerTodas': ids + conceitos, 'conjunto': k['id']})
+    if perguntas:
+        perguntas.write_text(json.dumps(quais, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+        print(f'{len(quais)} perguntas → {perguntas.name}')
+    saida.write_text(json.dumps(cards, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+    print(f"{len(cards)} cards de contraste em {len(leva['conjuntos'])} conjuntos → {saida.name}")
 
 
 if __name__ == '__main__':
