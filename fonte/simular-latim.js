@@ -88,15 +88,10 @@ let desdeDominado = 99, ultimos = [];
 const filaDe = k => (k === 'esPt' ? p.filaEsPt : p.filaPtEs);
 const visto = id => !!(p.cards[id] && p.cards[id].vistas);
 const ehPresa = id => ['frase', 'contraste'].includes(tipo(id)) && M.requeridas(PORID.get(id)).length > 0;
-const FRASES_DA_PALAVRA = new Map();
-CARDS.forEach(c => (c.tipo === 'frase' ? c.palavras || [] : []).forEach(x => {
-  if (x.c) (FRASES_DA_PALAVRA.get(x.c) || FRASES_DA_PALAVRA.set(x.c, []).get(x.c)).push(c.id);
-}));
 const DE_GRAMATICA = new Set(['conceito', 'forma', 'flexao', 'contraste', 'analise']);
 /* a análise da frase (LATIM.md §15: o verbo, a concordância) e a pergunta sobre o trecho (§16,
    D41) andam com os cards de forma */
-const comAForma = id => tipo(id) === 'forma' || (tipo(id) === 'analise' && PORID.get(id).familia !== 'regencia') ||
-  M.ehCompreensaoDoVerso(id);
+const comAForma = id => tipo(id) === 'forma' || tipo(id) === 'analise' || M.ehCompreensaoDoVerso(id);
 const ehDeGramatica = id => DE_GRAMATICA.has(tipo(id));
 
 function elegivel(id) {
@@ -161,11 +156,6 @@ function ordenar() {
   if (antigas.length) fila = naVez(fila, antigas, desde(ehPresa), 2);
   if (doUso.length) fila = naVez(fila, doUso, desde(id => DE_USO.has(id) && !DE_LEITURA.has(id)), 3);
   if (soDeTabela.length) fila = naVez(fila, soDeTabela, desde(id => tipo(id) === 'flexao' && !EM_FRASE.has(id)), 9);
-  /* a regência (§15), uma a cada cinco vagas, depois do verbo sabido */
-  const ehRegencia = id => tipo(id) === 'analise' && PORID.get(id).familia === 'regencia';
-  const verboVisto = c => visto(c.lema) || (FRASES_DA_PALAVRA.get(c.lema) || []).some(visto);
-  const regencias = CARDS.filter(c => ehRegencia(c.id) && !visto(c.id) && verboVisto(c) && M.liberado(c, p.cards, AGORA, p.arquivados)).map(c => c.id);
-  if (regencias.length) fila = naVez(fila, regencias, desde(ehRegencia), 5);
   fila = frescas.concat(fila);
   const pronta = c => (c.tipo === 'forma' ? M.formaPronta(c, p.cards, p.arquivados) : visto(c.de));
   const verboAntes = id => (tipo(id) === 'analise' && PORID.get(id).familia === 'verbo' ? 0 : 1);
@@ -295,7 +285,7 @@ function categoria(c) {
 const ORDEM = ['palavra (o sentido do dicionário)', 'frase: primeira frase', 'frase: verso do texto', 'frase: frase de uso',
   'caso: conceito', 'caso: forma na frase', 'caso: flexão sozinha', 'contraste (qual frase latina?)',
   'verbo: conceito', 'verbo: tempo e modo na frase', 'verbo: flexão com o sentido',
-  'análise: verbo', 'análise: concordancia', 'análise: regencia', 'compreensão: pergunta do trecho'];
+  'análise: verbo', 'análise: concordancia', 'compreensão: pergunta do trecho'];
 const ehGram = k => k.startsWith('caso') || k.startsWith('verbo') || k.startsWith('contraste') || k.startsWith('análise');
 const FAIXAS = [[1, 100], [101, 300], [301, 600], [601, 1000], [1001, 1800], [1801, 3000], [3001, Infinity]];
 const contagem = FAIXAS.map(() => ({}));

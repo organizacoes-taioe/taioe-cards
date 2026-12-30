@@ -1001,26 +1001,19 @@ for (const { idioma, cards } of baralhos) {
     }
     if (c.tipo === 'analise') {
       /* os cards de análise (LATIM.md §15): saem de fonte/latim/analise.py. O do verbo e o da
-         concordância perguntam pela frase de «de» e respondem com palavras dela; o da regência
-         espera o card do verbo e responde em português */
-      if (!['verbo', 'concordancia', 'regencia'].includes(c.familia)) erros.push('análise sem família (verbo, concordancia, regencia): ' + onde);
+         concordância perguntam pela frase de «de» e respondem com palavras dela. A regência («O
+         que este verbo pede?») saiu em 30/12/2026, a pedido do Gere: não volta */
+      if (!['verbo', 'concordancia'].includes(c.familia)) erros.push('análise sem família (verbo, concordancia): ' + onde);
       if (typeof c.pergunta !== 'string' || !/\?$/.test(c.pergunta.trim())) erros.push('card sem «pergunta» terminada em «?»: ' + onde);
       const dis = Array.isArray(c.distratores) ? c.distratores : [];
       if (dis.length < 2 || dis.length > 4) erros.push('análise com ' + dis.length + ' erradas (de 2 a 4): ' + onde);
       if (new Set(dis.concat([c.pt]).map(chaveLatina)).size !== dis.length + 1) erros.push('análise com alternativas repetidas: ' + onde);
-      if (c.familia === 'regencia') {
-        const req = Array.isArray(c.requerTodas) ? c.requerTodas : [];
-        const lema = PORID.get(req[0]);
-        if (req.length !== 1 || !lema || lema.tipo !== 'palavra' || !(lema.tags || []).includes('verbo')) erros.push('regência que não espera o card do verbo: ' + onde);
-        else if (c.la !== lema.enunciado) erros.push('regência com o verbo diferente do enunciado de ' + req[0] + ': ' + onde);
-      } else {
-        const de = PORID.get(c.de);
-        if (!de || de.tipo !== 'frase') { erros.push('análise sem a frase de onde vem («de»): ' + onde); continue; }
-        if (c.frase !== de.la) erros.push('análise com a frase diferente da de ' + c.de + ' (rode analise.py): ' + onde);
-        const daFrase = new Set((de.palavras || []).map(x => chaveLatina(x.w)));
-        for (const w of [c.pt].concat(dis)) if (!daFrase.has(chaveLatina(w))) erros.push('análise com alternativa que não é palavra da frase («' + w + '»): ' + onde);
-        if (c.familia === 'concordancia' && !daFrase.has(chaveLatina(c.la))) erros.push('concordância com a palavra destacada fora da frase: ' + onde);
-      }
+      const de = PORID.get(c.de);
+      if (!de || de.tipo !== 'frase') { erros.push('análise sem a frase de onde vem («de»): ' + onde); continue; }
+      if (c.frase !== de.la) erros.push('análise com a frase diferente da de ' + c.de + ' (rode analise.py): ' + onde);
+      const daFrase = new Set((de.palavras || []).map(x => chaveLatina(x.w)));
+      for (const w of [c.pt].concat(dis)) if (!daFrase.has(chaveLatina(w))) erros.push('análise com alternativa que não é palavra da frase («' + w + '»): ' + onde);
+      if (c.familia === 'concordancia' && !daFrase.has(chaveLatina(c.la))) erros.push('concordância com a palavra destacada fora da frase: ' + onde);
       continue;
     }
     if (c.tipo === 'forma') {
@@ -1480,7 +1473,7 @@ function palavrasDoLatim(cards, textos) {
     (c.exemplos || []).forEach(x => { junta(x.la, latim); junta(x.w, latim); });
     /* só os campos que são todo português (as explicações, como «fn» e «funcao», citam latim) */
     /* a análise do verbo e da concordância (LATIM.md §15) responde com palavras latinas */
-    const respondeEmLatim = c.tipo === 'analise' && c.familia !== 'regencia';
+    const respondeEmLatim = c.tipo === 'analise';
     if (respondeEmLatim) [c.pt, ...(c.distratores || [])].forEach(t => junta(t, latim));
     [respondeEmLatim ? '' : c.pt, ...(c.aceitas || []), ...(c.tags || []), ...(c.outras || []),
       ...(c.tipo === 'palavra' || c.tipo === 'frase' || c.tipo === 'conceito' ? c.distratores || [] : [])].forEach(t => junta(t, pt));

@@ -857,7 +857,9 @@ a palavra no dicionário pelo radical. Proposta D34–D46; as respostas dele (04
   um erro até acertar duas vezes seguidas (o Gere: «tem que ser desses cards feitos para aparecer
   uma vez só»). Fora: frase sem verbo, com dois verbos principais coordenados (*Odi et amo*) ou com
   menos de 3 palavras.
-- ✔ **D40. A regência, «O que este verbo pede?»** («interessante, vamos ver como fica»): um card por
+- ✗ **D40. A regência, «O que este verbo pede?»**: **saiu em 30/12/2026**, os 425 cards (o Gere: «agora que já
+  passou um tempo, estou achando meio inúteis»). Não criar de novo; o build barra a família `regencia`. O caso que
+  o verbo pede se treina nas frases, nos contrastes e em «quem fez o quê?». Era assim: um card por
   verbo, depois do card do verbo, uma vez só; a certa diz os lugares e o caso de cada um
   («alguém que solta e algo que é solto (acusativo)»), as erradas mudam o caso ou o número de lugares.
 - ✔ **D42. «Com que palavra concorda a palavra destacada?»**: a frase com o adjetivo destacado, as
@@ -869,18 +871,14 @@ a palavra no dicionário pelo radical. Proposta D34–D46; as respostas dele (04
   a *Eneida* do começo, com calma.
 
 **Como ficou.** Tipo novo `analise` (série `la-a`; infra, migração `20261104180000_latim_analise`),
-famílias `verbo` (`la-a<frase>-v`), `concordancia` (`la-a<frase>-c<índice>`) e `regencia`
-(`la-a<palavra>-r`), em `fonte/cards/la/25-analise.json`, gerado por `fonte/latim/analise.py` das
-levas `cache/levas/analise-frases-*.json` e `analise-verbos.json` (fora do git), escritas por
+famílias `verbo` (`la-a<frase>-v`) e `concordancia` (`la-a<frase>-c<índice>`; a `regencia`,
+`la-a<palavra>-r`, saiu em 30/12), em `fonte/cards/la/25-analise.json`, gerado por `fonte/latim/analise.py` das
+levas `cache/levas/analise-frases-*.json` (fora do git), escritas por
 agentes e revistas. O script também põe a leitura pelo verbo (D35) e a errada da concordância
 (D37) nas frases, e roda de novo sem estrago. No motor, a análise segue a regra da herança
 (`ACERTOS_PARA_FECHAR_HERANCA` = 2, sai das filas quando dominada); no app, o verbo e a
-concordância vêm logo depois da frase, com os cards de forma (o verbo primeiro), e a regência
-entra uma a cada `CADA_REGENCIA` = 5 vagas, depois do verbo dominado. Contam como gramática na
+concordância vêm logo depois da frase, com os cards de forma (o verbo primeiro). Contam como gramática na
 D30. As alternativas latinas vão em `pt` e `distratores` (o build as passa pelas ligaduras).
-A regência só estreia depois que o verbo apareceu (o card dele, ou uma frase com ele): o verbo
-parecido com o português (*sentio*, *fugio*) conta como sabido sem nunca ter card, e sem essa trava a
-regência dele vinha antes de tudo (`FRASES_DA_PALAVRA` no app).
 
 Os números (04/11): 74 cards do verbo (das 127 frases, 53 sem verbo, com dois verbos principais ou
 curtas demais), 27 de concordância, 104 de regência (12 «armadilhas», em que o caso muda do
@@ -1039,7 +1037,7 @@ lingua*. O *Pater Noster* já estava (21/10).
   já existente, como *bibo*) → anotação dos versos gravada em `versos.json` por `cortes.gravar_versos`; cards
   de palavra por um agente a partir de um `lemas.tsv` → `CORTES`, `TEXTOS`, `SEM_CARD`, `ARQUIVO_NOVO` e
   `FONTES` → `cortes.py entrada`, leva dos trechos conferida por um `lote.js`, `cortes.py gravar` →
-  `flexoes.py faltam`/`gravar` → `cortes.py perguntas`, `analise.py` (regências em `analise-verbos.json`),
+  `flexoes.py faltam`/`gravar` → `cortes.py perguntas`, `analise.py` (sem regências desde 30/12/2026),
   `radicais.py`, `cards_de_forma.py` (sem timeout: baixa muito do Wiktionary); os antigos voltam do `HEAD` →
   `buscar.py`, agentes dos usos, `montar.py`, `flexoes.py` de novo → `textos.py`, build,
   `glossario_textos.py`. Scripts auxiliares em `~/.cache/poemas-1611/la/` (só neste PC).
@@ -1097,7 +1095,7 @@ aprovada no mesmo dia, com as cinco recomendações:
   `19-declinacoes` e `01-conceitos` (o `cards_de_forma.py` só reordena), e tirar os cards de forma novos que
   ele cria para frases de uso antigas.
 - O `cortes.py gravar` não grava a leva em `cache/levas/`: copiar os trechos para `cortes-<leva>.json`,
-  montar `analise-frases-<n>.json` e pôr as regências em `analise-verbos.json` (`leva1b/regencias.py`).
+  montar `analise-frases-<n>.json` (regências, não mais: D40).
   O `cortes.py` não vê as primeiras frases (la-f…): linha que já é la-f vai junto com a seguinte.
 - `candidatos-uso.json` é indexado pelo id do card (homógrafos). Frase de uso tirada depois do `montar.py` ou
   do `flexoes.py gravar`: refazer, renumerar e apagar a flexão órfã também em `cache/levas`. Conferir que a frase
@@ -1172,3 +1170,5 @@ também na Biblioteca.
   *fili* e o adjetivo longe do nome (*Bonum pastor canem videt*).
 - `contrastes.py` agora recebe a leva, o arquivo de saída e o 1º número, e gera junto as perguntas da leva
   («perguntas»). O `11-contrastes` e o `17-compreensao` foram corrigidos à mão: não gerar de novo.
+- `analise.py` rodado de novo (30/12) troca as erradas de `la-t` *Dicar, qua violens obstrepit Aufidus* e a ordem
+  do `25-analise`: conferir o diff e devolver do `HEAD` o que não for da leva.

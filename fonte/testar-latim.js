@@ -429,9 +429,9 @@ const expressao = CARDS.find(c => c.tipo === 'heranca' && c.familia === 'express
 const derivado = CARDS.find(c => c.tipo === 'heranca' && c.familia === 'derivado');
 ok(M.liberado(expressao, {}, Date.now(), {}) && !M.liberado(derivado, {}, Date.now(), {}), 'a expressão vem desde o começo; a palavra derivada espera o lema');
 
-/* ═══════════ 6f. análise: o verbo, a concordância, a regência (LATIM.md §15) ═══════════ */
+/* ═══════════ 6f. análise: o verbo, a concordância (LATIM.md §15) ═══════════ */
 secao('os cards de análise');
-for (const familia of ['verbo', 'concordancia', 'regencia']) {
+for (const familia of ['verbo', 'concordancia']) {
   const daFamilia = CARDS.filter(c => c.tipo === 'analise' && c.familia === familia);
   ok(daFamilia.length >= 10, 'há cards de análise do ' + familia + ' (' + daFamilia.length + ')');
   const c = daFamilia[0];
@@ -451,8 +451,7 @@ for (const familia of ['verbo', 'concordancia', 'regencia']) {
   reg2(true);
   ok(e2.etapa === 'dominado' && M.filaDe(e2) === 'fora', familia + ': dois seguidos depois do erro fecham de vez');
 }
-const regencia = CARDS.find(c => c.tipo === 'analise' && c.familia === 'regencia');
-ok(!M.liberado(regencia, {}, Date.now(), {}), 'a regência espera o card do verbo');
+ok(!CARDS.some(c => c.familia === 'regencia'), 'nenhum «O que este verbo pede?» (o Gere, 30/12/2026)');
 
 /* ═══════════ 7. transparência e desafio ═══════════ */
 secao('transparência e desafio');
