@@ -2082,6 +2082,16 @@ window.TaioeCardsApp = function (ctx) {
     voltarAoTopo(soltarTeclas);
 
     inicioResposta = performance.now();
+    if (modoAtual === 'escrita') adiantarCorrecao(cardAtual, direcaoAtual);
+  }
+
+  /* Enquanto a resposta não vem, prepara as respostas aceitas do card (até 2 mil num verso
+     latino), um pouco por vez e só com o aparelho à toa: sem isso, corrigir um verso errado
+     levava segundos no celular (o Gere, 30/12/2026). */
+  function adiantarCorrecao(card, direcao) {
+    const depois = window.requestIdleCallback ? f => requestIdleCallback(f, { timeout: 1500 }) : f => setTimeout(f, 200);
+    const passo = () => { if (cardAtual === card && !respostaPendente && Motor.adiantar(card, direcao)) depois(passo); };
+    depois(passo);
   }
 
   /* As alternativas de caso do latim (pedido do Gere, 03/11/2026): o nome do caso com
@@ -2228,7 +2238,7 @@ window.TaioeCardsApp = function (ctx) {
       const sinonimo = Motor.sinonimoDoCard(cardAtual, texto, direcaoAtual);
       if (sinonimo) { avisarSinonimo(sinonimo); return; }
       /* e o espelho, na volta: a pergunta portuguesa lida como espanhol */
-      const leitura = Motor.leituraEspanhola(cardAtual, texto, direcaoAtual, indiceEspanhol());
+      const leitura = direcaoAtual === 'pt-es' && Motor.leituraEspanhola(cardAtual, texto, direcaoAtual, indiceEspanhol());
       if (leitura) { avisarLeituraEspanhola(leitura); return; }
     }
     el['aviso-lingua'].classList.add('oculto');
