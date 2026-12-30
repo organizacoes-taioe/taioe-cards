@@ -7,7 +7,8 @@ Das levas (fora do git, em fonte/latim/cache/levas/), escritas por agentes e rev
   «leitura» → a primeira linha da nota da frase, pelo verbo e pelo que ele pede (D35);
   «distratorConcordancia» → a errada que liga o adjetivo ao nome errado, na frente das erradas da
   frase (D37; a última sai, para ficarem quatro).
-- analise-verbos.json, uma entrada por verbo: o card «O que este verbo pede?» (a regência, D40).
+- analise-verbos.json (a regência, «O que este verbo pede?», D40) não gera mais card: saiu em 30/12/2026, a
+  pedido do Gere. O arquivo fica na cache.
 
 Grava fonte/cards/la/25-analise.json e as notas e erradas das frases. Roda de novo sem estrago.
 Uso: python3 -I fonte/latim/analise.py [--lista]
@@ -22,7 +23,6 @@ SAIDA = LA / '25-analise.json'
 TAGS = ['gramática', 'análise']
 PERGUNTA = {
     'concordancia': 'Com que palavra concorda a palavra destacada?',
-    'regencia': 'O que este verbo pede?',
 }
 
 
@@ -126,17 +126,6 @@ def main():
                 fr['distratores'] = [dc] + fr['distratores'][:3]
                 mudou.add(arq)
                 erradas += 1
-    verbos = LEVAS / 'analise-verbos.json'
-    if verbos.exists():
-        for ent in json.loads(verbos.read_text(encoding='utf-8')):
-            if not ent.get('pt'):
-                continue
-            _, lema = porid[ent['id']]
-            novos.append({'id': 'la-a' + sufixo(ent['id']) + '-r', 'tipo': 'analise', 'familia': 'regencia',
-                          'la': lema['enunciado'], 'lema': ent['id'], 'pt': ent['pt'],
-                          'distratores': ent['distratores'][:4], 'pergunta': PERGUNTA['regencia'],
-                          'nota': ent['nota'], 'nivel': lema['nivel'], 'tags': TAGS,
-                          'requerTodas': [ent['id']]})
     familias = {}
     for c in novos:
         familias[c['familia']] = familias.get(c['familia'], 0) + 1

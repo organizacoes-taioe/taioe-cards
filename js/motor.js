@@ -3028,7 +3028,7 @@ window.Motor = (function () {
     if (umaVezSo(est.id)) {
       /* o card de herança (§13) é curiosidade, não fica no jogo (pedido do Gere, 03/11/2026):
          o acerto de primeira, ou dois seguidos depois de um erro, fecham de vez, como na forma;
-         e os de análise (§15: o verbo, a concordância, a regência), pela mesma regra (o Gere,
+         e os de análise (§15: o verbo, a concordância), pela mesma regra (o Gere,
          04/11/2026: «aparecer uma vez só, se errar, até acertar duas»), e a pergunta sobre o trecho (§16, D41) */
       if (r.acertou && (est.vistas === 1 || est.seguidas >= ACERTOS_PARA_FECHAR_HERANCA)) {
         est.etapa = 'dominado';
@@ -3247,11 +3247,11 @@ window.Motor = (function () {
      levam «escolher»: escrever uma definição não se confere */
   function deEscolherSempre(id) { return ehCompreensao(id) || ehHeranca(id) || ehAnalise(id) || !!ESCOLHER[id]; }
 
-  /* ── os cards de análise (LATIM.md §15, D39, D40 e D42; aula 1 do Falcon, 04/11/2026) ──
-     O método de ler pelo verbo, treinado em três perguntas: «Qual é o verbo desta frase?» (a
-     frase inteira, as alternativas são palavras dela), «Com que palavra concorda?» (a frase com
-     o adjetivo destacado, as alternativas são os nomes dela) e «O que este verbo pede?» (a
-     regência, depois do card do verbo). Só de escolher, uma vez só, como a herança. */
+  /* ── os cards de análise (LATIM.md §15, D39 e D42; aula 1 do Falcon, 04/11/2026) ──
+     O método de ler pelo verbo, treinado em duas perguntas: «Qual é o verbo desta frase?» (a
+     frase inteira, as alternativas são palavras dela) e «Com que palavra concorda?» (a frase com
+     o adjetivo destacado, as alternativas são os nomes dela). «O que este verbo pede?»
+     (a regência, D40) saiu em 30/12/2026, a pedido do Gere. Só de escolher, uma vez só, como a herança. */
   function ehAnalise(id) { return TIPO[id] === 'analise'; }
 
   /* A pergunta de compreensão sobre um trecho de texto (LATIM.md §16, D41, 04/11/2026: «Quem é
