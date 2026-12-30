@@ -123,15 +123,6 @@ window.TaioeCardsApp = function (ctx) {
   });
   const FLEXAO_EM_FRASE = new Set(CARDS.filter(c => c.tipo === 'frase').flatMap(c => Motor.requeridas(c))
     .filter(r => (PORID_FONTE[r] || {}).tipo === 'flexao'));
-  /* as frases de cada palavra (pela anotação): a regência (LATIM.md §15) só estreia depois que o
-     verbo apareceu, no card dele ou numa frase; o verbo parecido com o português conta como sabido
-     sem nunca ter card (sentio, fugio), e sem isso a regência dele viria antes de tudo */
-  const FRASES_DA_PALAVRA = new Map();
-  CARDS.forEach(c => (c.tipo === 'frase' ? c.palavras || [] : []).forEach(x => {
-    if (!x.c) return;
-    if (!FRASES_DA_PALAVRA.has(x.c)) FRASES_DA_PALAVRA.set(x.c, []);
-    FRASES_DA_PALAVRA.get(x.c).push(c.id);
-  }));
   /* a pergunta do card de conceito, pela família */
   const ENUNCIADO_DO_CONCEITO = {
     caso: 'card.enunciado.conceito.caso', verbo: 'card.enunciado.conceito.verbo', voz: 'card.enunciado.conceito.voz',
@@ -571,7 +562,6 @@ window.TaioeCardsApp = function (ctx) {
     if (c.tipo === 'conceito') return true;
     if (c.tipo === 'forma') return formaDaTrilha(c, ativosIds, p);
     if (daFrase(c)) return analiseDaTrilha(c, ativosIds, p);
-    if (c.tipo === 'analise') return [c.lema].concat(FRASES_DA_PALAVRA.get(c.lema) || []).some(x => p.cards[x] && p.cards[x].vistas);
     /* a flexão espera o card do lema: o dicionário primeiro, depois cada forma; e não estreia a
        que repete uma terminação já estudada, nem a variante (LATIM.md §13, Motor.adormecido) */
     /* o lema transparente (deus, mulier) nunca estreia, e conta como visto: sem isso a forma dele
@@ -593,16 +583,15 @@ window.TaioeCardsApp = function (ctx) {
     return Motor.formaPronta(c, p.cards, p.arquivados || {});
   }
 
-  /* Os que andam com a frase de onde vêm: os de análise (LATIM.md §15: o verbo e a concordância;
-     a regência não, ela espera o verbo) e a pergunta de compreensão sobre um trecho de texto (§16,
+  /* Os que andam com a frase de onde vêm: os de análise (LATIM.md §15: o verbo e a concordância)
+     e a pergunta de compreensão sobre um trecho de texto (§16,
      D41). */
   function daFrase(c) {
-    return (c.tipo === 'analise' && c.familia !== 'regencia') || (c.tipo === 'compreensao' && Motor.ehCompreensaoDoVerso(c.id));
+    return c.tipo === 'analise' || (c.tipo === 'compreensao' && Motor.ehCompreensaoDoVerso(c.id));
   }
 
   /* Os cards de análise da frase (LATIM.md §15: «Qual é o verbo?», «Com que palavra concorda?»)
-     estreiam depois da frase de onde vêm, como o de forma, se o texto dela está em estudo ou já começado;
-     a regência espera o card do verbo («requerTodas»), como a palavra derivada da herança. */
+     estreiam depois da frase de onde vêm, como o de forma, se o texto dela está em estudo ou já começado. */
   function analiseDaTrilha(c, ativosIds, p) {
     const de = PORID[c.de] || {};
     if (de.texto && !ativosIds.has(de.texto)) return false;
@@ -724,7 +713,7 @@ window.TaioeCardsApp = function (ctx) {
      (a frase, pelos «conceitos» dela; a palavra do texto, pelos do primeiro trecho em que ela
      aparece). A estreia de um conceito não conta na alternância. */
   function ordenarTrilhas(p) {
-    const CADA = 2, FORMAS_SEGUIDAS = 2, CADA_FLEXAO_DE_USO = 3, CADA_FLEXAO_DE_TABELA = 9, CADA_HERANCA = 7, CADA_REGENCIA = 5;
+    const CADA = 2, FORMAS_SEGUIDAS = 2, CADA_FLEXAO_DE_USO = 3, CADA_FLEXAO_DE_TABELA = 9, CADA_HERANCA = 7;
     const ehConceito = id => (PORID[id] || {}).tipo === 'conceito';
     /* os cards de análise da frase (LATIM.md §15) andam com os de forma: depois da frase */
     const ehAnaliseDaFrase = id => daFrase(PORID[id] || {});
@@ -744,9 +733,6 @@ window.TaioeCardsApp = function (ctx) {
        derivada depois do lema dominado */
     const ehHeranca = id => (PORID[id] || {}).tipo === 'heranca';
     const herancas = p.ineditos.filter(ehHeranca);
-    /* a regência (§15, D40), uma a cada CADA_REGENCIA vagas, depois do card do verbo */
-    const ehRegencia = id => { const c = PORID[id] || {}; return c.tipo === 'analise' && c.familia === 'regencia'; };
-    const regencias = p.ineditos.filter(ehRegencia);
     const quando = id => Motor.venceuEm(PORID[id], p.cards, p.arquivados);
     presas.sort((a, b) => quando(b) - quando(a));
     const agora = Date.now();
@@ -756,7 +742,6 @@ window.TaioeCardsApp = function (ctx) {
     const antigas = presas.filter(id => frescas.indexOf(id) < 0).map(id => [id]);
     presas.forEach(id => postos.add(id));
     herancas.forEach(id => postos.add(id));
-    regencias.forEach(id => postos.add(id));
     const ativos = textosQueSoltamDe(p);
     const ativosIds = new Set(ativos.map(x => x.id));
     const conceitosDaPalavra = id => {
@@ -805,7 +790,6 @@ window.TaioeCardsApp = function (ctx) {
       fila = naVez(fila, soDeTabela.map(id => [id]), desde(id => ehFlexao(id) && !FLEXAO_EM_FRASE.has(id)), CADA_FLEXAO_DE_TABELA);
     }
     if (herancas.length) fila = naVez(fila, herancas.map(id => [id]), desde(ehHeranca), CADA_HERANCA);
-    if (regencias.length) fila = naVez(fila, regencias.map(id => [id]), desde(ehRegencia), CADA_REGENCIA);
     fila = frescas.concat(fila);
     /* Os cards de forma (LATIM.md §3.6) vêm logo depois do verso que os destravou, o verso mais
        recente primeiro e, nele, na ordem de leitura; no máximo FORMAS_SEGUIDAS de uma vez, e o
@@ -2026,17 +2010,16 @@ window.TaioeCardsApp = function (ctx) {
     if (exemploDoDicionario) el.termo.textContent = exemploAtual.la;
     else if (exemploAtual) el.termo.innerHTML = comDestaque(String(exemploAtual[L] || exemploAtual.la).replace(/\{([^{}|]*)\|[^{}|]*\}/g, '$1'), exemploAtual.w);
     else if (cardAtual.tipo === 'forma') el.termo.innerHTML = comDestaque(cardAtual.frase, cardAtual.la, cardAtual.ocorrencia);
-    /* a análise (§15): a frase, com a palavra destacada na concordância; na regência, o verbo */
+    /* a análise (§15): a frase, com a palavra destacada na concordância */
     else if (cardAtual.tipo === 'analise' && cardAtual.familia === 'concordancia') el.termo.innerHTML = comDestaque(cardAtual.frase, cardAtual.la, cardAtual.ocorrencia);
-    else if (cardAtual.tipo === 'analise') el.termo.textContent = cardAtual.familia === 'verbo' ? cardAtual.frase : cardAtual.la;
+    else if (cardAtual.tipo === 'analise') el.termo.textContent = cardAtual.frase;
     /* a flexão mostra só a forma: o enunciado do dicionário embaixo era dica (pedido do Gere,
        31/10/2026); ele aparece depois, na nota */
     else if (cardAtual.tipo === 'flexao') el.termo.textContent = cardAtual.la;
     /* nas palavras raras, o card do sentido mostra a frase do livro com a palavra destacada */
     else if (RARAS && cardAtual.tipo === 'palavra' && cardAtual.frase) el.termo.innerHTML = comDestaque(cardAtual.frase, cardAtual.w || cardAtual[L], cardAtual.ocorrencia);
     else el.termo.textContent = !inversa && cardAtual.enunciado ? cardAtual.enunciado : Motor.pergunta(cardAtual, direcaoAtual);
-    el.termo.classList.toggle('frase', ['frase', 'forma', 'contraste', 'compreensao'].includes(cardAtual.tipo) || (RARAS && !!cardAtual.frase) ||
-      (cardAtual.tipo === 'analise' && cardAtual.familia !== 'regencia') || !!exemploAtual);
+    el.termo.classList.toggle('frase', ['frase', 'forma', 'contraste', 'compreensao', 'analise'].includes(cardAtual.tipo) || (RARAS && !!cardAtual.frase) || !!exemploAtual);
 
     mostrarRegiao(cardAtual);
     el['aviso-lingua'].classList.add('oculto');
