@@ -512,27 +512,39 @@ window.Motor = (function () {
      Duas letras vizinhas trocadas de lugar contam como UM deslize, e não dois:
      «la crata» por «la carta» caía como erro seco, e foi a mão que correu na
      frente (contestação do p257, 25/10/2026). */
-  function distancia(a, b) {
+  /* «teto» (30/12/2026): acima dele a conta exata não interessa, e a volta é Infinity. Um verso
+     latino tem até 2 mil respostas certas, e a conta inteira contra cada uma levava segundos. Só
+     se olha a faixa da tabela que ainda pode dar «teto» ou menos; o resultado é o mesmo. */
+  let LINHAS = [new Int32Array(256), new Int32Array(256), new Int32Array(256)];
+  function distancia(a, b, teto) {
     if (a === b) return 0;
     const m = a.length, n = b.length;
+    const max = teto === undefined ? Math.max(m, n) : teto;
+    if (Math.abs(m - n) > max) return Infinity;
     if (!m || !n) return m || n;
-    let antes = null;
-    let ant = Array.from({ length: n + 1 }, (_, i) => i);
+    if (LINHAS[0].length < n + 2) LINHAS = LINHAS.map(() => new Int32Array(n + 64));
+    const LONGE = 1 << 29;
+    let antes = LINHAS[0], ant = LINHAS[1], atual = LINHAS[2], piorAntes = 0;
+    for (let j = 0; j <= n; j++) ant[j] = j;
     for (let i = 1; i <= m; i++) {
-      const atual = [i];
-      for (let j = 1; j <= n; j++) {
-        atual[j] = Math.min(
-          ant[j] + 1,
-          atual[j - 1] + 1,
-          ant[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)
-        );
-        if (antes && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1] && a[i - 1] !== b[j - 1])
-          atual[j] = Math.min(atual[j], antes[j - 2] + 1);
+      const de = Math.max(1, i - max), ate = Math.min(n, i + max), ca = a.charCodeAt(i - 1);
+      const cz = i > 1 ? a.charCodeAt(i - 2) : -1;
+      let menor = atual[de - 1] = de === 1 ? i : LONGE;
+      for (let j = de; j <= ate; j++) {
+        const cb = b.charCodeAt(j - 1);
+        let v = ant[j - 1] + (ca === cb ? 0 : 1);
+        if (j < i + max && ant[j] + 1 < v) v = ant[j] + 1;
+        if (atual[j - 1] + 1 < v) v = atual[j - 1] + 1;
+        if (i > 1 && j > 1 && ca !== cb && ca === b.charCodeAt(j - 2) && cz === cb && antes[j - 2] + 1 < v) v = antes[j - 2] + 1;
+        atual[j] = v;
+        if (v < menor) menor = v;
       }
-      antes = ant;
-      ant = atual;
+      /* a troca de vizinhas pula uma linha: só para quando as duas últimas já passaram do teto */
+      if (menor > max && piorAntes > max) return Infinity;
+      piorAntes = menor;
+      const x = antes; antes = ant; ant = atual; atual = x;
     }
-    return ant[n];
+    return ant[n] > max ? Infinity : ant[n];
   }
 
   /* Atalhos por língua, para quem já sabe em qual está mexendo. */
@@ -644,8 +656,37 @@ window.Motor = (function () {
 
   function respostasAceitas(card, direcao) {
     if (card.tipo === 'flexao') return leiturasDaFlexao(card);
-    const lingua = linguaDaResposta(direcao);
-    return formasAceitas(card, direcao).map(t => normalizar(t, lingua)).filter(Boolean);
+    return formasProntas(card, direcao, 'funil').filter(Boolean);
+  }
+
+  /* As formas aceitas já passadas por um preparo («funil», «cru», «nu», «letras»), sem repetidas,
+     guardadas enquanto o card for o mesmo: a correção as lê várias vezes seguidas, e num verso
+     latino são até 2 mil (30/12/2026). A ordem é a de formasAceitas. */
+  const PREPAROS = {
+    funil: normalizar,
+    cru: (t, l) => normalizar(t, l, { cru: true }),
+    nu: (t, l) => semFunil(t, l),
+    letras: (t, l) => letrasDe(t, l)
+  };
+  let PRONTAS = { card: null, chave: '', listas: {} };
+  function formaPreparada(card, direcao, preparo) {      // Map: a forma → ela preparada
+    const chave = [direcao, IDA, MODO].join();
+    if (PRONTAS.card !== card || PRONTAS.chave !== chave) PRONTAS = { card, chave, listas: {} };
+    const l = linguaDaResposta(direcao);
+    return PRONTAS.listas[preparo] ||
+      (PRONTAS.listas[preparo] = new Map(formasAceitas(card, direcao).map(t => [t, PREPAROS[preparo](t, l)])));
+  }
+  function formasProntas(card, direcao, preparo) {
+    return Array.from(new Set(formaPreparada(card, direcao, preparo).values()));
+  }
+  /* O app chama com o card na tela e o aparelho à toa, um preparo por vez: quando a resposta
+     vem, está tudo pronto. Devolve false quando não falta mais nada. */
+  function adiantar(card, direcao) {
+    if (!card) return false;
+    const falta = card.tipo === 'flexao' || card.tipo === 'forma' ? null
+      : Object.keys(PREPAROS).find(p => PRONTAS.card !== card || !PRONTAS.listas[p]);
+    if (falta) { formaPreparada(card, direcao, falta); return true; }
+    return !vocabulario(linguaDaResposta(direcao), 10);
   }
 
   /* ── o card que muda de gênero ──
@@ -1323,6 +1364,13 @@ window.Motor = (function () {
     return saida.filter(s => s !== t);
   }
 
+  /* letra por letra, só sem acento, maiúscula e pontuação */
+  function semFunil(t, lingua) {
+    const x = String(t || '').toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe').normalize('NFC');
+    return (LINGUAS[lingua] && LINGUAS[lingua].guardaAcento ? semAcentoMantendoEne(x)
+      : x.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+
   function conferirTexto(card, texto, direcao) {
     /* o card de flexão tem a régua dele, em que o artigo é resposta (ver conferirFlexao) */
     if (card.tipo === 'flexao') return conferirFlexao(card, texto);
@@ -1364,20 +1412,15 @@ window.Motor = (function () {
        frase vira outra (v045, u053). Então, antes de desistir, compara-se
        também sem tirar o sujeito e sem mexer no advérbio. */
     const cru = normalizar(texto, lingua, { cru: true });
-    if (formasAceitas(card, direcao).some(f => parecido(cru, normalizar(f, lingua, { cru: true }), lingua))) {
+    if (formasProntas(card, direcao, 'cru').some(f => parecido(cru, f, lingua))) {
       return 'quase';
     }
     /* E o erro que cai no artigo da frente ou numa letra que a língua não tem: «lsa tijeras»
        deixava de ser artigo e sobrava inteiro contra «tijera»; «aõ» por «año» perdia o «õ»
        como se fosse pontuação (contestações do p832 e do u167, 12/11/2026). Compara-se
        também letra por letra, sem funil nenhum. */
-    const nu = t => {
-      const x = String(t || '').toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe').normalize('NFC');
-      return (LINGUAS[lingua] && LINGUAS[lingua].guardaAcento ? semAcentoMantendoEne(x)
-        : x.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-    };
-    const escrito = nu(texto);
-    if (escrito && formasAceitas(card, direcao).some(f => parecido(escrito, nu(f), lingua))) return 'quase';
+    const escrito = semFunil(texto, lingua);
+    if (escrito && formasProntas(card, direcao, 'nu').some(f => parecido(escrito, f, lingua))) return 'quase';
     if (soIda() && card.tipo === 'frase' && aceitas.some(alvo => parecidoDeFrase(dado, alvo))) return 'quase';
     return 'errado';
   }
@@ -1511,15 +1554,22 @@ window.Motor = (function () {
   function usarVocabulario(cards) {
     CARDS_DO_VOCABULARIO = cards || [];
     VOCABULARIO = Object.create(null);
+    EM_OBRA = Object.create(null);
   }
-  function vocabulario(lingua) {
+  /* «prazo» (ms) monta só um pedaço e volta: os 12 mil cards do latim levam 2 s no celular, e o
+     «adiantar» os faz aos poucos. Sem prazo, acaba o que faltar. Devolve o vocabulário só pronto. */
+  let EM_OBRA = Object.create(null);
+  function vocabulario(lingua, prazo) {
     if (VOCABULARIO[lingua]) return VOCABULARIO[lingua];
-    const v = VOCABULARIO[lingua] = new Set();
-    const campo = CAMPOS[lingua];
-    if (!campo) return v;
+    const obra = EM_OBRA[lingua] || (EM_OBRA[lingua] = { v: new Set(), i: 0 });
+    const v = obra.v, campo = CAMPOS[lingua];
+    if (!campo) return (VOCABULARIO[lingua] = v);
+    const fim = prazo ? Date.now() + prazo : Infinity;
     const junta = t => semSinais(t).split(/[^a-z0-9]+/).forEach(w => { if (w) v.add(w); });
-    CARDS_DO_VOCABULARIO.forEach(c => {
-      if (!c) return;
+    for (; obra.i < CARDS_DO_VOCABULARIO.length; obra.i++) {
+      if (prazo && Date.now() >= fim) return null;
+      const c = CARDS_DO_VOCABULARIO[obra.i];
+      if (!c) continue;
       let textos = [c[campo.certa]].concat(c[campo.aceitas] || [], c[campo.distratores] || [],
         Object.keys(c[campo.formas] || {}), Object.keys(c[campo.regionais] || {}));
       if (lingua === 'pt') textos = textos.concat(c.outras || []);
@@ -1532,8 +1582,9 @@ window.Motor = (function () {
         junta(normalizar(t, lingua, { plural: false }));
         if (lingua === 'pt') junta(normalizarFlexao(t));
       });
-    });
-    return v;
+    }
+    delete EM_OBRA[lingua];
+    return (VOCABULARIO[lingua] = v);
   }
   /* tudo o que foi escrito e não está na resposta certa é palavra do baralho? */
   function soPalavrasReais(a, b, lingua) {
@@ -1543,8 +1594,11 @@ window.Motor = (function () {
     return semSinais(a).split(' ').every(w => !w || certas.has(w) || v.has(w));
   }
 
-  function errosEntre(a, b) {
-    let d = distancia(a, b);
+  /* acima do teto, a volta é Infinity (ver distancia) */
+  function errosEntre(a, b, teto) {
+    if (teto === undefined) teto = a.length + b.length;
+    if (letrasDeSobra(a, b) > teto) return Infinity;
+    let d = distancia(a, b, teto);
     if (d < 2) return d;
     /* duas palavras vizinhas invertidas valem um erro, somado aos das letras */
     const p = a.split(' ');
@@ -1553,9 +1607,21 @@ window.Motor = (function () {
       const q = p.slice();
       q[i] = p[i + 1];
       q[i + 1] = p[i];
-      d = Math.min(d, 1 + distancia(q.join(' '), b));
+      d = Math.min(d, 1 + distancia(q.join(' '), b, Math.min(teto, d) - 1));
     }
     return d;
+  }
+
+  /* quantas letras, no mínimo, uma tem a mais que a outra: nenhuma troca de lugar conserta isso, e
+     a conta é bem mais barata que a distância */
+  const SOBRAS = new Int32Array(1024);
+  function letrasDeSobra(a, b) {
+    let mais = 0, menos = 0;
+    for (let i = 0; i < a.length; i++) SOBRAS[a.charCodeAt(i) & 1023]++;
+    for (let i = 0; i < b.length; i++) if (SOBRAS[b.charCodeAt(i) & 1023]-- <= 0) menos++;
+    for (let i = 0; i < a.length; i++) { const k = a.charCodeAt(i) & 1023; if (SOBRAS[k] > 0) mais += SOBRAS[k]; SOBRAS[k] = 0; }
+    for (let i = 0; i < b.length; i++) SOBRAS[b.charCodeAt(i) & 1023] = 0;
+    return Math.max(mais, menos);
   }
 
   function parecido(a, b, lingua) {
@@ -1564,9 +1630,9 @@ window.Motor = (function () {
        «ano» por «año» é um erro. */
     const semAcentos = t => (LINGUAS[lingua] && LINGUAS[lingua].guardaAcento ? semAcentoMantendoEne(t) : t);
     const certa = semAcentos(b);
-    const d = errosEntre(semAcentos(a), certa);
-    if (d <= 1) return true;
     const letras = certa.replace(/ /g, '').length;
+    const d = errosEntre(semAcentos(a), certa, Math.max(1, Math.floor(PARTE_DE_ERROS * letras)));
+    if (d <= 1) return true;
     if (d > PARTE_DE_ERROS * letras) return false;
     return d <= PARTE_COM_PALAVRAS_REAIS * letras || !soPalavrasReais(a, b, lingua);
   }
@@ -1616,6 +1682,11 @@ window.Motor = (function () {
     /* espaço sobrando no fim não é letra que faltou */
     for (let i = letras.length - 1; i >= 0 && letras[i].chave === ' '; i--) letras[i].chave = null;
     return letras;
+  }
+
+  /* as letras que contam na comparação, numa cadeia só */
+  function letrasDe(texto, lingua) {
+    return letrasComparaveis(texto, lingua).filter(l => l.chave !== null).map(l => l.chave).join('');
   }
 
   function alinharLetras(dada, certa) {
@@ -1693,17 +1764,23 @@ window.Motor = (function () {
     const dado = normalizar(texto, lingua);
     if (!dado) return null;
     /* «o galho / o ramo» inteiro não é resposta de ninguém: valem as partes */
-    let formas = formasAceitas(card, direcao).map(f => String(f || '').trim())
-      .filter(f => f && (lingua === 'es' || !f.includes('/')));
-    const perto = formas.filter(f => parecido(dado, normalizar(f, lingua), lingua));
+    const funil = formaPreparada(card, direcao, 'funil'), prontas = formaPreparada(card, direcao, 'letras');
+    let formas = Array.from(funil.keys()).filter(f => String(f || '').trim() && (lingua === 'es' || !f.includes('/')));
+    const deu = new Map(), pertoDe = n => { if (!deu.has(n)) deu.set(n, parecido(dado, n, lingua)); return deu.get(n); };
+    const perto = formas.filter(f => pertoDe(funil.get(f)));
     if (perto.length) formas = perto;
 
-    const chaves = ls => ls.filter(l => l.chave !== null).map(l => l.chave).join('');
-    const escrita = chaves(letrasComparaveis(texto, lingua));
+    const escrita = letrasDe(texto, lingua);
     let melhor = null;
+    const vistas = new Set();
     formas.forEach(f => {
-      const dist = distancia(escrita, chaves(letrasComparaveis(f, lingua)));
-      if (!melhor || dist < melhor.dist) melhor = { forma: f, dist: dist };
+      const letras = prontas.get(f);
+      if (vistas.has(letras)) return;
+      vistas.add(letras);
+      /* só interessa a que ficar mais perto que a melhor até aqui */
+      if (melhor && letrasDeSobra(escrita, letras) >= melhor.dist) return;
+      const dist = melhor ? distancia(escrita, letras, melhor.dist - 1) : distancia(escrita, letras);
+      if (!melhor || dist < melhor.dist) melhor = { forma: f.trim(), dist: dist };
     });
     if (!melhor || !melhor.dist) return null;
 
@@ -5182,7 +5259,7 @@ window.Motor = (function () {
 
   return {
     NIVEIS, ROTULO_NIVEL,
-    normalizar, conferir,
+    normalizar, conferir, adiantar,
     estadoInicial, registrar, modoDe, direcaoDe, faseDe, anotarDiario, diaLocal,
     pergunta, resposta, normalizarEs, normalizarEn, formaReconhecida,
     usarBaralho, ehVolta, direcoes, CAMPOS,
