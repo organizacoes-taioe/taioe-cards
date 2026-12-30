@@ -851,7 +851,7 @@ sem ele o navegador serve o baralho velho.
 | Duas letras vizinhas trocadas são um deslize só (vão ao «deu quase») | `p257` «la crata» por «la carta» |
 | «É necessário» ao lado de «é preciso», em todo «hay que» | `u194` «é necessário acatar…», e mais quatro cards |
 | Frase de uso do latim sem pontuação pendurada no fim (`:`, `;`, `,`); os trechos dos textos ficam como no texto | `la-u135` «non est inimicus Amori:», e mais 52 |
-| Toda alternativa tem sentido: nada de troca de palavra feita na hora, nada de frase absurda no contraste | `u599` «Preciso te dizer uma casa»; `la-k013`/`la-q012` «A pedra cava a gota»; `la-k023` «O lobo teme o cordeiro» — 03/11/2026 |
+| Toda alternativa tem sentido: nada de troca de palavra feita na hora, nada de frase absurda no contraste | `u599` «Preciso te dizer uma casa»; `la-k013`/`la-q012` «A pedra cava a gota»; `la-k023` «O lobo teme o cordeiro» — 03/11/2026; `la-q074` «O cordeiro livra o pastor do lobo» — 30/12/2026: a frase com os papéis trocados também tem de ser plausível |
 | A resposta no outro gênero vale, no card de gênero variável | `f225` «he pedido cita con el médico» para «la médica» — 03/11/2026 |
 | Sinônimo na volta vai para `sinonimosEs`, não para as aceitas, quando o card ensina a outra palavra | `u602` «Es verdad» para «Es cierto»; `p923` «la felicidad» para «la dicha»; `p527` «la voluntad» para «la gana» — 03/11/2026 |
 | Nos tempos verbais do espanhol, a alternativa é só o nome do tempo, sem a forma de modelo entre parênteses: senão se comparam as formas em vez de decorar os nomes (o build barra o parêntese na família `tempo`) | `g001` «presente do indicativo (hablo)» — 04/11/2026; a regra de 04/11 (só o modelo igual ao destaque) foi lida errado, e o Gere a corrigiu em 07/11/2026 |
