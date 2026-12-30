@@ -682,11 +682,11 @@ window.Motor = (function () {
   /* O app chama com o card na tela e o aparelho à toa, um preparo por vez: quando a resposta
      vem, está tudo pronto. Devolve false quando não falta mais nada. */
   function adiantar(card, direcao) {
-    if (!card || card.tipo === 'flexao' || card.tipo === 'forma') return false;
-    if (!VOCABULARIO[linguaDaResposta(direcao)]) { vocabulario(linguaDaResposta(direcao)); return true; }
-    const falta = Object.keys(PREPAROS).find(p => PRONTAS.card !== card || !PRONTAS.listas[p]);
-    if (falta) formaPreparada(card, direcao, falta);
-    return !!falta;
+    if (!card) return false;
+    const falta = card.tipo === 'flexao' || card.tipo === 'forma' ? null
+      : Object.keys(PREPAROS).find(p => PRONTAS.card !== card || !PRONTAS.listas[p]);
+    if (falta) { formaPreparada(card, direcao, falta); return true; }
+    return !vocabulario(linguaDaResposta(direcao), 10);
   }
 
   /* ── o card que muda de gênero ──
@@ -1554,15 +1554,22 @@ window.Motor = (function () {
   function usarVocabulario(cards) {
     CARDS_DO_VOCABULARIO = cards || [];
     VOCABULARIO = Object.create(null);
+    EM_OBRA = Object.create(null);
   }
-  function vocabulario(lingua) {
+  /* «prazo» (ms) monta só um pedaço e volta: os 12 mil cards do latim levam 2 s no celular, e o
+     «adiantar» os faz aos poucos. Sem prazo, acaba o que faltar. Devolve o vocabulário só pronto. */
+  let EM_OBRA = Object.create(null);
+  function vocabulario(lingua, prazo) {
     if (VOCABULARIO[lingua]) return VOCABULARIO[lingua];
-    const v = VOCABULARIO[lingua] = new Set();
-    const campo = CAMPOS[lingua];
-    if (!campo) return v;
+    const obra = EM_OBRA[lingua] || (EM_OBRA[lingua] = { v: new Set(), i: 0 });
+    const v = obra.v, campo = CAMPOS[lingua];
+    if (!campo) return (VOCABULARIO[lingua] = v);
+    const fim = prazo ? Date.now() + prazo : Infinity;
     const junta = t => semSinais(t).split(/[^a-z0-9]+/).forEach(w => { if (w) v.add(w); });
-    CARDS_DO_VOCABULARIO.forEach(c => {
-      if (!c) return;
+    for (; obra.i < CARDS_DO_VOCABULARIO.length; obra.i++) {
+      if (prazo && Date.now() >= fim) return null;
+      const c = CARDS_DO_VOCABULARIO[obra.i];
+      if (!c) continue;
       let textos = [c[campo.certa]].concat(c[campo.aceitas] || [], c[campo.distratores] || [],
         Object.keys(c[campo.formas] || {}), Object.keys(c[campo.regionais] || {}));
       if (lingua === 'pt') textos = textos.concat(c.outras || []);
@@ -1575,8 +1582,9 @@ window.Motor = (function () {
         junta(normalizar(t, lingua, { plural: false }));
         if (lingua === 'pt') junta(normalizarFlexao(t));
       });
-    });
-    return v;
+    }
+    delete EM_OBRA[lingua];
+    return (VOCABULARIO[lingua] = v);
   }
   /* tudo o que foi escrito e não está na resposta certa é palavra do baralho? */
   function soPalavrasReais(a, b, lingua) {

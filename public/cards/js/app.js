@@ -2065,7 +2065,7 @@ window.TaioeCardsApp = function (ctx) {
     voltarAoTopo(soltarTeclas);
 
     inicioResposta = performance.now();
-    if (modoAtual === 'escrita') adiantarCorrecao(cardAtual, direcaoAtual);
+    adiantarCorrecao(cardAtual, direcaoAtual);
   }
 
   /* Enquanto a resposta não vem, prepara as respostas aceitas do card (até 2 mil num verso
