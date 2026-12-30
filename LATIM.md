@@ -1168,6 +1168,9 @@ também na Biblioteca.
   36 perguntas (`la-q041`–`q076`, `56-compreensao-2`). De novo: a 1ª e a 4ª declinação, os
   plurais (-i × -os, -orum × -is), o neutro plural, *cum* e *ab* com ablativo, *faveo* com dativo, o vocativo
   *fili* e o adjetivo longe do nome (*Bonum pastor canem videt*).
+- **Frases com sentido** (o Gere, 30/12, no la-q074: «não é para fazer frases sem sentido como essa»): trocar o
+  sujeito pelo objeto só com personagens que podem fazer as duas coisas. O k23 passou de *agnus* a *canis*
+  (*Pastorem canis a lupo liberat*) e o k14, de *puer* a *vir* (*Viros lupi timent*).
 - `contrastes.py` agora recebe a leva, o arquivo de saída e o 1º número, e gera junto as perguntas da leva
   («perguntas»). O `11-contrastes` e o `17-compreensao` foram corrigidos à mão: não gerar de novo.
 - `analise.py` rodado de novo (30/12) troca as erradas de `la-t` *Dicar, qua violens obstrepit Aufidus* e a ordem

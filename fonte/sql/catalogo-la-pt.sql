@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso la-pt, leva c0b7fbdc, 11605 cards.
+-- Catálogo do curso la-pt, leva 9662a9d6, 11605 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('la-pt', 'c0b7fbdc', '11605 cards')
+values ('la-pt', '9662a9d6', '11605 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -11555,8 +11555,8 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-k031', 'contraste', 'A1', array['contraste']::text[], null, 'c2162598', array['Puer aquam domini portat.', 'Puer aquam domino portat.', 'Pueri aquam dominus portat.', 'Puero aquam dominus portat.']::text[]),
   ('la-pt', 'la-k032', 'contraste', 'A1', array['contraste']::text[], null, '4bb8ac0a', array['Puer in silva currit.', 'Puer in silvam currit.', 'Pueri in silva currunt.', 'Pueri in silvam currunt.']::text[]),
   ('la-pt', 'la-k033', 'contraste', 'A1', array['contraste']::text[], null, 'd07577e9', array['Puer in silva currit.', 'Puer in silvam currit.', 'Pueri in silva currunt.', 'Pueri in silvam currunt.']::text[]),
-  ('la-pt', 'la-k034', 'contraste', 'A1', array['contraste']::text[], null, '406f3970', array['Pueri lupos timent.', 'Pueri lupum timent.', 'Pueros lupi timent.', 'Puerum lupi timent.']::text[]),
-  ('la-pt', 'la-k035', 'contraste', 'A1', array['contraste']::text[], null, '3673bfd9', array['Pueri lupos timent.', 'Pueri lupum timent.', 'Pueros lupi timent.', 'Puerum lupi timent.']::text[]),
+  ('la-pt', 'la-k034', 'contraste', 'A1', array['contraste']::text[], null, '8ead1594', array['Viri lupos timent.', 'Viri lupum timent.', 'Viros lupi timent.', 'Virum lupi timent.']::text[]),
+  ('la-pt', 'la-k035', 'contraste', 'A1', array['contraste']::text[], null, '84447fc2', array['Viri lupos timent.', 'Viri lupum timent.', 'Viros lupi timent.', 'Virum lupi timent.']::text[]),
   ('la-pt', 'la-k036', 'contraste', 'A1', array['contraste']::text[], null, '67881375', array['Fili, pater te audit.', 'Filii pater te audit.', 'Filius patris te audit.', 'Filius, pater, te audit.']::text[]),
   ('la-pt', 'la-k037', 'contraste', 'A1', array['contraste']::text[], null, 'dc074582', array['Fili, pater te audit.', 'Filii pater te audit.', 'Filius patris te audit.', 'Filius, pater, te audit.']::text[]),
   ('la-pt', 'la-k038', 'contraste', 'A1', array['contraste']::text[], null, '04e63a90', array['Regina populi favet.', 'Regina populo favet.', 'Reginae populo favet.', 'Reginae populus favet.']::text[]),
@@ -11573,8 +11573,8 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-k049', 'contraste', 'A1', array['contraste']::text[], null, '172c251b', array['Puer manum matris tangit.', 'Puer manus matris tangit.', 'Pueri manum mater tangit.', 'Pueri manus mater tangit.']::text[]),
   ('la-pt', 'la-k050', 'contraste', 'A1', array['contraste']::text[], null, '87d96de3', array['Bonum pastor canem videt.', 'Bonum pastorem canis videt.', 'Bonus pastor canem videt.', 'Bonus pastorem canis videt.']::text[]),
   ('la-pt', 'la-k051', 'contraste', 'A1', array['contraste']::text[], null, 'd26497d0', array['Bonum pastor canem videt.', 'Bonum pastorem canis videt.', 'Bonus pastor canem videt.', 'Bonus pastorem canis videt.']::text[]),
-  ('la-pt', 'la-k052', 'contraste', 'A1', array['contraste']::text[], null, '49ae2e98', array['Pastor agnos a lupis liberat.', 'Pastor agnos a lupo liberat.', 'Pastor agnum a lupo liberat.', 'Pastorem agnus a lupo liberat.']::text[]),
-  ('la-pt', 'la-k053', 'contraste', 'A1', array['contraste']::text[], null, 'ba9011ee', array['Pastor agnos a lupis liberat.', 'Pastor agnos a lupo liberat.', 'Pastor agnum a lupo liberat.', 'Pastorem agnus a lupo liberat.']::text[]),
+  ('la-pt', 'la-k052', 'contraste', 'A1', array['contraste']::text[], null, '9f5c6eec', array['Pastor canem a lupo liberat.', 'Pastor canes a lupis liberat.', 'Pastor canes a lupo liberat.', 'Pastorem canis a lupo liberat.']::text[]),
+  ('la-pt', 'la-k053', 'contraste', 'A1', array['contraste']::text[], null, '99e7cc9c', array['Pastor canem a lupo liberat.', 'Pastor canes a lupis liberat.', 'Pastor canes a lupo liberat.', 'Pastorem canis a lupo liberat.']::text[]),
   ('la-pt', 'la-q041', 'compreensao', 'A1', array['compreensão']::text[], null, 'd99d0a98', array['a mãe', 'a rainha', 'o menino', 'o pai', 'o senhor']::text[]),
   ('la-pt', 'la-q042', 'compreensao', 'A1', array['compreensão']::text[], null, '7882accb', array['a mãe', 'a rainha', 'o menino', 'o pai', 'o senhor']::text[]),
   ('la-pt', 'la-q043', 'compreensao', 'A1', array['compreensão']::text[], null, 'd14dd528', array['da mãe', 'da rainha', 'do pai', 'do pastor', 'do senhor']::text[]),
@@ -11584,9 +11584,9 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-q047', 'compreensao', 'A1', array['compreensão']::text[], null, '345f5b84', array['corre dentro da floresta', 'corre dentro de casa', 'corre para a floresta', 'corre para o riacho', 'foge da floresta']::text[]),
   ('la-pt', 'la-q048', 'compreensao', 'A1', array['compreensão']::text[], null, 'c6a3b2a9', array['corre dentro da floresta', 'corre dentro de casa', 'corre para a floresta', 'corre para o riacho', 'foge da floresta']::text[]),
   ('la-pt', 'la-q049', 'compreensao', 'A1', array['compreensão']::text[], null, '33a9b6eb', array['o menino', 'o pastor', 'os cães', 'os lobos', 'os meninos']::text[]),
-  ('la-pt', 'la-q050', 'compreensao', 'A1', array['compreensão']::text[], null, '04aff98f', array['os cordeiros', 'os cães', 'os lobos', 'os meninos', 'os pastores']::text[]),
-  ('la-pt', 'la-q051', 'compreensao', 'A1', array['compreensão']::text[], null, '8f3af7b8', array['do cão', 'do lobo', 'do pastor', 'dos cães', 'dos lobos']::text[]),
-  ('la-pt', 'la-q052', 'compreensao', 'A1', array['compreensão']::text[], null, '7bb548ae', array['do lobo', 'do menino', 'do pastor', 'dos lobos', 'dos meninos']::text[]),
+  ('la-pt', 'la-q050', 'compreensao', 'A1', array['compreensão']::text[], null, '0ca99346', array['os cordeiros', 'os cães', 'os homens', 'os lobos', 'os pastores']::text[]),
+  ('la-pt', 'la-q051', 'compreensao', 'A1', array['compreensão']::text[], null, '90b482a2', array['do cão', 'do lobo', 'do pastor', 'dos cães', 'dos lobos']::text[]),
+  ('la-pt', 'la-q052', 'compreensao', 'A1', array['compreensão']::text[], null, '77036f27', array['do homem', 'do lobo', 'do pastor', 'dos homens', 'dos lobos']::text[]),
   ('la-pt', 'la-q053', 'compreensao', 'A1', array['compreensão']::text[], null, 'b0b478a1', array['a mãe', 'o filho', 'o pai', 'o pastor', 'o senhor']::text[]),
   ('la-pt', 'la-q054', 'compreensao', 'A1', array['compreensão']::text[], null, '0a70ee12', array['com a mãe', 'com o filho', 'com o pai', 'com o pastor', 'com o senhor']::text[]),
   ('la-pt', 'la-q055', 'compreensao', 'A1', array['compreensão']::text[], null, '9c83c51a', array['a rainha', 'o pai', 'o povo', 'o senhor', 'os deuses']::text[]),
@@ -11608,9 +11608,9 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-q071', 'compreensao', 'A1', array['compreensão']::text[], null, '72aec2f0', array['o cordeiro', 'o cão', 'o homem', 'o lobo', 'o pastor']::text[]),
   ('la-pt', 'la-q072', 'compreensao', 'A1', array['compreensão']::text[], null, '909b1ba9', array['o cordeiro', 'o cão', 'o homem', 'o lobo', 'o pastor']::text[]),
   ('la-pt', 'la-q073', 'compreensao', 'A1', array['compreensão']::text[], null, 'ad7c55aa', array['o cordeiro', 'o cão', 'o homem', 'o lobo', 'o pastor']::text[]),
-  ('la-pt', 'la-q074', 'compreensao', 'A1', array['compreensão']::text[], null, 'e4f19052', array['o cordeiro', 'o cão', 'o homem', 'o lobo', 'o pastor']::text[]),
-  ('la-pt', 'la-q075', 'compreensao', 'A1', array['compreensão']::text[], null, '77871fd6', array['o cordeiro', 'o lobo', 'o pastor', 'os cordeiros', 'os pastores']::text[]),
-  ('la-pt', 'la-q076', 'compreensao', 'A1', array['compreensão']::text[], null, '86e6cab8', array['do ladrão', 'do lobo', 'dos cães', 'dos ladrões', 'dos lobos']::text[]),
+  ('la-pt', 'la-q074', 'compreensao', 'A1', array['compreensão']::text[], null, '5a0ae5b6', array['o cão', 'o homem', 'o ladrão', 'o lobo', 'o pastor']::text[]),
+  ('la-pt', 'la-q075', 'compreensao', 'A1', array['compreensão']::text[], null, '20fad399', array['o cão', 'o lobo', 'o pastor', 'os cães', 'os pastores']::text[]),
+  ('la-pt', 'la-q076', 'compreensao', 'A1', array['compreensão']::text[], null, 'c69ccaa8', array['do ladrão', 'do lobo', 'dos ladrões', 'dos lobos', 'dos pastores']::text[]),
   ('la-pt', 'la-g036', 'conceito', 'A1', array['gramática']::text[], null, '80cf9432', array['gerundivo', 'imperativo', 'infinitivo', 'particípio perfeito', 'particípio presente']::text[])
 on conflict (curso, card_id) do update set
   tipo = excluded.tipo, nivel = excluded.nivel, tags = excluded.tags, requer = excluded.requer,

@@ -281,25 +281,25 @@
  {
   "id": "la-q050",
   "tipo": "compreensao",
-  "la": "Pueros lupi timent.",
+  "la": "Viros lupi timent.",
   "pergunta": "Quem tem medo?",
   "pt": "os lobos",
   "aceitas": [
    "lobos"
   ],
   "distratores": [
-   "os meninos",
+   "os homens",
    "os cães",
    "os pastores",
    "os cordeiros"
   ],
-  "nota": "lupi: nominativo plural, o sujeito: quem teme.\npueros: acusativo plural, o objeto: quem é temido.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nota": "lupi: nominativo plural, o sujeito: quem teme.\nviros: acusativo plural, o objeto: quem é temido.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
   "nivel": "A1",
   "tags": [
    "compreensão"
   ],
   "requerTodas": [
-   "la-p341",
+   "la-p027",
    "la-p153",
    "la-p203",
    "la-g001",
@@ -310,8 +310,8 @@
  {
   "id": "la-q051",
   "tipo": "compreensao",
-  "la": "Pueri lupum timent.",
-  "pergunta": "De quem os meninos têm medo?",
+  "la": "Viri lupum timent.",
+  "pergunta": "De quem os homens têm medo?",
   "pt": "do lobo",
   "aceitas": [
    "lobo"
@@ -322,13 +322,13 @@
    "dos cães",
    "do pastor"
   ],
-  "nota": "lupum: acusativo singular, um lobo só; lupos seria «os lobos».\npueri: nominativo plural, o sujeito.",
+  "nota": "lupum: acusativo singular, um lobo só; lupos seria «os lobos».\nviri: nominativo plural, o sujeito.",
   "nivel": "A1",
   "tags": [
    "compreensão"
   ],
   "requerTodas": [
-   "la-p341",
+   "la-p027",
    "la-p153",
    "la-p203",
    "la-g001",
@@ -339,25 +339,25 @@
  {
   "id": "la-q052",
   "tipo": "compreensao",
-  "la": "Puerum lupi timent.",
+  "la": "Virum lupi timent.",
   "pergunta": "De quem se tem medo?",
-  "pt": "do menino",
+  "pt": "do homem",
   "aceitas": [
-   "menino"
+   "homem"
   ],
   "distratores": [
    "do lobo",
    "dos lobos",
-   "dos meninos",
+   "dos homens",
    "do pastor"
   ],
-  "nota": "puerum: acusativo singular, o objeto: quem é temido.\nlupi: nominativo plural, o sujeito: os lobos temem.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nota": "virum: acusativo singular, o objeto: quem é temido.\nlupi: nominativo plural, o sujeito: os lobos temem.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
   "nivel": "A1",
   "tags": [
    "compreensão"
   ],
   "requerTodas": [
-   "la-p341",
+   "la-p027",
    "la-p153",
    "la-p203",
    "la-g001",
@@ -1017,26 +1017,26 @@
  {
   "id": "la-q074",
   "tipo": "compreensao",
-  "la": "Pastorem agnus a lupo liberat.",
+  "la": "Pastorem canis a lupo liberat.",
   "pergunta": "Quem é que livra?",
-  "pt": "o cordeiro",
+  "pt": "o cão",
   "aceitas": [
-   "cordeiro"
+   "cão"
   ],
   "distratores": [
    "o pastor",
    "o lobo",
-   "o cão",
+   "o ladrão",
    "o homem"
   ],
-  "nota": "agnus: nominativo, o sujeito: quem livra.\npastorem: acusativo, o objeto: quem é livrado.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
+  "nota": "canis: nominativo, o sujeito: quem livra.\npastorem: acusativo, o objeto: quem é livrado.\nEm latim a ordem não diz quem faz o quê; quem diz é a terminação.",
   "nivel": "A1",
   "tags": [
    "compreensão"
   ],
   "requerTodas": [
    "la-p005",
-   "la-p181",
+   "la-p137",
    "la-p108",
    "la-p153",
    "la-p070",
@@ -1049,26 +1049,26 @@
  {
   "id": "la-q075",
   "tipo": "compreensao",
-  "la": "Pastor agnos a lupo liberat.",
+  "la": "Pastor canes a lupo liberat.",
   "pergunta": "Quem é livrado?",
-  "pt": "os cordeiros",
+  "pt": "os cães",
   "aceitas": [
-   "cordeiros"
+   "cães"
   ],
   "distratores": [
-   "o cordeiro",
+   "o cão",
    "o pastor",
    "os pastores",
    "o lobo"
   ],
-  "nota": "agnos: acusativo plural, o objeto: os cordeiros.\npastor: nominativo, o sujeito: o pastor livra.",
+  "nota": "canes: acusativo plural, o objeto: os cães.\npastor: nominativo, o sujeito: o pastor livra.",
   "nivel": "A1",
   "tags": [
    "compreensão"
   ],
   "requerTodas": [
    "la-p005",
-   "la-p181",
+   "la-p137",
    "la-p108",
    "la-p153",
    "la-p070",
@@ -1081,8 +1081,8 @@
  {
   "id": "la-q076",
   "tipo": "compreensao",
-  "la": "Pastor agnos a lupis liberat.",
-  "pergunta": "De quem os cordeiros são livrados?",
+  "la": "Pastor canes a lupis liberat.",
+  "pergunta": "De quem os cães são livrados?",
   "pt": "dos lobos",
   "aceitas": [
    "lobos"
@@ -1091,7 +1091,7 @@
    "do lobo",
    "do ladrão",
    "dos ladrões",
-   "dos cães"
+   "dos pastores"
   ],
   "nota": "lupis: ablativo plural, com a: dos lobos.\nlupo seria «do lobo», um só.",
   "nivel": "A1",
@@ -1100,7 +1100,7 @@
   ],
   "requerTodas": [
    "la-p005",
-   "la-p181",
+   "la-p137",
    "la-p108",
    "la-p153",
    "la-p070",
