@@ -1175,3 +1175,20 @@ também na Biblioteca.
   («perguntas»). O `11-contrastes` e o `17-compreensao` foram corrigidos à mão: não gerar de novo.
 - `analise.py` rodado de novo (30/12) troca as erradas de `la-t` *Dicar, qua violens obstrepit Aufidus* e a ordem
   do `25-analise`: conferir o diff e devolver do `HEAD` o que não for da leva.
+
+## 25. Textos católicos curtos (01/01/2027)
+Pedido: «acrescentar trechos da biblia […] e grandes trechos catolicos, como os principais trechos das confissoes e
+de outros textos escritos em latim». 20 textos, só por escolha (`ordem` 163 a 184; *Sero te amavi* em 3 partes):
+10 de Santo Agostinho (9 das *Confissões*), São Bernardo, Santo Anselmo, *Imitação de Cristo*, São Jerônimo e 6 da
+Vulgata. Os da Bíblia ficam só nos Cards; os outros 14 estão também na Biblioteca (gênero «Espiritualidade»).
+- **Vulgata Clementina, e não a Nova Vulgata**: o repositório é público, e a Nova Vulgata é protegida.
+- **Fontes**: *Confissões* pela edição de Knöll (a da nossa Biblioteca), com v no lugar do u consoante e pontuação de
+  hoje; *inruebam* e *intelligere* ficam como no original (os cards são de *irruo* e *intellego*). O corpus local da
+  Clementina traz «qui contra nos» em Rm 8,31; o certo é *quis*: conferir o versículo noutra edição.
+- **Ids**: palavras p1400–1421 (`58-palavras-14`), trechos t952–978 (`59-trechos-14`), frases de uso u1106–1120
+  (`60-usos-o`), flexões v2675–2717; mais 122 cards de forma, 14 análises e 25 perguntas.
+- *eo* advérbio (p1421) é homógrafo do verbo (p977): `homografos` no card. Pergunta de compreensão pede 4 erradas.
+- `glossario_textos.py` juntava a palavra repetida em seguida («amo; amo», «fui, fui»): corrigido no repositório.
+- Sem frase de uso (nada curto e com sentido no corpus): interior, intimus, castitas, continentia, onero, ignoratio,
+  eo.
+- O gerador de formas mexe também em `19-declinacoes` e `57-conceito-gerundivo` (só a ordem): devolver da `main`.

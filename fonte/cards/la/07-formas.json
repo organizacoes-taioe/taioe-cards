@@ -7828,8 +7828,8 @@
    "infinitivo"
   ],
   "distratores": [
-   "presente do subjuntivo",
    "futuro do indicativo",
+   "presente do subjuntivo",
    "imperativo",
    "imperfeito do subjuntivo"
   ],
@@ -11983,10 +11983,10 @@
    "subjuntivo perfeito"
   ],
   "distratores": [
-   "futuro do indicativo",
    "perfeito do indicativo",
    "presente do subjuntivo",
-   "imperfeito do subjuntivo"
+   "imperfeito do subjuntivo",
+   "futuro do indicativo"
   ],
   "nota": "impulerit: perfeito do subjuntivo, 3ª pessoa do singular, na pergunta indireta: levou.",
   "nivel": "B1",
@@ -12030,8 +12030,8 @@
    "infinitivo"
   ],
   "distratores": [
-   "perfeito do indicativo",
    "futuro do indicativo",
+   "perfeito do indicativo",
    "imperativo",
    "imperfeito do subjuntivo"
   ],
@@ -12468,10 +12468,10 @@
    "subjuntivo perfeito"
   ],
   "distratores": [
-   "futuro do indicativo",
    "perfeito do indicativo",
    "presente do subjuntivo",
-   "imperfeito do subjuntivo"
+   "imperfeito do subjuntivo",
+   "futuro do indicativo"
   ],
   "nota": "quaesieris: perfeito do subjuntivo, 2ª pessoa do singular, com ne: não perguntes.",
   "nivel": "B1",
@@ -12796,10 +12796,10 @@
    "subjuntivo perfeito"
   ],
   "distratores": [
-   "futuro do indicativo",
    "perfeito do indicativo",
    "presente do subjuntivo",
-   "imperfeito do subjuntivo"
+   "imperfeito do subjuntivo",
+   "futuro do indicativo"
   ],
   "nota": "dederint: perfeito do subjuntivo, 3ª pessoa do plural, na pergunta indireta: (que fim) deram.",
   "nivel": "B1",
@@ -13876,8 +13876,8 @@
   ],
   "distratores": [
    "perfeito do subjuntivo",
+   "perfeito do indicativo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo"
   ],
   "nota": "fugerit: futuro perfeito do indicativo, 3ª pessoa do singular, terá fugido.",
@@ -14647,8 +14647,8 @@
    "infinitivo"
   ],
   "distratores": [
-   "perfeito do indicativo",
    "futuro do indicativo",
+   "perfeito do indicativo",
    "imperativo",
    "imperfeito do subjuntivo"
   ],
@@ -25682,8 +25682,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "venturus: particípio futuro, nominativo masculino singular, com est: há de vir.",
   "nivel": "A1",
@@ -28865,8 +28865,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "venturus: particípio futuro, nominativo masculino singular, com est: há de vir.",
   "nivel": "A1",
@@ -30304,8 +30304,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "venturi: particípio futuro, genitivo neutro singular, concorda com saeculi: vindouro.",
   "nivel": "A1",
@@ -42582,9 +42582,9 @@
   ],
   "distratores": [
    "futuro do indicativo",
-   "gerundivo",
    "imperativo",
-   "imperfeito do indicativo"
+   "imperfeito do indicativo",
+   "imperfeito do subjuntivo"
   ],
   "nota": "exarserit: futuro perfeito do indicativo, 3ª pessoa do singular, se inflamar.",
   "nivel": "A1",
@@ -44742,10 +44742,10 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
-   "perfeito do subjuntivo",
    "futuro do indicativo",
-   "gerundivo",
-   "imperativo"
+   "perfeito do subjuntivo",
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "veneris: futuro perfeito do indicativo, 2ª pessoa do singular, quando vieres.",
   "nivel": "A1",
@@ -48425,6 +48425,1381 @@
   ]
  },
  {
+  "id": "la-xu001-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Vos",
+  "frase": "Vos dii nostri.",
+  "ocorrencia": 1,
+  "de": "la-u001",
+  "fonte": "Is 42,17",
+  "lema": "la-p049",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Vos: nominativo plural, o sujeito, com o verbo subentendido.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xf034-2",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "aposto",
+   "objeto indireto"
+  ]
+ },
+ {
+  "id": "la-xu001-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nostri",
+  "frase": "Vos dii nostri.",
+  "ocorrencia": 1,
+  "de": "la-u001",
+  "fonte": "Is 42,17",
+  "lema": "la-p089",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "genitivo",
+   "acusativo",
+   "ablativo"
+  ],
+  "nota": "nostri: nominativo masculino plural, concorda com dii.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt124-7",
+  "dicionario": "noster, nostra, nostrum",
+  "distratoresDicionario": [
+   "nostris, nostre",
+   "noster, nostris",
+   "nostrus, nostra, nostrum",
+   "noster, nostris, nostre"
+  ]
+ },
+ {
+  "id": "la-xu003-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Pater",
+  "frase": "Ego et Pater unum sumus.",
+  "ocorrencia": 1,
+  "de": "la-u003",
+  "fonte": "Jo 10,30",
+  "lema": "la-p072",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Pater: nominativo singular, sujeito, com ego.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "segundo": "la-xf036-0",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "vocativo",
+   "aposto"
+  ]
+ },
+ {
+  "id": "la-xu003-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "unum",
+  "frase": "Ego et Pater unum sumus.",
+  "ocorrencia": 1,
+  "de": "la-u003",
+  "fonte": "Jo 10,30",
+  "lema": "la-p023",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "unum: nominativo neutro singular, o predicativo: uma só coisa.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xf010-2",
+  "funcao": "predicativo do sujeito",
+  "distratoresFuncao": [
+   "sujeito",
+   "adjunto adnominal",
+   "objeto direto",
+   "aposto"
+  ],
+  "dicionario": "unus, una, unum",
+  "distratoresDicionario": [
+   "unis, une",
+   "unus, unis",
+   "uner, unera, unerum",
+   "uner, uneris, unere"
+  ]
+ },
+ {
+  "id": "la-xu011-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "vita",
+  "frase": "Laudabo Dominum in vita mea.",
+  "ocorrencia": 1,
+  "de": "la-u011",
+  "fonte": "Sl 146 (145),2",
+  "lema": "la-p011",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "dativo",
+   "acusativo"
+  ],
+  "nota": "vita: ablativo singular, depois de in: o tempo em que se louva. Vem depois de «in», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xf042-2",
+  "funcao": "adjunto adverbial",
+  "distratoresFuncao": [
+   "objeto indireto",
+   "objeto direto",
+   "adjunto adnominal",
+   "complemento nominal"
+  ]
+ },
+ {
+  "id": "la-xu011-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "mea",
+  "frase": "Laudabo Dominum in vita mea.",
+  "ocorrencia": 1,
+  "de": "la-u011",
+  "fonte": "Sl 146 (145),2",
+  "lema": "la-p013",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "acusativo",
+   "nominativo",
+   "vocativo",
+   "dativo"
+  ],
+  "nota": "mea: ablativo feminino singular, concorda com vita.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 5.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt133-4",
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xu019-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Gratia",
+  "frase": "Gratia cum omnibus vobis.",
+  "ocorrencia": 1,
+  "de": "la-u019",
+  "fonte": "Hb 13,25",
+  "lema": "la-p050",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "ablativo",
+   "acusativo",
+   "genitivo"
+  ],
+  "nota": "Gratia: nominativo singular, o sujeito, com o verbo subentendido.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xt013-2",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "vocativo",
+   "aposto"
+  ]
+ },
+ {
+  "id": "la-xu032-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quod",
+  "frase": "Tolle quod tuum est, et vade.",
+  "ocorrencia": 1,
+  "de": "la-u032",
+  "fonte": "Mt 20,14",
+  "lema": "la-p064",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "acusativo",
+   "vocativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "quod: nominativo neutro singular, «o que», o sujeito de est.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt118-7",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto indireto",
+   "adjunto adnominal",
+   "vocativo"
+  ],
+  "dicionario": "qui, quae, quod",
+  "distratoresDicionario": [
+   "qui, qua, quod",
+   "qui, quae, quud",
+   "quis, quae, quod",
+   "qui, qui, quod"
+  ]
+ },
+ {
+  "id": "la-xu041-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "mea",
+  "frase": "Dominus lux mea est.",
+  "ocorrencia": 1,
+  "de": "la-u041",
+  "fonte": "Mq 7,8",
+  "lema": "la-p013",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "mea: nominativo feminino singular, concorda com lux.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt133-4",
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xu054-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "spiritus",
+  "frase": "Omnis spiritus laudet Dominum!",
+  "ocorrencia": 1,
+  "de": "la-u054",
+  "fonte": "Sl 150,6",
+  "lema": "la-p054",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "spiritus: nominativo singular, o sujeito de laudet.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt148-2"
+ },
+ {
+  "id": "la-xu057-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "omni",
+  "frase": "et non omni verbo credas.",
+  "ocorrencia": 1,
+  "de": "la-u057",
+  "fonte": "Eclo 19,16",
+  "lema": "la-p019",
+  "pt": "dativo",
+  "aceitas": [
+   "caso dativo",
+   "dat"
+  ],
+  "distratores": [
+   "ablativo",
+   "genitivo",
+   "nominativo",
+   "acusativo"
+  ],
+  "nota": "omni: dativo neutro singular, concorda com verbo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g005"
+  ],
+  "dificuldade": 4.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt214-9",
+  "dicionario": "omnis, omne",
+  "distratoresDicionario": [
+   "omnus, omna, omnum",
+   "omnis, omnis",
+   "omner, omnera, omnerum",
+   "omner, omneris, omnere"
+  ]
+ },
+ {
+  "id": "la-xu057-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "verbo",
+  "frase": "et non omni verbo credas.",
+  "ocorrencia": 1,
+  "de": "la-u057",
+  "fonte": "Eclo 19,16",
+  "lema": "la-p057",
+  "pt": "dativo",
+  "aceitas": [
+   "caso dativo",
+   "dat"
+  ],
+  "distratores": [
+   "ablativo",
+   "genitivo",
+   "nominativo",
+   "acusativo"
+  ],
+  "nota": "verbo: dativo singular neutro, a quem se dá crédito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g005"
+  ],
+  "dificuldade": 3.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt199-2",
+  "dicionario": "verbum, verbi, n.",
+  "distratoresDicionario": [
+   "verbus, verbi, m.",
+   "verba, verbae, f.",
+   "verbis, verbis, n.",
+   "verbus, verbus, m."
+  ]
+ },
+ {
+  "id": "la-xu084-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "sancti",
+  "frase": "Viri sancti eritis mihi.",
+  "ocorrencia": 1,
+  "de": "la-u084",
+  "fonte": "Ex 22,31",
+  "lema": "la-p084",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "genitivo",
+   "acusativo",
+   "ablativo"
+  ],
+  "nota": "sancti: nominativo masculino plural, concorda com viri.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xt153-4",
+  "dicionario": "sanctus, sancta, sanctum",
+  "distratoresDicionario": [
+   "sanctis, sancte",
+   "sanctus, sanctis",
+   "sancter, sanctera, sancterum",
+   "sancter, sancteris, sanctere"
+  ]
+ },
+ {
+  "id": "la-xu085-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "noster",
+  "frase": "quis deus magnus sicut Deus noster?",
+  "ocorrencia": 1,
+  "de": "la-u085",
+  "fonte": "Sl 77 (76),14",
+  "lema": "la-p089",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "noster: nominativo masculino singular, concorda com Deus.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "segundo": "la-xt004-1",
+  "funcao": "adjunto adnominal",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "sujeito",
+   "aposto",
+   "complemento nominal"
+  ]
+ },
+ {
+  "id": "la-xu087-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Domino",
+  "frase": "Gaudete in Domino semper.",
+  "ocorrencia": 1,
+  "de": "la-u087",
+  "fonte": "Fl 4,4",
+  "lema": "la-p012",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "Domino: ablativo singular, depois de in: em quem. Vem depois de «in», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt256-1",
+  "dicionario": "dominus, domini, m.",
+  "distratoresDicionario": [
+   "dominum, domini, n.",
+   "dominis, dominis, m.",
+   "dominus, dominus, m.",
+   "domines, dominei, f."
+  ]
+ },
+ {
+  "id": "la-xu090-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Caelum",
+  "frase": "Caelum caeli Domino.",
+  "ocorrencia": 1,
+  "de": "la-u090",
+  "fonte": "Sl 115 (113B),16",
+  "lema": "la-p090",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Caelum: nominativo singular neutro, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xt181-3"
+ },
+ {
+  "id": "la-xu092-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nomen",
+  "frase": "Laudate nomen Domini.",
+  "ocorrencia": 1,
+  "de": "la-u092",
+  "fonte": "Sl 135 (134),1",
+  "lema": "la-p092",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "nomen: acusativo singular neutro, o objeto direto de laudate.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt005-1",
+  "funcao": "objeto direto",
+  "distratoresFuncao": [
+   "sujeito",
+   "objeto indireto",
+   "adjunto adverbial",
+   "predicativo do objeto"
+  ]
+ },
+ {
+  "id": "la-xu096-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Tui",
+  "frase": "Tui sunt caeli, et tua est terra.",
+  "ocorrencia": 1,
+  "de": "la-u096",
+  "fonte": "Sl 89 (88),12",
+  "lema": "la-p055",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "genitivo",
+   "acusativo",
+   "ablativo"
+  ],
+  "nota": "Tui: nominativo masculino plural, o predicativo: de quem são.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt016-4",
+  "funcao": "predicativo do sujeito",
+  "distratoresFuncao": [
+   "sujeito",
+   "adjunto adnominal",
+   "objeto direto",
+   "aposto"
+  ],
+  "dicionario": "tuus, tua, tuum",
+  "distratoresDicionario": [
+   "tuis, tue",
+   "tuus, tuis",
+   "tuus, tuae, tuum",
+   "tuus, tua, tuium"
+  ]
+ },
+ {
+  "id": "la-xu096-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "caeli",
+  "frase": "Tui sunt caeli, et tua est terra.",
+  "ocorrencia": 1,
+  "de": "la-u096",
+  "fonte": "Sl 89 (88),12",
+  "lema": "la-p090",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "genitivo",
+   "acusativo",
+   "ablativo"
+  ],
+  "nota": "caeli: nominativo plural, o sujeito de sunt.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xt024-1",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "adjunto adnominal",
+   "objeto direto",
+   "vocativo"
+  ],
+  "dicionario": "caelum, caeli, n.",
+  "distratoresDicionario": [
+   "caelis, caelis, n.",
+   "caela, caelae, f.",
+   "caeles, caelei, f.",
+   "caelum, caelis, n."
+  ]
+ },
+ {
+  "id": "la-xu096-6",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "terra",
+  "frase": "Tui sunt caeli, et tua est terra.",
+  "ocorrencia": 1,
+  "de": "la-u096",
+  "fonte": "Sl 89 (88),12",
+  "lema": "la-p096",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "ablativo",
+   "acusativo",
+   "genitivo"
+  ],
+  "nota": "terra: nominativo singular, o sujeito de est.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xt007-8",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "vocativo",
+   "aposto"
+  ]
+ },
+ {
+  "id": "la-xu097-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "panis",
+  "frase": "Ego sum panis vitae.",
+  "ocorrencia": 1,
+  "de": "la-u097",
+  "fonte": "Jo 6,48",
+  "lema": "la-p097",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "panis: nominativo singular, o predicativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt209-0"
+ },
+ {
+  "id": "la-xu107-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "manus",
+  "frase": "sed manus, manus sunt Esau.",
+  "ocorrencia": 1,
+  "de": "la-u107",
+  "fonte": "Gn 27,22",
+  "lema": "la-p073",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "manus: nominativo plural, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xf036-2",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "vocativo",
+   "aposto"
+  ]
+ },
+ {
+  "id": "la-xu115-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "meae",
+  "frase": "de ventre matris meae Deus meus es tu.",
+  "ocorrencia": 1,
+  "de": "la-u115",
+  "fonte": "Sl 22 (21),11",
+  "lema": "la-p013",
+  "pt": "genitivo",
+  "aceitas": [
+   "caso genitivo",
+   "gen"
+  ],
+  "distratores": [
+   "dativo",
+   "nominativo",
+   "vocativo",
+   "ablativo"
+  ],
+  "nota": "meae: genitivo feminino singular, concorda com matris.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g004"
+  ],
+  "dificuldade": 5.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt210-1",
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xu118-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "hora",
+  "frase": "Pater, venit hora.",
+  "ocorrencia": 1,
+  "de": "la-u118",
+  "fonte": "Jo 17,1",
+  "lema": "la-p118",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "ablativo",
+   "acusativo",
+   "genitivo"
+  ],
+  "nota": "hora: nominativo singular, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xt019-3",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "vocativo",
+   "aposto"
+  ]
+ },
+ {
+  "id": "la-xu149-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "plena",
+  "frase": "Longa est vita, si plena est",
+  "ocorrencia": 1,
+  "de": "la-u149",
+  "fonte": "Sêneca, Cartas a Lucílio XV,93,2",
+  "lema": "la-p111",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "plena: nominativo feminino singular, o predicativo de vita, que não se repete.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt013-3",
+  "funcao": "predicativo do sujeito",
+  "distratoresFuncao": [
+   "sujeito",
+   "adjunto adnominal",
+   "objeto direto",
+   "aposto"
+  ],
+  "dicionario": "plenus, plena, plenum",
+  "distratoresDicionario": [
+   "plenis, plene",
+   "plenus, plenis",
+   "plener, plenera, plenerum",
+   "plener, pleneris, plenere"
+  ]
+ },
+ {
+  "id": "la-xu168-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "mea",
+  "frase": "Vae mihi, mater mea !",
+  "ocorrencia": 1,
+  "de": "la-u168",
+  "fonte": "Jr 15,10",
+  "lema": "la-p013",
+  "pt": "vocativo",
+  "aceitas": [
+   "caso vocativo",
+   "voc"
+  ],
+  "distratores": [
+   "nominativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "mea: vocativo feminino singular, concorda com mater.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g002"
+  ],
+  "dificuldade": 6.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt133-4",
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xu177-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "bellum",
+  "frase": "fuit enim bellum Domini.",
+  "ocorrencia": 1,
+  "de": "la-u177",
+  "fonte": "1Cr 5,22",
+  "lema": "la-p157",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "bellum: nominativo singular, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "segundo": "la-xf059-4",
+  "funcao": "sujeito",
+  "distratoresFuncao": [
+   "predicativo do sujeito",
+   "objeto direto",
+   "vocativo",
+   "aposto"
+  ]
+ },
+ {
+  "id": "la-xu195-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quae",
+  "frase": "Di mihi dent et tu, quae volo, si merui.",
+  "ocorrencia": 1,
+  "de": "la-u195",
+  "fonte": "Marcial, Epigramas VI,87,2",
+  "lema": "la-p064",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "quae: acusativo neutro plural, o objeto de volo: o que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt100-1",
+  "dicionario": "qui, quae, quod",
+  "distratoresDicionario": [
+   "qui, qua, quod",
+   "qui, quae, quud",
+   "qui, qui, quod",
+   "qui, quae, quid"
+  ]
+ },
+ {
+  "id": "la-xu218-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "aquae",
+  "frase": "viderunt te aquae, et timuerunt",
+  "ocorrencia": 1,
+  "de": "la-u218",
+  "fonte": "Sl 77 (76),17",
+  "lema": "la-p199",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "genitivo",
+   "dativo",
+   "acusativo"
+  ],
+  "nota": "aquae: nominativo plural, o sujeito.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt110-3",
+  "dicionario": "aqua, aquae, f.",
+  "distratoresDicionario": [
+   "aquus, aqui, m.",
+   "aquum, aqui, n.",
+   "aquis, aquis, f.",
+   "aquus, aquus, m."
+  ]
+ },
+ {
+  "id": "la-xu248-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "moenia",
+  "frase": "mea moenia vidi",
+  "ocorrencia": 1,
+  "de": "la-u248",
+  "fonte": "Vergílio, Eneida IV,655",
+  "lema": "la-p231",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "moenia: acusativo plural, objeto de vidi.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt091-8",
+  "funcao": "objeto direto",
+  "distratoresFuncao": [
+   "sujeito",
+   "objeto indireto",
+   "adjunto adverbial",
+   "predicativo do objeto"
+  ]
+ },
+ {
+  "id": "la-xu252-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Quid",
+  "frase": "Quid est veritas?",
+  "ocorrencia": 1,
+  "de": "la-u252",
+  "fonte": "Jo 18,38",
+  "lema": "la-p236",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "acusativo",
+   "vocativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Quid: nominativo neutro singular, interrogativo: o quê.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt093-3",
+  "funcao": "predicativo do sujeito",
+  "distratoresFuncao": [
+   "objeto direto",
+   "adjunto adnominal",
+   "adjunto adverbial",
+   "vocativo"
+  ],
+  "dicionario": "quis, quid",
+  "distratoresDicionario": [
+   "quis, quit",
+   "qui, quid",
+   "quis, quud",
+   "quus, quid"
+  ]
+ },
+ {
+  "id": "la-xu260-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Tantae",
+  "frase": "Tantae molis erat Romanam condere gentem!",
+  "ocorrencia": 1,
+  "de": "la-u260",
+  "fonte": "Vergílio, Eneida I,33",
+  "lema": "la-p247",
+  "pt": "genitivo",
+  "aceitas": [
+   "caso genitivo",
+   "gen"
+  ],
+  "distratores": [
+   "dativo",
+   "nominativo",
+   "vocativo",
+   "ablativo"
+  ],
+  "nota": "Tantae: genitivo feminino singular, concorda com molis.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g004"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "segundo": "la-xt096-0",
+  "funcao": "adjunto adnominal",
+  "distratoresFuncao": [
+   "complemento nominal",
+   "sujeito",
+   "objeto indireto",
+   "objeto direto"
+  ],
+  "dicionario": "tantus, tanta, tantum",
+  "distratoresDicionario": [
+   "tantis, tante",
+   "tantus, tantis",
+   "tanter, tantera, tanterum",
+   "tanter, tanteris, tantere"
+  ]
+ },
+ {
   "id": "la-xt292-2",
   "tipo": "forma",
   "familia": "caso",
@@ -50660,10 +52035,10 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
-   "perfeito do subjuntivo",
    "futuro do indicativo",
-   "gerundivo",
-   "imperativo"
+   "perfeito do subjuntivo",
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "fecerimus: futuro perfeito do indicativo, 1ª pessoa do plural, depois de cum: quando tivermos feito.",
   "nivel": "A1",
@@ -68042,8 +69417,8 @@
   "distratoresDicionario": [
    "coepi, coepissere, coeptum",
    "confido, confidere, confisus sum",
-   "consolor, consolari, consolatus sum",
-   "confiteor, confiteri, confessus sum"
+   "confiteor, confiteri, confessus sum",
+   "consequor, consequi, consecutus sum"
   ]
  },
  {
@@ -68877,8 +70252,8 @@
    "infinitivo"
   ],
   "distratores": [
-   "perfeito do indicativo",
    "futuro do indicativo",
+   "perfeito do indicativo",
    "imperativo",
    "imperfeito do subjuntivo"
   ],
@@ -77944,8 +79319,8 @@
    "infinitivo"
   ],
   "distratores": [
-   "presente do subjuntivo",
    "futuro do indicativo",
+   "presente do subjuntivo",
    "imperativo",
    "imperfeito do subjuntivo"
   ],
@@ -78130,8 +79505,8 @@
   "distratoresDicionario": [
    "coepi, coepissere, coeptum",
    "confido, confidere, confisus sum",
-   "consolor, consolari, consolatus sum",
-   "confiteor, confiteri, confessus sum"
+   "confiteor, confiteri, confessus sum",
+   "consequor, consequi, consecutus sum"
   ]
  },
  {
@@ -89362,8 +90737,8 @@
    "infinitivo"
   ],
   "distratores": [
-   "presente do subjuntivo",
    "futuro do indicativo",
+   "presente do subjuntivo",
    "imperativo",
    "imperfeito do subjuntivo"
   ],
@@ -98991,8 +100366,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "daturum: particípio futuro, acusativo masculino singular, com esse subentendido, o conteúdo do juramento: que havia de dar.",
   "nivel": "A1",
@@ -109301,8 +110676,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "suscepturus: particípio futuro, nominativo masculino singular, concorda com tu: havendo de assumir.",
   "nivel": "A1",
@@ -110088,8 +111463,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "venturus: particípio futuro, nominativo masculino singular, com esse: hás de vir.",
   "nivel": "A1",
@@ -120318,7 +121693,7 @@
    "cetom, n.",
    "nefas, n.",
    "cena, cenae, f.",
-   "cervus, cervi, m."
+   "calix, calicis, m."
   ]
  },
  {
@@ -125046,8 +126421,8 @@
   "distratoresDicionario": [
    "coepi, coepissere, coeptum",
    "confido, confidere, confisus sum",
-   "consolor, consolari, consolatus sum",
-   "confiteor, confiteri, confessus sum"
+   "confiteor, confiteri, confessus sum",
+   "consequor, consequi, consecutus sum"
   ]
  },
  {
@@ -126104,8 +127479,8 @@
   "distratores": [
    "perfeito do subjuntivo",
    "futuro do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "servaverit: futuro perfeito do indicativo, 3ª pessoa do singular, guardar: observar a fé.",
   "nivel": "A1",
@@ -129502,7 +130877,7 @@
    "minor, minum",
    "miner, minus",
    "minor, minis",
-   "mitis, mite"
+   "misericors, misericordis"
   ]
  },
  {
@@ -133255,8 +134630,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "reddituri: particípio futuro, nominativo masculino plural, com sunt: hão de prestar.",
   "nivel": "A1",
@@ -134083,8 +135458,8 @@
   "distratores": [
    "perfeito do subjuntivo",
    "futuro do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "crediderit: futuro perfeito do indicativo, 3ª pessoa do singular, tiver crido.",
   "nivel": "A1",
@@ -135791,8 +137166,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "nossem: mais-que-perfeito do subjuntivo, 1ª pessoa do singular, depois de cum, com sentido de imperfeito: conhecia.",
   "nivel": "A1",
@@ -136487,9 +137862,9 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "perfeito do subjuntivo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo"
   ],
   "nota": "fuerit: futuro perfeito do indicativo, 3ª pessoa do singular, tiver sido, estiver.",
@@ -144658,10 +146033,10 @@
    "subjuntivo perfeito"
   ],
   "distratores": [
-   "futuro do indicativo",
    "perfeito do indicativo",
    "presente do subjuntivo",
-   "imperfeito do subjuntivo"
+   "imperfeito do subjuntivo",
+   "futuro do indicativo"
   ],
   "nota": "dilexerimus: perfeito do subjuntivo, 1ª pessoa do plural, depois de quasi: tenhamos amado.",
   "nivel": "A1",
@@ -148742,8 +150117,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "futuri: particípio futuro, genitivo neutro singular, concorda com saeculi: que há de vir, futuro.",
   "nivel": "A1",
@@ -149945,9 +151320,9 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "perfeito do subjuntivo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo"
   ],
   "nota": "observaveris: futuro perfeito do indicativo, 2ª pessoa do singular, observares, levares em conta.",
@@ -154938,8 +156313,8 @@
   "distratores": [
    "futuro do indicativo",
    "futuro perfeito do indicativo",
-   "gerundivo",
-   "imperativo"
+   "imperativo",
+   "imperfeito do indicativo"
   ],
   "nota": "dixissem: mais-que-perfeito do subjuntivo, 1ª pessoa do singular, teria dito.",
   "nivel": "A1",
@@ -155144,8 +156519,8 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo",
    "imperfeito do indicativo"
   ],
@@ -155191,8 +156566,8 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo",
    "imperfeito do indicativo"
   ],
@@ -160500,8 +161875,8 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo",
    "imperfeito do indicativo"
   ],
@@ -160976,8 +162351,8 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo",
    "imperfeito do indicativo"
   ],
@@ -161232,8 +162607,8 @@
    "indicativo futuro perfeito"
   ],
   "distratores": [
+   "perfeito do indicativo",
    "futuro do indicativo",
-   "gerundivo",
    "imperativo",
    "imperfeito do indicativo"
   ],
@@ -172826,554 +174201,6 @@
    "habo, habare, habavi, habatum",
    "habio, habire, habivi, habitum",
    "habio, habere, habui, habitum"
-  ]
- },
- {
-  "id": "la-xu001-2",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "nostri",
-  "frase": "Vos dii nostri.",
-  "ocorrencia": 1,
-  "de": "la-u001",
-  "fonte": "Is 42,17",
-  "lema": "la-p089",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "genitivo",
-   "acusativo",
-   "ablativo"
-  ],
-  "nota": "nostri: nominativo masculino plural, concorda com dii.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 2.5,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt124-7",
-  "dicionario": "noster, nostra, nostrum",
-  "distratoresDicionario": [
-   "nostris, nostre",
-   "noster, nostris",
-   "nostrus, nostra, nostrum",
-   "noster, nostris, nostre"
-  ]
- },
- {
-  "id": "la-xu003-3",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "unum",
-  "frase": "Ego et Pater unum sumus.",
-  "ocorrencia": 1,
-  "de": "la-u003",
-  "fonte": "Jo 10,30",
-  "lema": "la-p023",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "acusativo",
-   "genitivo",
-   "ablativo"
-  ],
-  "nota": "unum: nominativo neutro singular, o predicativo: uma só coisa.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 1.5,
-  "sempre": false,
-  "ambigua": true,
-  "segundo": "la-xf010-2",
-  "funcao": "predicativo do sujeito",
-  "distratoresFuncao": [
-   "sujeito",
-   "adjunto adnominal",
-   "objeto direto",
-   "aposto"
-  ],
-  "dicionario": "unus, una, unum",
-  "distratoresDicionario": [
-   "unis, une",
-   "unus, unis",
-   "uner, unera, unerum",
-   "uner, uneris, unere"
-  ]
- },
- {
-  "id": "la-xu010-6",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "meis",
-  "frase": "sit pax et veritas in diebus meis.",
-  "ocorrencia": 1,
-  "de": "la-u010",
-  "fonte": "2Rs 20,19",
-  "lema": "la-p013",
-  "pt": "ablativo",
-  "aceitas": [
-   "caso ablativo",
-   "abl"
-  ],
-  "distratores": [
-   "dativo",
-   "acusativo",
-   "genitivo",
-   "nominativo"
-  ],
-  "nota": "meis: ablativo masculino plural, concorda com diebus.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g006"
-  ],
-  "dificuldade": 4.0,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt593-3",
-  "dicionario": "meus, mea, meum",
-  "distratoresDicionario": [
-   "meis, mee",
-   "meus, meis",
-   "meus, meae, meum",
-   "meus, mea, meium"
-  ]
- },
- {
-  "id": "la-xu016-1",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "magna",
-  "frase": "Gloria magna est sequi Dominum.",
-  "ocorrencia": 1,
-  "de": "la-u016",
-  "fonte": "Eclo 23,38",
-  "lema": "la-p016",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "acusativo",
-   "ablativo",
-   "genitivo"
-  ],
-  "nota": "magna: nominativo feminino singular, concorda com gloria.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 3.0,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt714-3",
-  "dicionario": "magnus, magna, magnum",
-  "distratoresDicionario": [
-   "magnis, magne",
-   "magnus, magnis",
-   "magner, magnera, magnerum",
-   "magner, magneris, magnere"
-  ]
- },
- {
-  "id": "la-xu057-2",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "omni",
-  "frase": "et non omni verbo credas.",
-  "ocorrencia": 1,
-  "de": "la-u057",
-  "fonte": "Eclo 19,16",
-  "lema": "la-p019",
-  "pt": "dativo",
-  "aceitas": [
-   "caso dativo",
-   "dat"
-  ],
-  "distratores": [
-   "ablativo",
-   "genitivo",
-   "nominativo",
-   "acusativo"
-  ],
-  "nota": "omni: dativo neutro singular, concorda com verbo.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g005"
-  ],
-  "dificuldade": 4.5,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt214-9",
-  "dicionario": "omnis, omne",
-  "distratoresDicionario": [
-   "omnus, omna, omnum",
-   "omnis, omnis",
-   "omner, omnera, omnerum",
-   "omner, omneris, omnere"
-  ]
- },
- {
-  "id": "la-xu057-3",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "verbo",
-  "frase": "et non omni verbo credas.",
-  "ocorrencia": 1,
-  "de": "la-u057",
-  "fonte": "Eclo 19,16",
-  "lema": "la-p057",
-  "pt": "dativo",
-  "aceitas": [
-   "caso dativo",
-   "dat"
-  ],
-  "distratores": [
-   "ablativo",
-   "genitivo",
-   "nominativo",
-   "acusativo"
-  ],
-  "nota": "verbo: dativo singular neutro, a quem se dá crédito.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g005"
-  ],
-  "dificuldade": 3.5,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt199-2",
-  "dicionario": "verbum, verbi, n.",
-  "distratoresDicionario": [
-   "verbus, verbi, m.",
-   "verba, verbae, f.",
-   "verbis, verbis, n.",
-   "verbus, verbus, m."
-  ]
- },
- {
-  "id": "la-xu090-0",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "Caelum",
-  "frase": "Caelum caeli Domino.",
-  "ocorrencia": 1,
-  "de": "la-u090",
-  "fonte": "Sl 115 (113B),16",
-  "lema": "la-p090",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "acusativo",
-   "genitivo",
-   "ablativo"
-  ],
-  "nota": "Caelum: nominativo singular neutro, o sujeito.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 1.5,
-  "sempre": false,
-  "ambigua": true,
-  "segundo": "la-xt181-3"
- },
- {
-  "id": "la-xu146-2",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "omnibus",
-  "frase": "Reddite ergo omnibus debita",
-  "ocorrencia": 1,
-  "de": "la-u146",
-  "fonte": "Rm 13,7",
-  "lema": "la-p019",
-  "pt": "dativo",
-  "aceitas": [
-   "caso dativo",
-   "dat"
-  ],
-  "distratores": [
-   "ablativo",
-   "genitivo",
-   "nominativo",
-   "acusativo"
-  ],
-  "nota": "omnibus: dativo plural, a quem se paga.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g005"
-  ],
-  "dificuldade": 4.5,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt509-10",
-  "dicionario": "omnis, omne",
-  "distratoresDicionario": [
-   "omnus, omna, omnum",
-   "omnis, omnis",
-   "omner, omnera, omnerum",
-   "omner, omneris, omnere"
-  ]
- },
- {
-  "id": "la-xu154-4",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "bonum",
-  "frase": "fugerunt, et non viderunt bonum.",
-  "ocorrencia": 1,
-  "de": "la-u154",
-  "fonte": "Jó 9,25",
-  "lema": "la-p006",
-  "pt": "acusativo",
-  "aceitas": [
-   "caso acusativo",
-   "acus",
-   "ac"
-  ],
-  "distratores": [
-   "nominativo",
-   "vocativo",
-   "ablativo",
-   "genitivo"
-  ],
-  "nota": "bonum: acusativo neutro singular, o objeto direto: o bem.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g003"
-  ],
-  "dificuldade": 1.5,
-  "sempre": false,
-  "ambigua": true,
-  "segundo": "la-xt939-3",
-  "dicionario": "bonus, bona, bonum",
-  "distratoresDicionario": [
-   "bonis, bone",
-   "bonus, bonis",
-   "boner, bonera, bonerum",
-   "boner, boneris, bonere"
-  ]
- },
- {
-  "id": "la-xu177-2",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "bellum",
-  "frase": "fuit enim bellum Domini.",
-  "ocorrencia": 1,
-  "de": "la-u177",
-  "fonte": "1Cr 5,22",
-  "lema": "la-p157",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "acusativo",
-   "genitivo",
-   "ablativo"
-  ],
-  "nota": "bellum: nominativo singular, o sujeito.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 1.5,
-  "sempre": false,
-  "ambigua": true,
-  "segundo": "la-xf059-4",
-  "funcao": "sujeito",
-  "distratoresFuncao": [
-   "predicativo do sujeito",
-   "objeto direto",
-   "vocativo",
-   "aposto"
-  ]
- },
- {
-  "id": "la-xu218-2",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "aquae",
-  "frase": "viderunt te aquae, et timuerunt",
-  "ocorrencia": 1,
-  "de": "la-u218",
-  "fonte": "Sl 77 (76),17",
-  "lema": "la-p199",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "genitivo",
-   "dativo",
-   "acusativo"
-  ],
-  "nota": "aquae: nominativo plural, o sujeito.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 3.0,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt110-3",
-  "dicionario": "aqua, aquae, f.",
-  "distratoresDicionario": [
-   "aquus, aqui, m.",
-   "aquum, aqui, n.",
-   "aquis, aquis, f.",
-   "aquus, aquus, m."
-  ]
- },
- {
-  "id": "la-xu248-1",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "moenia",
-  "frase": "mea moenia vidi",
-  "ocorrencia": 1,
-  "de": "la-u248",
-  "fonte": "Vergílio, Eneida IV,655",
-  "lema": "la-p231",
-  "pt": "acusativo",
-  "aceitas": [
-   "caso acusativo",
-   "acus",
-   "ac"
-  ],
-  "distratores": [
-   "nominativo",
-   "vocativo",
-   "ablativo",
-   "genitivo"
-  ],
-  "nota": "moenia: acusativo plural, objeto de vidi.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g003"
-  ],
-  "dificuldade": 2.5,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt091-8",
-  "funcao": "objeto direto",
-  "distratoresFuncao": [
-   "sujeito",
-   "objeto indireto",
-   "adjunto adverbial",
-   "predicativo do objeto"
-  ]
- },
- {
-  "id": "la-xu263-1",
-  "tipo": "forma",
-  "familia": "caso",
-  "la": "corpora",
-  "frase": "Et corpora caelestia, et corpora terrestria",
-  "ocorrencia": 1,
-  "de": "la-u263",
-  "fonte": "1Cor 15,40",
-  "lema": "la-p063",
-  "pt": "nominativo",
-  "aceitas": [
-   "caso nominativo",
-   "nom"
-  ],
-  "distratores": [
-   "vocativo",
-   "acusativo",
-   "genitivo",
-   "ablativo"
-  ],
-  "nota": "corpora: nominativo plural.",
-  "nivel": "A1",
-  "tags": [
-   "gramática",
-   "caso"
-  ],
-  "conceitos": [
-   "la-g001"
-  ],
-  "dificuldade": 2.5,
-  "sempre": true,
-  "ambigua": true,
-  "segundo": "la-xt592-7",
-  "dicionario": "corpus, corporis, n.",
-  "distratoresDicionario": [
-   "corpora, corporae, f.",
-   "corporum, corpori, n.",
-   "corporis, corporis, n.",
-   "corporus, corpori, m."
   ]
  }
 ]
