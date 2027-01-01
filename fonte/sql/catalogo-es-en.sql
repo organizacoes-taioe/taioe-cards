@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-en, leva 998f7b76, 2872 cards.
+-- Catálogo do curso es-en, leva 6665c69a, 2872 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-en', '998f7b76', '2872 cards')
+values ('es-en', '6665c69a', '2872 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -1649,7 +1649,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'u360', 'frase', 'B1', array['viagem']::text[], 'p924', '9ac7769a', array['We sat down to draw the sea.', 'We sat down to gaze at the sea.', 'We sat down to listen to the sea.', 'We sat down to photograph the sea.', 'We sat down to wait for the sea.']::text[]),
   ('es-en', 'u361', 'frase', 'A1', array['social']::text[], 'p925', '2cd31b2f', array['That boy is my neighbour.', 'That gentleman is my neighbour.', 'That lad is my neighbour.', 'That man is my neighbour.', 'That old man is my neighbour.']::text[]),
   ('es-en', 'u362', 'frase', 'B1', array['social']::text[], 'p926', 'e1fc033b', array['Be fair with me.', 'Be gentle with me.', 'Be honest with me.', 'Be patient with me.', 'Be quick with me.']::text[]),
-  ('es-en', 'u363', 'frase', 'A2', array['família']::text[], 'p927', '471e464f', array['Children change very fast.', 'Children forget very fast.', 'Children get tired very fast.', 'Children grow up very fast.', 'Children learn very fast.']::text[]),
+  ('es-en', 'u363', 'frase', 'A2', array['família']::text[], 'p927', '6755a475', array['Children change very fast.', 'Children forget very fast.', 'Children get tired very fast.', 'Children grow up very fast.', 'Children learn very fast.']::text[]),
   ('es-en', 'u364', 'frase', 'B1', array['corpo']::text[], 'p928', '2c262a79', array['I have a cut on my fingertip.', 'I have a cut on my nail.', 'I have a cut on my wrist.', 'I have a cut on the back of my hand.', 'I have a cut on the palm of my hand.']::text[]),
   ('es-en', 'u365', 'frase', 'B1', array['cultura']::text[], 'p929', '3d38eac5', array['He has been writing letters since he was a child.', 'He has been writing plays since he was a child.', 'He has been writing poetry since he was a child.', 'He has been writing songs since he was a child.', 'He has been writing stories since he was a child.']::text[]),
   ('es-en', 'u366', 'frase', 'B1', array['social']::text[], 'p930', '5db9dbe5', array['I thank you in a great hurry.', 'I thank you very calmly.', 'I thank you very formally.', 'I thank you with all my heart.', 'I thank you with all my strength.']::text[]),
@@ -2413,7 +2413,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'u759', 'frase', 'A2', array['corpo']::text[], 'p1309', '9bef6747', array['My arm hurts.', 'My hand hurts.', 'My knee hurts.', 'My lip hurts.', 'My tooth hurts.']::text[]),
   ('es-en', 'u760', 'frase', 'B2', array['trabalho']::text[], 'p1310', 'f62a40cc', array['My son wants to play at work.', 'My son wants to rest at work.', 'My son wants to sing at work.', 'My son wants to sleep at work.', 'My son wants to succeed at work.']::text[]),
   ('es-en', 'u761', 'frase', 'B2', array['social']::text[], 'p1311', '3e38a245', array['My neighbor is very kind.', 'My neighbor is very old.', 'My neighbor is very quiet.', 'My neighbor is very rich.', 'My neighbor is very tall.']::text[]),
-  ('es-en', 'u762', 'frase', 'C1', array['cotidiano']::text[], 'p1312', 'a3073a03', array['The children avoid the beach.', 'The children clean the beach.', 'The children enjoy the beach.', 'The children fear the beach.', 'The children run from the beach.']::text[]),
+  ('es-en', 'u762', 'frase', 'C1', array['cotidiano']::text[], 'p1312', '2862494d', array['The children avoid the beach.', 'The children clean the beach.', 'The children enjoy the beach.', 'The children fear the beach.', 'The children run from the beach.']::text[]),
   ('es-en', 'u763', 'frase', 'B2', array['comida']::text[], 'p1313', '0d7d8e28', array['The bread is burnt.', 'The bread is cold.', 'The bread is golden brown.', 'The bread is hard.', 'The bread is raw.']::text[]),
   ('es-en', 'u764', 'frase', 'A2', array['objetos']::text[], 'p1314', '2eeb69f8', array['The spoon is made of glass.', 'The spoon is made of gold.', 'The spoon is made of plastic.', 'The spoon is made of silver.', 'The spoon is made of wood.']::text[]),
   ('es-en', 'u765', 'frase', 'A2', array['economia']::text[], 'p1314', '57dec098', array['I don''t have any money.', 'I don''t have time.', 'I''m not hungry.', 'I''m not sleepy.', 'I''m not thirsty.']::text[]),
@@ -2780,7 +2780,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-en', 'u874', 'frase', 'A2', array['natureza']::text[], 'p1579', 'e51b6cd8', array['There is a party tonight.', 'There is a storm tonight.', 'There is a strike tonight.', 'There is snow tonight.', 'There is sun tonight.']::text[]),
   ('es-en', 'u875', 'frase', 'A1', array['cotidiano']::text[], 'p1581', 'e3d7e8cf', array['It is dangerous to arrive on time.', 'It is hard to arrive on time.', 'It is important to arrive on time.', 'It is impossible to arrive on time.', 'It is tiring to arrive on time.']::text[]),
   ('es-en', 'u876', 'frase', 'A1', array['cotidiano']::text[], 'p1583', 'fa02d2ca', array['It is an easy course to learn.', 'It is an easy game to learn.', 'It is an easy language to learn.', 'It is an easy trick to learn.', 'It is an easy way to learn.']::text[]),
-  ('es-en', 'u877', 'frase', 'B1', array['cultura']::text[], 'p1584', '55173a0c', array['Children have a lot of energy.', 'Children have a lot of hunger.', 'Children have a lot of imagination.', 'Children have a lot of patience.', 'Children have a lot of sleepiness.']::text[]),
+  ('es-en', 'u877', 'frase', 'B1', array['cultura']::text[], 'p1584', 'b53ea6c8', array['Children have a lot of energy.', 'Children have a lot of hunger.', 'Children have a lot of imagination.', 'Children have a lot of patience.', 'Children have a lot of sleepiness.']::text[]),
   ('es-en', 'u878', 'frase', 'A2', array['tecnologia']::text[], 'p1585', '9e5cdb56', array['The door does not work.', 'The internet does not work.', 'The light does not work.', 'The machine does not work.', 'The television does not work.']::text[]),
   ('es-en', 'u879', 'frase', 'A2', array['cotidiano']::text[], 'p1586', 'f8de98e7', array['Last night I argued with you.', 'Last night I danced with you.', 'Last night I dreamed about you.', 'Last night I had dinner with you.', 'Last night I talked to you.']::text[]),
   ('es-en', 'u880', 'frase', 'C1', array['tecnologia']::text[], 'p1587', '376d6488', array['The telephone was a great coincidence.', 'The telephone was a great help.', 'The telephone was a great invention.', 'The telephone was a great novelty.', 'The telephone was a great surprise.']::text[]),

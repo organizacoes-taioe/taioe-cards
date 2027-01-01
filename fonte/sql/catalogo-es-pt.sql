@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso es-pt, leva fc5878ab, 2944 cards.
+-- Catálogo do curso es-pt, leva f326b7f4, 2944 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('es-pt', 'fc5878ab', '2944 cards')
+values ('es-pt', 'f326b7f4', '2944 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -1649,7 +1649,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'u360', 'frase', 'B1', array['viagem']::text[], 'p924', '9ac7769a', array['Sentamos para contemplar o mar.', 'Sentamos para desenhar o mar.', 'Sentamos para esperar o mar.', 'Sentamos para fotografar o mar.', 'Sentamos para ouvir o mar.']::text[]),
   ('es-pt', 'u361', 'frase', 'A1', array['social']::text[], 'p925', '2cd31b2f', array['Essa mulher é minha vizinha.', 'Esse garoto é meu vizinho.', 'Esse homem é meu primo.', 'Esse homem é meu vizinho.', 'Esse menino é meu vizinho.']::text[]),
   ('es-pt', 'u362', 'frase', 'B1', array['social']::text[], 'p926', 'e1fc033b', array['Seja gentil comigo.', 'Seja justo comigo.', 'Seja paciente comigo.', 'Seja rápido comigo.', 'Seja sincero comigo.']::text[]),
-  ('es-pt', 'u363', 'frase', 'A2', array['família']::text[], 'p927', '471e464f', array['As crianças aprendem muito rápido.', 'As crianças cansam muito rápido.', 'As crianças crescem muito rápido.', 'As crianças esquecem muito rápido.', 'As crianças mudam muito rápido.']::text[]),
+  ('es-pt', 'u363', 'frase', 'A2', array['família']::text[], 'p927', '6755a475', array['As crianças aprendem muito rápido.', 'As crianças cansam muito rápido.', 'As crianças crescem muito rápido.', 'As crianças esquecem muito rápido.', 'As crianças mudam muito rápido.']::text[]),
   ('es-pt', 'u364', 'frase', 'B1', array['corpo']::text[], 'p928', '2c262a79', array['Tenho um corte na palma da mão.', 'Tenho um corte na ponta do dedo.', 'Tenho um corte na unha.', 'Tenho um corte nas costas da mão.', 'Tenho um corte no pulso.']::text[]),
   ('es-pt', 'u365', 'frase', 'B1', array['cultura']::text[], 'p929', '3d38eac5', array['Escreve canções desde criança.', 'Escreve cartas desde criança.', 'Escreve contos desde criança.', 'Escreve peças desde criança.', 'Escreve versos desde criança.']::text[]),
   ('es-pt', 'u366', 'frase', 'B1', array['social']::text[], 'p930', '5db9dbe5', array['Agradeço com toda a alma.', 'Agradeço com toda a calma.', 'Agradeço com toda a cerimônia.', 'Agradeço com toda a força.', 'Agradeço com toda a pressa.']::text[]),
@@ -2485,7 +2485,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'u759', 'frase', 'A2', array['corpo']::text[], 'p1309', '9bef6747', array['Meu braço dói.', 'Meu dente dói.', 'Meu joelho dói.', 'Meu lábio dói.', 'Minha mão dói.']::text[]),
   ('es-pt', 'u760', 'frase', 'B2', array['trabalho']::text[], 'p1310', 'f62a40cc', array['Meu filho quer brincar no trabalho.', 'Meu filho quer cantar no trabalho.', 'Meu filho quer descansar no trabalho.', 'Meu filho quer dormir no trabalho.', 'Meu filho quer triunfar no trabalho.']::text[]),
   ('es-pt', 'u761', 'frase', 'B2', array['social']::text[], 'p1311', '3e38a245', array['Meu vizinho é muito alto.', 'Meu vizinho é muito calado.', 'Meu vizinho é muito gentil.', 'Meu vizinho é muito rico.', 'Meu vizinho é muito velho.']::text[]),
-  ('es-pt', 'u762', 'frase', 'C1', array['cotidiano']::text[], 'p1312', 'a3073a03', array['As crianças desfrutam da praia.', 'As crianças evitam a praia.', 'As crianças fogem da praia.', 'As crianças limpam a praia.', 'As crianças temem a praia.']::text[]),
+  ('es-pt', 'u762', 'frase', 'C1', array['cotidiano']::text[], 'p1312', '2862494d', array['As crianças desfrutam da praia.', 'As crianças evitam a praia.', 'As crianças fogem da praia.', 'As crianças limpam a praia.', 'As crianças temem a praia.']::text[]),
   ('es-pt', 'u763', 'frase', 'B2', array['comida']::text[], 'p1313', '0d7d8e28', array['O pão está cru.', 'O pão está dourado.', 'O pão está duro.', 'O pão está frio.', 'O pão está queimado.']::text[]),
   ('es-pt', 'u764', 'frase', 'A2', array['objetos']::text[], 'p1314', '2eeb69f8', array['A colher é de madeira.', 'A colher é de ouro.', 'A colher é de plástico.', 'A colher é de prata.', 'A colher é de vidro.']::text[]),
   ('es-pt', 'u765', 'frase', 'A2', array['economia']::text[], 'p1314', '57dec098', array['Não tenho dinheiro.', 'Não tenho fome.', 'Não tenho sede.', 'Não tenho sono.', 'Não tenho tempo.']::text[]),
@@ -2852,7 +2852,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('es-pt', 'u874', 'frase', 'A2', array['natureza']::text[], 'p1579', 'e51b6cd8', array['Há festa esta noite.', 'Há greve esta noite.', 'Há neve esta noite.', 'Há sol esta noite.', 'Há tempestade esta noite.']::text[]),
   ('es-pt', 'u875', 'frase', 'A1', array['cotidiano']::text[], 'p1581', 'e3d7e8cf', array['É cansativo chegar a tempo.', 'É difícil chegar a tempo.', 'É importante chegar a tempo.', 'É impossível chegar a tempo.', 'É perigoso chegar a tempo.']::text[]),
   ('es-pt', 'u876', 'frase', 'A1', array['cotidiano']::text[], 'p1583', 'fa02d2ca', array['É um curso fácil de aprender.', 'É um idioma fácil de aprender.', 'É um jogo fácil de aprender.', 'É um modo fácil de aprender.', 'É um truque fácil de aprender.']::text[]),
-  ('es-pt', 'u877', 'frase', 'B1', array['cultura']::text[], 'p1584', '55173a0c', array['As crianças têm muita energia.', 'As crianças têm muita fome.', 'As crianças têm muita imaginação.', 'As crianças têm muita paciência.', 'As crianças têm muito sono.']::text[]),
+  ('es-pt', 'u877', 'frase', 'B1', array['cultura']::text[], 'p1584', 'b53ea6c8', array['As crianças têm muita energia.', 'As crianças têm muita fome.', 'As crianças têm muita imaginação.', 'As crianças têm muita paciência.', 'As crianças têm muito sono.']::text[]),
   ('es-pt', 'u878', 'frase', 'A2', array['tecnologia']::text[], 'p1585', '9e5cdb56', array['A internet não funciona.', 'A luz não funciona.', 'A máquina não funciona.', 'A porta não funciona.', 'A televisão não funciona.']::text[]),
   ('es-pt', 'u879', 'frase', 'A2', array['cotidiano']::text[], 'p1586', 'f8de98e7', array['Ontem à noite briguei com você.', 'Ontem à noite dancei com você.', 'Ontem à noite falei com você.', 'Ontem à noite jantei com você.', 'Ontem à noite sonhei com você.']::text[]),
   ('es-pt', 'u880', 'frase', 'C1', array['tecnologia']::text[], 'p1587', '376d6488', array['O telefone foi uma grande ajuda.', 'O telefone foi uma grande coincidência.', 'O telefone foi uma grande invenção.', 'O telefone foi uma grande novidade.', 'O telefone foi uma grande surpresa.']::text[]),
