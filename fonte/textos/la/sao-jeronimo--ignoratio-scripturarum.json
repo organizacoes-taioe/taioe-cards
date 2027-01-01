@@ -1,0 +1,108 @@
+{
+ "id": "sao-jeronimo/ignoratio-scripturarum",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Ignoratio Scripturarum",
+ "autor": "São Jerônimo",
+ "ano": null,
+ "biblioteca": "/biblioteca/sao-jeronimo/ignoratio-scripturarum/",
+ "ordem": 178,
+ "fonte": "Comentário a Isaías, prólogo",
+ "blocos": [
+  [
+   {
+    "t": "Ignoratio Scripturarum, ignoratio Christi est.",
+    "p": [
+     [
+      "Ignoratio",
+      "ignoratio"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Scripturarum",
+      "scripturarum"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "ignoratio",
+      "ignoratio#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Christi",
+      "christi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2683",
+     "la-v010"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "ignoratio": {
+   "lema": "ignoratio",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: a ignorância",
+   "card": "la-p1420",
+   "wiki": "https://en.wiktionary.org/wiki/ignoratio#Latin"
+  },
+  "scripturarum": {
+   "lema": "scriptura",
+   "classe": "substantivo feminino",
+   "forma": "genitivo plural",
+   "funcao": "de quê: das Escrituras",
+   "card": "la-p466",
+   "wiki": "https://en.wiktionary.org/wiki/scriptura#Latin"
+  },
+  "ignoratio#2": {
+   "lema": "ignoratio",
+   "classe": "substantivo feminino",
+   "forma": "nominativo singular",
+   "funcao": "predicativo: a ignorância",
+   "card": "la-p1420",
+   "wiki": "https://en.wiktionary.org/wiki/ignoratio#Latin"
+  },
+  "christi": {
+   "lema": "Christus",
+   "classe": "nome próprio",
+   "g": "nome",
+   "def": [
+    "Cristo, o Ungido: título de Jesus."
+   ],
+   "wiki": "https://en.wiktionary.org/wiki/Christus#Latin",
+   "forma": "genitivo singular",
+   "funcao": "de Cristo"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  }
+ }
+}

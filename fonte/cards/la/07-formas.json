@@ -169114,5 +169114,5093 @@
   "dificuldade": 1.0,
   "sempre": false,
   "ambigua": false
+ },
+ {
+  "id": "la-xt952-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Fecisti",
+  "frase": "Fecisti nos ad te",
+  "ocorrencia": 1,
+  "de": "la-t952",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p165",
+  "pt": "perfeito do indicativo",
+  "aceitas": [
+   "indicativo perfeito"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "imperfeito do indicativo",
+   "mais-que-perfeito do indicativo",
+   "futuro do indicativo"
+  ],
+  "nota": "Fecisti: perfeito do indicativo, 2ª pessoa do singular, fizeste.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g009"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "facio, facere, feci, factum",
+  "distratoresDicionario": [
+   "facio, facire, facivi, facitum",
+   "faco, facere, feci, factum",
+   "faceo, facere, facui, facitum",
+   "faco, facare, facavi, facatum"
+  ]
+ },
+ {
+  "id": "la-xt952-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nos",
+  "frase": "Fecisti nos ad te",
+  "ocorrencia": 1,
+  "de": "la-t952",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p079",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "nos: acusativo plural, objeto de fecisti: nos.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt952-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "te",
+  "frase": "Fecisti nos ad te",
+  "ocorrencia": 1,
+  "de": "la-t952",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p007",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "te: acusativo singular, depois de ad: para ti. Vem depois de «ad», preposição com acusativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tu, tui",
+  "distratoresDicionario": [
+   "tu, tuis",
+   "tus, tui",
+   "tu, tuae",
+   "tu, tuo"
+  ]
+ },
+ {
+  "id": "la-xt953-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "inquietum",
+  "frase": "et inquietum est cor nostrum, donec requiescat in te.",
+  "ocorrencia": 1,
+  "de": "la-t953",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p1400",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "inquietum: nominativo neutro singular, predicativo de cor: inquieto.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "dicionario": "inquietus, inquieta, inquietum",
+  "distratoresDicionario": [
+   "inquietis, inquiete",
+   "inquietus, inquietis",
+   "inquieter, inquietera, inquieterum",
+   "inquieter, inquieteris, inquietere"
+  ]
+ },
+ {
+  "id": "la-xt953-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "et inquietum est cor nostrum, donec requiescat in te.",
+  "ocorrencia": 1,
+  "de": "la-t953",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p003",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt953-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "cor",
+  "frase": "et inquietum est cor nostrum, donec requiescat in te.",
+  "ocorrencia": 1,
+  "de": "la-t953",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p415",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "cor: nominativo singular, sujeito de est: o coração.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt953-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nostrum",
+  "frase": "et inquietum est cor nostrum, donec requiescat in te.",
+  "ocorrencia": 1,
+  "de": "la-t953",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p089",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "nostrum: nominativo neutro singular, concorda com cor: nosso.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "noster, nostra, nostrum",
+  "distratoresDicionario": [
+   "nostris, nostre",
+   "noster, nostris",
+   "nostrus, nostra, nostrum",
+   "noster, nostris, nostre"
+  ]
+ },
+ {
+  "id": "la-xt953-6",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "requiescat",
+  "frase": "et inquietum est cor nostrum, donec requiescat in te.",
+  "ocorrencia": 1,
+  "de": "la-t953",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p643",
+  "pt": "presente do subjuntivo",
+  "aceitas": [
+   "subjuntivo presente"
+  ],
+  "distratores": [
+   "futuro do indicativo",
+   "presente do indicativo",
+   "imperativo",
+   "imperfeito do subjuntivo"
+  ],
+  "nota": "requiescat: presente do subjuntivo, 3ª pessoa do singular, descanse.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g012"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "requiesco, requiescere, requievi, requietum",
+  "distratoresDicionario": [
+   "requiesceo, requiescere, requiescui, requiescitum",
+   "requiescio, requiescere, requievi, requietum",
+   "requiesco, requiescare, requiescavi, requiescatum",
+   "requiescio, requiescire, requiescivi, requiescitum"
+  ]
+ },
+ {
+  "id": "la-xt953-8",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "te",
+  "frase": "et inquietum est cor nostrum, donec requiescat in te.",
+  "ocorrencia": 1,
+  "de": "la-t953",
+  "fonte": "Confissões, I,1,1",
+  "lema": "la-p007",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "acusativo",
+   "dativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "te: ablativo singular, depois de in: ti. Vem depois de «in», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tu, tui",
+  "distratoresDicionario": [
+   "tu, tuis",
+   "tus, tui",
+   "tu, tuae",
+   "tu, tuo"
+  ]
+ },
+ {
+  "id": "la-xt954-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Dic",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p122",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "Dic: imperativo presente, 2ª pessoa do singular, dize.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "dico, dicere, dixi, dictum",
+  "distratoresDicionario": [
+   "diceo, dicere, dicui, dicitum",
+   "dicio, dicere, dixi, dictum",
+   "dico, dicare, dicavi, dicatum",
+   "dicio, dicire, dicivi, dicitum"
+  ]
+ },
+ {
+  "id": "la-xt954-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "animae",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p642",
+  "pt": "dativo",
+  "aceitas": [
+   "caso dativo",
+   "dat"
+  ],
+  "distratores": [
+   "genitivo",
+   "nominativo",
+   "vocativo",
+   "ablativo"
+  ],
+  "nota": "animae: dativo singular, a quem: à alma.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g005"
+  ],
+  "dificuldade": 5.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "anima, animae, f.",
+  "distratoresDicionario": [
+   "animum, animi, n.",
+   "animis, animis, f.",
+   "animes, animei, f.",
+   "anima, anima, f."
+  ]
+ },
+ {
+  "id": "la-xt954-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "meae",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p013",
+  "pt": "dativo",
+  "aceitas": [
+   "caso dativo",
+   "dat"
+  ],
+  "distratores": [
+   "genitivo",
+   "nominativo",
+   "vocativo",
+   "ablativo"
+  ],
+  "nota": "meae: dativo feminino singular, concorda com animae: minha.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g005"
+  ],
+  "dificuldade": 6.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xt954-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Salus",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p462",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Salus: nominativo singular, predicativo de ego: a salvação.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt954-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "tua",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p055",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "tua: nominativo feminino singular, concorda com salus: tua.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tuus, tua, tuum",
+  "distratoresDicionario": [
+   "tuis, tue",
+   "tuus, tuis",
+   "tuus, tuae, tuum",
+   "tuus, tua, tuium"
+  ]
+ },
+ {
+  "id": "la-xt954-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "ego",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p004",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "ego: nominativo singular, sujeito de sum: eu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt954-6",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "sum",
+  "frase": "Dic animae meae: «Salus tua ego sum.",
+  "ocorrencia": 1,
+  "de": "la-t954",
+  "fonte": "Confissões, I,5,5",
+  "lema": "la-p003",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "sum: presente do indicativo, 1ª pessoa do singular.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt955-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Tu",
+  "frase": "Tu autem eras interior intimo meo et superior summo meo.",
+  "ocorrencia": 1,
+  "de": "la-t955",
+  "fonte": "Confissões, III,6,11",
+  "lema": "la-p007",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Tu: nominativo singular, sujeito de eras: tu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt955-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "eras",
+  "frase": "Tu autem eras interior intimo meo et superior summo meo.",
+  "ocorrencia": 1,
+  "de": "la-t955",
+  "fonte": "Confissões, III,6,11",
+  "lema": "la-p003",
+  "pt": "imperfeito do indicativo",
+  "aceitas": [
+   "indicativo imperfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do indicativo",
+   "mais-que-perfeito do indicativo"
+  ],
+  "nota": "eras: imperfeito do indicativo, 2ª pessoa do singular, eras.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g008"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt955-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "intimo",
+  "frase": "Tu autem eras interior intimo meo et superior summo meo.",
+  "ocorrencia": 1,
+  "de": "la-t955",
+  "fonte": "Confissões, III,6,11",
+  "lema": "la-p1402",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "intimo: ablativo neutro singular, segundo termo da comparação: que o mais íntimo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "intimus, intima, intimum",
+  "distratoresDicionario": [
+   "intimis, intime",
+   "intimus, intimis",
+   "intimer, intimera, intimerum",
+   "intimer, intimeris, intimere"
+  ]
+ },
+ {
+  "id": "la-xt955-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "meo",
+  "frase": "Tu autem eras interior intimo meo et superior summo meo.",
+  "ocorrencia": 1,
+  "de": "la-t955",
+  "fonte": "Confissões, III,6,11",
+  "lema": "la-p013",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "meo: ablativo neutro singular, concorda com intimo: meu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xt955-8",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "summo",
+  "frase": "Tu autem eras interior intimo meo et superior summo meo.",
+  "ocorrencia": 1,
+  "de": "la-t955",
+  "fonte": "Confissões, III,6,11",
+  "lema": "la-p956",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "summo: ablativo neutro singular, segundo termo da comparação: que o mais alto.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "summus, summa, summum",
+  "distratoresDicionario": [
+   "summis, summe",
+   "summus, summis",
+   "summer, summera, summerum",
+   "summer, summeris, summere"
+  ]
+ },
+ {
+  "id": "la-xt956-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Da",
+  "frase": "Da mihi castitatem et continentiam, sed noli modo.",
+  "ocorrencia": 1,
+  "de": "la-t956",
+  "fonte": "Confissões, VIII,7,17",
+  "lema": "la-p099",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "Da: imperativo presente, 2ª pessoa do singular, dá.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "do, dare, dedi, datum",
+  "distratoresDicionario": [
+   "do, dere, dedi, datum",
+   "do, dare, dedivi, datum",
+   "do, dare, dedi, ditum",
+   "deo, dare, dedi, datum"
+  ]
+ },
+ {
+  "id": "la-xt956-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "mihi",
+  "frase": "Da mihi castitatem et continentiam, sed noli modo.",
+  "ocorrencia": 1,
+  "de": "la-t956",
+  "fonte": "Confissões, VIII,7,17",
+  "lema": "la-p004",
+  "pt": "dativo",
+  "aceitas": [
+   "caso dativo",
+   "dat"
+  ],
+  "distratores": [
+   "ablativo",
+   "genitivo",
+   "nominativo",
+   "acusativo"
+  ],
+  "nota": "mihi: dativo singular, a quem: a mim.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g005"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": false,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt956-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "castitatem",
+  "frase": "Da mihi castitatem et continentiam, sed noli modo.",
+  "ocorrencia": 1,
+  "de": "la-t956",
+  "fonte": "Confissões, VIII,7,17",
+  "lema": "la-p1403",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "castitatem: acusativo singular, objeto de da: a castidade.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "castitas, castitatis, f.",
+  "distratoresDicionario": [
+   "castitatis, castitatis, f.",
+   "castitates, castitatei, f.",
+   "castitata, castitatae, f.",
+   "castitatus, castitati, m."
+  ]
+ },
+ {
+  "id": "la-xt956-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "continentiam",
+  "frase": "Da mihi castitatem et continentiam, sed noli modo.",
+  "ocorrencia": 1,
+  "de": "la-t956",
+  "fonte": "Confissões, VIII,7,17",
+  "lema": "la-p1404",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "continentiam: acusativo singular, objeto de da: a continência.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "continentia, continentiae, f.",
+  "distratoresDicionario": [
+   "continentius, continentii, m.",
+   "continentium, continentii, n.",
+   "continentiis, continentiis, f.",
+   "continentius, continentius, m."
+  ]
+ },
+ {
+  "id": "la-xt956-6",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "noli",
+  "frase": "Da mihi castitatem et continentiam, sed noli modo.",
+  "ocorrencia": 1,
+  "de": "la-t956",
+  "fonte": "Confissões, VIII,7,17",
+  "lema": "la-p034",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "noli: imperativo presente, 2ª pessoa do singular, não queiras: não o faças.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "nolo, nolle, nolui",
+  "distratoresDicionario": [
+   "nolo, nollere, nolui",
+   "nolo, nolle, nolavi",
+   "noleo, nolle, nolui",
+   "nolo, nolle, noluivi"
+  ]
+ },
+ {
+  "id": "la-xt957-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "te",
+  "frase": "Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi!",
+  "ocorrencia": 1,
+  "de": "la-t957",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p007",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "te: acusativo singular, objeto de amavi: te.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tu, tui",
+  "distratoresDicionario": [
+   "tu, tuis",
+   "tus, tui",
+   "tu, tuae",
+   "tu, tuo"
+  ]
+ },
+ {
+  "id": "la-xt957-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "amavi",
+  "frase": "Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi!",
+  "ocorrencia": 1,
+  "de": "la-t957",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p037",
+  "pt": "perfeito do indicativo",
+  "aceitas": [
+   "indicativo perfeito"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "imperfeito do indicativo",
+   "mais-que-perfeito do indicativo",
+   "futuro do indicativo"
+  ],
+  "nota": "amavi: perfeito do indicativo, 1ª pessoa do singular, amei.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g009"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "amo, amare, amavi, amatum",
+  "distratoresDicionario": [
+   "amo, amere, amavi, amatum",
+   "ameo, amere, amui, amitum",
+   "amio, amire, amivi, amitum",
+   "amio, amere, amavi, amatum"
+  ]
+ },
+ {
+  "id": "la-xt957-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "pulchritudo",
+  "frase": "Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi!",
+  "ocorrencia": 1,
+  "de": "la-t957",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p1405",
+  "pt": "vocativo",
+  "aceitas": [
+   "caso vocativo",
+   "voc"
+  ],
+  "distratores": [
+   "nominativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "pulchritudo: vocativo singular, a quem ele fala: ó beleza.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g002"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt957-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "antiqua",
+  "frase": "Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi!",
+  "ocorrencia": 1,
+  "de": "la-t957",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p562",
+  "pt": "vocativo",
+  "aceitas": [
+   "caso vocativo",
+   "voc"
+  ],
+  "distratores": [
+   "nominativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "antiqua: vocativo feminino singular, concorda com pulchritudo: antiga.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g002"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "antiquus, antiqua, antiquum",
+  "distratoresDicionario": [
+   "antiquis, antique",
+   "antiquus, antiquis",
+   "antiquus, antiquae, antiquum",
+   "antiquus, antiqua, antiquium"
+  ]
+ },
+ {
+  "id": "la-xt957-8",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nova",
+  "frase": "Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi!",
+  "ocorrencia": 1,
+  "de": "la-t957",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p337",
+  "pt": "vocativo",
+  "aceitas": [
+   "caso vocativo",
+   "voc"
+  ],
+  "distratores": [
+   "nominativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "nova: vocativo feminino singular, concorda com pulchritudo: nova.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g002"
+  ],
+  "dificuldade": 5.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "novus, nova, novum",
+  "distratoresDicionario": [
+   "novis, nove",
+   "novus, novis",
+   "nover, novera, noverum",
+   "nover, noveris, novere"
+  ]
+ },
+ {
+  "id": "la-xt958-3",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "eras",
+  "frase": "Et ecce intus eras et ego foris et ibi te quaerebam",
+  "ocorrencia": 1,
+  "de": "la-t958",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p003",
+  "pt": "imperfeito do indicativo",
+  "aceitas": [
+   "indicativo imperfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do indicativo",
+   "mais-que-perfeito do indicativo"
+  ],
+  "nota": "eras: imperfeito do indicativo, 2ª pessoa do singular, estavas.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g008"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt958-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "ego",
+  "frase": "Et ecce intus eras et ego foris et ibi te quaerebam",
+  "ocorrencia": 1,
+  "de": "la-t958",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p004",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "ego: nominativo singular, sujeito de eram, subentendido: eu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt958-9",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "te",
+  "frase": "Et ecce intus eras et ego foris et ibi te quaerebam",
+  "ocorrencia": 1,
+  "de": "la-t958",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p007",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "te: acusativo singular, objeto de quaerebam: te.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tu, tui",
+  "distratoresDicionario": [
+   "tu, tuis",
+   "tus, tui",
+   "tu, tuae",
+   "tu, tuo"
+  ]
+ },
+ {
+  "id": "la-xt958-10",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "quaerebam",
+  "frase": "Et ecce intus eras et ego foris et ibi te quaerebam",
+  "ocorrencia": 1,
+  "de": "la-t958",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p251",
+  "pt": "imperfeito do indicativo",
+  "aceitas": [
+   "indicativo imperfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do indicativo",
+   "mais-que-perfeito do indicativo"
+  ],
+  "nota": "quaerebam: imperfeito do indicativo, 1ª pessoa do singular, procurava.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g008"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "quaero, quaerere, quaesivi, quaesitum",
+  "distratoresDicionario": [
+   "quaereo, quaerere, quaerui, quaeritum",
+   "quaerio, quaerere, quaesivi, quaesitum",
+   "quaero, quaerare, quaeravi, quaeratum",
+   "quaerio, quaerire, quaerivi, quaeritum"
+  ]
+ },
+ {
+  "id": "la-xt959-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "ista",
+  "frase": "et in ista formosa, quae fecisti, deformis inruebam.",
+  "ocorrencia": 1,
+  "de": "la-t959",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p1123",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "ista: acusativo neutro plural, concorda com formosa: essas. Vem depois de «in», preposição com acusativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 4.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "iste, ista, istud",
+  "distratoresDicionario": [
+   "iste, istae, istud",
+   "iste, ista, istum",
+   "istis, ista, istud",
+   "iste, istus, istud"
+  ]
+ },
+ {
+  "id": "la-xt959-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "formosa",
+  "frase": "et in ista formosa, quae fecisti, deformis inruebam.",
+  "ocorrencia": 1,
+  "de": "la-t959",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p1407",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "vocativo",
+   "genitivo"
+  ],
+  "nota": "formosa: acusativo neutro plural, substantivado, depois de in: coisas belas.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "dicionario": "formosus, formosa, formosum",
+  "distratoresDicionario": [
+   "formosis, formose",
+   "formosus, formosis",
+   "formoser, formosera, formoserum",
+   "formoser, formoseris, formosere"
+  ]
+ },
+ {
+  "id": "la-xt959-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quae",
+  "frase": "et in ista formosa, quae fecisti, deformis inruebam.",
+  "ocorrencia": 1,
+  "de": "la-t959",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p064",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "quae: acusativo neutro plural, relativo, retoma formosa, objeto de fecisti: que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "qui, quae, quod",
+  "distratoresDicionario": [
+   "qui, qua, quod",
+   "qui, quae, quud",
+   "qui, qui, quod",
+   "qui, quae, quid"
+  ]
+ },
+ {
+  "id": "la-xt959-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "fecisti",
+  "frase": "et in ista formosa, quae fecisti, deformis inruebam.",
+  "ocorrencia": 1,
+  "de": "la-t959",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p165",
+  "pt": "perfeito do indicativo",
+  "aceitas": [
+   "indicativo perfeito"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "imperfeito do indicativo",
+   "mais-que-perfeito do indicativo",
+   "futuro do indicativo"
+  ],
+  "nota": "fecisti: perfeito do indicativo, 2ª pessoa do singular, fizeste.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g009"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "facio, facere, feci, factum",
+  "distratoresDicionario": [
+   "facio, facire, facivi, facitum",
+   "faco, facere, feci, factum",
+   "faceo, facere, facui, facitum",
+   "faco, facare, facavi, facatum"
+  ]
+ },
+ {
+  "id": "la-xt959-6",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "deformis",
+  "frase": "et in ista formosa, quae fecisti, deformis inruebam.",
+  "ocorrencia": 1,
+  "de": "la-t959",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p1408",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "deformis: nominativo masculino singular, concorda com ego, subentendido: eu, disforme.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt959-7",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "inruebam",
+  "frase": "et in ista formosa, quae fecisti, deformis inruebam.",
+  "ocorrencia": 1,
+  "de": "la-t959",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p1409",
+  "pt": "imperfeito do indicativo",
+  "aceitas": [
+   "indicativo imperfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do indicativo",
+   "mais-que-perfeito do indicativo"
+  ],
+  "nota": "inruebam: imperfeito do indicativo, 1ª pessoa do singular, lançava-me.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g008"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "irruo, irruere, irrui",
+  "distratoresDicionario": [
+   "irrueo, irruere, irruui",
+   "irruio, irruere, irrui",
+   "irruo, irruare, irruavi",
+   "irruio, irruire, irruivi"
+  ]
+ },
+ {
+  "id": "la-xt960-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "me",
+  "frase": "Mecum eras, et tecum non eram.",
+  "ocorrencia": 1,
+  "de": "la-t960",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p004",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "acusativo",
+   "dativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "me: ablativo singular, depois de cum: mim.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt960-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "eras",
+  "frase": "Mecum eras, et tecum non eram.",
+  "ocorrencia": 1,
+  "de": "la-t960",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p003",
+  "pt": "imperfeito do indicativo",
+  "aceitas": [
+   "indicativo imperfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do indicativo",
+   "mais-que-perfeito do indicativo"
+  ],
+  "nota": "eras: imperfeito do indicativo, 2ª pessoa do singular, estavas.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g008"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt960-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "te",
+  "frase": "Mecum eras, et tecum non eram.",
+  "ocorrencia": 1,
+  "de": "la-t960",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p007",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "acusativo",
+   "dativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "te: ablativo singular, depois de cum: ti.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tu, tui",
+  "distratoresDicionario": [
+   "tu, tuis",
+   "tus, tui",
+   "tu, tuae",
+   "tu, tuo"
+  ]
+ },
+ {
+  "id": "la-xt960-7",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "eram",
+  "frase": "Mecum eras, et tecum non eram.",
+  "ocorrencia": 1,
+  "de": "la-t960",
+  "fonte": "Confissões, X,27,38",
+  "lema": "la-p003",
+  "pt": "imperfeito do indicativo",
+  "aceitas": [
+   "indicativo imperfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do indicativo",
+   "mais-que-perfeito do indicativo"
+  ],
+  "nota": "eram: imperfeito do indicativo, 1ª pessoa do singular, estava.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g008"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt961-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Da",
+  "frase": "Da quod iubes et iube quod vis.",
+  "ocorrencia": 1,
+  "de": "la-t961",
+  "fonte": "Confissões, X,29,40",
+  "lema": "la-p099",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "Da: imperativo presente, 2ª pessoa do singular, dá.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "do, dare, dedi, datum",
+  "distratoresDicionario": [
+   "do, dere, dedi, datum",
+   "do, dare, dedivi, datum",
+   "do, dare, dedi, ditum",
+   "deo, dare, dedi, datum"
+  ]
+ },
+ {
+  "id": "la-xt961-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quod",
+  "frase": "Da quod iubes et iube quod vis.",
+  "ocorrencia": 1,
+  "de": "la-t961",
+  "fonte": "Confissões, X,29,40",
+  "lema": "la-p064",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "quod: acusativo neutro singular, relativo, objeto de iubes: o que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "qui, quae, quod",
+  "distratoresDicionario": [
+   "qui, qua, quod",
+   "qui, quae, quud",
+   "quis, quae, quod",
+   "qui, qui, quod"
+  ]
+ },
+ {
+  "id": "la-xt961-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "iubes",
+  "frase": "Da quod iubes et iube quod vis.",
+  "ocorrencia": 1,
+  "de": "la-t961",
+  "fonte": "Confissões, X,29,40",
+  "lema": "la-p1410",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "iubes: presente do indicativo, 2ª pessoa do singular, ordenas.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "iubeo, iubere, iussi, iussum",
+  "distratoresDicionario": [
+   "iubo, iubere, iussi, iussum",
+   "iubo, iubare, iubavi, iubatum",
+   "iubio, iubire, iubivi, iubitum",
+   "iubio, iubere, iussi, iussum"
+  ]
+ },
+ {
+  "id": "la-xt961-4",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "iube",
+  "frase": "Da quod iubes et iube quod vis.",
+  "ocorrencia": 1,
+  "de": "la-t961",
+  "fonte": "Confissões, X,29,40",
+  "lema": "la-p1410",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "iube: imperativo presente, 2ª pessoa do singular, ordena.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "iubeo, iubere, iussi, iussum",
+  "distratoresDicionario": [
+   "iubo, iubere, iussi, iussum",
+   "iubo, iubare, iubavi, iubatum",
+   "iubio, iubire, iubivi, iubitum",
+   "iubio, iubere, iussi, iussum"
+  ]
+ },
+ {
+  "id": "la-xt961-6",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "vis",
+  "frase": "Da quod iubes et iube quod vis.",
+  "ocorrencia": 1,
+  "de": "la-t961",
+  "fonte": "Confissões, X,29,40",
+  "lema": "la-p155",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "vis: presente do indicativo, 2ª pessoa do singular, queres.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "volo, velle, volui",
+  "distratoresDicionario": [
+   "volo, vellere, volui",
+   "volo, velle, volavi",
+   "voleo, velle, volui",
+   "volo, velle, voluivi"
+  ]
+ },
+ {
+  "id": "la-xt962-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Pondus",
+  "frase": "Pondus meum amor meus; eo feror, quocumque feror.",
+  "ocorrencia": 1,
+  "de": "la-t962",
+  "fonte": "Confissões, XIII,9,10",
+  "lema": "la-p1411",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Pondus: nominativo singular, predicativo de amor, com est subentendido: o peso.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt962-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "meum",
+  "frase": "Pondus meum amor meus; eo feror, quocumque feror.",
+  "ocorrencia": 1,
+  "de": "la-t962",
+  "fonte": "Confissões, XIII,9,10",
+  "lema": "la-p013",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "meum: nominativo neutro singular, concorda com pondus: meu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "meus, mea, meum",
+  "distratoresDicionario": [
+   "meis, mee",
+   "meus, meis",
+   "meus, meae, meum",
+   "meus, mea, meium"
+  ]
+ },
+ {
+  "id": "la-xt962-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "amor",
+  "frase": "Pondus meum amor meus; eo feror, quocumque feror.",
+  "ocorrencia": 1,
+  "de": "la-t962",
+  "fonte": "Confissões, XIII,9,10",
+  "lema": "la-p031",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "amor: nominativo singular, sujeito de est, subentendido: o amor.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt962-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "meus",
+  "frase": "Pondus meum amor meus; eo feror, quocumque feror.",
+  "ocorrencia": 1,
+  "de": "la-t962",
+  "fonte": "Confissões, XIII,9,10",
+  "lema": "la-p013",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "meus: nominativo masculino singular, concorda com amor: meu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt962-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "feror",
+  "frase": "Pondus meum amor meus; eo feror, quocumque feror.",
+  "ocorrencia": 1,
+  "de": "la-t962",
+  "fonte": "Confissões, XIII,9,10",
+  "lema": "la-p997",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "feror: presente do indicativo, 1ª pessoa do singular, voz passiva, sou levado.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "fero, ferre, tuli, latum",
+  "distratoresDicionario": [
+   "fero, ferrere, tuli, latum",
+   "fero, ferre, tulivi, latum",
+   "fero, ferre, tuli, litum",
+   "fereo, ferre, tuli, latum"
+  ]
+ },
+ {
+  "id": "la-xt963-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Quid",
+  "frase": "Quid est ergo tempus?",
+  "ocorrencia": 1,
+  "de": "la-t963",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p236",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "acusativo",
+   "vocativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Quid: nominativo neutro singular, predicativo de tempus: o que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "quis, quid",
+  "distratoresDicionario": [
+   "quis, quit",
+   "qui, quid",
+   "quis, quud",
+   "quus, quid"
+  ]
+ },
+ {
+  "id": "la-xt963-1",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "Quid est ergo tempus?",
+  "ocorrencia": 1,
+  "de": "la-t963",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p003",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt963-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "tempus",
+  "frase": "Quid est ergo tempus?",
+  "ocorrencia": 1,
+  "de": "la-t963",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p126",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "tempus: nominativo singular, sujeito de est: o tempo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt964-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nemo",
+  "frase": "Si nemo ex me quaerat, scio;",
+  "ocorrencia": 1,
+  "de": "la-t964",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p901",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "nemo: nominativo singular, sujeito de quaerat: ninguém.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt964-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "me",
+  "frase": "Si nemo ex me quaerat, scio;",
+  "ocorrencia": 1,
+  "de": "la-t964",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p004",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "acusativo",
+   "dativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "me: ablativo singular, depois de ex: a mim. Vem depois de «ex», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt964-4",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "quaerat",
+  "frase": "Si nemo ex me quaerat, scio;",
+  "ocorrencia": 1,
+  "de": "la-t964",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p251",
+  "pt": "presente do subjuntivo",
+  "aceitas": [
+   "subjuntivo presente"
+  ],
+  "distratores": [
+   "futuro do indicativo",
+   "presente do indicativo",
+   "imperativo",
+   "imperfeito do subjuntivo"
+  ],
+  "nota": "quaerat: presente do subjuntivo, 3ª pessoa do singular, pergunte.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g012"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "quaero, quaerere, quaesivi, quaesitum",
+  "distratoresDicionario": [
+   "quaereo, quaerere, quaerui, quaeritum",
+   "quaerio, quaerere, quaesivi, quaesitum",
+   "quaero, quaerare, quaeravi, quaeratum",
+   "quaerio, quaerire, quaerivi, quaeritum"
+  ]
+ },
+ {
+  "id": "la-xt964-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "scio",
+  "frase": "Si nemo ex me quaerat, scio;",
+  "ocorrencia": 1,
+  "de": "la-t964",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p252",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "scio: presente do indicativo, 1ª pessoa do singular, sei.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt965-1",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "quaerenti",
+  "frase": "si quaerenti explicare velim, nescio.",
+  "ocorrencia": 1,
+  "de": "la-t965",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p251",
+  "pt": "particípio presente",
+  "aceitas": [
+   "participio presente"
+  ],
+  "distratores": [
+   "particípio perfeito",
+   "presente do indicativo",
+   "infinitivo",
+   "imperativo"
+  ],
+  "nota": "quaerenti: particípio presente, dativo masculino singular, substantivado, a quem: a quem pergunta.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g019"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "quaero, quaerere, quaesivi, quaesitum",
+  "distratoresDicionario": [
+   "quaereo, quaerere, quaerui, quaeritum",
+   "quaerio, quaerere, quaesivi, quaesitum",
+   "quaero, quaerare, quaeravi, quaeratum",
+   "quaerio, quaerire, quaerivi, quaeritum"
+  ]
+ },
+ {
+  "id": "la-xt965-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "explicare",
+  "frase": "si quaerenti explicare velim, nescio.",
+  "ocorrencia": 1,
+  "de": "la-t965",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p1413",
+  "pt": "infinitivo",
+  "aceitas": [
+   "infinitivo"
+  ],
+  "distratores": [
+   "imperativo",
+   "imperfeito do subjuntivo",
+   "presente do indicativo",
+   "particípio presente"
+  ],
+  "nota": "explicare: infinitivo presente, objeto de velim: explicar.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g013"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "explico, explicare, explicavi, explicatum",
+  "distratoresDicionario": [
+   "explico, explicere, explicavi, explicatum",
+   "expliceo, explicere, explicui, explicitum",
+   "explicio, explicire, explicivi, explicitum",
+   "explicio, explicere, explicavi, explicatum"
+  ]
+ },
+ {
+  "id": "la-xt965-3",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "velim",
+  "frase": "si quaerenti explicare velim, nescio.",
+  "ocorrencia": 1,
+  "de": "la-t965",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p155",
+  "pt": "presente do subjuntivo",
+  "aceitas": [
+   "subjuntivo presente"
+  ],
+  "distratores": [
+   "futuro do indicativo",
+   "presente do indicativo",
+   "imperativo",
+   "imperfeito do subjuntivo"
+  ],
+  "nota": "velim: presente do subjuntivo, 1ª pessoa do singular, queira.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g012"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "volo, velle, volui",
+  "distratoresDicionario": [
+   "volo, vellere, volui",
+   "volo, velle, volavi",
+   "voleo, velle, volui",
+   "volo, velle, voluivi"
+  ]
+ },
+ {
+  "id": "la-xt965-4",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "nescio",
+  "frase": "si quaerenti explicare velim, nescio.",
+  "ocorrencia": 1,
+  "de": "la-t965",
+  "fonte": "Confissões, XI,14,17",
+  "lema": "la-p168",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "nescio: presente do indicativo, 1ª pessoa do singular, não sei.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt966-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Quid",
+  "frase": "Quid autem amo, cum te amo?",
+  "ocorrencia": 1,
+  "de": "la-t966",
+  "fonte": "Confissões, X,6,8",
+  "lema": "la-p236",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "Quid: acusativo neutro singular, objeto de amo: o que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "quis, quid",
+  "distratoresDicionario": [
+   "quis, quit",
+   "qui, quid",
+   "quis, quud",
+   "quus, quid"
+  ]
+ },
+ {
+  "id": "la-xt966-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "amo",
+  "frase": "Quid autem amo, cum te amo?",
+  "ocorrencia": 1,
+  "de": "la-t966",
+  "fonte": "Confissões, X,6,8",
+  "lema": "la-p037",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "amo: presente do indicativo, 1ª pessoa do singular, amo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt966-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "te",
+  "frase": "Quid autem amo, cum te amo?",
+  "ocorrencia": 1,
+  "de": "la-t966",
+  "fonte": "Confissões, X,6,8",
+  "lema": "la-p007",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "te: acusativo singular, objeto de amo: te.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "tu, tui",
+  "distratoresDicionario": [
+   "tu, tuis",
+   "tus, tui",
+   "tu, tuae",
+   "tu, tuo"
+  ]
+ },
+ {
+  "id": "la-xt967-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Dilige",
+  "frase": "Dilige, et quod vis fac.",
+  "ocorrencia": 1,
+  "de": "la-t967",
+  "fonte": "Sobre a Primeira Carta de São João, VII,8",
+  "lema": "la-p505",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "Dilige: imperativo presente, 2ª pessoa do singular, ama.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "diligo, diligere, dilexi, dilectum",
+  "distratoresDicionario": [
+   "diligeo, diligere, diligui, diligitum",
+   "diligio, diligere, dilexi, dilectum",
+   "diligo, diligare, diligavi, diligatum",
+   "diligio, diligire, diligivi, diligitum"
+  ]
+ },
+ {
+  "id": "la-xt967-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quod",
+  "frase": "Dilige, et quod vis fac.",
+  "ocorrencia": 1,
+  "de": "la-t967",
+  "fonte": "Sobre a Primeira Carta de São João, VII,8",
+  "lema": "la-p064",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "quod: acusativo neutro singular, relativo, objeto de vis: o que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "qui, quae, quod",
+  "distratoresDicionario": [
+   "qui, qua, quod",
+   "qui, quae, quud",
+   "quis, quae, quod",
+   "qui, qui, quod"
+  ]
+ },
+ {
+  "id": "la-xt967-3",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "vis",
+  "frase": "Dilige, et quod vis fac.",
+  "ocorrencia": 1,
+  "de": "la-t967",
+  "fonte": "Sobre a Primeira Carta de São João, VII,8",
+  "lema": "la-p155",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "vis: presente do indicativo, 2ª pessoa do singular, queres.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "volo, velle, volui",
+  "distratoresDicionario": [
+   "volo, vellere, volui",
+   "volo, velle, volavi",
+   "voleo, velle, volui",
+   "volo, velle, voluivi"
+  ]
+ },
+ {
+  "id": "la-xt967-4",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "fac",
+  "frase": "Dilige, et quod vis fac.",
+  "ocorrencia": 1,
+  "de": "la-t967",
+  "fonte": "Sobre a Primeira Carta de São João, VII,8",
+  "lema": "la-p165",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "fac: imperativo presente, 2ª pessoa do singular, faze.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "facio, facere, feci, factum",
+  "distratoresDicionario": [
+   "facio, facire, facivi, facitum",
+   "faco, facere, feci, factum",
+   "faceo, facere, facui, facitum",
+   "faco, facare, facavi, facatum"
+  ]
+ },
+ {
+  "id": "la-xt968-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Amo",
+  "frase": "Amo, quia amo; amo, ut amem.",
+  "ocorrencia": 1,
+  "de": "la-t968",
+  "fonte": "Sermões sobre o Cântico dos Cânticos, 83,4",
+  "lema": "la-p037",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "Amo: presente do indicativo, 1ª pessoa do singular, amo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt968-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "amem",
+  "frase": "Amo, quia amo; amo, ut amem.",
+  "ocorrencia": 1,
+  "de": "la-t968",
+  "fonte": "Sermões sobre o Cântico dos Cânticos, 83,4",
+  "lema": "la-p037",
+  "pt": "presente do subjuntivo",
+  "aceitas": [
+   "subjuntivo presente"
+  ],
+  "distratores": [
+   "futuro do indicativo",
+   "presente do indicativo",
+   "imperativo",
+   "imperfeito do subjuntivo"
+  ],
+  "nota": "amem: presente do subjuntivo, 1ª pessoa do singular, ame.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g012"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "amo, amare, amavi, amatum",
+  "distratoresDicionario": [
+   "amo, amere, amavi, amatum",
+   "ameo, amere, amui, amitum",
+   "amio, amire, amivi, amitum",
+   "amio, amere, amavi, amatum"
+  ]
+ },
+ {
+  "id": "la-xt969-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "quaero",
+  "frase": "Neque enim quaero intelligere, ut credam; sed credo, ut intelligam.",
+  "ocorrencia": 1,
+  "de": "la-t969",
+  "fonte": "Proslógio, 1",
+  "lema": "la-p251",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "quaero: presente do indicativo, 1ª pessoa do singular, procuro.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt969-3",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "intelligere",
+  "frase": "Neque enim quaero intelligere, ut credam; sed credo, ut intelligam.",
+  "ocorrencia": 1,
+  "de": "la-t969",
+  "fonte": "Proslógio, 1",
+  "lema": "la-p608",
+  "pt": "infinitivo",
+  "aceitas": [
+   "infinitivo"
+  ],
+  "distratores": [
+   "imperativo",
+   "imperfeito do subjuntivo",
+   "presente do indicativo",
+   "particípio presente"
+  ],
+  "nota": "intelligere: infinitivo presente, objeto de quaero: compreender.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g013"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "intellego, intellegere, intellexi, intellectum",
+  "distratoresDicionario": [
+   "intellegeo, intellegere, intellegui, intellegitum",
+   "intellegio, intellegere, intellexi, intellectum",
+   "intellego, intellegare, intellegavi, intellegatum",
+   "intellegio, intellegire, intellegivi, intellegitum"
+  ]
+ },
+ {
+  "id": "la-xt969-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "credam",
+  "frase": "Neque enim quaero intelligere, ut credam; sed credo, ut intelligam.",
+  "ocorrencia": 1,
+  "de": "la-t969",
+  "fonte": "Proslógio, 1",
+  "lema": "la-p021",
+  "pt": "presente do subjuntivo",
+  "aceitas": [
+   "subjuntivo presente"
+  ],
+  "distratores": [
+   "futuro do indicativo",
+   "presente do indicativo",
+   "imperativo",
+   "imperfeito do subjuntivo"
+  ],
+  "nota": "credam: presente do subjuntivo, 1ª pessoa do singular, creia.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g012"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "credo, credere, credidi, creditum",
+  "distratoresDicionario": [
+   "credeo, credere, credui, creditum",
+   "credio, credere, credidi, creditum",
+   "credo, credare, credavi, credatum",
+   "credio, credire, credivi, creditum"
+  ]
+ },
+ {
+  "id": "la-xt969-7",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "credo",
+  "frase": "Neque enim quaero intelligere, ut credam; sed credo, ut intelligam.",
+  "ocorrencia": 1,
+  "de": "la-t969",
+  "fonte": "Proslógio, 1",
+  "lema": "la-p021",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "credo: presente do indicativo, 1ª pessoa do singular, creio.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt969-9",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "intelligam",
+  "frase": "Neque enim quaero intelligere, ut credam; sed credo, ut intelligam.",
+  "ocorrencia": 1,
+  "de": "la-t969",
+  "fonte": "Proslógio, 1",
+  "lema": "la-p608",
+  "pt": "presente do subjuntivo",
+  "aceitas": [
+   "subjuntivo presente"
+  ],
+  "distratores": [
+   "futuro do indicativo",
+   "presente do indicativo",
+   "imperativo",
+   "imperfeito do subjuntivo"
+  ],
+  "nota": "intelligam: presente do subjuntivo, 1ª pessoa do singular, compreenda.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g012"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "intellego, intellegere, intellexi, intellectum",
+  "distratoresDicionario": [
+   "intellegeo, intellegere, intellegui, intellegitum",
+   "intellegio, intellegere, intellexi, intellectum",
+   "intellego, intellegare, intellegavi, intellegatum",
+   "intellegio, intellegire, intellegivi, intellegitum"
+  ]
+ },
+ {
+  "id": "la-xt970-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "homo",
+  "frase": "Nam homo proponit, sed Deus disponit.",
+  "ocorrencia": 1,
+  "de": "la-t970",
+  "fonte": "Imitação de Cristo, I,19,2",
+  "lema": "la-p015",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "homo: nominativo singular, sujeito de proponit: o homem.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt970-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "proponit",
+  "frase": "Nam homo proponit, sed Deus disponit.",
+  "ocorrencia": 1,
+  "de": "la-t970",
+  "fonte": "Imitação de Cristo, I,19,2",
+  "lema": "la-p1350",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "proponit: presente do indicativo, 3ª pessoa do singular, propõe.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "propono, proponere, proposui, propositum",
+  "distratoresDicionario": [
+   "proponeo, proponere, proponui, proponitum",
+   "proponio, proponere, proposui, propositum",
+   "propono, proponare, proponavi, proponatum",
+   "proponio, proponire, proponivi, proponitum"
+  ]
+ },
+ {
+  "id": "la-xt970-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Deus",
+  "frase": "Nam homo proponit, sed Deus disponit.",
+  "ocorrencia": 1,
+  "de": "la-t970",
+  "fonte": "Imitação de Cristo, I,19,2",
+  "lema": "la-p001",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Deus: nominativo singular, sujeito de disponit: Deus.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt970-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "disponit",
+  "frase": "Nam homo proponit, sed Deus disponit.",
+  "ocorrencia": 1,
+  "de": "la-t970",
+  "fonte": "Imitação de Cristo, I,19,2",
+  "lema": "la-p1419",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "disponit: presente do indicativo, 3ª pessoa do singular, dispõe.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "dispono, disponere, disposui, dispositum",
+  "distratoresDicionario": [
+   "disponeo, disponere, disponui, disponitum",
+   "disponio, disponere, disposui, dispositum",
+   "dispono, disponare, disponavi, disponatum",
+   "disponio, disponire, disponivi, disponitum"
+  ]
+ },
+ {
+  "id": "la-xt971-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Ignoratio",
+  "frase": "Ignoratio Scripturarum, ignoratio Christi est.",
+  "ocorrencia": 1,
+  "de": "la-t971",
+  "fonte": "Comentário a Isaías, prólogo",
+  "lema": "la-p1420",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Ignoratio: nominativo singular, sujeito de est: a ignorância.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt971-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Scripturarum",
+  "frase": "Ignoratio Scripturarum, ignoratio Christi est.",
+  "ocorrencia": 1,
+  "de": "la-t971",
+  "fonte": "Comentário a Isaías, prólogo",
+  "lema": "la-p466",
+  "pt": "genitivo",
+  "aceitas": [
+   "caso genitivo",
+   "gen"
+  ],
+  "distratores": [
+   "dativo",
+   "nominativo",
+   "ablativo",
+   "acusativo"
+  ],
+  "nota": "Scripturarum: genitivo plural, de quê: das Escrituras.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g004"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "scriptura, scripturae, f.",
+  "distratoresDicionario": [
+   "scripturum, scripturi, n.",
+   "scripturis, scripturis, f.",
+   "scriptures, scripturei, f.",
+   "scriptura, scriptura, f."
+  ]
+ },
+ {
+  "id": "la-xt971-4",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "est",
+  "frase": "Ignoratio Scripturarum, ignoratio Christi est.",
+  "ocorrencia": 1,
+  "de": "la-t971",
+  "fonte": "Comentário a Isaías, prólogo",
+  "lema": "la-p003",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "est: presente do indicativo, 3ª pessoa do singular.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt972-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Deus",
+  "frase": "Si Deus pro nobis, quis contra nos?",
+  "ocorrencia": 1,
+  "de": "la-t972",
+  "fonte": "Vulgata Clementina, Rom 8,31",
+  "lema": "la-p001",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Deus: nominativo singular, sujeito de est, subentendido: Deus.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt972-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nobis",
+  "frase": "Si Deus pro nobis, quis contra nos?",
+  "ocorrencia": 1,
+  "de": "la-t972",
+  "fonte": "Vulgata Clementina, Rom 8,31",
+  "lema": "la-p079",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "nobis: ablativo plural, depois de pro: nós. Vem depois de «pro», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "nos, nostri",
+  "distratoresDicionario": [
+   "nos, nostris",
+   "nom, nostri",
+   "nos, nostrae",
+   "nos, nostro"
+  ]
+ },
+ {
+  "id": "la-xt972-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quis",
+  "frase": "Si Deus pro nobis, quis contra nos?",
+  "ocorrencia": 1,
+  "de": "la-t972",
+  "fonte": "Vulgata Clementina, Rom 8,31",
+  "lema": "la-p236",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "ablativo",
+   "dativo",
+   "vocativo",
+   "acusativo"
+  ],
+  "nota": "quis: nominativo masculino singular, sujeito de est, subentendido: quem.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt972-6",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "nos",
+  "frase": "Si Deus pro nobis, quis contra nos?",
+  "ocorrencia": 1,
+  "de": "la-t972",
+  "fonte": "Vulgata Clementina, Rom 8,31",
+  "lema": "la-p079",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "nos: acusativo plural, depois de contra: nós. Vem depois de «contra», preposição com acusativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt973-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Omnia",
+  "frase": "Omnia possum in eo qui me confortat.",
+  "ocorrencia": 1,
+  "de": "la-t973",
+  "fonte": "Vulgata Clementina, Phil 4,13",
+  "lema": "la-p019",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "Omnia: acusativo neutro plural, substantivado, objeto de possum: tudo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "omnis, omne",
+  "distratoresDicionario": [
+   "omnus, omna, omnum",
+   "omnis, omnis",
+   "omner, omnera, omnerum",
+   "omner, omneris, omnere"
+  ]
+ },
+ {
+  "id": "la-xt973-1",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "possum",
+  "frase": "Omnia possum in eo qui me confortat.",
+  "ocorrencia": 1,
+  "de": "la-t973",
+  "fonte": "Vulgata Clementina, Phil 4,13",
+  "lema": "la-p121",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "possum: presente do indicativo, 1ª pessoa do singular, posso.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt973-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "eo",
+  "frase": "Omnia possum in eo qui me confortat.",
+  "ocorrencia": 1,
+  "de": "la-t973",
+  "fonte": "Vulgata Clementina, Phil 4,13",
+  "lema": "la-p171",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "eo: ablativo masculino singular, depois de in, antecedente de qui: aquele. Vem depois de «in», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "is, ea, id",
+  "distratoresDicionario": [
+   "is, eae, id",
+   "is, ea, it",
+   "i, ea, id",
+   "is, eus, id"
+  ]
+ },
+ {
+  "id": "la-xt973-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "qui",
+  "frase": "Omnia possum in eo qui me confortat.",
+  "ocorrencia": 1,
+  "de": "la-t973",
+  "fonte": "Vulgata Clementina, Phil 4,13",
+  "lema": "la-p064",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "ablativo",
+   "vocativo",
+   "acusativo",
+   "genitivo"
+  ],
+  "nota": "qui: nominativo masculino singular, relativo, sujeito de confortat: que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt973-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "me",
+  "frase": "Omnia possum in eo qui me confortat.",
+  "ocorrencia": 1,
+  "de": "la-t973",
+  "fonte": "Vulgata Clementina, Phil 4,13",
+  "lema": "la-p004",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "me: acusativo singular, objeto de confortat: me.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt973-6",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "confortat",
+  "frase": "Omnia possum in eo qui me confortat.",
+  "ocorrencia": 1,
+  "de": "la-t973",
+  "fonte": "Vulgata Clementina, Phil 4,13",
+  "lema": "la-p1414",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "confortat: presente do indicativo, 3ª pessoa do singular, fortalece.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "conforto, confortare, confortavi, confortatum",
+  "distratoresDicionario": [
+   "conforto, confortere, confortavi, confortatum",
+   "conforteo, confortere, confortui, confortitum",
+   "confortio, confortire, confortivi, confortitum",
+   "confortio, confortere, confortavi, confortatum"
+  ]
+ },
+ {
+  "id": "la-xt974-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Gaudete",
+  "frase": "Gaudete in Domino semper: iterum dico gaudete.",
+  "ocorrencia": 1,
+  "de": "la-t974",
+  "fonte": "Vulgata Clementina, Phil 4,4",
+  "lema": "la-p406",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "Gaudete: imperativo presente, 2ª pessoa do plural, alegrai-vos.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do plural",
+  "distratoresPessoa": [
+   "2ª pessoa do singular",
+   "1ª pessoa do plural",
+   "3ª pessoa do plural",
+   "1ª pessoa do singular"
+  ],
+  "dicionario": "gaudeo, gaudere, gavisus sum",
+  "distratoresDicionario": [
+   "gaudo, gaudere, gavisus sum",
+   "gaudo, gaudare, gaudavi",
+   "gaudio, gaudire, gaudivi",
+   "gaudio, gaudere, gavisus sum"
+  ]
+ },
+ {
+  "id": "la-xt974-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Domino",
+  "frase": "Gaudete in Domino semper: iterum dico gaudete.",
+  "ocorrencia": 1,
+  "de": "la-t974",
+  "fonte": "Vulgata Clementina, Phil 4,4",
+  "lema": "la-p012",
+  "pt": "ablativo",
+  "aceitas": [
+   "caso ablativo",
+   "abl"
+  ],
+  "distratores": [
+   "dativo",
+   "acusativo",
+   "genitivo",
+   "nominativo"
+  ],
+  "nota": "Domino: ablativo singular, depois de in: o Senhor. Vem depois de «in», preposição com ablativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g006"
+  ],
+  "dificuldade": 2.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "dominus, domini, m.",
+  "distratoresDicionario": [
+   "dominum, domini, n.",
+   "dominis, dominis, m.",
+   "dominus, dominus, m.",
+   "domines, dominei, f."
+  ]
+ },
+ {
+  "id": "la-xt974-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "dico",
+  "frase": "Gaudete in Domino semper: iterum dico gaudete.",
+  "ocorrencia": 1,
+  "de": "la-t974",
+  "fonte": "Vulgata Clementina, Phil 4,4",
+  "lema": "la-p122",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "dico: presente do indicativo, 1ª pessoa do singular, digo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ]
+ },
+ {
+  "id": "la-xt975-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Dominus",
+  "frase": "Dominus regit me, et nihil mihi deerit.",
+  "ocorrencia": 1,
+  "de": "la-t975",
+  "fonte": "Vulgata Clementina, Sl 22 (23),1",
+  "lema": "la-p012",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "Dominus: nominativo singular, sujeito de regit: o Senhor.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt975-1",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "regit",
+  "frase": "Dominus regit me, et nihil mihi deerit.",
+  "ocorrencia": 1,
+  "de": "la-t975",
+  "fonte": "Vulgata Clementina, Sl 22 (23),1",
+  "lema": "la-p602",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "regit: presente do indicativo, 3ª pessoa do singular, conduz.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "rego, regere, rexi, rectum",
+  "distratoresDicionario": [
+   "regeo, regere, regui, regitum",
+   "regio, regere, rexi, rectum",
+   "rego, regare, regavi, regatum",
+   "regio, regire, regivi, regitum"
+  ]
+ },
+ {
+  "id": "la-xt975-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "me",
+  "frase": "Dominus regit me, et nihil mihi deerit.",
+  "ocorrencia": 1,
+  "de": "la-t975",
+  "fonte": "Vulgata Clementina, Sl 22 (23),1",
+  "lema": "la-p004",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "me: acusativo singular, objeto de regit: me.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt975-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "mihi",
+  "frase": "Dominus regit me, et nihil mihi deerit.",
+  "ocorrencia": 1,
+  "de": "la-t975",
+  "fonte": "Vulgata Clementina, Sl 22 (23),1",
+  "lema": "la-p004",
+  "pt": "dativo",
+  "aceitas": [
+   "caso dativo",
+   "dat"
+  ],
+  "distratores": [
+   "ablativo",
+   "genitivo",
+   "nominativo",
+   "acusativo"
+  ],
+  "nota": "mihi: dativo singular, a quem falta: a mim.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g005"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": false,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt975-6",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "deerit",
+  "frase": "Dominus regit me, et nihil mihi deerit.",
+  "ocorrencia": 1,
+  "de": "la-t975",
+  "fonte": "Vulgata Clementina, Sl 22 (23),1",
+  "lema": "la-p1415",
+  "pt": "futuro do indicativo",
+  "aceitas": [
+   "indicativo futuro"
+  ],
+  "distratores": [
+   "presente do subjuntivo",
+   "presente do indicativo",
+   "imperfeito do indicativo",
+   "perfeito do indicativo"
+  ],
+  "nota": "deerit: futuro do indicativo, 3ª pessoa do singular, faltará.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g010"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "3ª pessoa do singular",
+  "distratoresPessoa": [
+   "3ª pessoa do plural",
+   "1ª pessoa do singular",
+   "2ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "desum, deesse, defui",
+  "distratoresDicionario": [
+   "desum, deessere, defui",
+   "desum, deesse, defavi",
+   "desuo, deesse, defui",
+   "desum, deesse, defuivi"
+  ]
+ },
+ {
+  "id": "la-xt976-0",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "Venite",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p038",
+  "pt": "imperativo",
+  "aceitas": [
+   "imperativo"
+  ],
+  "distratores": [
+   "presente do indicativo",
+   "infinitivo",
+   "presente do subjuntivo",
+   "futuro do indicativo"
+  ],
+  "nota": "Venite: imperativo presente, 2ª pessoa do plural, vinde.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g011"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do plural",
+  "distratoresPessoa": [
+   "2ª pessoa do singular",
+   "1ª pessoa do plural",
+   "3ª pessoa do plural",
+   "1ª pessoa do singular"
+  ],
+  "dicionario": "venio, venire, veni, ventum",
+  "distratoresDicionario": [
+   "venio, venere, veni, ventum",
+   "veno, venere, veni, ventum",
+   "veno, venare, venavi, venatum",
+   "venio, venire, venivi, ventum"
+  ]
+ },
+ {
+  "id": "la-xt976-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "me",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p004",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "ablativo",
+   "nominativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "me: acusativo singular, depois de ad: mim. Vem depois de «ad», preposição com acusativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 3.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "ego, mei",
+  "distratoresDicionario": [
+   "ego, mi",
+   "egus, mei",
+   "ego, mii",
+   "ego, meis"
+  ]
+ },
+ {
+  "id": "la-xt976-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "omnes",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p019",
+  "pt": "vocativo",
+  "aceitas": [
+   "caso vocativo",
+   "voc"
+  ],
+  "distratores": [
+   "nominativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "omnes: vocativo masculino plural, a quem ele fala, antecedente de qui: todos.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g002"
+  ],
+  "dificuldade": 4.5,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "omnis, omne",
+  "distratoresDicionario": [
+   "omnus, omna, omnum",
+   "omnis, omnis",
+   "omner, omnera, omnerum",
+   "omner, omneris, omnere"
+  ]
+ },
+ {
+  "id": "la-xt976-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "qui",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p064",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "ablativo",
+   "vocativo",
+   "acusativo",
+   "genitivo"
+  ],
+  "nota": "qui: nominativo masculino plural, relativo, sujeito de laboratis: que.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt976-5",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "laboratis",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p1416",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "laboratis: presente do indicativo, 2ª pessoa do plural, vos cansais.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do plural",
+  "distratoresPessoa": [
+   "2ª pessoa do singular",
+   "1ª pessoa do plural",
+   "3ª pessoa do plural",
+   "1ª pessoa do singular"
+  ],
+  "dicionario": "laboro, laborare, laboravi, laboratum",
+  "distratoresDicionario": [
+   "laboro, laborere, laboravi, laboratum",
+   "laboreo, laborere, laborui, laboritum",
+   "laborio, laborire, laborivi, laboritum",
+   "laborio, laborere, laboravi, laboratum"
+  ]
+ },
+ {
+  "id": "la-xt976-7",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "onerati",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p1417",
+  "pt": "particípio perfeito",
+  "aceitas": [
+   "participio perfeito"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "particípio presente",
+   "infinitivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "onerati: particípio perfeito, nominativo masculino plural, com estis: estais sobrecarregados.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g014"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "onero, onerare, oneravi, oneratum",
+  "distratoresDicionario": [
+   "onero, onerere, oneravi, oneratum",
+   "onereo, onerere, onerui, oneritum",
+   "onerio, onerire, onerivi, oneritum",
+   "onerio, onerere, oneravi, oneratum"
+  ]
+ },
+ {
+  "id": "la-xt976-8",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "estis",
+  "frase": "Venite ad me omnes qui laboratis, et onerati estis",
+  "ocorrencia": 1,
+  "de": "la-t976",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p003",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "estis: presente do indicativo, 2ª pessoa do plural, com onerati: estais.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do plural",
+  "distratoresPessoa": [
+   "2ª pessoa do singular",
+   "1ª pessoa do plural",
+   "3ª pessoa do plural",
+   "1ª pessoa do singular"
+  ],
+  "dicionario": "sum, esse, fui",
+  "distratoresDicionario": [
+   "sum, essere, fui",
+   "sum, esse, favi",
+   "suo, esse, fui",
+   "sum, esse, fuivi"
+  ]
+ },
+ {
+  "id": "la-xt977-1",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "ego",
+  "frase": "et ego reficiam vos.",
+  "ocorrencia": 1,
+  "de": "la-t977",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p004",
+  "pt": "nominativo",
+  "aceitas": [
+   "caso nominativo",
+   "nom"
+  ],
+  "distratores": [
+   "vocativo",
+   "acusativo",
+   "genitivo",
+   "ablativo"
+  ],
+  "nota": "ego: nominativo singular, sujeito de reficiam: eu.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g001"
+  ],
+  "dificuldade": 1.0,
+  "sempre": false,
+  "ambigua": false
+ },
+ {
+  "id": "la-xt977-2",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "reficiam",
+  "frase": "et ego reficiam vos.",
+  "ocorrencia": 1,
+  "de": "la-t977",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p1418",
+  "pt": "futuro do indicativo",
+  "aceitas": [
+   "indicativo futuro"
+  ],
+  "distratores": [
+   "presente do subjuntivo",
+   "presente do indicativo",
+   "imperfeito do indicativo",
+   "perfeito do indicativo"
+  ],
+  "nota": "reficiam: futuro do indicativo, 1ª pessoa do singular, restaurarei.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g010"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do singular",
+  "distratoresPessoa": [
+   "1ª pessoa do plural",
+   "2ª pessoa do singular",
+   "3ª pessoa do singular",
+   "2ª pessoa do plural"
+  ],
+  "dicionario": "reficio, reficere, refeci, refectum",
+  "distratoresDicionario": [
+   "reficio, reficire, reficivi, reficitum",
+   "refico, reficere, refeci, refectum",
+   "reficeo, reficere, reficui, reficitum",
+   "refico, reficare, reficavi, reficatum"
+  ]
+ },
+ {
+  "id": "la-xt977-3",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "vos",
+  "frase": "et ego reficiam vos.",
+  "ocorrencia": 1,
+  "de": "la-t977",
+  "fonte": "Vulgata Clementina, Mt 11,28",
+  "lema": "la-p049",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "vos: acusativo plural, objeto de reficiam: vos.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": true
+ },
+ {
+  "id": "la-xt978-0",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Domine",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p012",
+  "pt": "vocativo",
+  "aceitas": [
+   "caso vocativo",
+   "voc"
+  ],
+  "distratores": [
+   "nominativo",
+   "acusativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "Domine: vocativo singular, a quem ele fala: Senhor.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g002"
+  ],
+  "dificuldade": 0.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "dominus, domini, m.",
+  "distratoresDicionario": [
+   "dominis, dominis, m.",
+   "domines, dominei, f.",
+   "dominum, domini, n.",
+   "dominus, dominus, m."
+  ]
+ },
+ {
+  "id": "la-xt978-2",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "quem",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p236",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "ablativo",
+   "genitivo",
+   "dativo"
+  ],
+  "nota": "quem: acusativo masculino singular, depois de ad: quem. Vem depois de «ad», preposição com acusativo.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": false,
+  "dicionario": "quis, quid",
+  "distratoresDicionario": [
+   "quis, quit",
+   "quis, quud",
+   "quus, quid",
+   "quim, quid"
+  ]
+ },
+ {
+  "id": "la-xt978-3",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "ibimus",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p977",
+  "pt": "futuro do indicativo",
+  "aceitas": [
+   "indicativo futuro"
+  ],
+  "distratores": [
+   "presente do subjuntivo",
+   "presente do indicativo",
+   "imperfeito do indicativo",
+   "perfeito do indicativo"
+  ],
+  "nota": "ibimus: futuro do indicativo, 1ª pessoa do plural, iremos.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g010"
+  ],
+  "dificuldade": 2.5,
+  "sempre": true,
+  "ambigua": false,
+  "pessoa": "1ª pessoa do plural",
+  "distratoresPessoa": [
+   "1ª pessoa do singular",
+   "2ª pessoa do plural",
+   "3ª pessoa do plural",
+   "2ª pessoa do singular"
+  ],
+  "dicionario": "eo, ire, ivi, itum",
+  "distratoresDicionario": [
+   "eo, ere, ivi, itum",
+   "eo, ire, ii, itum",
+   "eo, ire, ivi, atum",
+   "o, ire, ivi, itum"
+  ]
+ },
+ {
+  "id": "la-xt978-4",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "Verba",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p057",
+  "pt": "acusativo",
+  "aceitas": [
+   "caso acusativo",
+   "acus",
+   "ac"
+  ],
+  "distratores": [
+   "nominativo",
+   "vocativo",
+   "ablativo",
+   "genitivo"
+  ],
+  "nota": "Verba: acusativo plural, objeto de habes: as palavras.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g003"
+  ],
+  "dificuldade": 1.5,
+  "sempre": false,
+  "ambigua": true,
+  "dicionario": "verbum, verbi, n.",
+  "distratoresDicionario": [
+   "verba, verbae, f.",
+   "verbis, verbis, n.",
+   "verbus, verbi, m.",
+   "verbus, verbus, m."
+  ]
+ },
+ {
+  "id": "la-xt978-5",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "vitae",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p011",
+  "pt": "genitivo",
+  "aceitas": [
+   "caso genitivo",
+   "gen"
+  ],
+  "distratores": [
+   "dativo",
+   "nominativo",
+   "vocativo",
+   "ablativo"
+  ],
+  "nota": "vitae: genitivo singular, de quê: da vida.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g004"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "vita, vitae, f.",
+  "distratoresDicionario": [
+   "vitus, viti, m.",
+   "vitum, viti, n.",
+   "vites, vitei, f.",
+   "vita, vita, f."
+  ]
+ },
+ {
+  "id": "la-xt978-6",
+  "tipo": "forma",
+  "familia": "caso",
+  "la": "aeternae",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p452",
+  "pt": "genitivo",
+  "aceitas": [
+   "caso genitivo",
+   "gen"
+  ],
+  "distratores": [
+   "dativo",
+   "nominativo",
+   "vocativo",
+   "ablativo"
+  ],
+  "nota": "aeternae: genitivo feminino singular, concorda com vitae: eterna.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "caso"
+  ],
+  "conceitos": [
+   "la-g004"
+  ],
+  "dificuldade": 4.0,
+  "sempre": true,
+  "ambigua": true,
+  "dicionario": "aeternus, aeterna, aeternum",
+  "distratoresDicionario": [
+   "aeternis, aeterne",
+   "aeternus, aeternis",
+   "aeterner, aeternera, aeternerum",
+   "aeterner, aeterneris, aeternere"
+  ]
+ },
+ {
+  "id": "la-xt978-7",
+  "tipo": "forma",
+  "familia": "verbo",
+  "la": "habes",
+  "frase": "Domine, ad quem ibimus? Verba vitae aeternae habes.",
+  "ocorrencia": 1,
+  "de": "la-t978",
+  "fonte": "Vulgata Clementina, Io 6,69",
+  "lema": "la-p504",
+  "pt": "presente do indicativo",
+  "aceitas": [
+   "indicativo presente"
+  ],
+  "distratores": [
+   "perfeito do indicativo",
+   "futuro do indicativo",
+   "presente do subjuntivo",
+   "imperfeito do indicativo"
+  ],
+  "nota": "habes: presente do indicativo, 2ª pessoa do singular, tens.",
+  "nivel": "A1",
+  "tags": [
+   "gramática",
+   "forma verbal"
+  ],
+  "conceitos": [
+   "la-g007"
+  ],
+  "dificuldade": 0.0,
+  "sempre": false,
+  "ambigua": false,
+  "pessoa": "2ª pessoa do singular",
+  "distratoresPessoa": [
+   "2ª pessoa do plural",
+   "1ª pessoa do singular",
+   "3ª pessoa do singular",
+   "1ª pessoa do plural"
+  ],
+  "dicionario": "habeo, habere, habui, habitum",
+  "distratoresDicionario": [
+   "habo, habere, habui, habitum",
+   "habo, habare, habavi, habatum",
+   "habio, habire, habivi, habitum",
+   "habio, habere, habui, habitum"
+  ]
  }
 ]

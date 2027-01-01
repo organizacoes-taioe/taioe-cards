@@ -1,0 +1,145 @@
+{
+ "id": "santo-agostinho/sero-te-amavi-parte-3",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Sero te amavi",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/sero-te-amavi/",
+ "ordem": 169,
+ "fonte": "Confissões, X,27,38",
+ "obra": "santo-agostinho/sero-te-amavi",
+ "parte": 3,
+ "trecho": "Mecum eras, et tecum non eram.",
+ "blocos": [
+  [
+   {
+    "t": "Mecum eras, et tecum non eram.",
+    "p": [
+     [
+      "Mecum",
+      "mecum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eras",
+      "eras"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tecum",
+      "tecum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "non",
+      "non"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eram",
+      "eram"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v043",
+     "la-v015",
+     "la-v050",
+     "la-v014"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "mecum": {
+   "partes": [
+    {
+     "lema": "ego",
+     "classe": "pronome",
+     "forma": "ablativo singular",
+     "funcao": "depois de cum: mim",
+     "card": "la-p004",
+     "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+    },
+    {
+     "lema": "cum",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "card": "la-p053",
+     "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+    }
+   ]
+  },
+  "eras": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "imperfeito do indicativo, 2ª pessoa do singular",
+   "funcao": "estavas",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "tecum": {
+   "partes": [
+    {
+     "lema": "tu",
+     "classe": "pronome",
+     "forma": "ablativo singular",
+     "funcao": "depois de cum: ti",
+     "card": "la-p007",
+     "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+    },
+    {
+     "lema": "cum",
+     "classe": "preposição",
+     "forma": "preposição com ablativo",
+     "card": "la-p053",
+     "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+    }
+   ]
+  },
+  "non": {
+   "lema": "non",
+   "classe": "advérbio",
+   "card": "la-p066",
+   "wiki": "https://en.wiktionary.org/wiki/non#Latin"
+  },
+  "eram": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "imperfeito do indicativo, 1ª pessoa do singular",
+   "funcao": "estava",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  }
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": "santo-agostinho/fecisti-nos-ad-te",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Fecisti nos ad te",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/fecisti-nos-ad-te/",
+ "ordem": 163,
+ "fonte": "Confissões, I,1,1",
+ "blocos": [
+  [
+   {
+    "t": "Fecisti nos ad te",
+    "p": [
+     [
+      "Fecisti",
+      "fecisti"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nos",
+      "nos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ad",
+      "ad"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ]
+    ],
+    "flexoes": [
+     "la-v373",
+     "la-v050"
+    ]
+   },
+   {
+    "t": "et inquietum est cor nostrum,",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "inquietum",
+      "inquietum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cor",
+      "cor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nostrum",
+      "nostrum"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v2695",
+     "la-v010",
+     "la-v224"
+    ]
+   },
+   {
+    "t": "donec requiescat in te.",
+    "p": [
+     [
+      "donec",
+      "donec"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "requiescat",
+      "requiescat"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "in",
+      "in"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te#2"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v1231",
+     "la-v050"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "fecisti": {
+   "lema": "facio",
+   "classe": "verbo",
+   "forma": "perfeito do indicativo, 2ª pessoa do singular",
+   "funcao": "fizeste",
+   "card": "la-p165",
+   "wiki": "https://en.wiktionary.org/wiki/facio#Latin"
+  },
+  "nos": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "acusativo plural",
+   "funcao": "objeto de fecisti: nos",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  },
+  "ad": {
+   "lema": "ad",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p178",
+   "wiki": "https://en.wiktionary.org/wiki/ad#Latin"
+  },
+  "te": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "depois de ad: para ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "inquietum": {
+   "lema": "inquietus",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro singular",
+   "funcao": "predicativo de cor: inquieto",
+   "card": "la-p1400",
+   "wiki": "https://en.wiktionary.org/wiki/inquietus#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "cor": {
+   "lema": "cor",
+   "classe": "substantivo neutro",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: o coração",
+   "card": "la-p415",
+   "wiki": "https://en.wiktionary.org/wiki/cor#Latin"
+  },
+  "nostrum": {
+   "lema": "noster",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro singular",
+   "funcao": "concorda com cor: nosso",
+   "card": "la-p089",
+   "wiki": "https://en.wiktionary.org/wiki/noster#Latin"
+  },
+  "donec": {
+   "lema": "donec",
+   "classe": "conjunção",
+   "funcao": "até que",
+   "card": "la-p1179",
+   "wiki": "https://en.wiktionary.org/wiki/donec#Latin"
+  },
+  "requiescat": {
+   "lema": "requiesco",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "descanse",
+   "card": "la-p643",
+   "wiki": "https://en.wiktionary.org/wiki/requiesco#Latin"
+  },
+  "in": {
+   "lema": "in",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p022",
+   "wiki": "https://en.wiktionary.org/wiki/in#Latin"
+  },
+  "te#2": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "ablativo singular",
+   "funcao": "depois de in: ti",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  }
+ }
+}

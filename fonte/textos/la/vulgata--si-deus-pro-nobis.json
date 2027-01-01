@@ -1,0 +1,135 @@
+{
+ "id": "vulgata/si-deus-pro-nobis",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Si Deus pro nobis",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 179,
+ "fonte": "Vulgata Clementina, Rom 8,31",
+ "blocos": [
+  [
+   {
+    "t": "Si Deus pro nobis, quis contra nos?",
+    "p": [
+     [
+      "Si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Deus",
+      "deus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pro",
+      "pro"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nobis",
+      "nobis"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quis",
+      "quis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "contra",
+      "contra"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nos",
+      "nos"
+     ],
+     [
+      "?",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v213",
+     "la-v516"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "funcao": "se",
+   "card": "la-p154",
+   "wiki": "https://en.wiktionary.org/wiki/si#Latin"
+  },
+  "deus": {
+   "lema": "deus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est, subentendido: Deus",
+   "card": "la-p001",
+   "wiki": "https://en.wiktionary.org/wiki/deus#Latin"
+  },
+  "pro": {
+   "lema": "pro",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p078",
+   "wiki": "https://en.wiktionary.org/wiki/pro#Latin"
+  },
+  "nobis": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "ablativo plural",
+   "funcao": "depois de pro: nós",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  },
+  "quis": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "sujeito de est, subentendido: quem",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "contra": {
+   "lema": "contra",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p202",
+   "wiki": "https://en.wiktionary.org/wiki/contra#Latin"
+  },
+  "nos": {
+   "lema": "nos",
+   "classe": "pronome",
+   "forma": "acusativo plural",
+   "funcao": "depois de contra: nós",
+   "card": "la-p079",
+   "wiki": "https://en.wiktionary.org/wiki/nos#Latin"
+  }
+ }
+}

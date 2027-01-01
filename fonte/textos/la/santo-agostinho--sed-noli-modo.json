@@ -1,0 +1,152 @@
+{
+ "id": "santo-agostinho/sed-noli-modo",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Sed noli modo",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/sed-noli-modo/",
+ "ordem": 166,
+ "fonte": "Confissões, VIII,7,17",
+ "blocos": [
+  [
+   {
+    "t": "Da mihi castitatem et continentiam, sed noli modo.",
+    "p": [
+     [
+      "Da",
+      "da"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mihi",
+      "mihi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "castitatem",
+      "castitatem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "continentiam",
+      "continentiam"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "noli",
+      "noli"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "modo",
+      "modo"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v235",
+     "la-v042",
+     "la-v2698",
+     "la-v2699",
+     "la-v108"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "da": {
+   "lema": "do",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "dá",
+   "card": "la-p099",
+   "wiki": "https://en.wiktionary.org/wiki/do#Latin"
+  },
+  "mihi": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "a quem: a mim",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "castitatem": {
+   "lema": "castitas",
+   "classe": "substantivo feminino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de da: a castidade",
+   "card": "la-p1403",
+   "wiki": "https://en.wiktionary.org/wiki/castitas#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "continentiam": {
+   "lema": "continentia",
+   "classe": "substantivo feminino",
+   "forma": "acusativo singular",
+   "funcao": "objeto de da: a continência",
+   "card": "la-p1404",
+   "wiki": "https://en.wiktionary.org/wiki/continentia#Latin"
+  },
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "noli": {
+   "lema": "nolo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "não queiras: não o faças",
+   "card": "la-p034",
+   "wiki": "https://en.wiktionary.org/wiki/nolo#Latin"
+  },
+  "modo": {
+   "lema": "modo",
+   "classe": "advérbio",
+   "funcao": "agora, já",
+   "card": "la-p340",
+   "wiki": "https://en.wiktionary.org/wiki/modo#Latin"
+  }
+ }
+}

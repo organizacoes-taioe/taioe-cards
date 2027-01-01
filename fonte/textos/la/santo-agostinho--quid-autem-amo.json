@@ -1,0 +1,112 @@
+{
+ "id": "santo-agostinho/quid-autem-amo",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Quid autem amo, cum te amo?",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/quid-autem-amo/",
+ "ordem": 173,
+ "fonte": "Confissões, X,6,8",
+ "blocos": [
+  [
+   {
+    "t": "Quid autem amo, cum te amo?",
+    "p": [
+     [
+      "Quid",
+      "quid"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "autem",
+      "autem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amo",
+      "amo"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "cum",
+      "cum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "te",
+      "te"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amo",
+      "amo"
+     ],
+     [
+      "?",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v514",
+     "la-v050"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "quid": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "objeto de amo: o que",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "autem": {
+   "lema": "autem",
+   "classe": "conjunção",
+   "funcao": "mas",
+   "card": "la-p593",
+   "wiki": "https://en.wiktionary.org/wiki/autem#Latin"
+  },
+  "amo": {
+   "lema": "amo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "amo",
+   "card": "la-p037",
+   "wiki": "https://en.wiktionary.org/wiki/amo#Latin"
+  },
+  "cum": {
+   "lema": "cum",
+   "classe": "conjunção",
+   "funcao": "quando",
+   "card": "la-p618",
+   "wiki": "https://en.wiktionary.org/wiki/cum#Latin"
+  },
+  "te": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de amo: te",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  }
+ }
+}
