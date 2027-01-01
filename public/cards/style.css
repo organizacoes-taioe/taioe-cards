@@ -37,6 +37,11 @@
   --quase-borda:rgba(242,212,137,.34);
   --regiao-vazio:rgba(139,163,157,.24);   /* o país do mapa onde a forma não se usa */
 
+  /* o texto do card conforme a língua: a do curso, quente; a de quem estuda, fria. Tons leves, e
+     nenhum é o do certo, o do erro ou o do quase */
+  --tom-curso:#ffe3c6;
+  --tom-casa:#c3dff7;
+
   --raio:15px;
   --sombra:0 1px 0 rgba(255,255,255,.05), 0 10px 26px -12px #000;
 }
@@ -357,6 +362,10 @@ tr.vago td{opacity:.42}
 }
 @media (prefers-reduced-motion:reduce){#entrada{transition:none}}
 #entrada:focus{outline:0;border-color:var(--acento)}
+
+/* a cor da língua: depois das regras acima, para vencer a cor de cada lugar */
+.termo.tom-curso,.alternativas.tom-curso .alternativa,#entrada.tom-curso,strong.tom-curso{color:var(--tom-curso)}
+.termo.tom-casa,.alternativas.tom-casa .alternativa,#entrada.tom-casa,strong.tom-casa{color:var(--tom-casa)}
 
 /* ── feedback ── */
 /* o veredito encostava nos botões de responder (e na última alternativa):

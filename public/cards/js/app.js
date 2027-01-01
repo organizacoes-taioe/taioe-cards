@@ -1983,6 +1983,17 @@ window.TaioeCardsApp = function (ctx) {
     el['bandeira-pergunta'].textContent = inversa ? BANDEIRA_A : bandeiraL;
     el['bandeira-resposta'].textContent = inversa ? bandeiraL : BANDEIRA_A;
     el['bandeira-feedback'].textContent = inversa ? bandeiraL : BANDEIRA_A;
+    /* e a cor do texto diz o mesmo que a bandeira: um tom para a língua do curso, outro para a de
+       quem estuda (pedido do Gere, 01/01/2027: «às vezes, a bandeira não basta»). Nas palavras
+       raras os dois lados são português, e a cor fica a de sempre. A análise e a forma de
+       dicionário respondem em latim. */
+    const respondeEmL = inversa || cardAtual.tipo === 'analise' || cardAtual.perguntaForma === 'dicionario';
+    const tom = emL => RARAS ? '' : emL ? 'tom-curso' : 'tom-casa';
+    [[el.termo, !inversa], [el['area-multipla'], respondeEmL], [el.entrada, respondeEmL],
+      [el['texto-dado'], respondeEmL], [el['resposta-certa'], respondeEmL]].forEach(([caixa, emL]) => {
+      caixa.classList.remove('tom-curso', 'tom-casa');
+      if (tom(emL)) caixa.classList.add(tom(emL));
+    });
     /* na múltipla escolha a bandeira já diz tudo; o texto só ajuda quando
        é você quem tem que produzir a resposta */
     /* O card de conceito pergunta com um exemplo real e a palavra em destaque; a palavra do
