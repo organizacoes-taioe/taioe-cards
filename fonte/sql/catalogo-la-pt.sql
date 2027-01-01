@@ -1,9 +1,9 @@
 -- GERADO POR fonte/build.js — não edite à mão.
--- Catálogo do curso la-pt, leva 9662a9d6, 11605 cards.
+-- Catálogo do curso la-pt, leva 342298f5, 11605 cards.
 -- Aplicar pelo workflow Catálogo do taioe-infra (teste, depois produção), antes do push da leva.
 
 insert into cards.versoes (curso, versao, notas)
-values ('la-pt', '9662a9d6', '11605 cards')
+values ('la-pt', '342298f5', '11605 cards')
 on conflict (curso, versao) do nothing;
 
 insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, alternativas) values
@@ -5394,7 +5394,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-v703', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '4e392cc3', array['singular: ablativo', 'singular: acusativo', 'singular: genitivo', 'singular: nominativo', 'singular: vocativo']::text[]),
   ('la-pt', 'la-v704', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '32976a0b', array['entra', 'entrará', 'entrarão', 'entrou', 'que ele entre']::text[]),
   ('la-pt', 'la-v705', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '9434d478', array['entra', 'entram', 'entrará', 'entras', 'entrou']::text[]),
-  ('la-pt', 'la-v706', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '3f926ad9', array['a ser começado', 'começando', 'começar', 'foi começado', 'tendo começado']::text[]),
+  ('la-pt', 'la-v706', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '8f42b922', array['a ser começado', 'começando', 'começar', 'foi começado', 'tendo começado']::text[]),
   ('la-pt', 'la-v707', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '2b4d5d60', array['começam', 'começaram', 'começará', 'começarão', 'que comecem']::text[]),
   ('la-pt', 'la-v708', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, 'aef6b36e', array['avança', 'avançado', 'avançai!', 'avançar', 'avançou']::text[]),
   ('la-pt', 'la-v709', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, 'ff0a6b67', array['avança', 'avançaram', 'avançará', 'avançava', 'avançou']::text[]),
@@ -7290,7 +7290,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-v2601', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '5ba86fa6', array['plural: dativo ou ablativo', 'plural: nominativo ou acusativo', 'singular: acusativo; plural: genitivo', 'singular: genitivo ou dativo', 'singular: nominativo ou ablativo']::text[]),
   ('la-pt', 'la-v2602', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '6c292d1a', array['era louvada', 'seja louvada', 'sejam louvadas', 'será louvada', 'é louvada']::text[]),
   ('la-pt', 'la-v2603', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, 'f87efc19', array['amarás', 'amas', 'amaste', 'amava', 'amavas']::text[]),
-  ('la-pt', 'la-v2604', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '67fd99d2', array['de ver', 'que foi visto', 'que se deve ver', 'que se vê', 'vendo']::text[]),
+  ('la-pt', 'la-v2604', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '98cce0f1', array['de ver', 'que foi visto', 'que se deve ver', 'que se vê', 'vendo']::text[]),
   ('la-pt', 'la-v2605', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '5eeb8dc6', array['direis', 'dissestes', 'dizeis', 'dizem', 'dizes']::text[]),
   ('la-pt', 'la-v2606', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '687dd227', array['plural: dativo ou ablativo', 'plural: nominativo ou acusativo', 'singular: acusativo; plural: genitivo', 'singular: genitivo ou dativo', 'singular: nominativo ou ablativo']::text[]),
   ('la-pt', 'la-v2607', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '4e9751cd', array['quer', 'querem', 'querer', 'queria', 'quis']::text[]),
@@ -7331,7 +7331,7 @@ insert into cards.catalogo (curso, card_id, tipo, nivel, tags, requer, versao, a
   ('la-pt', 'la-v2642', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, 'ae690eea', array['prepararei', 'preparaste', 'preparei', 'preparo', 'preparou']::text[]),
   ('la-pt', 'la-v2643', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '6a87c2a5', array['proponho', 'proporei', 'proporás', 'propunha', 'propus']::text[]),
   ('la-pt', 'la-v2644', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '37fe998d', array['plural: ablativo', 'plural: acusativo', 'plural: dativo', 'plural: genitivo', 'plural: nominativo']::text[]),
-  ('la-pt', 'la-v2645', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '9f3494ad', array['de responder', 'que foi respondido', 'que se deve responder', 'que se responde', 'respondendo']::text[]),
+  ('la-pt', 'la-v2645', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '3c45aea7', array['de responder', 'que foi respondido', 'que se deve responder', 'que se responde', 'respondendo']::text[]),
   ('la-pt', 'la-v2646', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '6997f4af', array['sobreveio', 'sobrevieram', 'sobrevinham', 'sobrevirão', 'sobrevêm']::text[]),
   ('la-pt', 'la-v2647', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '16315611', array['ressoam', 'ressoaram', 'ressoarão', 'ressoava', 'ressoavam']::text[]),
   ('la-pt', 'la-v2648', 'flexao', 'A1', array['gramática', 'flexão']::text[], null, '36d3d785', array['plural: ablativo', 'plural: acusativo', 'plural: genitivo', 'plural: nominativo', 'singular: acusativo']::text[]),
