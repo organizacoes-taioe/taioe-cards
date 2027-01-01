@@ -1,0 +1,343 @@
+{
+ "id": "miguel-de-unamuno/el-cuerpo-canta",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "El cuerpo canta",
+ "autor": "Miguel de Unamuno",
+ "ano": null,
+ "biblioteca": "/biblioteca/miguel-de-unamuno/el-cuerpo-canta/",
+ "fonte": "https://es.wikisource.org/wiki/El_cuerpo_canta",
+ "blocos": [
+  [
+   {
+    "t": "El cuerpo canta;",
+    "p": [
+     [
+      "El",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cuerpo",
+      "cuerpo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "canta",
+      "canta"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "la sangre aúlla;",
+    "p": [
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sangre",
+      "sangre"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "aúlla",
+      "aúlla"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "la tierra charla;",
+    "p": [
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tierra",
+      "tierra"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "charla",
+      "charla"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "la mar murmura;",
+    "p": [
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mar",
+      "mar"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "murmura",
+      "murmura"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "el cielo calla",
+    "p": [
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "cielo",
+      "cielo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "calla",
+      "calla"
+     ]
+    ]
+   },
+   {
+    "t": "y el hombre escucha.",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "hombre",
+      "hombre"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "escucha",
+      "escucha"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "cuerpo": {
+   "lema": "cuerpo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Parte material de um ser humano ou de um animal."
+   ],
+   "card": "p1133",
+   "wiki": "https://es.wiktionary.org/wiki/cuerpo"
+  },
+  "canta": {
+   "lema": "cantar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Usar a voz para emitir som melodioso, podendo pronunciar palavras."
+   ],
+   "card": "p1682",
+   "wiki": "https://es.wiktionary.org/wiki/cantar"
+  },
+  "la": {
+   "lema": "la",
+   "classe": "artigo definido",
+   "forma": "feminino singular",
+   "def": [
+    "Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/la",
+   "defEn": "Definite article: the (feminine).",
+   "manual": true
+  },
+  "sangre": {
+   "lema": "sangre",
+   "classe": "substantivo feminino",
+   "def": [
+    "Líquido vermelho que circula pelas veias e artérias dos animais vertebrados."
+   ],
+   "card": "p978",
+   "wiki": "https://es.wiktionary.org/wiki/sangre"
+  },
+  "aúlla": {
+   "lema": "aullar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Emitir uivos."
+   ],
+   "card": "p1774",
+   "leitura": true,
+   "wiki": "https://es.wiktionary.org/wiki/aullar"
+  },
+  "tierra": {
+   "lema": "tierra",
+   "classe": "substantivo feminino",
+   "def": [
+    "Superfície do planeta Terra que não está coberta por água."
+   ],
+   "card": "p1218",
+   "wiki": "https://es.wiktionary.org/wiki/tierra"
+  },
+  "charla": {
+   "lema": "charlar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Falar várias pessoas entre si durante algum tempo."
+   ],
+   "card": "p1296",
+   "wiki": "https://es.wiktionary.org/wiki/charlar"
+  },
+  "mar": {
+   "lema": "mar",
+   "classe": "substantivo ambíguo",
+   "def": [
+    "Corpo de água salgada que rodeia os continentes da Terra."
+   ],
+   "card": "p915",
+   "wiki": "https://es.wiktionary.org/wiki/mar"
+  },
+  "murmura": {
+   "lema": "murmurar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Dito da água, do vento, das folhas etc.: produzir um som suave e sereno."
+   ],
+   "card": "p1683",
+   "wiki": "https://es.wiktionary.org/wiki/murmurar"
+  },
+  "cielo": {
+   "lema": "cielo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Parte da atmosfera e do espaço exterior visível da superfície de um corpo celeste."
+   ],
+   "card": "p1001",
+   "wiki": "https://es.wiktionary.org/wiki/cielo"
+  },
+  "calla": {
+   "lema": "callar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Não emitir nenhum som."
+   ],
+   "card": "p583",
+   "wiki": "https://es.wiktionary.org/wiki/callar"
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "hombre": {
+   "lema": "hombre",
+   "classe": "substantivo masculino",
+   "def": [
+    "Ser humano; homem."
+   ],
+   "card": "p925",
+   "wiki": "https://es.wiktionary.org/wiki/hombre"
+  },
+  "escucha": {
+   "lema": "escuchar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Prestar atenção ao que se ouve."
+   ],
+   "card": "p1676",
+   "wiki": "https://es.wiktionary.org/wiki/escuchar"
+  }
+ }
+}

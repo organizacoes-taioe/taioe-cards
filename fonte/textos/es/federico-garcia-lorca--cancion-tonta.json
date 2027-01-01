@@ -1,0 +1,514 @@
+{
+ "id": "federico-garcia-lorca/cancion-tonta",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Canción tonta",
+ "autor": "Federico García Lorca",
+ "ano": 1927,
+ "biblioteca": "/biblioteca/federico-garcia-lorca/cancion-tonta/",
+ "fonte": "https://es.wikisource.org/wiki/Canción_tonta",
+ "blocos": [
+  [
+   {
+    "t": "Mamá,",
+    "p": [
+     [
+      "Mamá",
+      "mamá"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "yo quiero ser de plata.",
+    "p": [
+     [
+      "yo",
+      "yo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quiero",
+      "quiero"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ser",
+      "ser"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "de",
+      "de"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "plata",
+      "plata"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "Hijo,",
+    "p": [
+     [
+      "Hijo",
+      "hijo"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "tendrás mucho frío.",
+    "p": [
+     [
+      "tendrás",
+      "tendrás"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mucho",
+      "mucho"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "frío",
+      "frío"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "Mamá.",
+    "p": [
+     [
+      "Mamá",
+      "mamá"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "Yo quiero ser de agua.",
+    "p": [
+     [
+      "Yo",
+      "yo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quiero",
+      "quiero"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ser",
+      "ser"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "de",
+      "de"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "agua",
+      "agua"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "Hijo,",
+    "p": [
+     [
+      "Hijo",
+      "hijo"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "tendrás mucho frío.",
+    "p": [
+     [
+      "tendrás",
+      "tendrás"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mucho",
+      "mucho"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "frío",
+      "frío"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "Mamá.",
+    "p": [
+     [
+      "Mamá",
+      "mamá"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "Bórdame en tu almohada.",
+    "p": [
+     [
+      "Bórdame",
+      "bórdame"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "en",
+      "en"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tu",
+      "tu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "almohada",
+      "almohada"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "¡Eso sí!",
+    "p": [
+     [
+      "¡",
+      null
+     ],
+     [
+      "Eso",
+      "eso"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sí",
+      "sí"
+     ],
+     [
+      "!",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "¡Ahora mismo!",
+    "p": [
+     [
+      "¡",
+      null
+     ],
+     [
+      "Ahora",
+      "ahora"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mismo",
+      "mismo"
+     ],
+     [
+      "!",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "mamá": {
+   "lema": "mamá",
+   "classe": "substantivo feminino",
+   "def": [
+    "Mulher com quem alguém tem uma relação filial."
+   ],
+   "card": "p1662",
+   "wiki": "https://es.wiktionary.org/wiki/mam%C3%A1"
+  },
+  "yo": {
+   "lema": "yo",
+   "classe": "pronome pessoal",
+   "def": [
+    "Usa-se para designar o falante como sujeito da frase."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/yo",
+   "defEn": "Pronoun: I.",
+   "manual": true
+  },
+  "quiero": {
+   "lema": "querer",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Ter o desejo de fazer algo."
+   ],
+   "card": "p377",
+   "wiki": "https://es.wiktionary.org/wiki/querer"
+  },
+  "ser": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "infinitivo",
+   "def": [
+    "Ter algo determinada natureza, propriedade ou qualidade estável."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  },
+  "de": {
+   "lema": "de",
+   "classe": "preposição",
+   "def": [
+    "Indica o material com que algo é feito."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/de",
+   "defEn": "Preposition: of (material): «de rosa y azucena», of rose and lily.",
+   "manual": true
+  },
+  "plata": {
+   "lema": "plata",
+   "classe": "substantivo feminino",
+   "def": [
+    "Metal precioso de cor branca brilhante; prata."
+   ],
+   "card": "p1314",
+   "wiki": "https://es.wiktionary.org/wiki/plata"
+  },
+  "hijo": {
+   "lema": "hijo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Pessoa, em relação a qualquer um de seus progenitores."
+   ],
+   "card": "p450",
+   "wiki": "https://es.wiktionary.org/wiki/hijo"
+  },
+  "tendrás": {
+   "lema": "tener",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 2ª pessoa do singular",
+   "def": [
+    "Usa-se para exprimir uma sensação."
+   ],
+   "card": "p354",
+   "wiki": "https://es.wiktionary.org/wiki/tener"
+  },
+  "mucho": {
+   "lema": "mucho",
+   "classe": "adjetivo indefinido",
+   "def": [
+    "Que abunda, ou é maior ou excede o corrente."
+   ],
+   "card": "p361",
+   "wiki": "https://es.wiktionary.org/wiki/mucho"
+  },
+  "frío": {
+   "lema": "frío",
+   "classe": "substantivo masculino",
+   "def": [
+    "Sensação que o corpo registra quando a temperatura exterior é menor que a dele."
+   ],
+   "card": "p447",
+   "wiki": "https://es.wiktionary.org/wiki/fr%C3%ADo"
+  },
+  "agua": {
+   "lema": "agua",
+   "classe": "substantivo feminino",
+   "def": [
+    "Substância transparente, inodora e insípida, que se encontra em estado líquido na temperatura e pressão padrão."
+   ],
+   "card": "p380",
+   "wiki": "https://es.wiktionary.org/wiki/agua"
+  },
+  "bórdame": {
+   "lema": "bordar",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do singular, com o pronome «me»",
+   "def": [
+    "Lavrar sobre qualquer tecido, com fio de seda, lã, prata, ouro etc., vários trabalhos."
+   ],
+   "card": "p1755",
+   "leitura": true,
+   "wiki": "https://es.wiktionary.org/wiki/bordar"
+  },
+  "en": {
+   "lema": "en",
+   "classe": "preposição",
+   "def": [
+    "Indica o lugar onde ocorre o fato ou a ação."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/en",
+   "defEn": "Preposition: in, on, at.",
+   "manual": true
+  },
+  "tu": {
+   "lema": "tu",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Variante de «tuyo» (teu), usada antes do substantivo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/tu",
+   "defEn": "Possessive: your.",
+   "manual": true
+  },
+  "almohada": {
+   "lema": "almohada",
+   "classe": "substantivo feminino",
+   "def": [
+    "Almofada alongada para apoiar a cabeça; travesseiro."
+   ],
+   "card": "p146",
+   "wiki": "https://es.wiktionary.org/wiki/almohada"
+  },
+  "eso": {
+   "lema": "eso",
+   "classe": "pronome",
+   "def": [
+    "Designa genericamente um fato, ideia ou oração já mencionados."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/eso",
+   "defEn": "Neuter demonstrative: that.",
+   "manual": true
+  },
+  "sí": {
+   "lema": "sí",
+   "classe": "advérbio",
+   "def": [
+    "Palavra usada para expressar afirmação."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/s%C3%AD",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Yes."
+  },
+  "ahora": {
+   "lema": "ahora",
+   "classe": "advérbio",
+   "def": [
+    "Neste instante, neste momento."
+   ],
+   "card": "p568",
+   "wiki": "https://es.wiktionary.org/wiki/ahora"
+  },
+  "mismo": {
+   "lema": "mismo",
+   "classe": "adjetivo indefinido",
+   "def": [
+    "Com pronomes pessoais e alguns advérbios, usa-se para enfatizar."
+   ],
+   "card": "p973",
+   "wiki": "https://es.wiktionary.org/wiki/mismo"
+  }
+ }
+}
