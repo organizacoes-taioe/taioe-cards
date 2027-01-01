@@ -57092,6 +57092,106 @@
        "p838",
        "p368"
       ]
+     },
+     {
+      "t": "Estoy aquí, con tu sueño;",
+      "p": [
+       [
+        "Estoy",
+        "estoy"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "aquí",
+        "aquí"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "con",
+        "con"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "tu",
+        "tu"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "sueño",
+        "sueño"
+       ],
+       [
+        ";",
+        null
+       ]
+      ],
+      "requer": [
+       "p358",
+       "p378",
+       "p1246"
+      ]
+     },
+     {
+      "t": "duerme, hijo mío, con fe.",
+      "p": [
+       [
+        "duerme",
+        "duerme"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "hijo",
+        "hijo"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "mío",
+        "mío"
+       ],
+       [
+        ", ",
+        null
+       ],
+       [
+        "con",
+        "con#2"
+       ],
+       [
+        " ",
+        null
+       ],
+       [
+        "fe",
+        "fe"
+       ],
+       [
+        ".",
+        null
+       ]
+      ],
+      "requer": [
+       "p387",
+       "p450",
+       "p1378"
+      ]
      }
     ]
    ],
@@ -57107,7 +57207,10 @@
     "p358",
     "p378",
     "p838",
-    "p368"
+    "p368",
+    "p1246",
+    "p387",
+    "p1378"
    ],
    "destinos": {
     "qué": {
@@ -57378,6 +57481,74 @@
      ],
      "wiki": "https://es.wiktionary.org/wiki/ver",
      "card": "p368"
+    },
+    "estoy": {
+     "lema": "estar",
+     "classe": "verbo",
+     "forma": "presente do indicativo, 1ª pessoa do singular",
+     "def": [
+      "Encontrar-se em determinado lugar, estado ou situação."
+     ],
+     "wiki": "https://es.wiktionary.org/wiki/estar",
+     "card": "p358"
+    },
+    "con": {
+     "lema": "con",
+     "classe": "preposição",
+     "def": [
+      "Em companhia de."
+     ],
+     "defEn": "Preposition: with.",
+     "wiki": "https://es.wiktionary.org/wiki/con",
+     "g": "gramatical"
+    },
+    "tu": {
+     "lema": "tu",
+     "classe": "adjetivo possessivo",
+     "def": [
+      "Variante de «tuyo» (teu), usada antes do substantivo."
+     ],
+     "defEn": "Possessive: your.",
+     "wiki": "https://es.wiktionary.org/wiki/tu",
+     "g": "gramatical"
+    },
+    "sueño": {
+     "lema": "sueño",
+     "classe": "substantivo masculino",
+     "def": [
+      "Ato de dormir; também, sucessão de imagens que se representam na fantasia durante o sono."
+     ],
+     "wiki": "https://es.wiktionary.org/wiki/sue%C3%B1o",
+     "card": "p1246"
+    },
+    "duerme": {
+     "lema": "dormir",
+     "classe": "verbo",
+     "forma": "imperativo, 2ª pessoa do singular",
+     "def": [
+      "Permanecer em estado de repouso do corpo, sem movimentos voluntários e com a consciência reduzida."
+     ],
+     "wiki": "https://es.wiktionary.org/wiki/dormir",
+     "card": "p387"
+    },
+    "con#2": {
+     "lema": "con",
+     "classe": "preposição",
+     "def": [
+      "Indica o meio ou o modo como se faz algo."
+     ],
+     "defEn": "With (the means or manner of doing something).",
+     "wiki": "https://es.wiktionary.org/wiki/con",
+     "g": "gramatical"
+    },
+    "fe": {
+     "lema": "fe",
+     "classe": "substantivo feminino",
+     "def": [
+      "Sistema de crenças de uma religião; confiança ou certeza no que se espera, convicção do que não se vê."
+     ],
+     "wiki": "https://es.wiktionary.org/wiki/fe",
+     "card": "p1378"
     }
    },
    "obra": "miguel-de-unamuno/madre-llevame-a-la-cama",

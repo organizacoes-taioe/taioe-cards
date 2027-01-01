@@ -359,6 +359,96 @@
       null
      ]
     ]
+   },
+   {
+    "t": "Estoy aquí, con tu sueño;",
+    "p": [
+     [
+      "Estoy",
+      "estoy"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "aquí",
+      "aquí"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "con",
+      "con"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tu",
+      "tu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sueño",
+      "sueño"
+     ],
+     [
+      ";",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "duerme, hijo mío, con fe.",
+    "p": [
+     [
+      "duerme",
+      "duerme"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "hijo",
+      "hijo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mío",
+      "mío"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "con",
+      "con#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fe",
+      "fe"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
    }
   ]
  ],
@@ -369,8 +459,8 @@
    "def": [
     "Supre o sujeito ou o objeto direto numa interrogação, ou o complemento de uma preposição."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/qu%C3%A9",
+   "g": "gramatical",
    "defEn": "Interrogative: what.",
    "manual": true
   },
@@ -390,8 +480,8 @@
    "def": [
     "Artigo definido masculino singular."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/el",
+   "g": "gramatical",
    "defEn": "Definite article: the (masculine).",
    "manual": true
   },
@@ -410,8 +500,8 @@
    "def": [
     "Adjetivo possessivo da primeira pessoa do singular; de mim."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/mi",
+   "g": "gramatical",
    "defEn": "Possessive: my.",
    "manual": true
   },
@@ -431,8 +521,8 @@
    "def": [
     "Refere-se a algo que está longe, no espaço ou no tempo, de quem fala e de quem escuta."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/aquel",
+   "g": "gramatical",
    "defEn": "Demonstrative: that.",
    "manual": true
   },
@@ -444,8 +534,8 @@
    ],
    "wiki": "https://es.wiktionary.org/wiki/no",
    "g": "gramatical",
-   "manual": true,
-   "defEn": "Adverb: no, not."
+   "defEn": "Adverb: no, not.",
+   "manual": true
   },
   "hijo": {
    "lema": "hijo",
@@ -463,8 +553,8 @@
    "def": [
     "Pronome possessivo de primeira pessoa (yo). Refere-se ao que é próprio ou pertence a mim."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/m%C3%ADo",
+   "g": "gramatical",
    "defEn": "Possessive pronoun: mine.",
    "manual": true
   },
@@ -494,8 +584,8 @@
    "def": [
     "Indica o material de que algo é feito."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/de",
+   "g": "gramatical",
    "defEn": "Of (the material something is made of).",
    "manual": true
   },
@@ -525,8 +615,8 @@
    "def": [
     "Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/que",
+   "g": "gramatical",
    "defEn": "Relative pronoun: that, which, who.",
    "manual": true
   },
@@ -536,8 +626,8 @@
    "def": [
     "Nenhuma coisa."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/nada",
+   "g": "gramatical",
    "defEn": "Pronoun: nothing.",
    "manual": true
   },
@@ -557,8 +647,8 @@
    "def": [
     "Indica a ausência, carência ou falta de algo."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/sin",
+   "g": "gramatical",
    "defEn": "Preposition: without.",
    "manual": true
   },
@@ -568,8 +658,8 @@
    "def": [
     "Nominativo e preposicional do pronome pessoal da terceira pessoa do singular no gênero masculino."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/%C3%A9l",
+   "g": "gramatical",
    "defEn": "Personal pronoun: he, him (subject, or after a preposition): «para él solo», for him alone.",
    "manual": true
   },
@@ -599,8 +689,8 @@
    "def": [
     "Possessivo da primeira pessoa (eu). Refere-se ao que é próprio ou pertence a mim."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/m%C3%ADo",
+   "g": "gramatical",
    "defEn": "Possessive: my, mine (feminine): «esta alma mía», this soul of mine.",
    "manual": true
   },
@@ -610,8 +700,8 @@
    "def": [
     "Introduz uma oração que explica a causa ou o motivo."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/porque",
+   "g": "gramatical",
    "defEn": "Conjunction: because.",
    "manual": true
   },
@@ -621,8 +711,8 @@
    "def": [
     "Pronome pessoal da segunda pessoa do singular, para os objetos direto e indireto."
    ],
-   "g": "gramatical",
    "wiki": "https://es.wiktionary.org/wiki/te",
+   "g": "gramatical",
    "defEn": "Pronoun: you, (to) you.",
    "manual": true
   },
@@ -645,6 +735,77 @@
    ],
    "card": "p368",
    "wiki": "https://es.wiktionary.org/wiki/ver"
+  },
+  "estoy": {
+   "lema": "estar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Encontrar-se em determinado lugar, estado ou situação."
+   ],
+   "card": "p358",
+   "wiki": "https://es.wiktionary.org/wiki/estar"
+  },
+  "con": {
+   "lema": "con",
+   "classe": "preposição",
+   "def": [
+    "Em companhia de."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/con",
+   "defEn": "Preposition: with.",
+   "manual": true
+  },
+  "tu": {
+   "lema": "tu",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Variante de «tuyo» (teu), usada antes do substantivo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/tu",
+   "defEn": "Possessive: your.",
+   "manual": true
+  },
+  "sueño": {
+   "lema": "sueño",
+   "classe": "substantivo masculino",
+   "def": [
+    "Ato de dormir; também, sucessão de imagens que se representam na fantasia durante o sono."
+   ],
+   "card": "p1246",
+   "wiki": "https://es.wiktionary.org/wiki/sue%C3%B1o"
+  },
+  "duerme": {
+   "lema": "dormir",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do singular",
+   "def": [
+    "Permanecer em estado de repouso do corpo, sem movimentos voluntários e com a consciência reduzida."
+   ],
+   "card": "p387",
+   "wiki": "https://es.wiktionary.org/wiki/dormir"
+  },
+  "con#2": {
+   "lema": "con",
+   "classe": "preposição",
+   "def": [
+    "Indica o meio ou o modo como se faz algo."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/con",
+   "defEn": "With (the means or manner of doing something).",
+   "manual": true
+  },
+  "fe": {
+   "lema": "fe",
+   "classe": "substantivo feminino",
+   "def": [
+    "Sistema de crenças de uma religião; confiança ou certeza no que se espera, convicção do que não se vê."
+   ],
+   "card": "p1378",
+   "wiki": "https://es.wiktionary.org/wiki/fe"
   }
  }
 }
