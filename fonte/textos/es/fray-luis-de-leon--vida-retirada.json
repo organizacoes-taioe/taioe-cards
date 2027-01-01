@@ -1,0 +1,514 @@
+{
+ "id": "fray-luis-de-leon/vida-retirada",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Vida retirada",
+ "autor": "Fray Luis de León",
+ "ano": null,
+ "biblioteca": "/biblioteca/fray-luis-de-leon/vida-retirada/",
+ "fonte": "https://es.wikisource.org/wiki/Vida_retirada",
+ "blocos": [
+  [
+   {
+    "t": "¡Qué descansada vida",
+    "p": [
+     [
+      "¡",
+      null
+     ],
+     [
+      "Qué",
+      "qué"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "descansada",
+      "descansada"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vida",
+      "vida"
+     ]
+    ]
+   },
+   {
+    "t": "la del que huye el mundanal ruido",
+    "p": [
+     [
+      "la",
+      "la#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "del",
+      "del"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "huye",
+      "huye"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mundanal",
+      "mundanal"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ruido",
+      "ruido"
+     ]
+    ]
+   },
+   {
+    "t": "y sigue la escondida",
+    "p": [
+     [
+      "y",
+      "y"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sigue",
+      "sigue"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "la",
+      "la"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "escondida",
+      "escondida"
+     ]
+    ]
+   },
+   {
+    "t": "senda por donde han ido",
+    "p": [
+     [
+      "senda",
+      "senda"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "por",
+      "por"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "donde",
+      "donde"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "han",
+      "han"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ido",
+      "ido"
+     ]
+    ]
+   },
+   {
+    "t": "los pocos sabios que en el mundo han sido!",
+    "p": [
+     [
+      "los",
+      "los"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "pocos",
+      "pocos"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sabios",
+      "sabios"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "que",
+      "que"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "en",
+      "en"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mundo",
+      "mundo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "han",
+      "han"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "sido",
+      "sido"
+     ],
+     [
+      "!",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "qué": {
+   "lema": "qué",
+   "classe": "advérbio exclamativo",
+   "def": [
+    "Numa exclamação, sublinha a intensidade ou a importância de um traço ou de uma qualidade."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/qu%C3%A9",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "How, what (in exclamations)."
+  },
+  "descansada": {
+   "lema": "descansado",
+   "classe": "adjetivo",
+   "forma": "feminino singular",
+   "def": [
+    "Fácil, cômodo."
+   ],
+   "card": "p1004",
+   "wiki": "https://en.wiktionary.org/wiki/descansado#Spanish",
+   "manual": true
+  },
+  "vida": {
+   "lema": "vida",
+   "classe": "substantivo feminino",
+   "def": [
+    "Tempo entre o nascimento e a morte de um ser orgânico."
+   ],
+   "card": "p1158",
+   "wiki": "https://es.wiktionary.org/wiki/vida"
+  },
+  "la#2": {
+   "lema": "la",
+   "classe": "pronome demonstrativo",
+   "forma": "feminino singular",
+   "def": [
+    "Pronome feminino: aquela."
+   ],
+   "g": "gramatical",
+   "defEn": "Pronoun: her, it (direct object).",
+   "manual": true
+  },
+  "del": {
+   "lema": "del",
+   "classe": "contração",
+   "def": [
+    "Contração da preposição «de» com o artigo «el»."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/del",
+   "defEn": "Contraction of «de» + «el»: of the.",
+   "manual": true
+  },
+  "que": {
+   "lema": "que",
+   "classe": "pronome relativo",
+   "def": [
+    "Palavra usada para fazer referência a uma palavra ou frase expressa antes, o antecedente, ligando-a a uma ideia que será expressa depois."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/que",
+   "defEn": "Relative pronoun: that, which, who.",
+   "manual": true
+  },
+  "huye": {
+   "lema": "huir",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Afastar-se depressa de um perigo."
+   ],
+   "card": "p720",
+   "wiki": "https://es.wiktionary.org/wiki/huir"
+  },
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "mundanal": {
+   "lema": "mundanal",
+   "classe": "adjetivo",
+   "def": [
+    "Mundano, do mundo."
+   ],
+   "card": "p1759",
+   "leitura": true,
+   "wiki": "https://en.wiktionary.org/wiki/mundanal#Spanish"
+  },
+  "ruido": {
+   "lema": "ruido",
+   "classe": "substantivo masculino",
+   "def": [
+    "Som, em especial o que é forte e desagradável."
+   ],
+   "card": "p682",
+   "wiki": "https://es.wiktionary.org/wiki/ruido"
+  },
+  "y": {
+   "lema": "y",
+   "classe": "conjunção",
+   "def": [
+    "Conjunção copulativa que une palavras ou orações."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/y",
+   "defEn": "Conjunction: and.",
+   "manual": true
+  },
+  "sigue": {
+   "lema": "seguir",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ir atrás dos passos de alguém ou de algo."
+   ],
+   "card": "p406",
+   "wiki": "https://es.wiktionary.org/wiki/seguir"
+  },
+  "la": {
+   "lema": "la",
+   "classe": "artigo definido",
+   "forma": "feminino singular",
+   "def": [
+    "Artigo definido feminino singular. Antecede substantivos femininos, indicando que devem ser tomados como informação conhecida."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/la",
+   "defEn": "Definite article: the (feminine).",
+   "manual": true
+  },
+  "escondida": {
+   "lema": "escondido",
+   "classe": "adjetivo",
+   "forma": "feminino singular",
+   "def": [
+    "Que não está visível ou não é evidente."
+   ],
+   "card": "p1666",
+   "wiki": "https://es.wiktionary.org/wiki/escondido",
+   "manual": true
+  },
+  "senda": {
+   "lema": "senda",
+   "classe": "substantivo feminino",
+   "def": [
+    "Caminho estreito por onde só podem circular pessoas a pé ou animais pequenos."
+   ],
+   "card": "p913",
+   "wiki": "https://es.wiktionary.org/wiki/senda"
+  },
+  "por": {
+   "lema": "por",
+   "classe": "preposição",
+   "def": [
+    "Indica o lugar por onde se passa."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/por",
+   "defEn": "Through, along.",
+   "manual": true
+  },
+  "donde": {
+   "lema": "donde",
+   "classe": "advérbio relativo",
+   "def": [
+    "Indica o sítio da ação ou do fato."
+   ],
+   "wiki": "https://es.wiktionary.org/wiki/donde",
+   "g": "gramatical",
+   "manual": true,
+   "defEn": "Relative adverb: where: «en parte donde nadie parecía», in a place where no one appeared."
+  },
+  "han": {
+   "lema": "haber",
+   "classe": "verbo auxiliar",
+   "forma": "presente do indicativo, 3ª pessoa do plural",
+   "def": [
+    "Combina-se com o particípio de outros verbos para conjugá-los nos tempos compostos."
+   ],
+   "card": "p352",
+   "wiki": "https://es.wiktionary.org/wiki/haber"
+  },
+  "ido": {
+   "lema": "ir",
+   "classe": "verbo",
+   "forma": "particípio passado",
+   "def": [
+    "Deslocar-se de um lugar a outro, afastando-se de quem fala."
+   ],
+   "card": "p355",
+   "wiki": "https://es.wiktionary.org/wiki/ir"
+  },
+  "los": {
+   "lema": "los",
+   "classe": "artigo definido",
+   "forma": "masculino plural",
+   "def": [
+    "Artigo definido masculino plural."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/los",
+   "defEn": "Definite article: the (masculine plural).",
+   "manual": true
+  },
+  "pocos": {
+   "lema": "poco",
+   "classe": "adjetivo",
+   "forma": "masculino plural",
+   "def": [
+    "Em pequena quantidade; pouco."
+   ],
+   "card": "p405",
+   "wiki": "https://es.wiktionary.org/wiki/poco"
+  },
+  "sabios": {
+   "lema": "sabio",
+   "classe": "substantivo masculino",
+   "forma": "plural",
+   "def": [
+    "Pessoa que possui sabedoria."
+   ],
+   "card": "p1667",
+   "wiki": "https://es.wiktionary.org/wiki/sabio"
+  },
+  "en": {
+   "lema": "en",
+   "classe": "preposição",
+   "def": [
+    "Indica o lugar onde ocorre o fato ou a ação."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/en",
+   "defEn": "Preposition: in, on, at.",
+   "manual": true
+  },
+  "mundo": {
+   "lema": "mundo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Conjunto de tudo o que existe."
+   ],
+   "card": "p985",
+   "wiki": "https://es.wiktionary.org/wiki/mundo"
+  },
+  "sido": {
+   "lema": "ser",
+   "classe": "verbo",
+   "forma": "particípio passado",
+   "def": [
+    "Estar em algum lugar ou situação."
+   ],
+   "card": "p351",
+   "wiki": "https://es.wiktionary.org/wiki/ser"
+  }
+ }
+}

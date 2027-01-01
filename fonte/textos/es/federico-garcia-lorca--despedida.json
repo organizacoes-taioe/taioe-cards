@@ -1,0 +1,496 @@
+{
+ "id": "federico-garcia-lorca/despedida",
+ "idioma": "es",
+ "tipo": "poema",
+ "titulo": "Despedida",
+ "autor": "Federico García Lorca",
+ "ano": 1927,
+ "biblioteca": "/biblioteca/federico-garcia-lorca/despedida/",
+ "fonte": "https://es.wikisource.org/wiki/Canciones",
+ "blocos": [
+  [
+   {
+    "t": "Si muero,",
+    "p": [
+     [
+      "Si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "muero",
+      "muero"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "dejad el balcón abierto.",
+    "p": [
+     [
+      "dejad",
+      "dejad"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "balcón",
+      "balcón"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "abierto",
+      "abierto"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "El niño come naranjas.",
+    "p": [
+     [
+      "El",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "niño",
+      "niño"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "come",
+      "come"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "naranjas",
+      "naranjas"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "(Desde mi balcón lo veo).",
+    "p": [
+     [
+      "(",
+      null
+     ],
+     [
+      "Desde",
+      "desde"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mi",
+      "mi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "balcón",
+      "balcón"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lo",
+      "lo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "veo",
+      "veo"
+     ],
+     [
+      ").",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "El segador siega el trigo.",
+    "p": [
+     [
+      "El",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "segador",
+      "segador"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "siega",
+      "siega"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "trigo",
+      "trigo"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "(Desde mi balcón lo siento).",
+    "p": [
+     [
+      "(",
+      null
+     ],
+     [
+      "Desde",
+      "desde"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mi",
+      "mi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "balcón",
+      "balcón"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "lo",
+      "lo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "siento",
+      "siento"
+     ],
+     [
+      ").",
+      null
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "t": "¡Si muero,",
+    "p": [
+     [
+      "¡",
+      null
+     ],
+     [
+      "Si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "muero",
+      "muero"
+     ],
+     [
+      ",",
+      null
+     ]
+    ]
+   },
+   {
+    "t": "dejad el balcón abierto!",
+    "p": [
+     [
+      "dejad",
+      "dejad"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "el",
+      "el"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "balcón",
+      "balcón"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "abierto",
+      "abierto"
+     ],
+     [
+      "!",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "def": [
+    "Introduz uma condição ou uma hipótese."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/si",
+   "defEn": "Conjunction: if.",
+   "manual": true
+  },
+  "muero": {
+   "lema": "morir",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Chegar ao fim da vida."
+   ],
+   "card": "p546",
+   "wiki": "https://es.wiktionary.org/wiki/morir"
+  },
+  "dejad": {
+   "lema": "dejar",
+   "classe": "verbo",
+   "forma": "imperativo, 2ª pessoa do plural",
+   "def": [
+    "Fazer com que algo não seja tocado nem mude."
+   ],
+   "card": "p365",
+   "wiki": "https://es.wiktionary.org/wiki/dejar"
+  },
+  "el": {
+   "lema": "el",
+   "classe": "artigo definido",
+   "def": [
+    "Artigo definido masculino singular."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/el",
+   "defEn": "Definite article: the (masculine).",
+   "manual": true
+  },
+  "balcón": {
+   "lema": "balcón",
+   "classe": "substantivo masculino",
+   "def": [
+    "Vão aberto na parede de um edifício desde o chão do quarto, que se prolonga para fora e é protegido por grade ou mureta; sacada."
+   ],
+   "card": "p617",
+   "wiki": "https://es.wiktionary.org/wiki/balc%C3%B3n"
+  },
+  "abierto": {
+   "lema": "abierto",
+   "classe": "adjetivo",
+   "def": [
+    "Que permite o acesso ao seu interior ou a passagem através dele."
+   ],
+   "card": "p410",
+   "wiki": "https://es.wiktionary.org/wiki/abierto",
+   "manual": true
+  },
+  "niño": {
+   "lema": "niño",
+   "classe": "substantivo masculino",
+   "def": [
+    "Ser humano de pouca idade, em especial o que não chegou à puberdade."
+   ],
+   "card": "p106",
+   "wiki": "https://es.wiktionary.org/wiki/ni%C3%B1o"
+  },
+  "come": {
+   "lema": "comer",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Ingerir ou tomar alimentos."
+   ],
+   "card": "p364",
+   "wiki": "https://es.wiktionary.org/wiki/comer"
+  },
+  "naranjas": {
+   "lema": "naranja",
+   "classe": "substantivo feminino",
+   "forma": "plural",
+   "def": [
+    "Laranja, o fruto cítrico da laranjeira."
+   ],
+   "card": "p530",
+   "wiki": "https://es.wiktionary.org/wiki/naranja"
+  },
+  "desde": {
+   "lema": "desde",
+   "classe": "preposição",
+   "def": [
+    "Indica o ponto, no espaço ou no tempo, de onde algo parte ou começa."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/desde",
+   "defEn": "Preposition: from, since.",
+   "manual": true
+  },
+  "mi": {
+   "lema": "mi",
+   "classe": "adjetivo possessivo",
+   "def": [
+    "Adjetivo possessivo da primeira pessoa do singular; de mim."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/mi",
+   "defEn": "Possessive: my.",
+   "manual": true
+  },
+  "lo": {
+   "lema": "lo",
+   "classe": "pronome pessoal",
+   "forma": "masculino singular",
+   "def": [
+    "Pronome átono de 3ª pessoa do singular, objeto direto: o."
+   ],
+   "g": "gramatical",
+   "wiki": "https://es.wiktionary.org/wiki/lo",
+   "defEn": "Pronoun: him, it, them (direct object).",
+   "manual": true
+  },
+  "veo": {
+   "lema": "ver",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Perceber com os olhos."
+   ],
+   "card": "p368",
+   "wiki": "https://es.wiktionary.org/wiki/ver"
+  },
+  "segador": {
+   "lema": "segador",
+   "classe": "substantivo masculino",
+   "def": [
+    "Ceifeiro, aquele que faz a colheita."
+   ],
+   "card": "p1756",
+   "leitura": true,
+   "wiki": "https://en.wiktionary.org/wiki/segador#Spanish"
+  },
+  "siega": {
+   "lema": "segar",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "def": [
+    "Cortar searas ou erva com a foice, a gadanha ou uma máquina própria."
+   ],
+   "card": "p1757",
+   "leitura": true,
+   "wiki": "https://es.wiktionary.org/wiki/segar"
+  },
+  "trigo": {
+   "lema": "trigo",
+   "classe": "substantivo masculino",
+   "def": [
+    "Planta da família das gramíneas, cultivada por seus grãos, com que se faz farinha."
+   ],
+   "card": "p1663",
+   "wiki": "https://es.wiktionary.org/wiki/trigo"
+  },
+  "siento": {
+   "lema": "sentir",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "def": [
+    "Perceber por meio do ouvido."
+   ],
+   "card": "p470",
+   "wiki": "https://es.wiktionary.org/wiki/sentir"
+  }
+ }
+}
