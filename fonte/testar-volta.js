@@ -23,6 +23,22 @@ ok(p({ vistas: 4, acertos: 4, erros: 0 }, 5) > p({ vistas: 30, acertos: 30, erro
 ok(p({ ultima: ha(400) }, 3) > p({ ultima: ha(40) }, 3), 'depois do teto o tempo ainda conta');
 ok(M.taxaDeErro(card('a', { erros: 0 })) === 0 && M.taxaDeErro(card('a', { errosSeguidos: 2, seguidas: 0 })) >= 0.75, 'a taxa de erro');
 
+/* depois de um erro: nas vivas, 1/10 da maior espera; nas mortas, o piso (01/01/2027) */
+const errou = { errosSeguidos: 1, seguidas: 0 };
+const quase = (a, b) => Math.abs(a - b) < 1e-9 * Math.max(a, b);
+ok(p(Object.assign({ ultima: ha(0.3) }, errou), 14) < p(Object.assign({ ultima: ha(0.3) }, errou), 0.1) / 50, 'quem aguentou 14 dias e errou não volta em horas');
+ok(p(Object.assign({ ultima: ha(3) }, errou), 30) > 50 * p({ ultima: ha(3) }, 30), 'mas volta bem antes de quem não errou');
+M.usarEscada('mortas');
+ok(quase(p(Object.assign({ ultima: ha(0.3) }, errou), 14), p(Object.assign({ ultima: ha(0.3) }, errou), 0)), 'nas mortas, depois do erro a maior espera não conta');
+M.usarEscada('vivas');
+
+/* os últimos respondidos saem das datas: valem também com o app reaberto */
+const recentes = {};
+for (let i = 0; i < 10; i++) recentes['r' + i] = card('r' + i, { ultima: ha(10 - i) });
+recentes.nunca = card('nunca', { vistas: 0, ultima: undefined });
+assert.deepStrictEqual(M.ultimosRespondidos(recentes), ['r4', 'r5', 'r6', 'r7', 'r8', 'r9']); n++;
+ok(M.ultimosRespondidos({}).length === 0, 'sem resposta nenhuma, lista vazia');
+
 /* quem está na volta */
 ok(M.naVolta(card('a')) && M.naVolta(card('a', { etapa: 'inversa-multipla' })) && !M.naVolta(card('a', { etapa: 'escrita' })), 'nas vivas, a volta começa quando a ida fecha');
 ok(!M.naVolta(card('a', { vistas: 0 })), 'card nunca visto não está na volta');

@@ -2613,7 +2613,8 @@ window.Motor = (function () {
     teto: 4,              // …até o quádruplo da espera; daí em diante, em linha reta
     pisoDias: 0.02,       // a maior espera conta pelo menos meia hora
     frescoDias: 1,        // «fresco»: ainda sem acerto depois de um dia de espera
-    frescosNaMeta: 60     // a meta de card novo, nas vivas: a da ida mais estes frescos
+    frescosNaMeta: 60,    // a meta de card novo, nas vivas: a da ida mais estes frescos
+    parteDepoisDoErro: 0.1 // nas vivas, depois de um erro a espera conta por 1/10 da maior
   };
   const DIA_MS = 864e5;
 
@@ -2638,11 +2639,23 @@ window.Motor = (function () {
 
   function pesoNaVolta(est, espera, agoraMs) {
     const parado = Math.max(0, (agoraMs - (Date.parse(est.ultima) || 0)) / DIA_MS);
-    /* quem errou da última vez volta logo: a espera dele, para o sorteio, é o piso (a maior espera
-       guardada não cai, e a cor no gráfico fica) */
-    const x = parado / (est.errosSeguidos ? SORTEIO.pisoDias : Math.max(espera || 0, SORTEIO.pisoDias));
+    /* quem errou da última vez volta antes, mas não esquece o que já aguentou: nas vivas, a espera
+       dele, para o sorteio, é 1/10 da maior (pedido do Gere, 01/01/2027, no p112: o card sabido por
+       muito tempo voltava em horas); nas mortas, é o piso. A maior espera guardada não cai, e a cor
+       no gráfico fica. */
+    const parte = est.errosSeguidos ? (ESCADA === 'mortas' ? 0 : SORTEIO.parteDepoisDoErro) : 1;
+    const x = parado / Math.max((espera || 0) * parte, SORTEIO.pisoDias);
     const tempo = Math.pow(Math.min(x, SORTEIO.teto), SORTEIO.expoente) * (x > SORTEIO.teto ? x / SORTEIO.teto : 1);
     return (1 + SORTEIO.kErro * taxaDeErro(est)) * (1 + SORTEIO.kVistas / (3 + (est.vistas || 0))) * Math.max(tempo, 0.0004);
+  }
+
+  /* Os últimos respondidos, do mais antigo ao mais recente: o card da volta não repete antes do
+     intervalo mínimo. Saem da data de cada card, e não de uma lista na memória, que se perdia ao
+     reabrir o app ou trocar de língua (01/01/2027). */
+  function ultimosRespondidos(estados) {
+    const ids = [];
+    for (const id in estados) if (estados[id] && estados[id].vistas && estados[id].ultima) ids.push(id);
+    return ids.sort((a, b) => Date.parse(estados[a].ultima) - Date.parse(estados[b].ultima)).slice(-INTERVALO_MINIMO);
   }
 
   /* O sorteio: devolve o id, ou null se a lista está vazia. */
@@ -5287,7 +5300,7 @@ window.Motor = (function () {
     tempoConfiavel, MS_ABANDONO,
     contarDirecoes,
     filaDe, chancesDasFilas, chanceDoNovo, chanceDaIda, chanceDoProximoNovo, escolherProximo,
-    usarDegraus, semDegraus, SORTEIO, taxaDeErro, naVolta, pesoNaVolta, sortearDaVolta, contarFrescos,
+    usarDegraus, semDegraus, SORTEIO, taxaDeErro, naVolta, pesoNaVolta, sortearDaVolta, ultimosRespondidos, contarFrescos,
     CHANCE_NA_META, CHANCE_POR_CARD, CHANCE_MINIMA, CHANCE_MAXIMA,
     urgencia, cumpriu, escolherNaFila, podeVoltar, INTERVALO_MINIMO, vezDoDominado, ESPACO_DOMINADO,
     ALVO_IDA_MIN, ALVO_IDA_MAX, alvoDaFila, acertoRecente, atrasadoQueFura,

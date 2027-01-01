@@ -902,8 +902,6 @@ window.TaioeCardsApp = function (ctx) {
     const r = progresso.esperas && progresso.esperas[id];
     return r && r.length ? r[r.length - 1][1] : 0;
   }
-  /* os últimos respondidos: o card da volta não repete antes do intervalo mínimo */
-  let ultimosRespondidos = [];
 
   /* ═══════════════ telas ═══════════════ */
 
@@ -1465,7 +1463,9 @@ window.TaioeCardsApp = function (ctx) {
     if (Motor.semDegraus()) {
       const listas = (TRILHAS ? progresso.filaEsPt : []).concat(progresso.filaPtEs, progresso.dominados);
       c.todosDaVolta = listas.filter(id => Motor.naVolta(progresso.cards[id]));
-      c.volta = c.todosDaVolta.filter(id => livre(id) && ultimosRespondidos.indexOf(id) < 0);
+      const recentes = Motor.ultimosRespondidos(progresso.cards);
+      c.ultimo = recentes[recentes.length - 1];
+      c.volta = c.todosDaVolta.filter(id => livre(id) && recentes.indexOf(id) < 0);
       c.esperaDe = esperaDe;
     }
     /* a palavra que um texto ativo espera pesa mais, na ida e (latim) na volta: Motor.pesosDosTextos */
@@ -1513,8 +1513,7 @@ window.TaioeCardsApp = function (ctx) {
     /* sem degraus e nada pronto: o sorteio da volta sem o intervalo mínimo (menos o card que
        acabou de sair, se houver outro) */
     if (c.todosDaVolta && c.todosDaVolta.length) {
-      const ultimo = ultimosRespondidos[ultimosRespondidos.length - 1];
-      const outros = c.todosDaVolta.filter(id => id !== ultimo);
+      const outros = c.todosDaVolta.filter(id => id !== c.ultimo);
       const id = Motor.sortearDaVolta(outros.length ? outros : c.todosDaVolta, estadoDe, esperaDe, Date.now());
       retirarDasFilas(id);
       return id;
@@ -2884,7 +2883,6 @@ window.TaioeCardsApp = function (ctx) {
         if (Sinc && Sinc.espera) Sinc.espera(id, relogioAntes + 1, dias);
       }
     }
-    ultimosRespondidos = ultimosRespondidos.concat([id]).slice(-Motor.INTERVALO_MINIMO);
     /* Para o painel: o dia, a hora e o tempo desta resposta, e — se era a
        revisão de um dominado — se a memória aguentou a espera daquele degrau.
        A confirmação do presumido fica fora da retenção: ela não mede espera

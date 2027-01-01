@@ -18,7 +18,7 @@
    real do Gere em 19/12/2026, resumido em faixas (--zero começa sem card nenhum).
 
    Uso: node fonte/simular-volta.js [--dias=60] [--pausa=30] [--ida=50] [--latim] [--zero]
-                                    [--semente=11] [--exp=2] [--todos]
+                                    [--semente=11] [--exp=2] [--depois=10] [--todos]
    ──────────────────────────────────────────────────────────────── */
 'use strict';
 const arg = (n, p) => { const a = process.argv.find(x => x.startsWith('--' + n + '=')); return a ? Number(a.split('=')[1]) : p; };
@@ -26,6 +26,7 @@ const tem = n => process.argv.includes('--' + n);
 const DIAS = arg('dias', 60), PAUSA = arg('pausa', 0), LATIM = tem('latim'), ZERO = tem('zero'), TODOS = tem('todos');
 const PARTE_DA_IDA = arg('ida', 40) / 100;      // das revisões, quanto vai para a ida (quando há card pronto)
 const K_ERRO = arg('kerro', 6), MEMORIA = 0.7, K_NOVO = arg('knovo', 3), EXP_T = arg('exp', 2), TETO_X = arg('teto', 4), PISO_S = arg('piso', 0.02), PISO_T = 0.0004, EXP_ALEM = arg('alem', 1);
+const DEPOIS = arg('depois', LATIM ? 0 : 10) / 100;   // depois de um erro, que parte da maior espera conta (0: só o piso)
 const META = LATIM ? 60 : 40, MINIMO_ENTRE = 6;
 const REGULA = arg('regula', LATIM ? 60 : 100);   // meta de ida + frescos (0: só a ida, sem regulador)
 
@@ -63,7 +64,7 @@ function chanceDeNovo() {
   return Math.min(0.5, Math.max(0.05, 0.15 + 0.02 * (META - em)));
 }
 function peso(c) {
-  const x = Math.max(0, AGORA - c.ultima) / (c.errou ? PISO_S : Math.max(c.S, PISO_S));   // quem errou da última vez volta logo
+  const x = Math.max(0, AGORA - c.ultima) / Math.max(c.S * (c.errou ? DEPOIS : 1), PISO_S);   // quem errou da última vez volta antes
   return (1 + K_ERRO * c.e) * (1 + K_NOVO / (1 + c.n)) * Math.max(PISO_T, Math.pow(Math.min(x, TETO_X), EXP_T) * (x > TETO_X ? Math.pow(x / TETO_X, EXP_ALEM) : 1));
 }
 function sortearDaVolta() {
@@ -80,11 +81,12 @@ function acerta(c) {
   return rnd() < (c.n < 2 ? 0.87 : 1) * (0.55 + 0.42 * Math.exp(-w / (6 * c.m * c.f)));
 }
 
-const medidas = { x: [], porS: {}, intervalos: {} };
+const medidas = { x: [], porS: {}, intervalos: {}, erro: {} };
 const classe = S => S < 1 ? '0 (fresco)' : S < 4 ? '1–4 d' : S < 8 ? '4–8 d' : S < 20 ? '8–20 d' : S < 45 ? '20–45 d' : S < 90 ? '45–90 d' : '90+ d';
 function responderNaVolta(c, medir) {
   const w = AGORA - c.ultima, ok = acerta(c);
   if (medir) {
+    if (c.errou) { const g = medidas.erro[classe(c.S)] || (medidas.erro[classe(c.S)] = { w: [], ok: 0 }); g.w.push(w); if (ok) g.ok++; }
     const k = classe(c.S); const g = medidas.porS[k] || (medidas.porS[k] = { n: 0, ok: 0, w: 0 });
     g.n++; g.w += w; if (ok) g.ok++;
   }
@@ -151,5 +153,7 @@ if (PAUSA) { resumo('10 dias depois da pausa', linhas.filter(r => r.depois).slic
 else resumo('dias 31 em diante', linhas.filter(r => r.d > 30));
 console.log('\nna volta, por maior espera com acerto (do dia 21 em diante): respostas, espera média de fato, acerto');
 ['0 (fresco)', '1–4 d', '4–8 d', '8–20 d', '20–45 d', '45–90 d', '90+ d'].forEach(k => { const g = medidas.porS[k]; if (g) console.log('  ' + k.padEnd(12) + pad(g.n, 6) + '  esperou ' + pad((g.w / g.n).toFixed(1), 6) + ' d  acerto ' + pad(Math.round(100 * g.ok / g.n), 3) + '%'); });
+console.log('depois de um erro, por maior espera: respostas, espera mediana, acerto');
+Object.keys(medidas.erro).forEach(k => { const g = medidas.erro[k], w = g.w.sort((a, b) => a - b); console.log('  ' + k.padEnd(12) + pad(w.length, 6) + '  esperou ' + pad(w[w.length >> 1].toFixed(1), 6) + ' d  acerto ' + pad(Math.round(100 * g.ok / w.length), 3) + '%'); });
 const cont = {}; volta.forEach(c => { const k = classe(c.S); cont[k] = (cont[k] || 0) + 1; });
 console.log('no fim, cards na volta por maior espera: ' + ['0 (fresco)', '1–4 d', '4–8 d', '8–20 d', '20–45 d', '45–90 d', '90+ d'].map(k => k + ': ' + (cont[k] || 0)).join(' · '));
