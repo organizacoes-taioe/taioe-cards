@@ -1,0 +1,163 @@
+{
+ "id": "vulgata/domine-ad-quem-ibimus",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Domine, ad quem ibimus?",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 184,
+ "fonte": "Vulgata Clementina, Io 6,69",
+ "blocos": [
+  [
+   {
+    "t": "Domine, ad quem ibimus?",
+    "p": [
+     [
+      "Domine",
+      "domine"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "ad",
+      "ad"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quem",
+      "quem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ibimus",
+      "ibimus"
+     ],
+     [
+      "?",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v053",
+     "la-v580"
+    ]
+   },
+   {
+    "t": "Verba vitae aeternae habes.",
+    "p": [
+     [
+      "Verba",
+      "verba"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vitae",
+      "vitae"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "aeternae",
+      "aeternae"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "habes",
+      "habes"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v771",
+     "la-v052",
+     "la-v1037"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "domine": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "vocativo singular",
+   "funcao": "a quem ele fala: Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "ad": {
+   "lema": "ad",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p178",
+   "wiki": "https://en.wiktionary.org/wiki/ad#Latin"
+  },
+  "quem": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "acusativo masculino singular",
+   "funcao": "depois de ad: quem",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "ibimus": {
+   "lema": "eo",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 1ª pessoa do plural",
+   "funcao": "iremos",
+   "card": "la-p977",
+   "wiki": "https://en.wiktionary.org/wiki/eo#Latin"
+  },
+  "verba": {
+   "lema": "verbum",
+   "classe": "substantivo neutro",
+   "forma": "acusativo plural",
+   "funcao": "objeto de habes: as palavras",
+   "card": "la-p057",
+   "wiki": "https://en.wiktionary.org/wiki/verbum#Latin"
+  },
+  "vitae": {
+   "lema": "vita",
+   "classe": "substantivo feminino",
+   "forma": "genitivo singular",
+   "funcao": "de quê: da vida",
+   "card": "la-p011",
+   "wiki": "https://en.wiktionary.org/wiki/vita#Latin"
+  },
+  "aeternae": {
+   "lema": "aeternus",
+   "classe": "adjetivo",
+   "forma": "genitivo feminino singular",
+   "funcao": "concorda com vitae: eterna",
+   "card": "la-p452",
+   "wiki": "https://en.wiktionary.org/wiki/aeternus#Latin"
+  },
+  "habes": {
+   "lema": "habeo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "tens",
+   "card": "la-p504",
+   "wiki": "https://en.wiktionary.org/wiki/habeo#Latin"
+  }
+ }
+}

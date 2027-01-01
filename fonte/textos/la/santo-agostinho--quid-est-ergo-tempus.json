@@ -1,0 +1,270 @@
+{
+ "id": "santo-agostinho/quid-est-ergo-tempus",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Quid est ergo tempus?",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/quid-est-ergo-tempus/",
+ "ordem": 172,
+ "fonte": "Confissões, XI,14,17",
+ "blocos": [
+  [
+   {
+    "t": "Quid est ergo tempus?",
+    "p": [
+     [
+      "Quid",
+      "quid"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "est",
+      "est"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ergo",
+      "ergo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "tempus",
+      "tempus"
+     ],
+     [
+      "?",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v514",
+     "la-v010"
+    ]
+   },
+   {
+    "t": "Si nemo ex me quaerat, scio;",
+    "p": [
+     [
+      "Si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nemo",
+      "nemo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ex",
+      "ex"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "me",
+      "me"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quaerat",
+      "quaerat"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "scio",
+      "scio"
+     ],
+     [
+      ";",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v043"
+    ]
+   },
+   {
+    "t": "si quaerenti explicare velim, nescio.",
+    "p": [
+     [
+      "si",
+      "si"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quaerenti",
+      "quaerenti"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "explicare",
+      "explicare"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "velim",
+      "velim"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "nescio",
+      "nescio"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v815"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "quid": {
+   "lema": "quis",
+   "classe": "pronome",
+   "forma": "nominativo neutro singular",
+   "funcao": "predicativo de tempus: o que",
+   "card": "la-p236",
+   "wiki": "https://en.wiktionary.org/wiki/quis#Latin"
+  },
+  "est": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "ergo": {
+   "lema": "ergo",
+   "classe": "advérbio",
+   "funcao": "então",
+   "card": "la-p135",
+   "wiki": "https://en.wiktionary.org/wiki/ergo#Latin"
+  },
+  "tempus": {
+   "lema": "tempus",
+   "classe": "substantivo neutro",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est: o tempo",
+   "card": "la-p126",
+   "wiki": "https://en.wiktionary.org/wiki/tempus#Latin"
+  },
+  "si": {
+   "lema": "si",
+   "classe": "conjunção",
+   "funcao": "se",
+   "card": "la-p154",
+   "wiki": "https://en.wiktionary.org/wiki/si#Latin"
+  },
+  "nemo": {
+   "lema": "nemo",
+   "classe": "pronome",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de quaerat: ninguém",
+   "card": "la-p901",
+   "wiki": "https://en.wiktionary.org/wiki/nemo#Latin"
+  },
+  "ex": {
+   "lema": "ex",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p313",
+   "wiki": "https://en.wiktionary.org/wiki/ex#Latin"
+  },
+  "me": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "ablativo singular",
+   "funcao": "depois de ex: a mim",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "quaerat": {
+   "lema": "quaero",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 3ª pessoa do singular",
+   "funcao": "pergunte",
+   "card": "la-p251",
+   "wiki": "https://en.wiktionary.org/wiki/quaero#Latin"
+  },
+  "scio": {
+   "lema": "scio",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "sei",
+   "card": "la-p252",
+   "wiki": "https://en.wiktionary.org/wiki/scio#Latin"
+  },
+  "quaerenti": {
+   "lema": "quaero",
+   "classe": "verbo",
+   "forma": "particípio presente, dativo masculino singular",
+   "funcao": "substantivado, a quem: a quem pergunta",
+   "card": "la-p251",
+   "wiki": "https://en.wiktionary.org/wiki/quaero#Latin"
+  },
+  "explicare": {
+   "lema": "explico",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "objeto de velim: explicar",
+   "card": "la-p1413",
+   "wiki": "https://en.wiktionary.org/wiki/explico#Latin"
+  },
+  "velim": {
+   "lema": "volo",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 1ª pessoa do singular",
+   "funcao": "queira",
+   "card": "la-p155",
+   "wiki": "https://en.wiktionary.org/wiki/volo#Latin"
+  },
+  "nescio": {
+   "lema": "nescio",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "não sei",
+   "card": "la-p168",
+   "wiki": "https://en.wiktionary.org/wiki/nescio#Latin"
+  }
+ }
+}

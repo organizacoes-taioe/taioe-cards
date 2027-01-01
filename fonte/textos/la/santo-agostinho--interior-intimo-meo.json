@@ -1,0 +1,187 @@
+{
+ "id": "santo-agostinho/interior-intimo-meo",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Interior intimo meo",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/interior-intimo-meo/",
+ "ordem": 165,
+ "fonte": "Confissões, III,6,11",
+ "blocos": [
+  [
+   {
+    "t": "Tu autem eras interior intimo meo",
+    "p": [
+     [
+      "Tu",
+      "tu"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "autem",
+      "autem"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eras",
+      "eras"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "interior",
+      "interior"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "intimo",
+      "intimo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "meo",
+      "meo"
+     ]
+    ],
+    "flexoes": [
+     "la-v015",
+     "la-v534"
+    ]
+   },
+   {
+    "t": "et superior summo meo.",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "superior",
+      "superior"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "summo",
+      "summo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "meo",
+      "meo#2"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v534"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "tu": {
+   "lema": "tu",
+   "classe": "pronome",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de eras: tu",
+   "card": "la-p007",
+   "wiki": "https://en.wiktionary.org/wiki/tu#Latin"
+  },
+  "autem": {
+   "lema": "autem",
+   "classe": "conjunção",
+   "funcao": "porém",
+   "card": "la-p593",
+   "wiki": "https://en.wiktionary.org/wiki/autem#Latin"
+  },
+  "eras": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "imperfeito do indicativo, 2ª pessoa do singular",
+   "funcao": "eras",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "interior": {
+   "lema": "interior",
+   "classe": "adjetivo",
+   "forma": "comparativo, nominativo masculino singular",
+   "funcao": "predicativo de tu: mais interior",
+   "card": "la-p1401",
+   "wiki": "https://en.wiktionary.org/wiki/interior#Latin"
+  },
+  "intimo": {
+   "lema": "intimus",
+   "classe": "adjetivo",
+   "forma": "ablativo neutro singular",
+   "funcao": "segundo termo da comparação: que o mais íntimo",
+   "card": "la-p1402",
+   "wiki": "https://en.wiktionary.org/wiki/intimus#Latin"
+  },
+  "meo": {
+   "lema": "meus",
+   "classe": "adjetivo",
+   "forma": "ablativo neutro singular",
+   "funcao": "concorda com intimo: meu",
+   "card": "la-p013",
+   "wiki": "https://en.wiktionary.org/wiki/meus#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "superior": {
+   "lema": "superior",
+   "classe": "adjetivo",
+   "forma": "comparativo, nominativo masculino singular",
+   "funcao": "predicativo de tu: mais alto",
+   "card": "la-p184",
+   "wiki": "https://en.wiktionary.org/wiki/superior#Latin"
+  },
+  "summo": {
+   "lema": "summus",
+   "classe": "adjetivo",
+   "forma": "ablativo neutro singular",
+   "funcao": "segundo termo da comparação: que o mais alto",
+   "card": "la-p956",
+   "wiki": "https://en.wiktionary.org/wiki/summus#Latin"
+  },
+  "meo#2": {
+   "lema": "meus",
+   "classe": "adjetivo",
+   "forma": "ablativo neutro singular",
+   "funcao": "concorda com summo: meu",
+   "card": "la-p013",
+   "wiki": "https://en.wiktionary.org/wiki/meus#Latin"
+  }
+ }
+}

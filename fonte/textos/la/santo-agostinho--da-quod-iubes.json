@@ -1,0 +1,137 @@
+{
+ "id": "santo-agostinho/da-quod-iubes",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Da quod iubes",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/da-quod-iubes/",
+ "ordem": 170,
+ "fonte": "Confissões, X,29,40",
+ "blocos": [
+  [
+   {
+    "t": "Da quod iubes et iube quod vis.",
+    "p": [
+     [
+      "Da",
+      "da"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quod",
+      "quod"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "iubes",
+      "iubes"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "iube",
+      "iube"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quod",
+      "quod#2"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vis",
+      "vis"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v235",
+     "la-v173",
+     "la-v352"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "da": {
+   "lema": "do",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "dá",
+   "card": "la-p099",
+   "wiki": "https://en.wiktionary.org/wiki/do#Latin"
+  },
+  "quod": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "relativo, objeto de iubes: o que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "iubes": {
+   "lema": "iubeo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "ordenas",
+   "card": "la-p1410",
+   "wiki": "https://en.wiktionary.org/wiki/iubeo#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "iube": {
+   "lema": "iubeo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "ordena",
+   "card": "la-p1410",
+   "wiki": "https://en.wiktionary.org/wiki/iubeo#Latin"
+  },
+  "quod#2": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "relativo, objeto de vis: o que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "vis": {
+   "lema": "volo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "queres",
+   "card": "la-p155",
+   "wiki": "https://en.wiktionary.org/wiki/volo#Latin"
+  }
+ }
+}

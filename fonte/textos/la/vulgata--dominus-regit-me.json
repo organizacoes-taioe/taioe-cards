@@ -1,0 +1,136 @@
+{
+ "id": "vulgata/dominus-regit-me",
+ "idioma": "la",
+ "tipo": "poema",
+ "titulo": "Dominus regit me",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 182,
+ "fonte": "Vulgata Clementina, Sl 22 (23),1",
+ "blocos": [
+  [
+   {
+    "t": "Dominus regit me, et nihil mihi deerit.",
+    "p": [
+     [
+      "Dominus",
+      "dominus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "regit",
+      "regit"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "me",
+      "me"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "nihil",
+      "nihil"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "mihi",
+      "mihi"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "deerit",
+      "deerit"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v043",
+     "la-v1262",
+     "la-v042"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "dominus": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de regit: o Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "regit": {
+   "lema": "rego",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "conduz",
+   "card": "la-p602",
+   "wiki": "https://en.wiktionary.org/wiki/rego#Latin"
+  },
+  "me": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de regit: me",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "nihil": {
+   "lema": "nil",
+   "classe": "pronome",
+   "funcao": "sujeito de deerit: nada",
+   "card": "la-p494",
+   "wiki": "https://en.wiktionary.org/wiki/nil#Latin"
+  },
+  "mihi": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "dativo singular",
+   "funcao": "a quem falta: a mim",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "deerit": {
+   "lema": "desum",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 3ª pessoa do singular",
+   "funcao": "faltará",
+   "card": "la-p1415",
+   "wiki": "https://en.wiktionary.org/wiki/desum#Latin"
+  }
+ }
+}

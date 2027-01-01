@@ -1,0 +1,177 @@
+{
+ "id": "santo-anselmo/credo-ut-intelligam",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Credo, ut intelligam",
+ "autor": "Santo Anselmo",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-anselmo/credo-ut-intelligam/",
+ "ordem": 176,
+ "fonte": "Proslógio, 1",
+ "blocos": [
+  [
+   {
+    "t": "Neque enim quaero intelligere, ut credam;",
+    "p": [
+     [
+      "Neque",
+      "neque"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "enim",
+      "enim"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quaero",
+      "quaero"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "intelligere",
+      "intelligere"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "ut",
+      "ut"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "credam",
+      "credam"
+     ],
+     [
+      ";",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v556"
+    ]
+   },
+   {
+    "t": "sed credo, ut intelligam.",
+    "p": [
+     [
+      "sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "credo",
+      "credo"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "ut",
+      "ut"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "intelligam",
+      "intelligam"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "neque": {
+   "lema": "nec",
+   "classe": "conjunção",
+   "funcao": "nem",
+   "card": "la-p120",
+   "wiki": "https://en.wiktionary.org/wiki/nec#Latin"
+  },
+  "enim": {
+   "lema": "enim",
+   "classe": "conjunção",
+   "funcao": "pois",
+   "card": "la-p895",
+   "wiki": "https://en.wiktionary.org/wiki/enim#Latin"
+  },
+  "quaero": {
+   "lema": "quaero",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "procuro",
+   "card": "la-p251",
+   "wiki": "https://en.wiktionary.org/wiki/quaero#Latin"
+  },
+  "intelligere": {
+   "lema": "intellego",
+   "classe": "verbo",
+   "forma": "infinitivo presente",
+   "funcao": "objeto de quaero: compreender",
+   "card": "la-p608",
+   "wiki": "https://en.wiktionary.org/wiki/intellego#Latin"
+  },
+  "ut": {
+   "lema": "ut",
+   "classe": "advérbio",
+   "funcao": "para que",
+   "card": "la-p257",
+   "wiki": "https://en.wiktionary.org/wiki/ut#Latin"
+  },
+  "credam": {
+   "lema": "credo",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 1ª pessoa do singular",
+   "funcao": "creia",
+   "card": "la-p021",
+   "wiki": "https://en.wiktionary.org/wiki/credo#Latin"
+  },
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "credo": {
+   "lema": "credo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "creio",
+   "card": "la-p021",
+   "wiki": "https://en.wiktionary.org/wiki/credo#Latin"
+  },
+  "intelligam": {
+   "lema": "intellego",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 1ª pessoa do singular",
+   "funcao": "compreenda",
+   "card": "la-p608",
+   "wiki": "https://en.wiktionary.org/wiki/intellego#Latin"
+  }
+ }
+}

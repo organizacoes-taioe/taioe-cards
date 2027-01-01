@@ -1153,6 +1153,78 @@ CORTES = {
     'fedro/numquam-est-fidelis': [
         [(0, 5)],  # Numquam est fidelis cum potente societas.
     ],
+    # leva de 01/01/2027: Confissões, Padres, Imitação e Vulgata
+    'santo-agostinho/fecisti-nos-ad-te': [
+        [(0, 3)],  # Fecisti nos ad te
+        [(4, 12)],  # et inquietum est cor nostrum donec requiescat in te
+    ],
+    'santo-agostinho/salus-tua-ego-sum': [
+        [(0, 6)],  # Dic animae meae Salus tua ego sum
+    ],
+    'santo-agostinho/interior-intimo-meo': [
+        [(0, 9)],  # Tu autem eras interior intimo meo et superior summo meo
+    ],
+    'santo-agostinho/sed-noli-modo': [
+        [(0, 7)],  # Da mihi castitatem et continentiam sed noli modo
+    ],
+    'santo-agostinho/sero-te-amavi-parte-1': [
+        [(0, 11)],  # Sero te amavi pulchritudo tam antiqua et tam nova sero te amavi
+    ],
+    'santo-agostinho/sero-te-amavi-parte-2': [
+        [(0, 10)],  # Et ecce intus eras et ego foris et ibi te quaerebam
+        [(11, 18)],  # et in ista formosa quae fecisti deformis inruebam
+    ],
+    'santo-agostinho/sero-te-amavi-parte-3': [
+        [(0, 5)],  # Mecum eras et tecum non eram
+    ],
+    'santo-agostinho/da-quod-iubes': [
+        [(0, 6)],  # Da quod iubes et iube quod vis
+    ],
+    'santo-agostinho/pondus-meum-amor-meus': [
+        [(0, 7)],  # Pondus meum amor meus eo feror quocumque feror
+    ],
+    'santo-agostinho/quid-est-ergo-tempus': [
+        [(0, 3)],  # Quid est ergo tempus
+        [(4, 9)],  # Si nemo ex me quaerat scio
+        [(10, 14)],  # si quaerenti explicare velim nescio
+    ],
+    'santo-agostinho/quid-autem-amo': [
+        [(0, 5)],  # Quid autem amo cum te amo
+    ],
+    'santo-agostinho/dilige-et-quod-vis-fac': [
+        [(0, 4)],  # Dilige et quod vis fac
+    ],
+    'sao-bernardo/amo-quia-amo': [
+        [(0, 5)],  # Amo quia amo amo ut amem
+    ],
+    'santo-anselmo/credo-ut-intelligam': [
+        [(0, 9)],  # Neque enim quaero intelligere ut credam sed credo ut intelligam
+    ],
+    'tomas-de-kempis/homo-proponit': [
+        [(0, 5)],  # Nam homo proponit sed Deus disponit
+    ],
+    'sao-jeronimo/ignoratio-scripturarum': [
+        [(0, 4)],  # Ignoratio Scripturarum ignoratio Christi est
+    ],
+    'vulgata/si-deus-pro-nobis': [
+        [(0, 6)],  # Si Deus pro nobis quis contra nos
+    ],
+    'vulgata/omnia-possum': [
+        [(0, 6)],  # Omnia possum in eo qui me confortat
+    ],
+    'vulgata/gaudete-in-domino': [
+        [(0, 6)],  # Gaudete in Domino semper iterum dico gaudete
+    ],
+    'vulgata/dominus-regit-me': [
+        [(0, 6)],  # Dominus regit me et nihil mihi deerit
+    ],
+    'vulgata/venite-ad-me': [
+        [(0, 8)],  # Venite ad me omnes qui laboratis et onerati estis
+        [(9, 12)],  # et ego reficiam vos
+    ],
+    'vulgata/domine-ad-quem-ibimus': [
+        [(0, 7)],  # Domine ad quem ibimus Verba vitae aeternae habes
+    ],
 }
 
 FIM = '.;:?!'
@@ -1160,7 +1232,7 @@ FIM = '.;:?!'
 MAIUSCULA = {'la-p001', 'la-p012', 'la-p072', 'la-p043', 'la-p054'}
 
 # o arquivo dos trechos dos textos novos (os que ainda não têm card de trecho)
-ARQUIVO_NOVO = '53-trechos-13.json'
+ARQUIVO_NOVO = '59-trechos-14.json'
 
 
 def ler_baralho():

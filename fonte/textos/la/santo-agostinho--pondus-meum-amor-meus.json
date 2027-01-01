@@ -1,0 +1,148 @@
+{
+ "id": "santo-agostinho/pondus-meum-amor-meus",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Pondus meum amor meus",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/pondus-meum-amor-meus/",
+ "ordem": 171,
+ "fonte": "Confissões, XIII,9,10",
+ "blocos": [
+  [
+   {
+    "t": "Pondus meum amor meus;",
+    "p": [
+     [
+      "Pondus",
+      "pondus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "meum",
+      "meum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amor",
+      "amor"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "meus",
+      "meus"
+     ],
+     [
+      ";",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v062"
+    ]
+   },
+   {
+    "t": "eo feror, quocumque feror.",
+    "p": [
+     [
+      "eo",
+      "eo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "feror",
+      "feror"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quocumque",
+      "quocumque"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "feror",
+      "feror"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "pondus": {
+   "lema": "pondus",
+   "classe": "substantivo neutro",
+   "forma": "nominativo singular",
+   "funcao": "predicativo de amor, com est subentendido: o peso",
+   "card": "la-p1411",
+   "wiki": "https://en.wiktionary.org/wiki/pondus#Latin"
+  },
+  "meum": {
+   "lema": "meus",
+   "classe": "adjetivo",
+   "forma": "nominativo neutro singular",
+   "funcao": "concorda com pondus: meu",
+   "card": "la-p013",
+   "wiki": "https://en.wiktionary.org/wiki/meus#Latin"
+  },
+  "amor": {
+   "lema": "amor",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de est, subentendido: o amor",
+   "card": "la-p031",
+   "wiki": "https://en.wiktionary.org/wiki/amor#Latin"
+  },
+  "meus": {
+   "lema": "meus",
+   "classe": "adjetivo",
+   "forma": "nominativo masculino singular",
+   "funcao": "concorda com amor: meu",
+   "card": "la-p013",
+   "wiki": "https://en.wiktionary.org/wiki/meus#Latin"
+  },
+  "eo": {
+   "lema": "eo",
+   "classe": "advérbio",
+   "funcao": "por ele, para lá",
+   "card": "la-p1421",
+   "wiki": "https://en.wiktionary.org/wiki/eo#Latin"
+  },
+  "feror": {
+   "lema": "fero",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular, voz passiva",
+   "funcao": "sou levado",
+   "card": "la-p997",
+   "wiki": "https://en.wiktionary.org/wiki/fero#Latin"
+  },
+  "quocumque": {
+   "lema": "quocumque",
+   "classe": "advérbio",
+   "funcao": "para onde quer que",
+   "card": "la-p1412",
+   "wiki": "https://en.wiktionary.org/wiki/quocumque#Latin"
+  }
+ }
+}

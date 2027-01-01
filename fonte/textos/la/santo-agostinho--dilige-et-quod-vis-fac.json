@@ -1,0 +1,105 @@
+{
+ "id": "santo-agostinho/dilige-et-quod-vis-fac",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Dilige, et quod vis fac",
+ "autor": "Santo Agostinho",
+ "ano": null,
+ "biblioteca": "/biblioteca/santo-agostinho/dilige-et-quod-vis-fac/",
+ "ordem": 174,
+ "fonte": "Sobre a Primeira Carta de São João, VII,8",
+ "blocos": [
+  [
+   {
+    "t": "Dilige, et quod vis fac.",
+    "p": [
+     [
+      "Dilige",
+      "dilige"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "quod",
+      "quod"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vis",
+      "vis"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "fac",
+      "fac"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v173",
+     "la-v352",
+     "la-v820"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "dilige": {
+   "lema": "diligo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "ama",
+   "card": "la-p505",
+   "wiki": "https://en.wiktionary.org/wiki/diligo#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "quod": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "acusativo neutro singular",
+   "funcao": "relativo, objeto de vis: o que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "vis": {
+   "lema": "volo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do singular",
+   "funcao": "queres",
+   "card": "la-p155",
+   "wiki": "https://en.wiktionary.org/wiki/volo#Latin"
+  },
+  "fac": {
+   "lema": "facio",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do singular",
+   "funcao": "faze",
+   "card": "la-p165",
+   "wiki": "https://en.wiktionary.org/wiki/facio#Latin"
+  }
+ }
+}

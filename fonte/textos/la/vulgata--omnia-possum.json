@@ -1,0 +1,140 @@
+{
+ "id": "vulgata/omnia-possum",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Omnia possum",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 180,
+ "fonte": "Vulgata Clementina, Phil 4,13",
+ "blocos": [
+  [
+   {
+    "t": "Omnia possum in eo qui me confortat.",
+    "p": [
+     [
+      "Omnia",
+      "omnia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "possum",
+      "possum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "in",
+      "in"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "eo",
+      "eo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "qui",
+      "qui"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "me",
+      "me"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "confortat",
+      "confortat"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v076",
+     "la-v266",
+     "la-v386",
+     "la-v171",
+     "la-v043"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "omnia": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "acusativo neutro plural",
+   "funcao": "substantivado, objeto de possum: tudo",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "possum": {
+   "lema": "possum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "posso",
+   "card": "la-p121",
+   "wiki": "https://en.wiktionary.org/wiki/possum#Latin"
+  },
+  "in": {
+   "lema": "in",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p022",
+   "wiki": "https://en.wiktionary.org/wiki/in#Latin"
+  },
+  "eo": {
+   "lema": "is",
+   "classe": "pronome",
+   "forma": "ablativo masculino singular",
+   "funcao": "depois de in, antecedente de qui: aquele",
+   "card": "la-p171",
+   "wiki": "https://en.wiktionary.org/wiki/is#Latin"
+  },
+  "qui": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo masculino singular",
+   "funcao": "relativo, sujeito de confortat: que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "me": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "objeto de confortat: me",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "confortat": {
+   "lema": "conforto",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "fortalece",
+   "card": "la-p1414",
+   "wiki": "https://en.wiktionary.org/wiki/conforto#Latin"
+  }
+ }
+}

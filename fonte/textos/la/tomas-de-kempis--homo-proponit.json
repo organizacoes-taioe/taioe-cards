@@ -1,0 +1,115 @@
+{
+ "id": "tomas-de-kempis/homo-proponit",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Homo proponit, sed Deus disponit",
+ "autor": "Tomás de Kempis",
+ "ano": null,
+ "biblioteca": "/biblioteca/tomas-de-kempis/homo-proponit/",
+ "ordem": 177,
+ "fonte": "Imitação de Cristo, I,19,2",
+ "blocos": [
+  [
+   {
+    "t": "Nam homo proponit, sed Deus disponit.",
+    "p": [
+     [
+      "Nam",
+      "nam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "homo",
+      "homo"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "proponit",
+      "proponit"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "sed",
+      "sed"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Deus",
+      "deus"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "disponit",
+      "disponit"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "nam": {
+   "lema": "nam",
+   "classe": "conjunção",
+   "funcao": "pois",
+   "card": "la-p1141",
+   "wiki": "https://en.wiktionary.org/wiki/nam#Latin"
+  },
+  "homo": {
+   "lema": "homo",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de proponit: o homem",
+   "card": "la-p015",
+   "wiki": "https://en.wiktionary.org/wiki/homo#Latin"
+  },
+  "proponit": {
+   "lema": "propono",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "propõe",
+   "card": "la-p1350",
+   "wiki": "https://en.wiktionary.org/wiki/propono#Latin"
+  },
+  "sed": {
+   "lema": "sed",
+   "classe": "conjunção",
+   "card": "la-p107",
+   "wiki": "https://en.wiktionary.org/wiki/sed#Latin"
+  },
+  "deus": {
+   "lema": "deus",
+   "classe": "substantivo masculino",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de disponit: Deus",
+   "card": "la-p001",
+   "wiki": "https://en.wiktionary.org/wiki/deus#Latin"
+  },
+  "disponit": {
+   "lema": "dispono",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 3ª pessoa do singular",
+   "funcao": "dispõe",
+   "card": "la-p1419",
+   "wiki": "https://en.wiktionary.org/wiki/dispono#Latin"
+  }
+ }
+}

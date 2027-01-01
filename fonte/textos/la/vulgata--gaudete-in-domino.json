@@ -1,0 +1,126 @@
+{
+ "id": "vulgata/gaudete-in-domino",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Gaudete in Domino",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 181,
+ "fonte": "Vulgata Clementina, Phil 4,4",
+ "blocos": [
+  [
+   {
+    "t": "Gaudete in Domino semper: iterum dico gaudete.",
+    "p": [
+     [
+      "Gaudete",
+      "gaudete"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "in",
+      "in"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "Domino",
+      "domino"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "semper",
+      "semper"
+     ],
+     [
+      ": ",
+      null
+     ],
+     [
+      "iterum",
+      "iterum"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "dico",
+      "dico"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "gaudete",
+      "gaudete"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v055"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "gaudete": {
+   "lema": "gaudeo",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do plural",
+   "funcao": "alegrai-vos",
+   "card": "la-p406",
+   "wiki": "https://en.wiktionary.org/wiki/gaudeo#Latin"
+  },
+  "in": {
+   "lema": "in",
+   "classe": "preposição",
+   "forma": "preposição com ablativo",
+   "card": "la-p022",
+   "wiki": "https://en.wiktionary.org/wiki/in#Latin"
+  },
+  "domino": {
+   "lema": "dominus",
+   "classe": "substantivo masculino",
+   "forma": "ablativo singular",
+   "funcao": "depois de in: o Senhor",
+   "card": "la-p012",
+   "wiki": "https://en.wiktionary.org/wiki/dominus#Latin"
+  },
+  "semper": {
+   "lema": "semper",
+   "classe": "advérbio",
+   "funcao": "sempre",
+   "card": "la-p087",
+   "wiki": "https://en.wiktionary.org/wiki/semper#Latin"
+  },
+  "iterum": {
+   "lema": "iterum",
+   "classe": "advérbio",
+   "funcao": "outra vez",
+   "card": "la-p467",
+   "wiki": "https://en.wiktionary.org/wiki/iterum#Latin"
+  },
+  "dico": {
+   "lema": "dico",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "digo",
+   "card": "la-p122",
+   "wiki": "https://en.wiktionary.org/wiki/dico#Latin"
+  }
+ }
+}

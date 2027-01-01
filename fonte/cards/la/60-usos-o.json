@@ -1,0 +1,893 @@
+[
+ {
+  "id": "la-u1106",
+  "tipo": "frase",
+  "la": "Res est inquieta felicitas;",
+  "pt": "Coisa inquieta é a felicidade;",
+  "gabarito": "[[é ~ ] [uma ~ ] coisa inquieta [é ~ ] [a ~ ] [felicidade ~ sorte ~ prosperidade] ~ [a ~ ] [felicidade ~ sorte ~ prosperidade] é [[uma ~ ] coisa inquieta ~ inquieta]]",
+  "aceitas": [],
+  "distratores": [
+   "A felicidade é coisa tranquila;",
+   "Uma coisa inquieta traz felicidade;",
+   "A felicidade era coisa inquieta;",
+   "Inquietas são as coisas felizes;"
+  ],
+  "nota": "Res: nominativo singular, predicativo de felicitas: coisa.\nest: presente do indicativo, 3ª pessoa do singular.\ninquieta: nominativo feminino singular, concorda com res: inquieta.\nfelicitas: nominativo singular, sujeito de est: a felicidade.\nInquieta concorda com res, feminino. Felicitas aqui é a boa sorte, que muda a toda hora.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Sêneca, Cartas a Lucílio IV,36,1",
+  "requer": "la-p1400",
+  "requerTodas": [
+   "la-p1040",
+   "la-p003",
+   "la-p1400",
+   "la-v010",
+   "la-v2696"
+  ],
+  "palavras": [
+   {
+    "w": "Res",
+    "c": "la-p1040",
+    "f": "nominativo singular",
+    "fn": "predicativo de felicitas: coisa"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular"
+   },
+   {
+    "w": "inquieta",
+    "c": "la-p1400",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com res: inquieta"
+   },
+   {
+    "w": "felicitas",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: a felicidade"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1107",
+  "tipo": "frase",
+  "la": "Fallax gratia, et vana est pulchritudo:",
+  "pt": "Enganosa é a graça, e vã é a beleza:",
+  "gabarito": "[enganosa [é ~ ] a graça ~ a graça é [enganosa ~ enganadora ~ falsa] ~ [enganadora ~ falsa] é a graça] e [[vã ~ ilusória ~ fútil ~ vazia] é a [beleza ~ formosura] ~ a [beleza ~ formosura] é [vã ~ ilusória ~ fútil ~ vazia]]",
+  "aceitas": [],
+  "distratores": [
+   "Enganosa é a beleza, e vã é a graça:",
+   "A graça não engana, e a beleza não é vã:",
+   "Enganosa era a graça, e vã era a beleza:",
+   "Pela graça e pela beleza se engana:"
+  ],
+  "nota": "Fallax: nominativo feminino singular, predicativo de gratia: enganosa.\ngratia: nominativo singular, sujeito: a graça.\nvana: nominativo feminino singular, predicativo de pulchritudo: vã.\nest: presente do indicativo, 3ª pessoa do singular.\npulchritudo: nominativo singular, sujeito de est: a beleza.\nGratia aqui é o encanto. O est, dito uma vez, vale para as duas partes.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Pr 31,30",
+  "requer": "la-p1405",
+  "requerTodas": [
+   "la-p050",
+   "la-p009",
+   "la-p1097",
+   "la-p003",
+   "la-p1405",
+   "la-v1677",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Fallax",
+    "f": "nominativo feminino singular",
+    "fn": "predicativo de gratia: enganosa"
+   },
+   {
+    "w": "gratia",
+    "c": "la-p050",
+    "f": "nominativo singular",
+    "fn": "sujeito: a graça"
+   },
+   {
+    "w": "et",
+    "c": "la-p009"
+   },
+   {
+    "w": "vana",
+    "c": "la-p1097",
+    "f": "nominativo feminino singular",
+    "fn": "predicativo de pulchritudo: vã"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular"
+   },
+   {
+    "w": "pulchritudo",
+    "c": "la-p1405",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: a beleza"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1108",
+  "tipo": "frase",
+  "la": "Leo est foris;",
+  "pt": "Há um leão lá fora;",
+  "gabarito": "[[há ~ tem ~ está] [um ~ ] leão [lá fora ~ fora ~ do lado de fora] ~ [um ~ o] leão está [lá fora ~ fora ~ do lado de fora] ~ [lá fora ~ do lado de fora ~ fora] [há ~ tem ~ está] um leão]",
+  "aceitas": [],
+  "distratores": [
+   "Há um leão aqui dentro;",
+   "Havia um leão lá fora;",
+   "Há leões lá fora;",
+   "O leão é forte;"
+  ],
+  "nota": "Leo: nominativo singular, sujeito de est: um leão.\nest: presente do indicativo, 3ª pessoa do singular, está.\nforis: fora.\nÉ a desculpa do preguiçoso, para não sair de casa.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Pr 22,13",
+  "requer": "la-p1406",
+  "requerTodas": [
+   "la-p003",
+   "la-p1406",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Leo",
+    "f": "nominativo singular",
+    "fn": "sujeito de est: um leão"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "está"
+   },
+   {
+    "w": "foris",
+    "c": "la-p1406",
+    "fn": "fora"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1109",
+  "tipo": "frase",
+  "la": "Bos quoque formosa est.",
+  "pt": "Mesmo vaca, é formosa.",
+  "gabarito": "[[mesmo ~ até ~ ainda] [como ~ ] vaca [ela ~ ] é [formosa ~ bela ~ bonita ~ linda] ~ [também ~ até] [como ~ ] vaca é [formosa ~ bela ~ bonita ~ linda] ~ [é ~ ela é] [formosa ~ bela ~ bonita ~ linda] [também ~ até ~ mesmo] [como ~ ] vaca ~ a vaca também é [formosa ~ bela ~ bonita ~ linda]]",
+  "aceitas": [],
+  "distratores": [
+   "Mesmo vaca, era feia.",
+   "O boi também é forte.",
+   "Também as vacas são formosas.",
+   "A formosa também tem vacas."
+  ],
+  "nota": "Bos: nominativo singular, predicativo: como vaca.\nquoque: também, até.\nformosa: nominativo feminino singular, concorda com bos, feminino aqui: formosa.\nest: presente do indicativo, 3ª pessoa do singular, é.\nIo, mudada em vaca por Júpiter, continua bela. Quoque vem depois da palavra que destaca: bos.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Ovídio, Metamorfoses I,612",
+  "requer": "la-p1407",
+  "requerTodas": [
+   "la-p1050",
+   "la-p224",
+   "la-p1407",
+   "la-p003",
+   "la-v2700",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "Bos",
+    "c": "la-p1050",
+    "f": "nominativo singular",
+    "fn": "predicativo: como vaca"
+   },
+   {
+    "w": "quoque",
+    "c": "la-p224",
+    "fn": "também, até"
+   },
+   {
+    "w": "formosa",
+    "c": "la-p1407",
+    "f": "nominativo feminino singular",
+    "fn": "concorda com bos, feminino aqui: formosa"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "é"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1110",
+  "tipo": "frase",
+  "la": "alius formosus, alius deformis est;",
+  "pt": "um é formoso, outro é disforme;",
+  "gabarito": "[um ~ este] [é ~ ] [formoso ~ belo ~ bonito] [e ~ ] [outro ~ o outro ~ aquele] [é ~ ] [disforme ~ feio]",
+  "aceitas": [],
+  "distratores": [
+   "um é disforme como o outro;",
+   "uns eram formosos, outros eram disformes;",
+   "o formoso é outro, e não o disforme;",
+   "um é alto, outro é disforme;"
+  ],
+  "nota": "alius: nominativo masculino singular, sujeito: um.\nformosus: nominativo masculino singular, predicativo: formoso.\nalius: nominativo masculino singular, sujeito de est: outro.\ndeformis: nominativo masculino singular, predicativo: disforme.\nest: presente do indicativo, 3ª pessoa do singular.\nAlius… alius: «um… outro». Formosus tem a bela forma; deformis, não.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Sêneca, Cartas a Lucílio VII,66,34",
+  "requer": "la-p1408",
+  "requerTodas": [
+   "la-p1002",
+   "la-p1407",
+   "la-p1408",
+   "la-p003",
+   "la-v010"
+  ],
+  "palavras": [
+   {
+    "w": "alius",
+    "c": "la-p1002",
+    "f": "nominativo masculino singular",
+    "fn": "sujeito: um"
+   },
+   {
+    "w": "formosus",
+    "c": "la-p1407",
+    "f": "nominativo masculino singular",
+    "fn": "predicativo: formoso"
+   },
+   {
+    "w": "alius",
+    "c": "la-p1002",
+    "f": "nominativo masculino singular",
+    "fn": "sujeito de est: outro"
+   },
+   {
+    "w": "deformis",
+    "c": "la-p1408",
+    "f": "nominativo masculino singular",
+    "fn": "predicativo: disforme"
+   },
+   {
+    "w": "est",
+    "c": "la-p003",
+    "f": "presente do indicativo, 3ª pessoa do singular"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1111",
+  "tipo": "frase",
+  "la": "irruit in me quasi gigas.",
+  "pt": "lançou-se sobre mim como um gigante.",
+  "gabarito": "[[lançou-se ~ atirou-se ~ precipitou-se ~ jogou-se ~ caiu ~ investiu] ~ [ele ~ ] se [lançou ~ atirou ~ precipitou ~ jogou] ~ ele caiu] [sobre ~ contra] mim [como ~ como se fosse ~ qual ~ feito] [um ~ ] gigante",
+  "aceitas": [],
+  "distratores": [
+   "lancei-me sobre ele como um gigante.",
+   "fugiu de mim como de um gigante.",
+   "lançaram-se sobre mim os gigantes.",
+   "lançou-se sobre mim contra um gigante."
+  ],
+  "nota": "irruit: perfeito do indicativo, 3ª pessoa do singular, lançou-se.\nin: preposição com acusativo.\nme: acusativo singular, depois de in: mim.\nquasi: como.\ngigas: nominativo singular, a comparação: um gigante.\nIn com acusativo: «contra, sobre». Irruit serve ao presente e ao perfeito; aqui é perfeito. Jó fala dos golpes que recebe.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Jó 16,15",
+  "requer": "la-p1409",
+  "requerTodas": [
+   "la-p1409",
+   "la-p022",
+   "la-p004",
+   "la-p1311",
+   "la-v2702",
+   "la-v043"
+  ],
+  "palavras": [
+   {
+    "w": "irruit",
+    "c": "la-p1409",
+    "f": "perfeito do indicativo, 3ª pessoa do singular",
+    "fn": "lançou-se"
+   },
+   {
+    "w": "in",
+    "c": "la-p022",
+    "f": "preposição com acusativo"
+   },
+   {
+    "w": "me",
+    "c": "la-p004",
+    "f": "acusativo singular",
+    "fn": "depois de in: mim"
+   },
+   {
+    "w": "quasi",
+    "c": "la-p1311",
+    "fn": "como"
+   },
+   {
+    "w": "gigas",
+    "f": "nominativo singular",
+    "fn": "a comparação: um gigante"
+   }
+  ],
+  "conceitos": [
+   "la-g003",
+   "la-g001",
+   "la-g009"
+  ]
+ },
+ {
+  "id": "la-u1112",
+  "tipo": "frase",
+  "la": "Faciam ut iubes:",
+  "pt": "Farei como ordenas:",
+  "gabarito": "[[eu ~ ] farei ~ vou fazer ~ hei de fazer] [como ~ o que ~ conforme ~ assim como] [tu ~ ] [ordenas ~ mandas]",
+  "aceitas": [],
+  "distratores": [
+   "Fazes como ordeno:",
+   "Farei para que ordenes:",
+   "Fiz como ordenaste:",
+   "Farei como ordenam:"
+  ],
+  "nota": "Faciam: futuro do indicativo, 1ª pessoa do singular, farei.\nut: com indicativo: como.\niubes: presente do indicativo, 2ª pessoa do singular, ordenas.\nUt com indicativo é «como»; com subjuntivo seria «para que».",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Terêncio, Phormio V,3,795",
+  "requer": "la-p1410",
+  "requerTodas": [
+   "la-p165",
+   "la-p257",
+   "la-p1410",
+   "la-v371",
+   "la-v2704"
+  ],
+  "palavras": [
+   {
+    "w": "Faciam",
+    "c": "la-p165",
+    "f": "futuro do indicativo, 1ª pessoa do singular",
+    "fn": "farei"
+   },
+   {
+    "w": "ut",
+    "c": "la-p257",
+    "fn": "com indicativo: como"
+   },
+   {
+    "w": "iubes",
+    "c": "la-p1410",
+    "f": "presente do indicativo, 2ª pessoa do singular",
+    "fn": "ordenas"
+   }
+  ],
+  "conceitos": [
+   "la-g010",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1113",
+  "tipo": "frase",
+  "la": "quantum pondus in verbis!",
+  "pt": "quanto peso nas palavras!",
+  "gabarito": "[quanto peso ~ que peso ~ quão grande peso ~ que grande peso] [havia ~ há ~ ] [nas ~ em suas ~ nas suas] palavras",
+  "aceitas": [],
+  "distratores": [
+   "quantas palavras de peso!",
+   "quanto pesam as palavras dele!",
+   "que palavra tão pesada!",
+   "quão poucas palavras!"
+  ],
+  "nota": "quantum: nominativo neutro singular, concorda com pondus: quanto.\npondus: nominativo singular, o peso.\nin: preposição com ablativo.\nverbis: ablativo plural, depois de in: as palavras.\nPondus é neutro, e por isso quantum. Cícero elogia um orador; o verbo fica subentendido.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Cícero, Brutus 265",
+  "requer": "la-p1411",
+  "requerTodas": [
+   "la-p1028",
+   "la-p1411",
+   "la-p022",
+   "la-p057",
+   "la-v1628",
+   "la-v1533"
+  ],
+  "palavras": [
+   {
+    "w": "quantum",
+    "c": "la-p1028",
+    "f": "nominativo neutro singular",
+    "fn": "concorda com pondus: quanto"
+   },
+   {
+    "w": "pondus",
+    "c": "la-p1411",
+    "f": "nominativo singular",
+    "fn": "o peso"
+   },
+   {
+    "w": "in",
+    "c": "la-p022",
+    "f": "preposição com ablativo"
+   },
+   {
+    "w": "verbis",
+    "c": "la-p057",
+    "f": "ablativo plural",
+    "fn": "depois de in: as palavras"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g006"
+  ]
+ },
+ {
+  "id": "la-u1114",
+  "tipo": "frase",
+  "la": "et quocumque miseris, ibimus.",
+  "pt": "e aonde quer que nos envies, iremos.",
+  "gabarito": "e [aonde quer que ~ para onde quer que ~ a qualquer lugar que ~ para qualquer lugar que ~ para qualquer lugar aonde] [tu ~ ] [nos ~ ] [envies ~ mandes ~ enviares ~ mandares ~ tenhas enviado] [nós ~ ] [iremos ~ vamos ~ havemos de ir]",
+  "aceitas": [],
+  "distratores": [
+   "e onde quer que estejas, ficaremos.",
+   "e aonde quer que vamos, nos enviarás.",
+   "e quando nos enviaste, fomos.",
+   "e a quem quer que envies, irá."
+  ],
+  "nota": "quocumque: aonde quer que.\nmiseris: futuro perfeito do indicativo, 2ª pessoa do singular, envies.\nibimus: futuro do indicativo, 1ª pessoa do plural, iremos.\nMiseris, futuro perfeito de mitto: primeiro ele envia, depois eles vão. Não é o adjetivo miser.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Js 1,16",
+  "requer": "la-p1412",
+  "requerTodas": [
+   "la-p009",
+   "la-p1412",
+   "la-p706",
+   "la-p977",
+   "la-v2689",
+   "la-v2691"
+  ],
+  "palavras": [
+   {
+    "w": "et",
+    "c": "la-p009"
+   },
+   {
+    "w": "quocumque",
+    "c": "la-p1412",
+    "fn": "aonde quer que"
+   },
+   {
+    "w": "miseris",
+    "c": "la-p706",
+    "f": "futuro perfeito do indicativo, 2ª pessoa do singular",
+    "fn": "envies"
+   },
+   {
+    "w": "ibimus",
+    "c": "la-p977",
+    "f": "futuro do indicativo, 1ª pessoa do plural",
+    "fn": "iremos"
+   }
+  ],
+  "conceitos": [
+   "la-g010",
+   "la-g030"
+  ]
+ },
+ {
+  "id": "la-u1115",
+  "tipo": "frase",
+  "la": "Quo modo igitur ista explicas?",
+  "pt": "De que modo, então, explicas isso?",
+  "gabarito": "[de que modo ~ como ~ de que maneira ~ por que modo] [então ~ pois ~ portanto] [tu ~ ] explicas [isso ~ essas coisas ~ isto ~ estas coisas]",
+  "aceitas": [],
+  "distratores": [
+   "Por que, então, não explicas isso?",
+   "De que modo, então, explico isso?",
+   "Quem, então, explica isso?",
+   "De que modo, então, isso te explica?"
+  ],
+  "nota": "Quo: ablativo masculino singular, concorda com modo: que.\nmodo: ablativo singular, de que maneira: modo.\nigitur: então.\nista: acusativo neutro plural, objeto de explicas: essas coisas.\nexplicas: presente do indicativo, 2ª pessoa do singular, explicas.\nQuo modo, ablativo de modo, deu o nosso «como». Ista, neutro plural: «essas coisas», isso.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Cícero, Partitiones Oratoriae 9",
+  "requer": "la-p1413",
+  "requerTodas": [
+   "la-p236",
+   "la-p319",
+   "la-p1068",
+   "la-p1123",
+   "la-p1413",
+   "la-v515",
+   "la-v1550",
+   "la-v1792",
+   "la-v2706"
+  ],
+  "palavras": [
+   {
+    "w": "Quo",
+    "c": "la-p236",
+    "f": "ablativo masculino singular",
+    "fn": "concorda com modo: que"
+   },
+   {
+    "w": "modo",
+    "c": "la-p319",
+    "f": "ablativo singular",
+    "fn": "de que maneira: modo"
+   },
+   {
+    "w": "igitur",
+    "c": "la-p1068",
+    "fn": "então"
+   },
+   {
+    "w": "ista",
+    "c": "la-p1123",
+    "f": "acusativo neutro plural",
+    "fn": "objeto de explicas: essas coisas"
+   },
+   {
+    "w": "explicas",
+    "c": "la-p1413",
+    "f": "presente do indicativo, 2ª pessoa do singular",
+    "fn": "explicas"
+   }
+  ],
+  "conceitos": [
+   "la-g006",
+   "la-g003",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1116",
+  "tipo": "frase",
+  "la": "Confortamini, et nolite timere:",
+  "pt": "Fortalecei-vos e não temais:",
+  "gabarito": "[[fortalecei-vos ~ sede fortes ~ tende coragem ~ animai-vos ~ sede fortalecidos ~ tomai coragem ~ tende ânimo ~ criai coragem] e [não [temais ~ tenhais medo ~ queirais temer]]]",
+  "aceitas": [],
+  "distratores": [
+   "Fortalecestes-vos e não temestes:",
+   "Fortalece-te e não temas:",
+   "Não vos fortaleçais pelo medo:",
+   "Fortalecei-os e não os temais:"
+  ],
+  "nota": "Confortamini: imperativo presente, 2ª pessoa do plural, voz passiva, fortalecei-vos.\nnolite: imperativo presente, 2ª pessoa do plural, não queirais.\ntimere: infinitivo presente, temer.\nNolite com infinitivo é a proibição: «não temais». Confortamini é passivo: sede fortalecidos.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Is 35,4",
+  "requer": "la-p1414",
+  "requerTodas": [
+   "la-p1414",
+   "la-p009",
+   "la-p034",
+   "la-p203",
+   "la-v2708",
+   "la-v109",
+   "la-v440"
+  ],
+  "palavras": [
+   {
+    "w": "Confortamini",
+    "c": "la-p1414",
+    "f": "imperativo presente, 2ª pessoa do plural, voz passiva",
+    "fn": "fortalecei-vos"
+   },
+   {
+    "w": "et",
+    "c": "la-p009"
+   },
+   {
+    "w": "nolite",
+    "c": "la-p034",
+    "f": "imperativo presente, 2ª pessoa do plural",
+    "fn": "não queirais"
+   },
+   {
+    "w": "timere",
+    "c": "la-p203",
+    "f": "infinitivo presente",
+    "fn": "temer"
+   }
+  ],
+  "conceitos": [
+   "la-g011"
+  ]
+ },
+ {
+  "id": "la-u1117",
+  "tipo": "frase",
+  "la": "Unum tibi deest:",
+  "pt": "Uma coisa te falta:",
+  "gabarito": "[uma coisa te falta ~ falta-te uma coisa ~ te falta uma coisa ~ uma só coisa te falta ~ falta-te uma só coisa ~ te falta uma só coisa ~ só te falta uma coisa ~ uma te falta]",
+  "aceitas": [],
+  "distratores": [
+   "Nada te falta:",
+   "Uma coisa te faltava:",
+   "Um de vós está ausente:",
+   "Falta-me uma coisa:"
+  ],
+  "nota": "Unum: nominativo neutro singular, substantivado, sujeito de deest: uma coisa.\ntibi: dativo singular, a quem falta: a ti.\ndeest: presente do indicativo, 3ª pessoa do singular, falta.\nJesus fala ao jovem rico. Quem sente a falta vai ao dativo: tibi.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Mc 10,21",
+  "requer": "la-p1415",
+  "requerTodas": [
+   "la-p023",
+   "la-p007",
+   "la-p1415",
+   "la-v086",
+   "la-v049",
+   "la-v2710"
+  ],
+  "palavras": [
+   {
+    "w": "Unum",
+    "c": "la-p023",
+    "f": "nominativo neutro singular",
+    "fn": "substantivado, sujeito de deest: uma coisa"
+   },
+   {
+    "w": "tibi",
+    "c": "la-p007",
+    "f": "dativo singular",
+    "fn": "a quem falta: a ti"
+   },
+   {
+    "w": "deest",
+    "c": "la-p1415",
+    "f": "presente do indicativo, 3ª pessoa do singular",
+    "fn": "falta"
+   }
+  ],
+  "conceitos": [
+   "la-g001",
+   "la-g005",
+   "la-g007"
+  ]
+ },
+ {
+  "id": "la-u1118",
+  "tipo": "frase",
+  "la": "In vacuum laboravi;",
+  "pt": "Trabalhei em vão;",
+  "gabarito": "[[eu ~ ] trabalhei [em vão ~ à toa ~ por nada ~ inutilmente] ~ em vão [eu ~ ] trabalhei ~ [cansei-me ~ eu me cansei ~ me cansei ~ afadiguei-me ~ eu me afadiguei] [em vão ~ à toa ~ por nada] ~ em vão [eu ~ ] me [cansei ~ afadiguei]]",
+  "aceitas": [],
+  "distratores": [
+   "Trabalho em vão;",
+   "Trabalhaste no vazio;",
+   "Não trabalhei em vão;",
+   "Trabalharei sem descanso;"
+  ],
+  "nota": "In: preposição com acusativo.\nvacuum: acusativo neutro singular, substantivado, depois de in: o vazio.\nlaboravi: perfeito do indicativo, 1ª pessoa do singular, trabalhei.\nIn vacuum, «para o vazio», é «em vão». O -avi marca o perfeito da 1ª conjugação.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "Is 49,4",
+  "requer": "la-p1416",
+  "requerTodas": [
+   "la-p022",
+   "la-p1302",
+   "la-p1416",
+   "la-v2693",
+   "la-v2712"
+  ],
+  "palavras": [
+   {
+    "w": "In",
+    "c": "la-p022",
+    "f": "preposição com acusativo"
+   },
+   {
+    "w": "vacuum",
+    "c": "la-p1302",
+    "f": "acusativo neutro singular",
+    "fn": "substantivado, depois de in: o vazio"
+   },
+   {
+    "w": "laboravi",
+    "c": "la-p1416",
+    "f": "perfeito do indicativo, 1ª pessoa do singular",
+    "fn": "trabalhei"
+   }
+  ],
+  "conceitos": [
+   "la-g003",
+   "la-g009"
+  ]
+ },
+ {
+  "id": "la-u1119",
+  "tipo": "frase",
+  "la": "refecerunt enim et meum spiritum, et vestrum.",
+  "pt": "pois reanimaram o meu espírito e o vosso.",
+  "gabarito": "[pois ~ porque ~ com efeito] [eles ~ ] [reanimaram ~ restauraram ~ aliviaram ~ renovaram ~ confortaram ~ refizeram ~ tranquilizaram] [tanto ~ ] [o ~ ] meu espírito [e ~ e também ~ como ~ quanto] o vosso",
+  "aceitas": [],
+  "distratores": [
+   "pois reanimastes o meu espírito e o deles.",
+   "pois reanimam o nosso espírito e o vosso.",
+   "pois o meu espírito reanimou o vosso.",
+   "pois reanimarão o meu espírito, e não o vosso."
+  ],
+  "nota": "refecerunt: perfeito do indicativo, 3ª pessoa do plural, reanimaram.\nenim: pois.\nmeum: acusativo masculino singular, concorda com spiritum: meu.\nspiritum: acusativo singular, objeto de refecerunt: o espírito.\nvestrum: acusativo masculino singular, concorda com spiritum, subentendido: vosso.\nEt… et: «tanto… quanto». Refecerunt, perfeito de reficio: devolveram as forças.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "1Cor 16,18",
+  "requer": "la-p1418",
+  "requerTodas": [
+   "la-p1418",
+   "la-p895",
+   "la-p009",
+   "la-p013",
+   "la-p054",
+   "la-p1170",
+   "la-v2715",
+   "la-v062",
+   "la-v155",
+   "la-v1878"
+  ],
+  "palavras": [
+   {
+    "w": "refecerunt",
+    "c": "la-p1418",
+    "f": "perfeito do indicativo, 3ª pessoa do plural",
+    "fn": "reanimaram"
+   },
+   {
+    "w": "enim",
+    "c": "la-p895",
+    "fn": "pois"
+   },
+   {
+    "w": "et",
+    "c": "la-p009"
+   },
+   {
+    "w": "meum",
+    "c": "la-p013",
+    "f": "acusativo masculino singular",
+    "fn": "concorda com spiritum: meu"
+   },
+   {
+    "w": "spiritum",
+    "c": "la-p054",
+    "f": "acusativo singular",
+    "fn": "objeto de refecerunt: o espírito"
+   },
+   {
+    "w": "et",
+    "c": "la-p009"
+   },
+   {
+    "w": "vestrum",
+    "c": "la-p1170",
+    "f": "acusativo masculino singular",
+    "fn": "concorda com spiritum, subentendido: vosso"
+   }
+  ],
+  "conceitos": [
+   "la-g003",
+   "la-g009"
+  ]
+ },
+ {
+  "id": "la-u1120",
+  "tipo": "frase",
+  "la": "Cetera autem, cum venero, disponam.",
+  "pt": "As outras coisas, porém, eu as disporei quando vier.",
+  "gabarito": "[o resto ~ as outras coisas ~ as demais coisas ~ o mais] porém [[eu ~ ] [as ~ o ~ ] [disporei ~ ordenarei ~ resolverei] quando [eu ~ ] [vier ~ chegar ~ for] ~ quando [eu ~ ] [vier ~ chegar ~ for] [eu ~ ] [as ~ o ~ ] [disporei ~ ordenarei ~ resolverei]]",
+  "aceitas": [],
+  "distratores": [
+   "As outras coisas, porém, eu as dispus quando vim.",
+   "As outras coisas, porém, tu as disporás quando vieres.",
+   "Com as outras coisas, porém, eu virei.",
+   "As outras coisas, porém, eu as disponho quando venho."
+  ],
+  "nota": "Cetera: acusativo neutro plural, objeto de disponam: as outras coisas.\nautem: porém.\ncum: quando.\nvenero: futuro perfeito do indicativo, 1ª pessoa do singular, vier.\ndisponam: futuro do indicativo, 1ª pessoa do singular, disporei.\nVenero, futuro perfeito de venio: «quando eu tiver vindo». Cum aqui é conjunção.",
+  "nivel": "A1",
+  "tags": [
+   "frase de uso"
+  ],
+  "fonte": "1Cor 11,34",
+  "requer": "la-p1419",
+  "requerTodas": [
+   "la-p593",
+   "la-p618",
+   "la-p038",
+   "la-p1419",
+   "la-v2677",
+   "la-v2717"
+  ],
+  "palavras": [
+   {
+    "w": "Cetera",
+    "f": "acusativo neutro plural",
+    "fn": "objeto de disponam: as outras coisas"
+   },
+   {
+    "w": "autem",
+    "c": "la-p593",
+    "fn": "porém"
+   },
+   {
+    "w": "cum",
+    "c": "la-p618",
+    "fn": "quando"
+   },
+   {
+    "w": "venero",
+    "c": "la-p038",
+    "f": "futuro perfeito do indicativo, 1ª pessoa do singular",
+    "fn": "vier"
+   },
+   {
+    "w": "disponam",
+    "c": "la-p1419",
+    "f": "futuro do indicativo, 1ª pessoa do singular",
+    "fn": "disporei"
+   }
+  ],
+  "conceitos": [
+   "la-g003",
+   "la-g010",
+   "la-g030",
+   "la-g032"
+  ]
+ }
+]

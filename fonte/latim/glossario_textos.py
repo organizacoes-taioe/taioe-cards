@@ -82,12 +82,14 @@ def main():
             n += 1
             linhas_txt.append(v['la'])
             fila = list(v['palavras'])
-            for pos, m in enumerate(PAL.finditer(v['la']), start=1):
-                w = m.group(0)
+            ws = PAL.findall(v['la'])
+            for pos, w in enumerate(ws, start=1):
                 partes = [fila.pop(0)]
                 while partes[0]['w'].lower() != w.lower() and ''.join(x['w'].lstrip('-') for x in partes).lower() != w.lower():
                     partes.append(fila.pop(0))
-                if partes[0]['w'].lower() == w.lower() and fila and fila[0]['w'].lower() == w.lower():
+                # a palavra anotada em duas partes com a mesma forma; não a repetida no texto («amo; amo»)
+                repetida = pos < len(ws) and ws[pos].lower() == w.lower()
+                if not repetida and partes[0]['w'].lower() == w.lower() and fila and fila[0]['w'].lower() == w.lower():
                     partes.append(fila.pop(0))
                 if len(partes) == 1:
                     d, fn = parte(partes[0])

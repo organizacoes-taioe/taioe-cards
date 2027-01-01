@@ -1,0 +1,100 @@
+{
+ "id": "sao-bernardo/amo-quia-amo",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Amo, quia amo",
+ "autor": "São Bernardo",
+ "ano": null,
+ "biblioteca": "/biblioteca/sao-bernardo/amo-quia-amo/",
+ "ordem": 175,
+ "fonte": "Sermões sobre o Cântico dos Cânticos, 83,4",
+ "blocos": [
+  [
+   {
+    "t": "Amo, quia amo; amo, ut amem.",
+    "p": [
+     [
+      "Amo",
+      "amo"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "quia",
+      "quia"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amo",
+      "amo"
+     ],
+     [
+      "; ",
+      null
+     ],
+     [
+      "amo",
+      "amo"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "ut",
+      "ut"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "amem",
+      "amem"
+     ],
+     [
+      ".",
+      null
+     ]
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "amo": {
+   "lema": "amo",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 1ª pessoa do singular",
+   "funcao": "amo",
+   "card": "la-p037",
+   "wiki": "https://en.wiktionary.org/wiki/amo#Latin"
+  },
+  "quia": {
+   "lema": "quia",
+   "classe": "conjunção",
+   "funcao": "porque",
+   "card": "la-p174",
+   "wiki": "https://en.wiktionary.org/wiki/quia#Latin"
+  },
+  "ut": {
+   "lema": "ut",
+   "classe": "advérbio",
+   "funcao": "para que",
+   "card": "la-p257",
+   "wiki": "https://en.wiktionary.org/wiki/ut#Latin"
+  },
+  "amem": {
+   "lema": "amo",
+   "classe": "verbo",
+   "forma": "presente do subjuntivo, 1ª pessoa do singular",
+   "funcao": "ame",
+   "card": "la-p037",
+   "wiki": "https://en.wiktionary.org/wiki/amo#Latin"
+  }
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "id": "vulgata/venite-ad-me",
+ "idioma": "la",
+ "tipo": "prosa",
+ "titulo": "Venite ad me omnes",
+ "autor": "Vulgata",
+ "ano": null,
+ "biblioteca": null,
+ "ordem": 183,
+ "fonte": "Vulgata Clementina, Mt 11,28",
+ "blocos": [
+  [
+   {
+    "t": "Venite ad me omnes qui laboratis,",
+    "p": [
+     [
+      "Venite",
+      "venite"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ad",
+      "ad"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "me",
+      "me"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "omnes",
+      "omnes"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "qui",
+      "qui"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "laboratis",
+      "laboratis"
+     ],
+     [
+      ",",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v125",
+     "la-v043",
+     "la-v074",
+     "la-v171"
+    ]
+   },
+   {
+    "t": "et onerati estis, et ego reficiam vos.",
+    "p": [
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "onerati",
+      "onerati"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "estis",
+      "estis"
+     ],
+     [
+      ", ",
+      null
+     ],
+     [
+      "et",
+      "et"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "ego",
+      "ego"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "reficiam",
+      "reficiam"
+     ],
+     [
+      " ",
+      null
+     ],
+     [
+      "vos",
+      "vos"
+     ],
+     [
+      ".",
+      null
+     ]
+    ],
+    "flexoes": [
+     "la-v012"
+    ]
+   }
+  ]
+ ],
+ "destinos": {
+  "venite": {
+   "lema": "venio",
+   "classe": "verbo",
+   "forma": "imperativo presente, 2ª pessoa do plural",
+   "funcao": "vinde",
+   "card": "la-p038",
+   "wiki": "https://en.wiktionary.org/wiki/venio#Latin"
+  },
+  "ad": {
+   "lema": "ad",
+   "classe": "preposição",
+   "forma": "preposição com acusativo",
+   "card": "la-p178",
+   "wiki": "https://en.wiktionary.org/wiki/ad#Latin"
+  },
+  "me": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "acusativo singular",
+   "funcao": "depois de ad: mim",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "omnes": {
+   "lema": "omnis",
+   "classe": "adjetivo",
+   "forma": "vocativo masculino plural",
+   "funcao": "a quem ele fala, antecedente de qui: todos",
+   "card": "la-p019",
+   "wiki": "https://en.wiktionary.org/wiki/omnis#Latin"
+  },
+  "qui": {
+   "lema": "qui",
+   "classe": "pronome",
+   "forma": "nominativo masculino plural",
+   "funcao": "relativo, sujeito de laboratis: que",
+   "card": "la-p064",
+   "wiki": "https://en.wiktionary.org/wiki/qui#Latin"
+  },
+  "laboratis": {
+   "lema": "laboro",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do plural",
+   "funcao": "vos cansais",
+   "card": "la-p1416",
+   "wiki": "https://en.wiktionary.org/wiki/laboro#Latin"
+  },
+  "et": {
+   "lema": "et",
+   "classe": "conjunção",
+   "card": "la-p009",
+   "wiki": "https://en.wiktionary.org/wiki/et#Latin"
+  },
+  "onerati": {
+   "lema": "onero",
+   "classe": "verbo",
+   "forma": "particípio perfeito, nominativo masculino plural",
+   "funcao": "com estis: estais sobrecarregados",
+   "card": "la-p1417",
+   "wiki": "https://en.wiktionary.org/wiki/onero#Latin"
+  },
+  "estis": {
+   "lema": "sum",
+   "classe": "verbo",
+   "forma": "presente do indicativo, 2ª pessoa do plural",
+   "funcao": "com onerati: estais",
+   "card": "la-p003",
+   "wiki": "https://en.wiktionary.org/wiki/sum#Latin"
+  },
+  "ego": {
+   "lema": "ego",
+   "classe": "pronome",
+   "forma": "nominativo singular",
+   "funcao": "sujeito de reficiam: eu",
+   "card": "la-p004",
+   "wiki": "https://en.wiktionary.org/wiki/ego#Latin"
+  },
+  "reficiam": {
+   "lema": "reficio",
+   "classe": "verbo",
+   "forma": "futuro do indicativo, 1ª pessoa do singular",
+   "funcao": "restaurarei",
+   "card": "la-p1418",
+   "wiki": "https://en.wiktionary.org/wiki/reficio#Latin"
+  },
+  "vos": {
+   "lema": "vos",
+   "classe": "pronome",
+   "forma": "acusativo plural",
+   "funcao": "objeto de reficiam: vos",
+   "card": "la-p049",
+   "wiki": "https://en.wiktionary.org/wiki/vos#Latin"
+  }
+ }
+}
